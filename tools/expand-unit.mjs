@@ -2,7 +2,7 @@
    CAST("liwen", "jiayue") becomes those people's entries; every word of earlier lessons that occurs in the unit joins its lexicon. */
 import fs from "node:fs"; import path from "node:path"; import vm from "node:vm";
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = {};
-for (const d of fs.readdirSync(root).filter((x) => /^hsk1/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
+for (const d of fs.readdirSync(root).filter((x) => /^hsk\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
 const f = path.join(dir, "assets/js/unit.js"); let t = fs.readFileSync(f, "utf8").normalize("NFC");
 t = t.replace(/CAST\(([^)]*)\)/, (_, a) => `{\n${a.match(/\w+/g).map((k) => { const c = cast[k]; return `      ${k}: { zh: ${JSON.stringify(c.zh)}, vi: ${JSON.stringify(c.vi.replace(/ \(.*/, ""))}, image: ${JSON.stringify(c.image)}, voice: ${JSON.stringify(c.voice)} },`; }).join("\n")}\n    }`);
 const all = t + ["page.js", "present.js"].map((x) => path.join(dir, "assets/js", x)).filter(fs.existsSync).map((x) => fs.readFileSync(x, "utf8")).join("\n");
@@ -10,3 +10,7 @@ const block = /\n\s*\/\* earlier lessons \*\/[^\n]*/; const own = t.replace(bloc
 const need = Object.entries(lex).filter(([k]) => (all.includes(k) || names.includes(k) || ["同学", "同学们", "再见", "我", "你", "好"].includes(k)) && !own.includes(`"${k}": "`));
 t = own.replace(/lexicon: \{/, `lexicon: {\n      /* earlier lessons */ ${need.map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(", ")},`);
 fs.writeFileSync(f, t); console.log(`${need.length} words from earlier lessons`);
+/* single characters that only occur inside longer words (writing practice, blanks): read them from those words */
+const { load } = await import("./unit.mjs"); const { U, K } = load(dir); const walk = (x) => { if (typeof x === "string") K.rich(x); else if (x && typeof x === "object") for (const k in x) if (k !== "lexicon" && k !== "design") walk(x[k]); }; walk(U); K.pinyinOf(all.replace(/lexicon: \{[\s\S]*?\n    \},/, ""));
+const one = {}; for (const c of K.missing) { const n = {}; for (const [w, r] of Object.entries({ ...lex, ...U.lexicon })) { const y = r.split(" "); [...w].forEach((h, i) => { if (h === c && y[i]) { const q = y[i].toLowerCase(); n[q] = (n[q] || 0) + (q === q.normalize("NFD").replace(/[\u0300\u0301\u0304\u030c]/g, "") ? 0.1 : 1); } }); } const best = Object.entries(n).sort((a, b) => b[1] - a[1])[0]; if (best) one[c] = best[0]; }
+if (Object.keys(one).length) { t = fs.readFileSync(f, "utf8").replace(/(\/\* earlier lessons \*\/)/, `$1 ${Object.entries(one).map(([k, v]) => `"${k}": "${v}"`).join(", ")},`); fs.writeFileSync(f, t); console.log("single characters:", Object.entries(one).flat().join(" ")); }

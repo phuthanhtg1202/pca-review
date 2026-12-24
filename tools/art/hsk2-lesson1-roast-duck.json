@@ -1,0 +1,31 @@
+{
+ "unit": "hsk2-lesson1-roast-duck", "title": "HSK 2, Bài 1: 她请我们吃了北京烤鸭", "paper": "#c3dfd4", "ink": "#0a2f2a",
+ "style": "Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh hiện trong một hình tròn lớn lệch phải, nên để người ở giữa ảnh, mép trái để trống."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Bữa vịt quay ở Bắc Kinh", "use": "Phần ôn tập, slide kết", "p": "{YIXUE}, {JIAYUE} and {ANNI} around a round table with a lazy Susan, a chef in white slices a glossy roast duck beside them, lanterns glow."},
+  {"n": "scene-1", "s": [1600, 1080], "vi": "Đón bạn ở sân bay", "use": "Mở đầu và bài khóa 1", "p": "Airport arrival hall. {YIXUE} waves and greets {JIAYUE} and {ANNI}, who push a trolley with suitcases. People in the centre."},
+  {"n": "scene-2", "s": [1600, 1080], "vi": "Trên xe của Nhất Tuyết", "use": "Mở đầu và bài khóa 2", "p": "Inside a car on a sunny Beijing avenue. {YIXUE} drives and smiles, {JIAYUE} and {ANNI} look out from the back seat at old city roofs. People in the centre."},
+  {"n": "scene-3", "s": [1600, 1080], "vi": "Gia Nguyệt nghe điện thoại trên xe", "use": "Mở đầu và bài khóa 3", "p": "{JIAYUE} by an open car window on the phone, apologetic smile; a small round inset shows {TIAN} on the phone on campus. Main figure in the centre."},
+  {"n": "scene-4", "s": [1600, 1080], "vi": "Nhắn tin ở khách sạn", "use": "Mở đầu và bài khóa 4", "p": "{JIAYUE} sits on a hotel bed at night typing on her phone, city lights outside, a paper bag from a restaurant on the table. Figure in the centre."},
+  {"n": "w-jiu", "s": [1200, 900], "vi": "Chỉ đúng một người trong ảnh", "use": "Từ 就, ngữ pháp", "p": "A finger points at exactly one smiling face in a class photo."},
+  {"n": "w-gei", "s": [1200, 900], "vi": "Gọi điện cho mẹ", "use": "Từ 给", "p": "A young man calls his mother, she answers in a small inset, both smile."},
+  {"n": "w-rang", "s": [1200, 900], "vi": "Mẹ bảo con dọn đồ chơi", "use": "Từ 让, ngữ pháp", "p": "A mother kindly tells a boy to put his toys into a box, he starts to do it."},
+  {"n": "w-jie", "s": [1200, 900], "vi": "Đón bạn, xách hộ vali", "use": "Từ 接", "p": "At a station a woman meets a friend and takes the suitcase handle."},
+  {"n": "w-ci", "s": [1200, 900], "vi": "Ba lần nhảy xa", "use": "Từ 次", "p": "The same boy jumps into a sandpit three times, three figures from left to right, each jump longer."},
+  {"n": "w-lvyou", "s": [1200, 900], "vi": "Cả nhà đi chơi ở Cố Cung", "use": "Từ 旅游, khởi động, ngữ pháp", "p": "A family with sun hats takes a photo in front of the red walls of the Forbidden City."},
+  {"n": "w-bangmang", "s": [1200, 900], "vi": "Xách đồ giúp ông", "use": "Từ 帮忙, khởi động", "p": "A young man helps an old man carry a heavy shopping bag on the street."},
+  {"n": "w-buhaoyisi", "s": [1200, 900], "vi": "Đến muộn, gãi đầu", "use": "Từ 不好意思, khởi động", "p": "A young man arrives late at a café table, hand behind his head, embarrassed smile, a friend waits."},
+  {"n": "w-yijing", "s": [1200, 900], "vi": "Bát đã ăn hết", "use": "Từ 已经", "p": "An empty bowl and chopsticks, a satisfied girl holds her stomach."},
+  {"n": "w-na", "s": [1200, 900], "vi": "Hai bạn chốt kế hoạch", "use": "Từ 那", "p": "Two friends nod over a city map, one raises a finger with an idea."},
+  {"n": "w-jieshao", "s": [1200, 900], "vi": "Giới thiệu đồng nghiệp", "use": "Từ 介绍, khởi động", "p": "A woman in office clothes introduces a colleague to another person, open hand gesture."},
+  {"n": "w-youshi", "s": [1200, 900], "vi": "Lúc đọc sách, lúc chơi bóng", "use": "Từ 有时", "p": "One picture in two halves: a man reads at home on a rainy day, the same man plays football on a sunny day."},
+  {"n": "w-dong", "s": [1200, 900], "vi": "À, hiểu rồi", "use": "Từ 懂", "p": "A student's face lights up as a teacher explains with hands, a light bulb glows above."},
+  {"n": "w-yisi", "s": [1200, 900], "vi": "Không hiểu biển báo", "use": "Từ 意思", "p": "A traveller scratches her head in front of a signboard with an odd picture symbol, no writing."},
+  {"n": "w-kaoya", "s": [1200, 900], "vi": "Vịt quay Bắc Kinh", "use": "Từ 北京烤鸭", "p": "Glossy sliced Peking duck on a plate with thin pancakes in a steamer, cucumber strips, scallions and dark sauce."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Cả nhà và xe cắm trại", "use": "Nhìn hình nói câu", "p": "Family with suitcases beside a camper van on a hill at sunset, silhouettes against the light."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Mẹ gọi con ăn cơm", "use": "Nhìn hình nói câu", "p": "A mother in red carries a dish of food to the table, two children in red sweaters run to her."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Hai người đi tới máy bay", "use": "Nhìn hình nói câu", "p": "A man and a woman in suits, seen from behind, pull suitcases towards a white plane without markings."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Vươn vai buổi sáng", "use": "Nhìn hình nói câu", "p": "A woman stretches in bed in morning light, an alarm clock with hands at seven and no digits in front."}
+ ]
+}

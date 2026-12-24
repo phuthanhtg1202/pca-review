@@ -64,3 +64,7 @@ article { display: grid; align-content: safe center; justify-items: center; gap:
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
 .dg { display: inline-block; white-space: nowrap; } .dg + .dg { margin-left: .22em; }
+
+/* passage: buttons that flow like text */
+.s-pass { height: 100%; padding: 4vh 5vw !important; display: grid; grid-template-rows: auto 1fr; gap: 2.500vh; background: var(--pale); } .s-pass .ask { min-height: 2.800em; display: grid; align-items: center; } .sheet { background: #fff; border-radius: 1.200vh; padding: 3vh 3.500vw; align-self: center; text-align: left; font-size: calc(6.600 * var(--u)); line-height: 1.75; margin: 0; } .is-long .sheet { font-size: calc(5.600 * var(--u)); }
+.sheet button { display: inline; font: inherit; color: inherit; background: none; border: 0; padding: .1em 0 .06em; text-align: left; cursor: pointer; border-radius: .2em; } .sheet .is-now { background: var(--accent); color: var(--ink); } .sheet .is-now rt { color: var(--ink); }

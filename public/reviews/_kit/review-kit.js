@@ -34,9 +34,9 @@
 
   function dialogue(x) {
     const roles = [...new Set(x.dialogue.map((d) => d[0]))];
-    return `<section class="field on-pale talk" data-talk="${x.id}"><div class="wrap">
+    return `<section class="field on-pale talk${x.letter ? " is-letter" : ""}" data-talk="${x.id}"><div class="wrap">
       ${h3("课文", "Bài khóa", `<button class="btn btn-m" type="button" data-talk-all>Nghe cả bài</button>`)}
-      <div class="roles" role="group" aria-label="Phân vai"><span>Phân vai, mình đóng:</span>${roles.map((r) => `<button type="button" class="pill" data-role="${r}" aria-pressed="false">${zh(U.cast[r].zh)}</button>`).join("")}</div>
+      ${x.letter ? `<p class="lead">${rich(x.letter)}</p>` : ""}<div class="roles" role="group" aria-label="Phân vai"><span>Phân vai, mình đóng:</span>${roles.map((r) => `<button type="button" class="pill" data-role="${r}" aria-pressed="false">${zh(U.cast[r].zh)}</button>`).join("")}</div>
       <div class="talk-in"><img class="talk-pic" src="${x.image}" alt=""><ol class="bubbles">${x.dialogue.map(([w, t, v], i) => `<li data-i="${i}" data-by="${w}"><img src="${U.cast[w].image}" alt=""><div><span class="who">${zh(U.cast[w].zh)} ${vi(U.cast[w].vi)}</span>
         <button class="bubble" type="button" data-say="${esc(t)}" data-who="${w}">${rich(t)}<em class="mine">Đến lượt mình. Đọc to câu này, rồi chạm để kiểm tra.</em></button>${vi(v)}</div></li>`).join("")}</ol></div>
       <p class="talk-note" aria-live="polite"></p></div></section>`;

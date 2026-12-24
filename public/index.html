@@ -5,29 +5,34 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#d23b41">
   <title>PCA Review Library</title>
-  <meta name="claude:search" content="Thư viện ôn tập tiếng Trung PCA theo giáo trình HSK 1 mới, 15 bài: trang ôn tập có âm thanh, pinyin, thanh điệu, viết chữ, trò chơi và bản trình chiếu trên lớp.">
+  <meta name="claude:search" content="Thư viện ôn tập tiếng Trung PCA theo giáo trình HSK 1 và HSK 2 mới, mỗi quyển 15 bài: trang ôn tập có âm thanh, pinyin, thanh điệu, viết chữ, trò chơi và bản trình chiếu trên lớp.">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/library.css">
 </head>
 <body>
   <!-- To add a lesson: edit assets/lessons.js. This page draws itself from that list. -->
-  <header class="top"><div class="wrap"><h1>Thư viện ôn tập PCA</h1><p>Trang ôn tập và trình chiếu cho từng bài trong sách HSK 1. Học viên tự ôn ở nhà, thầy cô mở trên màn hình lớp.</p></div></header>
+  <header class="top"><div class="wrap"><h1>Thư viện ôn tập PCA</h1><p>Trang ôn tập và trình chiếu cho từng bài trong sách HSK 1 và HSK 2. Học viên tự ôn ở nhà, thầy cô mở trên màn hình lớp.</p>
+    <div class="books" id="books" role="group" aria-label="Chọn sách"></div></div></header>
   <div class="edge-box" id="edge"></div>
   <main id="lib"></main>
-  <footer class="foot"><div class="wrap"><p>PCA Review Library, HSK 1</p></div></footer>
+  <footer class="foot"><div class="wrap"><p>PCA Review Library</p></div></footer>
   <script src="assets/lessons.js"></script>
   <script src="reviews/_kit/pca-kit.js"></script>
   <script>
   (() => {
-    const { esc, py, toneLine, toneField } = PcaKit, B = PCA_LIBRARY[0], open = B.lessons.filter((L) => L.href), rest = B.lessons.filter((L) => !L.href);
+    const { esc, py, toneLine, toneField } = PcaKit, $ = (id) => document.getElementById(id), at = () => Math.max(0, PCA_LIBRARY.findIndex((b) => `#${b.id}` === location.hash));
     const done = (L) => { try { return (JSON.parse(localStorage.getItem(`pca.${L.id}.v1`) || "{}").right || []).length; } catch { return 0; } };
-    document.getElementById("edge").innerHTML = toneField(open[0].py, { h: 190 });
-    document.getElementById("lib").innerHTML = `<section class="open"><div class="wrap"><ol class="shelf">${open.map((L) => `<li style="--c:${L.color}"><a class="cover" href="${L.href}index.html" tabindex="-1" aria-hidden="true"><img src="${L.href}assets/img/hero.webp" alt="" loading="lazy"></a>
+    const draw = () => { const B = PCA_LIBRARY[at()], open = B.lessons.filter((L) => L.href), rest = B.lessons.filter((L) => !L.href); document.body.className = `is-${B.id}`;
+    $("books").innerHTML = PCA_LIBRARY.map((b) => `<a href="#${b.id}"${b === B ? ' aria-current="true"' : ""}>${b.book}</a>`).join("");
+    $("edge").innerHTML = toneField(B.lessons[0].py, { h: 190 });
+    $("lib").innerHTML = (open.length ? `<section class="open"><div class="wrap"><ol class="shelf">${open.map((L) => `<li style="--c:${L.color}"><a class="cover" href="${L.href}index.html" tabindex="-1" aria-hidden="true"><img src="${L.href}assets/img/hero.webp" alt="" loading="lazy"></a>
         <div class="in"><p class="num">Bài ${L.n}</p><h2 lang="zh-CN">${esc(L.zh)}</h2><p class="pyw">${esc(L.py)}</p><p class="vi">${esc(L.vi)}</p><p>${esc(L.about)}</p>
         <div class="row"><a class="btn" href="${L.href}index.html">Vào ôn tập<span class="sr"> bài ${L.n}</span></a><a class="btn is-plain" href="${L.href}present.html">Trình chiếu<span class="sr"> bài ${L.n}</span></a></div>
-        ${done(L) ? `<p class="done">Đã làm đúng ${Math.min(done(L), L.total)} trên ${L.total} câu.</p>` : ""}</div></li>`).join("")}</ol></div></section>` +
+        ${done(L) ? `<p class="done">Đã làm đúng ${Math.min(done(L), L.total)} trên ${L.total} câu.</p>` : ""}</div></li>`).join("")}</ol></div></section>` : "") +
       (rest.length ? `<section class="next"><div class="wrap"><h2>${rest.length} bài tiếp theo</h2><p>Các bài này chưa mở. Đường màu bên cạnh là giọng lên xuống khi đọc tên bài.</p>
         <ol class="list">${rest.map((L) => `<li><span class="n">${L.n}</span><div>${py(L.py)}<span class="zh" lang="zh-CN">${esc(L.zh)}</span><span class="vi">${esc(L.vi)}</span></div>${toneLine(L.py, { w: 26, h: 34, staff: false, label: false })}</li>`).join("")}</ol></div></section>` : "");
+    };
+    addEventListener("hashchange", draw); draw();
   })();
   </script>
 </body>

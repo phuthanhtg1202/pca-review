@@ -1,7 +1,7 @@
 /* The library: one line per lesson of the book. To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
-  { book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
+  { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
     { n: 1, zh: "AI小语，你好！", py: "Xiǎo yǔ, nǐ hǎo", vi: "Chào AI Tiểu Ngữ!", href: "reviews/hsk1-lesson1-first-day/", id: "hsk1-lesson1-first-day", total: 28, color: "#d23b41",
       about: "Ngày đầu tiên đi học: chào hỏi, cảm ơn, tạm biệt. 13 từ mới, 4 thanh điệu và một bài vè líu lưỡi." },
     { n: 2, zh: "我叫李文", py: "wǒ jiào Lǐ Wén", vi: "Tôi tên là Lý Văn", href: "reviews/hsk1-lesson2-name-cards/", id: "hsk1-lesson2-name-cards", total: 28, color: "#08757c",
@@ -32,5 +32,25 @@ window.PCA_LIBRARY = [
       about: "Chạm vào cửa sổ đoàn tàu, kể ai đã làm gì, và nói cả lớp đều biết." },
     { n: 15, zh: "大兴机场见！", py: "Dà xīng jī chǎng jiàn", vi: "Hẹn gặp ở sân bay Đại Hưng!", href: "reviews/hsk1-lesson15-airport/", id: "hsk1-lesson15-airport", total: 28, color: "#b5127f",
       about: "Tự chọn tấm vé: đi đâu, bằng gì, mấy giờ đến, rồi hẹn gặp ở sân bay." },
+  ] },
+  { id: "hsk2", book: "HSK 2", bookZh: "新HSK教程 2", lessons: [
+    { n: 1, zh: "她请我们吃了北京烤鸭", py: "tā qǐng wǒ men chī le Běi jīng kǎo yā", vi: "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh", href: "reviews/hsk2-lesson1-roast-duck/", id: "hsk2-lesson1-roast-duck", total: 28, color: "#0d5f52",
+      about: "Đoán bằng 吧, hỏi kỹ chuyến đi bằng 是……的, nhờ và mời bằng 请, 让, 叫. Bàn tròn quay món bạn chọn tới trước mặt." },
+    { n: 2, zh: "还是打车去北大吧", py: "hái shi dǎ chē qù Běi dà ba", vi: "Thôi, bắt taxi đến Đại học Bắc Kinh đi", href: "reviews/hsk2-lesson2-taxi/", id: "hsk2-lesson2-taxi", total: 28, color: "#ffd21f",
+      about: "Chọn cách tốt hơn bằng 还是……吧, nói số ước chừng bằng 多. Chọn lý do, chiếc xe hợp lý chạy tới." },
+    { n: 3, zh: "我想去西安旅游", py: "wǒ xiǎng qù Xī ān lǚ yóu", vi: "Tôi muốn đi du lịch Tây An", href: "reviews/hsk2-lesson3-xian/", id: "hsk2-lesson3-xian", total: 28, color: "#933a1f",
+      about: "Nói việc đã xong chưa, lặp động từ: 看看, 想一想, 看了看. Đội quân đất nung xếp hàng thành câu." },
+    { n: 4, zh: "你穿红色的很好看", py: "nǐ chuān hóng sè de hěn hǎo kàn", vi: "Bạn mặc đồ đỏ rất đẹp" },
+    { n: 5, zh: "第一次去中国朋友家", py: "dì yī cì qù Zhōng guó péng you jiā", vi: "Lần đầu đến nhà bạn Trung Quốc" },
+    { n: 6, zh: "小雪，生日快乐！", py: "Xiǎo xuě, shēng rì kuài lè", vi: "Tiểu Tuyết, chúc mừng sinh nhật!" },
+    { n: 7, zh: "他篮球打得很好", py: "tā lán qiú dǎ de hěn hǎo", vi: "Anh ấy chơi bóng rổ rất giỏi" },
+    { n: 8, zh: "虽然你忘了，但是我记得", py: "suī rán nǐ wàng le, dàn shì wǒ jì de", vi: "Tuy bạn quên, nhưng tôi vẫn nhớ" },
+    { n: 9, zh: "我去买杯奶茶", py: "wǒ qù mǎi bēi nǎi chá", vi: "Tôi đi mua cốc trà sữa" },
+    { n: 10, zh: "就要考试了", py: "jiù yào kǎo shì le", vi: "Sắp thi rồi" },
+    { n: 11, zh: "我最喜欢吃中国菜", py: "wǒ zuì xǐ huan chī Zhōng guó cài", vi: "Tôi thích ăn món Trung Quốc nhất" },
+    { n: 12, zh: "这里比北京冷多了", py: "zhè lǐ bǐ Běi jīng lěng duō le", vi: "Ở đây lạnh hơn Bắc Kinh nhiều" },
+    { n: 13, zh: "我们爱上中文课", py: "wǒ men ài shàng Zhōng wén kè", vi: "Chúng tôi thích học tiếng Trung" },
+    { n: 14, zh: "一个人过年多没意思啊", py: "yí gè rén guò nián duō méi yì si a", vi: "Ăn Tết một mình chán biết mấy!" },
+    { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa" },
   ] },
 ];

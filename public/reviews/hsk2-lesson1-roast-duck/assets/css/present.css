@@ -1,0 +1,7 @@
+/* HSK 2 Lesson 1 on the class screen: the picture is a big dish, the words sit on the cloth beside it */
+:root { --main: #0d5f52; --main-d: #084a40; --deep: #0a2f2a; --ink: #0a2f2a; --pale: #e6f3ee; --pale-d: #c3dfd4; --accent: #ffbf47; --soft: #42645d; --display: "Yeseva One", "Andika", serif; }
+.ls { display: block; width: 100%; height: 100%; }
+.s-cover { background: var(--main); } .s-cover > img { inset: 0 0 0 38vw; width: 62vw; height: 100%; min-height: 0; clip-path: circle(75vh at 72vh 50%); } .cv { inset: 0 60vw 0 0; color: #fff; display: grid; align-content: center; justify-items: start; text-align: left; gap: 2vh; padding: 4vh 1vw 4vh 4vw; } .cv .vi, .cv rt { color: #fff; } .cv-zh { font-size: min(calc(14 * var(--u)), 7.500vw); } .is-long .cv-zh { font-size: min(calc(12 * var(--u)), 6.200vw); }
+li.is-b:not(.is-hid) .bub { background: var(--main); color: #fff; } li.is-b:not(.is-hid) .bub :is(rt, .zh, ruby) { color: #fff; }
+.s-ls { background: var(--main); color: #fff; height: 100%; display: grid; grid-template-columns: 1fr min(84vh, 52vw); align-items: center; gap: 3vw; padding: 2vh 4vw !important; } .s-ls .big { font-size: calc(8 * var(--u)); line-height: 1.7; text-align: left; } .s-ls rt { color: #fff; } .s-ls .ask { color: var(--accent); font-size: calc(5 * var(--u)); text-align: left; } .ls-w, .ls-d { transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
+.flower .o { fill: var(--main); } .flower .p { fill: var(--accent); }

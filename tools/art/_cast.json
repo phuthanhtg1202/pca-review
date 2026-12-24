@@ -1,11 +1,11 @@
 {
  "unit": "_cast",
- "title": "Nhân vật chung của cả sách HSK 1",
+ "title": "Nhân vật chung của sách HSK 1 và HSK 2",
  "paper": "#e9e4f2",
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
  "tips": [
-  "Đây là các gương mặt dùng chung cho cả 15 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
+  "Đây là các gương mặt dùng chung cho cả 30 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
   "Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài."
  ],
  "cast": {
