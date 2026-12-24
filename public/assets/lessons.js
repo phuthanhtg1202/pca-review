@@ -60,7 +60,8 @@ window.PCA_LIBRARY = [
       about: "Hỏi thời tiết, nói hơn nhiều với 冷多了, so cách làm với 跑得比我快. Hai ô cửa sổ, hai thành phố và một nhiệt kế dài." },
     { n: 13, zh: "我们爱上中文课", py: "wǒ men ài shàng Zhōng wén kè", vi: "Chúng tôi thích học tiếng Trung", href: "reviews/hsk2-lesson13-blackboard/", id: "hsk2-lesson13-blackboard", total: 28, color: "#2f4f41",
       about: "Tặng ai cái gì với 送给, hơn đúng bao nhiêu với 多一笔, hơn một chút với 贵一点儿. Bảng đen vẽ phấn, quà bày trên khay gỗ." },
-    { n: 14, zh: "一个人过年多没意思啊", py: "yí gè rén guò nián duō méi yì si a", vi: "Ăn Tết một mình chán biết mấy!" },
+    { n: 14, zh: "一个人过年多没意思啊", py: "yí gè rén guò nián duō méi yì si a", vi: "Ăn Tết một mình chán biết mấy!", href: "reviews/hsk2-lesson14-lanterns/", id: "hsk2-lesson14-lanterns", total: 28, color: "#c4201a",
+      about: "Ở đâu có ai đang làm gì với 站着, khen chê với 多……啊, hướng đi với 跑上来. Thắp năm chiếc đèn lồng cho cả phố cùng đón Tết." },
     { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa" },
   ] },
 ];
