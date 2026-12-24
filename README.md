@@ -13,7 +13,7 @@ Presentation keys: → or Space next, ← back, 1 to 5 jump to a part, F full sc
 
 ## Lesson size
 
-
+YCT 1 is for children of about 6 to 10: shorter sentences, bigger pictures and games, Vietnamese a child can read, about 24 questions per lesson.
 
 One book lesson is taught in one class session, so keep a presentation to about 50 slides: every text, word and task of the book once, then only the extras that beginners need. About 28 questions, 4 per part in the lesson practice. `flow` in `present.js` sets the slides.
 
