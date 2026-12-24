@@ -1,0 +1,84 @@
+/* YCT 1 Lesson 1: a party of number balloons in a sunny sky. Balloon red, sunshine yellow, sky blue and a cream page. */
+:root { --main: #d2413b; --main-d: #ab2b26; --deep: #7a1d22; --ink: #2a1416; --pale: #fff3e0; --pale-d: #f8d9b2; --accent: #ffc531; --accent-d: #d99a00; --soft: #6b4f46; --sky: #bfe3ff; --sky-d: #3b8fd9;
+  --display: "Baloo 2", "Comic Sans MS", cursive; }
+body { font-size: 1.12rem; } h1, h2, h3, h4 { font-weight: 800; } .next, .result-n, .walk-end, .games span { font-weight: 800; }
+
+/* landing: the party picture, then a sky strip with ten balloons to pop */
+.landing { position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--sky); }
+.land-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.landing::after { content: ""; position: absolute; inset: 35% 0 0; z-index: -1; background: linear-gradient(rgba(191,227,255,0), rgba(255,243,224,.96) 42%); }
+.land-in { width: min(1180px, 100% - 40px); margin: 0 auto 5vh; display: grid; grid-template-columns: .9fr 1.3fr; gap: 36px; align-items: end; }
+.land-text { display: grid; gap: 12px; } .land-kick { font: 800 1.15rem/1.2 var(--display); color: var(--sky-d); }
+.land-text h1 button { border: 0; background: none; color: var(--main-d); padding: 0; font: 400 clamp(3.4rem, 9vw, 6.2rem)/1.45 var(--kai); text-align: left; } .land-text h1 rt { font-size: .3em; color: var(--ink); } .land-text > p { font-size: 1.22rem; max-width: 34ch; }
+.land-sky { background: rgba(255,255,255,.72); border-radius: 30px; padding: 18px 18px 14px; box-shadow: 0 14px 40px rgba(59,143,217,.25); } .sky-tip { font-size: 1rem; color: var(--soft); text-align: center; }
+
+/* the balloon string */
+.string { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; padding: 10px 0 0; align-items: end; }
+.bl button { width: 100%; border: 0; background: none; padding: 0; display: grid; justify-items: center; color: #fff; animation: bob 3.4s ease-in-out var(--d) infinite alternate; }
+.bl-body { width: 100%; max-width: 74px; aspect-ratio: 5/6; border-radius: 50% 50% 46% 46% / 55% 55% 45% 45%; background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.65) 0 9%, transparent 10%), var(--c); display: grid; place-items: center; align-content: center; box-shadow: inset -6px -8px 0 rgba(0,0,0,.12); position: relative; }
+.bl-body::after { content: ""; position: absolute; bottom: -7px; width: 12px; height: 10px; background: var(--c); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.bl-body b { font: 400 clamp(1.4rem, 3vw, 2.3rem)/1 var(--kai); } .bl-body i { font: 800 .85rem/1 var(--display); font-style: normal; opacity: .9; }
+.bl-str { width: 2px; height: 48px; margin-top: 6px; background: #8a7a70; border-radius: 2px; }
+.bl.is-pop button { animation: none; } .bl.is-pop .bl-body { animation: pop .35s ease-out forwards; } .bl.is-pop .bl-str { opacity: .35; }
+@keyframes pop { 50% { transform: scale(1.25); } to { transform: scale(0); opacity: 0; } }
+@keyframes bob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-8px) rotate(2deg); } }
+.sky-out { text-align: center; min-height: 56px; display: grid; place-items: center; } .tally { border: 0; background: none; font: 800 1.3rem/1.5 var(--display); color: var(--ink); } .tally rt { font-size: .5em; }
+@media (prefers-reduced-motion: reduce) { .bl button, .bl.is-pop .bl-body { animation: none; } .bl.is-pop .bl-body { opacity: .15; } }
+
+/* the sections: balloons tied to one string */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 4px; padding: 8px max(16px, (100% - 1240px) / 2) 10px; background: #fff linear-gradient(var(--sky), #fff); border-bottom: 3px solid var(--pale-d); overflow-x: auto; scrollbar-width: none; }
+.table a { flex: 1 0 116px; display: grid; justify-items: center; text-align: center; gap: 2px; padding: 4px 6px 6px; border-radius: 16px; color: var(--ink); text-decoration: none; line-height: 1.25; }
+.nb { position: relative; display: grid; place-items: center; } .nb .flower { width: 46px; height: 46px; } .nb .b { fill: var(--c); } .nb .str { stroke: #8a7a70; } .nb .shine { fill: rgba(255,255,255,.55); }
+.nb b { position: absolute; top: 6px; font: 400 1.15rem/1.4 var(--kai); color: #fff; } .nb rt { display: none; }
+.table .nm { display: grid; font-size: .92rem; color: var(--soft); } .table time { font: 400 1.05rem/1.3 var(--kai); color: var(--ink); }
+.table a:hover .nb { transform: translateY(-3px); } .table [aria-current] { background: var(--pale); } .table [aria-current] .nb { animation: bob 1.6s ease-in-out infinite alternate; } .table [aria-current] .nm { color: var(--main-d); font-weight: 700; }
+html { scroll-padding-top: 120px; }
+
+/* lesson head: the picture and a white card with a balloon number */
+.l-head { position: relative; min-height: 430px; display: grid; align-items: end; overflow: hidden; isolation: isolate; background: var(--sky); } .l-head > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -1; }
+.l-card { width: min(560px, 100% - 32px); margin: 0 0 30px max(16px, (100% - 1160px) / 2); background: #fff; border-radius: 28px; padding: 22px 28px 26px; display: grid; gap: 8px; box-shadow: 0 12px 36px rgba(42,20,22,.22); border-top: 10px solid var(--main); }
+.l-no { font: 800 1rem/1.2 var(--display); color: var(--sky-d); } .l-card h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--main-d); }
+
+/* dialogue */
+.talk-in { display: grid; grid-template-columns: minmax(0, 440px) 1fr; gap: 44px; align-items: start; } .talk-pic { position: sticky; top: 140px; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 28px; border: 6px solid #fff; box-shadow: 0 8px 0 var(--pale-d); }
+.bubbles li:nth-child(even) { grid-template-columns: 1fr 84px; } .bubbles li:nth-child(even) > img { order: 2; } .bubbles li:nth-child(even) > div { justify-items: end; } .bubbles li:nth-child(even) .bubble { border-radius: 22px 6px 22px 22px; background: var(--sky); color: var(--ink); }
+.bubbles img { border-radius: 50%; border: 4px solid var(--accent); }
+
+/* words: round cards like balloons */
+.ws-list { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; } .ws-list button { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 4px; border-radius: 26px; padding: 12px 8px; }
+.ws-list img { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; } .ws-list [aria-pressed="true"] { box-shadow: 0 0 0 4px var(--accent); } .ws-stage { border-radius: 28px; }
+
+/* counting on one hand */
+.hands { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; } .hands li { display: grid; gap: 6px; align-content: start; } .hands p { font-size: .95rem; color: #fff; opacity: .92; }
+.hands button { position: relative; border: 0; border-radius: 24px; background: #fff; color: var(--ink); padding: 10px 10px 6px; display: grid; justify-items: center; font-size: 2.4rem; line-height: 1.5; } .hands img { width: 100%; aspect-ratio: 1; object-fit: contain; } .on-main .hands rt { color: var(--soft); }
+.h-n { position: absolute; top: 8px; left: 8px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); font: 800 1.05rem/1 var(--display); }
+.hand-game { margin-top: 26px; display: grid; gap: 16px; justify-items: start; } .hg { display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: center; } .hg img { width: 180px; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: 24px; }
+.hg-opts { display: flex; gap: 12px; flex-wrap: wrap; } .hg-opts button { min-width: 88px; border: 0; border-radius: 18px; background: #fff; color: var(--ink); font-size: 2.4rem; line-height: 1.5; padding: 4px 12px; } .hg-opts .is-right { background: var(--ok); color: #fff; } .hg-opts .is-wrong { opacity: .45; } .hg .fb { grid-column: 1 / -1; color: #fff; font-weight: 700; }
+
+/* the song */
+.song ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; } .song li { display: grid; gap: 8px; align-content: start; background: rgba(255,255,255,.12); border-radius: 24px; padding: 10px; }
+.song img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 18px; } .song li button { border: 0; background: none; color: #fff; padding: 0; text-align: left; } .song .tw-zh { font-size: 1.7rem; line-height: 1.7; }
+.song li.is-on { background: var(--accent); } .song li.is-on button, .song li.is-on .vi, .song li.is-on rt { color: var(--ink); }
+
+/* Let's match */
+.mt-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 60px; } .mt-cols ol { display: grid; gap: 14px; } .mt-cols li { display: grid; gap: 4px; }
+.mt-cols button { width: 100%; display: flex; gap: 14px; align-items: center; border: 3px solid var(--pale-d); border-radius: 20px; background: #fff; color: var(--ink); padding: 10px 16px; font-size: 1.7rem; line-height: 1.6; text-align: left; }
+.mt-cols b { flex: none; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--main); color: #fff; font: 800 1.1rem/1 var(--display); }
+.mt-cols .is-on { border-color: var(--main); box-shadow: 0 0 0 3px var(--accent); } .mt-cols .is-got { border-color: var(--ok); background: var(--ok-pale); } .mt-cols .is-wrong { animation: shake .4s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+/* the book's test */
+.bt { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; } .bt li { background: var(--pale); border-radius: 24px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.bt img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .bt-q { padding: 16px; display: grid; gap: 12px; align-content: start; } .bt-word, .bt-say { font-size: 2rem; line-height: 1.6; }
+.tf { flex: 1; min-height: 52px; border: 3px solid var(--main); border-radius: 16px; background: #fff; color: var(--main-d); font: 800 1.15rem/1 var(--display); } .tf.is-right { background: var(--ok); border-color: var(--ok); color: #fff; } .tf.is-wrong { opacity: .45; } .bt .fb { font-size: 1.05rem; }
+
+/* the walk's balloons */
+.flowers .b { fill: var(--pale-d); } .flowers .str { stroke: #8a7a70; } .flowers .shine { fill: rgba(255,255,255,.5); } .flowers .is-got .b { fill: var(--main); } .flowers .is-at .b { fill: var(--accent); }
+.flowers li { text-align: center; line-height: 1.3; } .walk-in { grid-template-columns: 1fr; }
+
+@media (max-width: 960px) { .land-in { grid-template-columns: 1fr; gap: 18px; } .string { grid-template-columns: repeat(5, 1fr); row-gap: 8px; } .bl-str { height: 22px; } .hands { grid-template-columns: repeat(5, minmax(120px, 1fr)); overflow-x: auto; } .song ol { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 860px) {
+  .talk-in, .mt-cols { grid-template-columns: 1fr; gap: 22px; } .talk-pic { position: static; aspect-ratio: 16/9; } .bubbles li:nth-child(even) { grid-template-columns: 1fr 58px; }
+  .bt { grid-template-columns: 1fr 1fr; } .l-head { min-height: 340px; } .flowers { grid-template-columns: repeat(3, 1fr); } .ws-list { grid-template-columns: 1fr 1fr; } .hg { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) { .bt, .song ol { grid-template-columns: 1fr; } .land-text h1 button { font-size: 3.4rem; } }
