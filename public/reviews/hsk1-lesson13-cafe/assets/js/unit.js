@@ -205,7 +205,7 @@
   };
   const U = window.PCA_UNIT, M = U.menu;
   U.order = (d, f) => `请给我${M.drink[d][1]}和${M.food[f][1]}。`; U.orderVi = (d, f) => `Cho tôi ${M.drink[d][2]} và ${M.food[f][2]}.`;
-  U.extraSay = ["好的。", "您要什么？"]; M.drink.forEach((_, d) => M.food.forEach((__, f) => U.extraSay.push(U.order(d, f))));
+  U.extraSay = ["好的。", "您要什么？", "一斤饺子四十个。", "半斤饺子二十个。"]; M.drink.forEach((_, d) => M.food.forEach((__, f) => U.extraSay.push(U.order(d, f))));
   const steam = '<path d="M-22-96q-12-16 0-32t0-32M8-96q-12-16 0-32t0-32" fill="none" stroke="#cfe9dd" stroke-width="7" stroke-linecap="round"/>';
   U.food = {
     "茶": `<g>${steam}<ellipse cy="4" rx="100" ry="16" fill="#d9ece3"/><path d="M-62-84H58c0 56-20 84-44 88h-32c-24-4-44-32-44-88z" fill="#fff" stroke="#2d1216" stroke-width="5"/><path d="M56-70c44-8 44 48-8 46" fill="none" stroke="#2d1216" stroke-width="9"/><ellipse cx="-2" cy="-84" rx="60" ry="13" fill="#b5651d" stroke="#2d1216" stroke-width="5"/></g>`,

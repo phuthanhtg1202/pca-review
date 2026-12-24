@@ -129,6 +129,8 @@ window.PCA_AUDIO = {
 "吃早饭": "assets/audio/a835d4b4c3.mp3",
 "同学们，再见！": "assets/audio/85a691aad7.mp3",
 "好的。": "assets/audio/7c341b4012.mp3",
+"一斤饺子四十个。": "assets/audio/df82dc00f8.mp3",
+"半斤饺子二十个。": "assets/audio/90d9ef2900.mp3",
 "请给我一杯茶和一个面包。": "assets/audio/a0b68717d6.mp3",
 "请给我一杯茶和两个鸡蛋。": "assets/audio/1b5d3b3f11.mp3",
 "请给我一杯茶和半斤饺子。": "assets/audio/9eaae59202.mp3",
