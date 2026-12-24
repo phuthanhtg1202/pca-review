@@ -30,7 +30,8 @@
   "YCTTEACHER": "the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch)",
   "DRIVER": "Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest)",
   "CLASSMATE": "Xiaoxue's classmate (a Chinese boy of 14, short black hair, black square glasses, white polo school shirt)",
-  "LI": "Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top)"
+  "LI": "Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top)",
+  "COLLEAGUE": "Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt)"
  },
  "art": [
   {
@@ -252,6 +253,16 @@
    "vi": "Cô Lý, giáo viên của Tiểu Tuyết",
    "use": "Ảnh đại diện trong bài khóa HSK 3",
    "p": "Head-and-shoulders portrait of {LI}, patient warm smile, plain soft pale peach background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-colleague",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đồng nghiệp của Vương Nhất Tuyết",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {COLLEAGUE}, friendly smile, plain soft pale mint background, centred so it still works when cropped to a circle."
   }
  ]
 }

@@ -1,0 +1,375 @@
+{
+ "unit": "hsk3-lesson13-door-bells",
+ "title": "HSK 3, Bài 13: 我的新邻居来自英国",
+ "paper": "#fbe3df",
+ "ink": "#14284b",
+ "style": "Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "cast": {
+  "XIAOMING": "Liu Xiaoming (a Chinese boy of 7, round cheeks, short black hair, green dinosaur T-shirt, orange shorts)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hàng xóm mới gõ cửa",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A cheerful older British couple with a teapot and flowers stands at an open red door, {YIXUE} and {LIUMING} welcome them, {XIAOMING} peeks between them."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mời cơm ở quán",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{TONGLE}, {YIXUE} and {COLLEAGUE} share a menu with blank pages at a red round table."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trước giờ khách đến",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{YIXUE} holds a plate of strawberries and looks worried, {LIUMING} points at the white fridge with a calm smile."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mở quà sinh nhật",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{XIAOMING} holds up a drawing board and brushes with shining eyes, {TONGLE} claps, {YIXUE} brings plates to a train-shaped cake."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Uống trà bên bản đồ",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{YIXUE} drinks black tea with an older British couple under a big wall map full of red dots."
+  },
+  {
+   "n": "w-qingke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Để tôi trả",
+   "use": "Từ 请客",
+   "p": "A man waves his friends' wallets away and holds up his own."
+  },
+  {
+   "n": "w-nanfang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Miền Nam",
+   "use": "Từ 南方",
+   "p": "Palm trees, a river village and rice fields under a hot sun."
+  },
+  {
+   "n": "w-beifang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Miền Bắc",
+   "use": "Từ 北方",
+   "p": "A snowy courtyard house with red lanterns and pine trees."
+  },
+  {
+   "n": "w-zuofa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cách nấu",
+   "use": "Từ 做法",
+   "p": "A row of small pictures shows a fish washed, cut, fried and served."
+  },
+  {
+   "n": "w-butong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khác nhau",
+   "use": "Từ 不同",
+   "p": "Two teacups side by side, one tall and blue, one round and red."
+  },
+  {
+   "n": "w-jia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thêm vào",
+   "use": "Từ 加",
+   "p": "A spoon adds sugar to a cup of tea."
+  },
+  {
+   "n": "w-dehua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếu mưa thì …",
+   "use": "Từ 的话, ngữ pháp",
+   "p": "A boy with a picnic basket looks at a dark cloud, a thought bubble shows a sofa."
+  },
+  {
+   "n": "w-zuoke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đến chơi nhà",
+   "use": "Từ 做客",
+   "p": "A family with flowers and fruit stands at a friend's door."
+  },
+  {
+   "n": "w-linju",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hàng xóm",
+   "use": "Từ 邻居",
+   "p": "Two neighbours chat over a low garden wall with flower pots."
+  },
+  {
+   "n": "w-fangxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Yên tâm",
+   "use": "Từ 放心",
+   "p": "A child sleeps calmly, the mother closes the door softly."
+  },
+  {
+   "n": "w-jiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chai rượu",
+   "use": "Từ 酒",
+   "p": "A dark bottle and two glasses on a shelf, blank label."
+  },
+  {
+   "n": "w-fang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đặt xuống",
+   "use": "Từ 放",
+   "p": "Two hands set a vase down on a shelf."
+  },
+  {
+   "n": "w-keren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khách đến",
+   "use": "Từ 客人",
+   "p": "Four guests take off their shoes in a narrow hall."
+  },
+  {
+   "n": "w-wanhui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiệc tối",
+   "use": "Từ 晚会",
+   "p": "A garden with paper lamps and dancing guests in the evening."
+  },
+  {
+   "n": "w-liwu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Món quà",
+   "use": "Từ 礼物",
+   "p": "A red box with a gold ribbon."
+  },
+  {
+   "n": "w-huajia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoạ sĩ",
+   "use": "Từ 画家",
+   "p": "A painter with a hat works at an easel with sunflowers."
+  },
+  {
+   "n": "w-panzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái đĩa",
+   "use": "Từ 盘子",
+   "p": "A white plate with a blue flower rim."
+  },
+  {
+   "n": "w-yibian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa đi vừa hát",
+   "use": "Từ 一边, ngữ pháp",
+   "p": "A boy walks with a schoolbag and sings, notes fly around him."
+  },
+  {
+   "n": "w-liaotianr",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trò chuyện",
+   "use": "Từ 聊天儿",
+   "p": "Three grandmothers laugh on a bench."
+  },
+  {
+   "n": "w-laizi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đến từ",
+   "use": "Từ 来自",
+   "p": "A traveller with a backpack points at a globe."
+  },
+  {
+   "n": "w-fuqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vợ chồng",
+   "use": "Từ 夫妻",
+   "p": "A young couple cook together in a small kitchen."
+  },
+  {
+   "n": "w-zhidao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mãi đến khuya",
+   "use": "Từ 直到",
+   "p": "A lamp burns in one window of a dark street."
+  },
+  {
+   "n": "w-ditu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bản đồ",
+   "use": "Từ 地图",
+   "p": "A folded map with paths and trees, no writing."
+  },
+  {
+   "n": "w-dian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một chấm đỏ",
+   "use": "Từ 点",
+   "p": "One red dot in the middle of white paper."
+  },
+  {
+   "n": "w-gandao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cảm thấy ấm áp",
+   "use": "Từ 感到",
+   "p": "A girl holds a hand on her heart and smiles."
+  },
+  {
+   "n": "w-dongfang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phương Đông",
+   "use": "Từ 东方",
+   "p": "Sunrise over temple roofs and misty mountains."
+  },
+  {
+   "n": "w-wenhua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Văn hoá",
+   "use": "Từ 文化",
+   "p": "A tea set, a paper fan, a drum and a brush on a red cloth."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn gõ cửa nhà",
+   "use": "Nhìn hình nói câu",
+   "p": "Two friends in winter coats knock at a grey front door."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn gái xem điện thoại",
+   "use": "Nhìn hình nói câu",
+   "p": "Two girls laugh over a phone on an autumn street."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nấu ăn theo máy tính bảng",
+   "use": "Nhìn hình nói câu",
+   "p": "Hands cut vegetables on a board beside a propped tablet."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mời bạn ăn cơm",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman at a set table waves to somebody at the door."
+  }
+ ]
+}

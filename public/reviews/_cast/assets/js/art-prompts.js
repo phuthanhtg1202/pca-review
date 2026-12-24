@@ -218,5 +218,15 @@ window.PCA_ART = [
 "vi": "Cô Lý, giáo viên của Tiểu Tuyết",
 "use": "Ảnh đại diện trong bài khóa HSK 3",
 "t": "Head-and-shoulders portrait of Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top), patient warm smile, plain soft pale peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-colleague",
+"s": [
+600,
+600
+],
+"vi": "Đồng nghiệp của Vương Nhất Tuyết",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt), friendly smile, plain soft pale mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
