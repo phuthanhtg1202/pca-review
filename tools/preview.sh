@@ -1,0 +1,33 @@
+#!/bin/bash
+# a copy of public/ in few files, for a private preview: recordings, strokes and pictures of a unit are packed into scripts
+# tools/preview.sh <out folder>
+set -e; cd "$(dirname "$0")/.."; O=$1; rm -rf "$O"; cp -r public "$O"
+python3 - "$O" <<'P'
+import sys,pathlib,json,base64,re,shutil
+O=pathlib.Path(sys.argv[1]); R=O/"reviews"; b64=lambda p,t:f"data:{t};base64,"+base64.b64encode(p.read_bytes()).decode()
+cast={p.stem:b64(p,"image/webp") for p in (R/"_cast/assets/img").glob("*.webp")}
+for u in R.iterdir():
+    j=u/"assets/js"
+    if not j.is_dir(): continue
+    pics={p.stem:b64(p,"image/webp") for p in (u/"assets/img").glob("*.webp")}
+    (j/"pics.js").write_text("window.PCA_PICS="+json.dumps(pics)+";\n")
+    for p in (u/"assets/img").glob("*.webp"):
+        if p.stem!="hero": p.unlink()
+    a=u/"art-prompts.html"; a.write_text(a.read_text().replace('<script src="assets/js/art-prompts.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/art-prompts.js">'))
+    if not (j/"unit.js").exists(): continue
+    s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PICS[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
+    faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s)}
+    t=(j/"audio.js").read_text(); m=json.loads(t[t.index("{"):t.rindex("}")+1]); f=sorted(set(m.values()))
+    au="window.PCA_AUDIO=(()=>{const d="+json.dumps([b64(u/x,"audio/mpeg") for x in f])+",m="+json.dumps({k:f.index(v) for k,v in m.items()},ensure_ascii=False)+";for(const k in m)m[k]=d[m[k]];return m})();\n"
+    (j/"unit.js").write_text("window.PCA_FACES="+json.dumps(faces)+";\n"+s+au+(j/"strokes.js").read_text()); (j/"audio.js").unlink(); (j/"strokes.js").unlink(); shutil.rmtree(u/"assets/audio")
+    for x in ("page.js","present.js"):
+        q=j/x; q.write_text(re.sub(r'"assets/img/([\w-]+)\.webp"',r'PCA_PICS["\1"]',q.read_text()))
+    for x in ("index.html","present.html"):
+        q=u/x; q.write_text(q.read_text().replace('  <script src="assets/js/audio.js"></script>\n  <script src="assets/js/strokes.js"></script>\n','').replace('<script src="assets/js/unit.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/unit.js">'))
+used="".join(p.read_text() for p in O.rglob("fonts.css"))
+for c in (R/"_kit/fonts").glob("*.css"):
+    if c.name not in used:
+        [x.unlink() for x in (R/"_kit/fonts").glob(c.stem+"-*.woff2")]; c.unlink()
+for x in list(O.rglob("ART-PROMPTS.md"))+list(O.rglob(".blank.json"))+list(O.rglob("*.LICENSE.txt")): x.unlink()
+print(sum(1 for x in O.rglob("*") if x.is_file()),"files",sum(x.stat().st_size for x in O.rglob("*") if x.is_file())//1024,"KB")
+P

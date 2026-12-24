@@ -1,0 +1,112 @@
+window.PCA_ART = [
+{
+"n": "face-wang",
+"s": [
+600,
+600
+],
+"vi": "Cô Vương Nhất Phi (王一飞), giáo viên tiếng Trung",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt), facing the viewer with a warm smile, plain soft blush background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-xiaoyu",
+"s": [
+600,
+600
+],
+"vi": "Tiểu Ngữ (小语), trợ giảng AI",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), cheerful open smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-tian",
+"s": [
+600,
+600
+],
+"vi": "Trần Thiên Trung (陈天中), sinh viên Thái Lan",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Tianzhong (a Thai man about 20, short black hair, tan skin, mustard-yellow T-shirt, dark jeans), relaxed friendly smile, plain soft teal background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-jiayue",
+"s": [
+600,
+600
+],
+"vi": "Bạch Gia Nguyệt (白家月), sinh viên Pháp",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt), bright curious smile, plain soft peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-anni",
+"s": [
+600,
+600
+],
+"vi": "Annie (安妮), sinh viên Canada",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Annie (a Canadian woman about 20, long straight brown hair, freckles, forest-green sweater), easy smile, plain soft green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-liwen",
+"s": [
+600,
+600
+],
+"vi": "Lý Văn (李文), sinh viên y khoa Trung Quốc",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck), confident friendly smile, plain soft sky-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yixue",
+"s": [
+600,
+600
+],
+"vi": "Vương Nhất Tuyết (王一雪), chị của cô Vương",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Wang Yixue (a Chinese woman about 35, shoulder-length straight black hair, small pearl earrings, pale-pink blouse, navy trousers), gentle smile, plain soft pink background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-liuming",
+"s": [
+600,
+600
+],
+"vi": "Lưu Minh (刘明), bác sĩ, chồng của Nhất Tuyết",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Liu Ming (a Chinese man about 40, short neat black hair, kind face, light stubble, white polo shirt, grey trousers), calm warm smile, plain soft grey-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-xiaoxue",
+"s": [
+600,
+600
+],
+"vi": "Lưu Tiểu Tuyết (刘小雪), 12 tuổi",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Liu Xiaoxue (a Chinese girl of 12, long black hair in a high ponytail with a purple band, lilac hoodie, jeans), clever cheerful look, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-xiaoming",
+"s": [
+600,
+600
+],
+"vi": "Lưu Tiểu Minh (刘小明), 5 tuổi",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Liu Xiaoming (a Chinese boy of 5, round cheeks, short black hair, green dinosaur T-shirt, orange shorts), big excited smile, plain soft lime background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-tongle",
+"s": [
+600,
+600
+],
+"vi": "Dương Đồng Lạc (杨同乐), đồng nghiệp của Nhất Tuyết",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt), open friendly smile, plain soft sand background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+}
+];

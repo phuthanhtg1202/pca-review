@@ -36,8 +36,8 @@
     },
 
     cast: {
-      wang: { zh: "王一飞", vi: "cô Vương", image: img("face-wang"), voice: "zh-CN-XiaoxiaoNeural" },
-      xiaoyu: { zh: "小语", vi: "Tiểu Ngữ (trợ giảng AI)", image: img("face-xiaoyu"), voice: "zh-CN-XiaoyiNeural" },
+      wang: { zh: "王一飞", vi: "cô Vương", image: "../_cast/assets/img/face-wang.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      xiaoyu: { zh: "小语", vi: "Tiểu Ngữ (trợ giảng AI)", image: "../_cast/assets/img/face-xiaoyu.webp", voice: "zh-CN-XiaoyiNeural" },
       students: { zh: "学生们", vi: "các học viên", image: img("face-students"), voice: "zh-CN-YunxiNeural" },
     },
 

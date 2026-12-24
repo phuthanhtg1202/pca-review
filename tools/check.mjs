@@ -2,7 +2,7 @@
 import fs from "node:fs"; import path from "node:path"; import { load, spoken } from "./unit.mjs";
 const dir = process.argv[2], { U, K, AUDIO, STROKES } = load(dir), bad = [], say = (m) => bad.push(m);
 const all = []; const walk = (x, p) => { if (typeof x === "string") all.push([x, p]); else if (x && typeof x === "object") for (const k in x) if (k !== "lexicon" && k !== "design" && k !== "warmImg") walk(x[k], `${p}.${k}`); }; walk(U, "unit");
-for (const [s, p] of all) { K.rich(s); if (/^assets\//.test(s) && !fs.existsSync(path.join(dir, s))) say(`missing file ${s} (${p})`); if (/ {2}|undefined/.test(s)) say(`odd text ${p}: ${s}`); }
+for (const [s, p] of all) { K.rich(s); if (/^(assets|\.\.\/_cast)\//.test(s) && !fs.existsSync(path.join(dir, s))) say(`missing file ${s} (${p})`); if (/ {2}|undefined/.test(s)) say(`odd text ${p}: ${s}`); }
 if (K.missing.size) say(`no pinyin in lexicon for: ${[...K.missing].join("")}`);
 for (const r of spoken(U, K)) if (!AUDIO[r.key] || !fs.existsSync(path.join(dir, AUDIO[r.key]))) say(`no recording: ${r.key}`);
 for (const L of U.lessons) { for (const c of L.strokes) if (!STROKES[c]) say(`no stroke data: ${c}`);

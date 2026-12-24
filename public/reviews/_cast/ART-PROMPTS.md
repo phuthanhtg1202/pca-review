@@ -1,0 +1,96 @@
+# Picture prompts: Nhân vật chung của cả sách HSK 1
+
+11 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+
+- Each prompt is complete (characters and style included), so it can be pasted as it is.
+- Đây là các gương mặt dùng chung cho cả 15 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
+- Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài.
+- No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
+
+## `face-wang.webp` (600 × 600)
+
+Cô Vương Nhất Phi (王一飞), giáo viên tiếng Trung. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt), facing the viewer with a warm smile, plain soft blush background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-xiaoyu.webp` (600 × 600)
+
+Tiểu Ngữ (小语), trợ giảng AI. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), cheerful open smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-tian.webp` (600 × 600)
+
+Trần Thiên Trung (陈天中), sinh viên Thái Lan. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Tianzhong (a Thai man about 20, short black hair, tan skin, mustard-yellow T-shirt, dark jeans), relaxed friendly smile, plain soft teal background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-jiayue.webp` (600 × 600)
+
+Bạch Gia Nguyệt (白家月), sinh viên Pháp. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt), bright curious smile, plain soft peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-anni.webp` (600 × 600)
+
+Annie (安妮), sinh viên Canada. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Annie (a Canadian woman about 20, long straight brown hair, freckles, forest-green sweater), easy smile, plain soft green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-liwen.webp` (600 × 600)
+
+Lý Văn (李文), sinh viên y khoa Trung Quốc. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck), confident friendly smile, plain soft sky-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yixue.webp` (600 × 600)
+
+Vương Nhất Tuyết (王一雪), chị của cô Vương. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Wang Yixue (a Chinese woman about 35, shoulder-length straight black hair, small pearl earrings, pale-pink blouse, navy trousers), gentle smile, plain soft pink background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-liuming.webp` (600 × 600)
+
+Lưu Minh (刘明), bác sĩ, chồng của Nhất Tuyết. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Liu Ming (a Chinese man about 40, short neat black hair, kind face, light stubble, white polo shirt, grey trousers), calm warm smile, plain soft grey-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-xiaoxue.webp` (600 × 600)
+
+Lưu Tiểu Tuyết (刘小雪), 12 tuổi. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Liu Xiaoxue (a Chinese girl of 12, long black hair in a high ponytail with a purple band, lilac hoodie, jeans), clever cheerful look, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-xiaoming.webp` (600 × 600)
+
+Lưu Tiểu Minh (刘小明), 5 tuổi. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Liu Xiaoming (a Chinese boy of 5, round cheeks, short black hair, green dinosaur T-shirt, orange shorts), big excited smile, plain soft lime background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-tongle.webp` (600 × 600)
+
+Dương Đồng Lạc (杨同乐), đồng nghiệp của Nhất Tuyết. Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt), open friendly smile, plain soft sand background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```

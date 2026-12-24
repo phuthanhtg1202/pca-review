@@ -1,10 +1,11 @@
-/* The library: one line per lesson of the book. To open a lesson, give it `href` (its folder in reviews/) and `parts`.
+/* The library: one line per lesson of the book. To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
-    { n: 1, zh: "AI小语，你好！", py: "Xiǎo yǔ, nǐ hǎo", vi: "Chào AI Tiểu Ngữ!", href: "reviews/hsk1-lesson1-first-day/", id: "hsk1-lesson1-first-day", total: 28,
+    { n: 1, zh: "AI小语，你好！", py: "Xiǎo yǔ, nǐ hǎo", vi: "Chào AI Tiểu Ngữ!", href: "reviews/hsk1-lesson1-first-day/", id: "hsk1-lesson1-first-day", total: 28, color: "#d23b41",
       about: "Ngày đầu tiên đi học: chào hỏi, cảm ơn, tạm biệt. 13 từ mới, 4 thanh điệu và một bài vè líu lưỡi." },
-    { n: 2, zh: "我叫李文", py: "wǒ jiào Lǐ Wén", vi: "Tôi tên là Lý Văn" },
+    { n: 2, zh: "我叫李文", py: "wǒ jiào Lǐ Wén", vi: "Tôi tên là Lý Văn", href: "reviews/hsk1-lesson2-name-cards/", id: "hsk1-lesson2-name-cards", total: 28, color: "#08757c",
+      about: "Hỏi tên, nói tên mình, xin lỗi khi gọi nhầm và làm quen. Có họ của người Việt viết bằng chữ Hán." },
     { n: 3, zh: "我是中国人", py: "wǒ shì Zhōng guó rén", vi: "Tôi là người Trung Quốc" },
     { n: 4, zh: "我有两个孩子", py: "wǒ yǒu liǎng ge hái zi", vi: "Tôi có hai con" },
     { n: 5, zh: "今天我休息", py: "jīn tiān wǒ xiū xi", vi: "Hôm nay tôi nghỉ" },

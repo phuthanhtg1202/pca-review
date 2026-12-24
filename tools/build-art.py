@@ -2,7 +2,7 @@
    A picture that is no longer a placeholder is never overwritten (placeholders are marked in assets/img/.blank.json)."""
 import json, pathlib, sys, hashlib, html
 from PIL import Image, ImageDraw, ImageFont
-unit = pathlib.Path(sys.argv[1]); A = json.load(open(pathlib.Path(__file__).parent / "art" / f"{unit.resolve().name}.json", encoding="utf8")); FONT = sys.argv[2]; PAPER, INK = A["paper"], A["ink"]; out = unit / "assets/img"; out.mkdir(parents=True, exist_ok=True)
+unit = pathlib.Path(sys.argv[1]); A = json.load(open(pathlib.Path(__file__).parent / "art" / f"{unit.resolve().name}.json", encoding="utf8")); FONT = sys.argv[2]; A["cast"] = {**json.load(open(pathlib.Path(__file__).parent / "art/_cast.json", encoding="utf8"))["cast"], **A.get("cast", {})}; PAPER, INK = A["paper"], A["ink"]; out = unit / "assets/img"; out.mkdir(parents=True, exist_ok=True)
 mark = out / ".blank.json"; blanks = json.loads(mark.read_text()) if mark.exists() else {}
 sha = lambda p: hashlib.sha1(p.read_bytes()).hexdigest()
 rows = []
@@ -31,5 +31,5 @@ md = [f'# Picture prompts: {A["title"]}', "", f'{len(rows)} pictures. Every file
   "- No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.", ""]
 for r in rows: md += [f'## `{r["n"]}.webp` ({r["s"][0]} × {r["s"][1]})', "", f'{r["vi"]}. Dùng cho: {r["use"]}.', "", "```text", r["text"], "```", ""]
 (unit / "ART-PROMPTS.md").write_text("\n".join(md), encoding="utf8")
-(unit / "assets/js/art-prompts.js").write_text("window.PCA_ART = " + json.dumps([{"n": r["n"], "s": r["s"], "vi": r["vi"], "use": r["use"], "t": r["text"]} for r in rows], ensure_ascii=False, indent=0) + ";\n", encoding="utf8")
+(unit / "assets/js").mkdir(parents=True, exist_ok=True); (unit / "assets/js/art-prompts.js").write_text("window.PCA_ART = " + json.dumps([{"n": r["n"], "s": r["s"], "vi": r["vi"], "use": r["use"], "t": r["text"]} for r in rows], ensure_ascii=False, indent=0) + ";\n", encoding="utf8")
 print(len(rows), "pictures;", sum(1 for r in rows if blanks.get(r["n"]) == sha(out / f'{r["n"]}.webp')), "still blank;", sum(f.stat().st_size for f in out.glob("*.webp")) // 1024, "KB")

@@ -1,7 +1,7 @@
 /* write a unit's three HTML pages from its unit.js: node tools/pages.mjs public/reviews/<unit>
    meta used: lesson, title, hero, about (one sentence for search), theme (browser bar colour), navLabel */
 import fs from "node:fs"; import path from "node:path"; import { load } from "./unit.mjs";
-const dir = process.argv[2], { U } = load(dir), M = U.meta, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const dir = process.argv[2], CAST = path.basename(dir) === "_cast", { U } = CAST ? { U: { meta: { lesson: "nhân vật chung", theme: "#d23b41", hero: "", title: "", about: "" } } } : load(dir), M = U.meta, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const base = `HSK 1, ${M.lesson}`, art = JSON.parse(fs.readFileSync(path.join("tools/art", `${path.basename(dir)}.json`), "utf8"));
 const scripts = (l) => l.map((x) => `  <script src="${x}"></script>`).join("\n"), data = ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/hanzi-writer.min.js", "../_kit/pca-kit.js"];
 const top = (title, about, css) => `<!doctype html>
@@ -16,7 +16,7 @@ const top = (title, about, css) => `<!doctype html>
 ${css.map((c) => `  <link rel="stylesheet" href="${c}">`).join("\n")}
 </head>
 `;
-fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn tập ${base}`, `Trang ôn tập ${base} (${M.title}) cho người Việt học tiếng Trung. ${M.about}`, ["../_kit/review-base.css", "assets/css/page.css"])}<body>
+if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn tập ${base}`, `Trang ôn tập ${base} (${M.title}) cho người Việt học tiếng Trung. ${M.about}`, ["../_kit/review-base.css", "assets/css/page.css"])}<body>
   <!-- Content: assets/js/unit.js. This unit's own look: assets/js/page.js and assets/css/page.css. Everything shared: ../_kit/.
        Pictures in assets/img/ are blank placeholders until replaced; ART-PROMPTS.md has a prompt for each. Written by tools/pages.mjs. -->
   <a class="skip" href="#page">Đến bài học</a>
@@ -37,7 +37,7 @@ ${scripts([...data, "assets/js/page.js", "../_kit/review-kit.js"])}
 </html>
 `);
 const css2 = fs.existsSync(path.join(dir, "assets/css/present.css")) ? ["assets/css/present.css"] : [];
-fs.writeFileSync(path.join(dir, "present.html"), `${top(`${M.hero} Trình chiếu ${base}`, `Bản trình chiếu trên lớp cho ${base} (${M.title}): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.`, ["../_kit/present-base.css", ...css2])}<body>
+if (!CAST) fs.writeFileSync(path.join(dir, "present.html"), `${top(`${M.hero} Trình chiếu ${base}`, `Bản trình chiếu trên lớp cho ${base} (${M.title}): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.`, ["../_kit/present-base.css", ...css2])}<body>
   <!-- The slideshow is ../_kit/present-kit.js with ../_kit/present-base.css; the running order is assets/js/present.js. Written by tools/pages.mjs. -->
   <section class="p-start" id="pvStart">
     <img class="p-bg" src="assets/img/hero.webp" alt="">
@@ -72,7 +72,7 @@ ${art.tips.map((t) => `    <li>${esc(t)}</li>`).join("\n")}
     <li>Lưu ảnh dạng WebP, đúng tên tệp và kích thước, rồi chép đè vào thư mục assets/img/. Trang ôn tập và bản trình chiếu tự nhận ảnh mới.</li>
     <li>Không để chữ trong ảnh. Trang đã có chữ Hán thật.</li></ul></div></section>
   <main class="wrap"><ol class="pr" id="list"></ol></main>
-  <footer class="foot"><div class="wrap"><a href="index.html">Về trang ôn tập</a></div></footer>
+  <footer class="foot"><div class="wrap"><a href="${CAST ? "../../index.html" : "index.html"}">${CAST ? "Về thư viện" : "Về trang ôn tập"}</a></div></footer>
 ${scripts(["assets/js/art-prompts.js", "../_kit/art-page.js"])}
 </body>
 </html>

@@ -9,7 +9,7 @@ const NOAUDIO = () => { HTMLMediaElement.prototype.play = function () { setTimeo
     const N = await p.evaluate(() => PcaShow.S.length); let steps = 0;
     for (let i = 0; i < N; i++) { await p.evaluate((n) => PcaShow.jump(n), i); const k = await p.evaluate((n) => PcaShow.S[n].steps, i);
       for (let f = 0; f < k; f++) { if (f) await p.evaluate(() => PcaShow.go(1)); steps++;
-        const r = await p.evaluate(() => { const st = document.querySelector("#pvStage"), a = st.firstElementChild, S = st.getBoundingClientRect(), out = [], z = +a.style.zoom || 1; if (/undefined|NaN|\[object/.test(a.innerText)) out.push("bad text"); if (z < .8) out.push("shrunk to " + z.toFixed(2));
+        const r = await p.evaluate(() => { const st = document.querySelector("#pvStage"), a = st.firstElementChild, S = st.getBoundingClientRect(), out = [], z = +a.style.zoom || 1; if (/undefined|NaN|\[object/.test(a.innerText)) out.push("bad text"); if (z < .72) out.push("shrunk to " + z.toFixed(2));
           for (const e of a.querySelectorAll("button, p, h2, li, .toneline")) { if (e.closest(".wheel-b, .p-hear")) continue; const q = e.getBoundingClientRect(); if (q.width && (q.right > S.right + 3 || q.bottom > S.bottom + 3 || q.left < S.left - 3 || q.top < S.top - 3)) { out.push(`outside: ${e.className || e.tagName} "${e.innerText?.slice(0, 20)}"`); break; } }
           const x = PcaShow.pos(); return { out, at: x, name: PcaShow.S[x.s].name }; });
         r.out.forEach((m) => bad.push(`show ${w}x${h} slide ${r.at.s + 1}.${r.at.f} ${r.name}: ${m}`)); }

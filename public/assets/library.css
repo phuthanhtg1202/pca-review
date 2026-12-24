@@ -14,10 +14,10 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 .top { background: var(--red); color: #fff; padding: 56px 0 26px; } .top h1 { font-size: clamp(2.4rem, 6.4vw, 4.8rem); } .top p { font-size: clamp(1.1rem, 2vw, 1.35rem); max-width: 56ch; margin-top: 14px; }
 /* the bottom edge of the red is the pitch of the lesson title below it */
 .edge-box { background: var(--red); line-height: 0; } .edge-box svg { width: 100%; height: clamp(70px, 13vw, 170px); display: block; } .edge-box .fill { fill: var(--blush); } .edge-box .edge { fill: none; stroke: var(--yellow); stroke-width: 7; }
-.open { background: var(--blush); padding: 20px 0 72px; } .open .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-.open img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 20px; display: block; background: var(--blush-d); }
-.open h2 { font-family: var(--kai); font-size: clamp(2.5rem, 5.4vw, 4.2rem); line-height: 1.2; } .open .py { font-size: 1.6rem; } .open .toneline { height: 64px; margin: 8px 0 18px; } .open .num { font: 400 1.35rem/1.3 var(--display); color: var(--red-d); }
-.open .vi { font-size: 1.35rem; font-weight: 700; margin-bottom: 6px; } .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+/* each lesson keeps the colour of its own page */
+.open { background: var(--blush); padding: 20px 0 80px; } .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 28px; } .shelf li { background: var(--c); color: #fff; border-radius: 22px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.shelf img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; } .shelf .in { padding: 22px 24px 26px; display: grid; align-content: start; gap: 6px; grid-template-rows: auto auto auto auto 1fr auto; } .shelf h2 { font-family: var(--kai); font-size: 2.1rem; line-height: 1.25; } .shelf .pyw { font-size: 1.1rem; } .shelf .num { font: 400 1.15rem/1.3 var(--display); } .shelf .vi { font-weight: 700; font-size: 1.15rem; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; } .shelf .btn.is-plain { background: none; border-color: #fff; color: #fff; } .shelf :focus-visible { outline-color: #fff; } .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .btn { min-height: 52px; display: inline-flex; align-items: center; padding: 6px 22px; border-radius: 12px; font-weight: 700; text-decoration: none; background: var(--yellow); color: var(--ink); border: 2px solid var(--yellow); } .btn.is-plain { background: #fff; border-color: var(--wine); color: var(--wine); } .btn:hover { box-shadow: inset 0 0 0 2px var(--wine); }
 .done { margin-top: 14px; }
 .next { padding: 72px 0 88px; } .next h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); } .next > .wrap > p { margin: 8px 0 26px; color: var(--soft); max-width: 62ch; }
@@ -28,5 +28,5 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 /* picture prompts */
 .pr { padding: 40px 0 80px; } .pr li { border-top: 1px solid var(--blush-d); padding: 26px 0; display: grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; } .pr img { width: 100%; border-radius: 12px; display: block; background: var(--blush); } .pr h2 { font-size: 1.3rem; } .pr .txt { max-width: 78ch; } .pr .prompt { background: var(--blush); border-radius: 12px; padding: 16px 18px; margin: 12px 0; user-select: all; }
 .pr button { font: inherit; cursor: pointer; } .how { background: var(--blush); padding: 34px 0; } .how li { list-style: disc; margin-left: 1.2em; max-width: 76ch; }
-@media (max-width: 860px) { .top { padding-top: 34px; } .open .wrap, .list { grid-template-columns: 1fr; gap: 26px; } .list { gap: 0; } .open .wrap > img { order: -1; } .open { padding-bottom: 48px; } .pr li { grid-template-columns: 1fr; } .pr img { max-width: 220px; } }
+@media (max-width: 860px) { .top { padding-top: 34px; } .list { grid-template-columns: 1fr; gap: 0; } .open { padding-bottom: 48px; } .pr li { grid-template-columns: 1fr; } .pr img { max-width: 220px; } }
 @media (max-width: 520px) { .list li { grid-template-columns: 38px 1fr; } .list .toneline { grid-column: 2; margin-top: 6px; } }

@@ -107,7 +107,7 @@
       /* the dialogue with its new words missing; tap a gap or press Next */
       cloze() { const D = ch.L.dialogue, V = ch.L.words.map((w) => w.zh).sort((a, b) => b.length - a.length), taken = new Set(), G = D.map(([, t]) => { const w = V.find((x) => t.includes(x) && !taken.has(x)) || V.find((x) => t.includes(x)); if (w) taken.add(w); return w; }), open = new Set();
         const t = tap((i) => { open.add(+i); redraw(); K.say(D[i][1], { who: D[i][0] }); });
-        const s = add("Điền từ còn thiếu", D.length + 1, () => `<article class="s-roles is-cloze"><h2>Từ nào còn thiếu?</h2><ol class="bubs">${D.map((d, i) => { const w = G[i]; if (!w || open.has(i)) return bubble(d); const k = d[1].indexOf(w); return `<li class="by-${d[0]}${mine(d[0]) ? " is-b" : ""}"><img src="${U.cast[d[0]].image}" alt=""><div><button type="button" class="bub"${t(i)}>${rich(d[1].slice(0, k))}<span class="hole">？</span>${rich(d[1].slice(k + w.length))}</button>${vi(d[2])}</div></li>`; }).join("")}</ol></article>`);
+        const s = add("Điền từ còn thiếu", G.filter(Boolean).length + 1, () => `<article class="s-roles is-cloze"><h2>Từ nào còn thiếu?</h2><ol class="bubs">${D.map((d, i) => { const w = G[i]; if (!w || open.has(i)) return bubble(d); const k = d[1].indexOf(w); return `<li class="by-${d[0]}${mine(d[0]) ? " is-b" : ""}"><img src="${U.cast[d[0]].image}" alt=""><div><button type="button" class="bub"${t(i)}>${rich(d[1].slice(0, k))}<span class="hole">？</span>${rich(d[1].slice(k + w.length))}</button>${vi(d[2])}</div></li>`; }).join("")}</ol></article>`);
         s.step = () => { const i = G.findIndex((w, k) => w && !open.has(k)); if (i < 0) return false; open.add(i); K.say(D[i][1], { who: D[i][0] }); return true; }; s.reset = () => open.clear(); },
       /* 综合练习 */
       fill() { const F = ch.L.fill, bank = shuf(F.map((x) => x[1])); F.forEach(([t, a, v], i) => { const miss = new Set(), tt = tap((j) => { if (bank[j] === a) { miss.clear(); go(1); } else { miss.add(+j); redraw(); } });
@@ -163,7 +163,7 @@
     addEventListener("resize", () => { if (!show.hidden) redraw(); }); stage.addEventListener("load", () => fit(), true);
     ["py", "vi", "auto"].forEach((k) => setPref(k, prefs[k])); resume();
     const h = +location.hash.slice(1); if (h > 0) jump(h - 1);
-    window.PcaShow = { S, CH, jump, go, pos: () => pos, stepsAll: () => S.map((s) => ({ name: s.name, ch: s.ch.id, steps: s.steps })) };
+    window.PcaShow = { S, CH, jump, go, redraw, pos: () => pos, stepsAll: () => S.map((s) => ({ name: s.name, ch: s.ch.id, steps: s.steps })) };
   }
   window.PcaPresent = { start };
 })();

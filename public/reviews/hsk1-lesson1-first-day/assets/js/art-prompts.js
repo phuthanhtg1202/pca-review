@@ -20,26 +20,6 @@ window.PCA_ART = [
 "t": "Full-body character cut-out of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), standing and facing the viewer, one hand raised in a big wave, the other hand open in a welcoming gesture, bright smile. The whole body is visible with a little space around it. Transparent background (or plain pure white, to be removed), no shadow on the ground. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere. Transparent background."
 },
 {
-"n": "face-wang",
-"s": [
-600,
-600
-],
-"vi": "Chân dung cô Vương",
-"use": "Ảnh đại diện trong bài khóa",
-"t": "Head-and-shoulders portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt), facing the viewer with a calm warm smile, centred so it can be cropped to a circle, plain blush-pink background. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
-},
-{
-"n": "face-xiaoyu",
-"s": [
-600,
-600
-],
-"vi": "Chân dung Tiểu Ngữ",
-"use": "Ảnh đại diện trong bài khóa",
-"t": "Head-and-shoulders portrait of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), cheerful, head slightly tilted, centred so it can be cropped to a circle, plain pale-yellow background. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
-},
-{
 "n": "face-students",
 "s": [
 600,

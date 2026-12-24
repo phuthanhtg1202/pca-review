@@ -2,13 +2,7 @@
  "unit": "hsk1-lesson1-first-day",
  "title": "HSK 1, Bài 1: AI小语，你好！",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
- "cast": {
-  "WANG": "Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt)",
-  "XIAOYU": "Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges)",
-  "TIAN": "Tianzhong (a Thai man about 20, short black hair, tan skin, mustard-yellow T-shirt, dark jeans)",
-  "JIAYUE": "Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt)",
-  "ANNI": "Annie (a Canadian woman about 20, long straight brown hair, freckles, forest-green sweater)"
- },
+ "cast": {},
  "art": [
   {
    "n": "hero",
@@ -30,26 +24,6 @@
    "use": "Nhân vật dẫn đường ở phần ôn tập và slide kết (cần nền trong suốt)",
    "cut": true,
    "p": "Full-body character cut-out of {XIAOYU}, standing and facing the viewer, one hand raised in a big wave, the other hand open in a welcoming gesture, bright smile. The whole body is visible with a little space around it. Transparent background (or plain pure white, to be removed), no shadow on the ground."
-  },
-  {
-   "n": "face-wang",
-   "s": [
-    600,
-    600
-   ],
-   "vi": "Chân dung cô Vương",
-   "use": "Ảnh đại diện trong bài khóa",
-   "p": "Head-and-shoulders portrait of {WANG}, facing the viewer with a calm warm smile, centred so it can be cropped to a circle, plain blush-pink background."
-  },
-  {
-   "n": "face-xiaoyu",
-   "s": [
-    600,
-    600
-   ],
-   "vi": "Chân dung Tiểu Ngữ",
-   "use": "Ảnh đại diện trong bài khóa",
-   "p": "Head-and-shoulders portrait of {XIAOYU}, cheerful, head slightly tilted, centred so it can be cropped to a circle, plain pale-yellow background."
   },
   {
    "n": "face-students",
@@ -315,7 +289,7 @@
  "paper": "#f9d5cf",
  "ink": "#8a3a3f",
  "tips": [
-  "Tạo face-wang, face-xiaoyu và face-students trước. Đưa ba ảnh đó làm ảnh tham chiếu để nhân vật giống nhau ở mọi ảnh.",
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để nhân vật giống nhau ở mọi ảnh.",
   "xiaoyu.webp cần nền trong suốt. Ở hero.webp, 45% phía dưới bị khung đỏ che, nên giữ mặt người ở phần trên."
  ]
 }

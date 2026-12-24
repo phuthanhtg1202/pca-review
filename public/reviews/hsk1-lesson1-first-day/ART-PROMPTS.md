@@ -1,9 +1,9 @@
 # Picture prompts: HSK 1, Bài 1: AI小语，你好！
 
-30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+28 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
-- Tạo face-wang, face-xiaoyu và face-students trước. Đưa ba ảnh đó làm ảnh tham chiếu để nhân vật giống nhau ở mọi ảnh.
+- Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để nhân vật giống nhau ở mọi ảnh.
 - xiaoyu.webp cần nền trong suốt. Ở hero.webp, 45% phía dưới bị khung đỏ che, nên giữ mặt người ở phần trên.
 - No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
 
@@ -21,22 +21,6 @@ Tiểu Ngữ, ảnh tách nền. Dùng cho: Nhân vật dẫn đường ở ph�
 
 ```text
 Full-body character cut-out of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), standing and facing the viewer, one hand raised in a big wave, the other hand open in a welcoming gesture, bright smile. The whole body is visible with a little space around it. Transparent background (or plain pure white, to be removed), no shadow on the ground. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere. Transparent background.
-```
-
-## `face-wang.webp` (600 × 600)
-
-Chân dung cô Vương. Dùng cho: Ảnh đại diện trong bài khóa.
-
-```text
-Head-and-shoulders portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt), facing the viewer with a calm warm smile, centred so it can be cropped to a circle, plain blush-pink background. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
-```
-
-## `face-xiaoyu.webp` (600 × 600)
-
-Chân dung Tiểu Ngữ. Dùng cho: Ảnh đại diện trong bài khóa.
-
-```text
-Head-and-shoulders portrait of Xiaoyu, the AI teaching assistant (a friendly young woman who is clearly a hologram: chin-length wavy black hair with one yellow hair clip, white hoodie with a small yellow speech-bubble shape on the chest, wide dark trousers, a soft pale-gold glowing outline and slightly see-through edges), cheerful, head slightly tilted, centred so it can be cropped to a circle, plain pale-yellow background. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design. Palette led by coral red #d23b41, blush pink #fde7e3, wine #5c1220 and sunny yellow #ffce3a, with natural skin tones and quiet greens in the background. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```
 
 ## `face-students.webp` (600 × 600)
