@@ -128,7 +128,7 @@
 
   /* ---------- questions ---------- */
   const shuffle = (l, rnd = Math.random) => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const QUESTIONS = (U.questions || []).map((q, i) => ({ ...q, id: `q${i + 1}`, l: String(q.l) }));
+  const QUESTIONS = (U.questions || []).map((q, i) => ({ ...q, id: q.id || `q${i + 1}`, l: String(q.l) }));
   function prepare(q, rnd) {
     if (q.mode === "tf") return { ...q, choices: ["Đúng", "Sai"] };
     if (q.mode === "order") { let t = shuffle(q.a, rnd), g = 0; while (t.join() === q.a.join() && g++ < 9) t = shuffle(q.a, rnd); return { ...q, tiles: t }; }

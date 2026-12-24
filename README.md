@@ -9,6 +9,10 @@ Chinese review pages for the book HSK 1 (新HSK教程 1), a sister of the PEA an
 
 Presentation keys: → or Space next, ← back, 1 to 5 jump to a part, F full screen, P pinyin, V meaning, A autoplay, S say again, M or H map, Esc close.
 
+## Lesson size
+
+One book lesson is taught in one class session, so keep a presentation to about 50 slides: every text, word and task of the book once, then only the extras that beginners need. About 28 questions, 4 per part in the lesson practice. `flow` in `present.js` sets the slides.
+
 ## Pictures
 
 The pictures are blank placeholders. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.

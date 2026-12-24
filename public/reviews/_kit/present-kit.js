@@ -41,7 +41,7 @@
 
     const KIND = {
       cover() { const c = (o.covers || {})[ch.id] || {}, L = ch.L, img = ch.img, long = [...(c.zh || L.say)].length > 3; add("Mở đầu", 1, () => `<article class="s-cover${long ? " is-long" : ""}"><img src="${img}" alt="">${toneField(c.tone || L.tone, { h: 190 })}<div class="cv"><p class="cv-zh">${rich(c.zh || L.say)}</p><div><h2>${esc(c.title || L.title)}</h2>${vi(c.sub || (L ? `${L.book}` : ""))}</div></div></article>`, () => c.say || (L ? L.say : "")); },
-      plan() { const P = o.plan[ch.id]; add("Hôm nay", P.length + 1, (f) => `<article class="s-plan"><h2>Tiết này mình học gì?</h2><ol>${P.map(([a, b], i) => `<li class="${i < f ? "is-open" : ""}${i === f - 1 ? " is-new" : ""}"><b>${rich(a)}</b><span>${i < f ? rich(b) : ""}</span></li>`).join("")}</ol></article>`); },
+      plan() { const P = o.plan[ch.id]; add("Hôm nay", P.length + 1, (f) => `<article class="s-plan"><h2>Buổi này mình học gì?</h2><ol>${P.map(([a, b], i) => `<li class="${i < f ? "is-open" : ""}${i === f - 1 ? " is-new" : ""}"><b>${rich(a)}</b><span>${i < f ? rich(b) : ""}</span></li>`).join("")}</ol></article>`); },
       /* words: reveal (blurred picture), listen (sound first), act (meaning first), tone (pitch first) */
       words(v = "") { const list = wordsOf(); list.forEach((w, i) => { const say = w.say || w.zh;
         const main = (f) => `<div class="w-main is-new-${f}"><p class="w-zh">${zh(w.zh, { bare: true })}</p><p class="w-py">${py(w.py)}</p>${toneLine(w.py, { w: 100, h: 74 })}</div>`;

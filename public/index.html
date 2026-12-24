@@ -26,7 +26,7 @@
         <p class="num">Bài ${L.n}</p><h2 lang="zh-CN">${esc(L.zh)}</h2>${py(L.py)}${toneLine(L.py)}
         <p class="vi">${esc(L.vi)}</p><p>${esc(L.about)}</p>
         <div class="row"><a class="btn" href="${L.href}index.html">Vào ôn tập</a><a class="btn is-plain" href="${L.href}present.html">Trình chiếu trên lớp</a></div>
-        ${done(L) ? `<p class="done">Đã làm đúng ${done(L)} trên ${L.total} câu.</p>` : ""}</div>
+        ${done(L) ? `<p class="done">Đã làm đúng ${Math.min(done(L), L.total)} trên ${L.total} câu.</p>` : ""}</div>
         <img src="${L.href}assets/img/hero.webp" alt=""></div></section>`).join("") +
       `<section class="next"><div class="wrap"><h2>${rest.length} bài tiếp theo</h2><p>Các bài này chưa mở. Đường màu bên cạnh là giọng lên xuống khi đọc tên bài.</p>
         <ol class="list">${rest.map((L) => `<li><span class="n">${L.n}</span><div>${py(L.py)}<span class="zh" lang="zh-CN">${esc(L.zh)}</span><span class="vi">${esc(L.vi)}</span></div>${toneLine(L.py, { w: 26, h: 34, staff: false, label: false })}</li>`).join("")}</ol></div></section>`;

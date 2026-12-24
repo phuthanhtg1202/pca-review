@@ -80,7 +80,7 @@
   function lessonView(x) {
     const next = PERIODS[PERIODS.findIndex((p) => p.id === `lesson-${x.id}`) + 1];
     return `<article data-pea="lesson" data-lesson="${x.id}">${head(x.image, x.tone, x.title, x.place)}
-      ${x.dialogue ? dialogue(x) : sounds(x)}${words(x)}${grammar(x)}${x.tricky ? tricky(x) : ""}${strokes(x)}
+      ${x.dialogue ? dialogue(x) : sounds(x)}${x.words.length ? words(x) : ""}${grammar(x)}${x.tricky ? tricky(x) : ""}${strokes(x)}
       <section class="field" data-pea="practice"><div class="wrap">${h3("练习", "Luyện tập")}<div data-quiz="lesson-${x.id}"></div></div></section>
       <a class="next" href="#${next.id}"><span class="wrap"><time>${next.time}</time> <b lang="zh-CN">${next.zh}</b> ${esc(next.vi)}</span></a></article>`;
   }
@@ -147,8 +147,8 @@
   /* ---------- break-time games ---------- */
   const CORE = () => K.words().filter((w) => w.l !== "4" && w.zh !== "们");
   const GAMES = [
-    { id: "ear", zh: "听一听", vi: "Nghe rồi chọn chữ", how: "Nghe một từ, chọn chữ Hán đúng. Mười lượt." },
-    { id: "tone", zh: "抓声调", vi: "Bắt thanh điệu", how: "Nghe một âm, chạm vào đường giọng đúng. Mười hai lượt." },
+    { id: "ear", zh: "听一听", vi: "Nghe rồi chọn chữ", how: "Nghe một từ, chọn chữ Hán đúng. Tám lượt." },
+    { id: "tone", zh: "抓声调", vi: "Bắt thanh điệu", how: "Nghe một âm, chạm vào đường giọng đúng. Tám lượt." },
     { id: "pair", zh: "配对", vi: "Ghép đôi", how: "Lật hai thẻ: chữ Hán và nghĩa phải khớp nhau." },
     { id: "row", zh: "排一排", vi: "Xếp câu", how: "Xếp các thẻ thành câu đúng." },
   ];
@@ -157,15 +157,15 @@
   function play(id, host) {
     K.quiet(); const again = `<button class="btn btn-r" type="button" data-again>Chơi lại</button>`;
     if (id === "ear") {
-      const W = CORE(), pool = () => K.shuffle(W).slice(0, 10).map((w, i) => ({ id: `g${i}`, mode: "listen", say: w.zh, q: "Nghe và chọn chữ đúng.", a: w.zh, o: K.shuffle(W.filter((x) => x.zh !== w.zh)).slice(0, 3).map((x) => x.zh) }));
+      const W = CORE(), pool = () => K.shuffle(W).slice(0, 8).map((w, i) => ({ id: `g${i}`, mode: "listen", say: w.zh, q: "Nghe và chọn chữ đúng.", a: w.zh, o: K.shuffle(W.filter((x) => x.zh !== w.zh)).slice(0, 3).map((x) => x.zh) }));
       const l = pool(); quiz(host, l, { pool }); K.say(l[0].say); return;
     }
     if (id === "row") { const pool = () => K.shuffle(K.questions.filter((q) => q.mode === "order")).slice(0, 8); quiz(host, pool(), { pool }); return; }
     if (id === "tone") {
       const base = ["妈", "麻", "马", "骂", "您", "学", "家", "大", "好", "再", "见", "吃"].filter((c) => K.clip(c)); let n = 0, ok = 0, miss = [], open = false, list = [];
-      const fresh = () => { list = []; while (list.length < 12) list.push(...K.shuffle(base)); list = list.slice(0, 12); n = ok = 0; miss = []; open = false; };
+      const fresh = () => { list = []; while (list.length < 8) list.push(...K.shuffle(base)); list = list.slice(0, 8); n = ok = 0; miss = []; open = false; };
       const draw = () => {
-        if (n >= list.length) { host.innerHTML = `<div class="result"><p class="result-n">${ok}/${list.length}</p><p>${ok > 9 ? "Tai rất thính!" : "Nghe lại phần bốn thanh ở tiết 12:00 rồi chơi tiếp nhé."}</p>${again}</div>`; return; }
+        if (n >= list.length) { host.innerHTML = `<div class="result"><p class="result-n">${ok}/${list.length}</p><p>${ok > 6 ? "Tai rất thính!" : "Nghe lại phần bốn thanh ở tiết 12:00 rồi chơi tiếp nhé."}</p>${again}</div>`; return; }
         const c = list[n], t = K.toneOf(K.read(c)[0][1]);
         host.innerHTML = `<p class="q-text">Âm này mang thanh mấy? <small>${n + 1}/${list.length}</small></p><p class="row"><button class="btn btn-r" type="button" data-say="${c}">${I.play} Nghe</button><button class="btn btn-plain" type="button" data-say="${c}" data-slow>Nghe chậm</button></p>
           <ul class="tonepick">${["mā", "má", "mǎ", "mà"].map((p, i) => `<li><button type="button" data-t="${i + 1}" class="${open && i + 1 === t ? "is-right" : miss.includes(i + 1) ? "is-wrong" : ""}"${open || miss.includes(i + 1) ? " disabled" : ""}>${toneLine(p, { w: 150, h: 90, label: false })}<span>Thanh ${i + 1}</span></button></li>`).join("")}</ul>
@@ -255,7 +255,7 @@
     page.innerHTML = render(at); $("#nav").innerHTML = nav(at);
     $$("[data-talk]", page).forEach(wireTalk); $$("[data-words]", page).forEach(wireWords);
     const x = at.startsWith("lesson-") && K.lesson(at.slice(7));
-    if (x) { wireStrokes(x, page); const pool = () => K.shuffle(K.questions.filter((q) => q.l === x.id)).slice(0, 6); quiz($("[data-quiz]", page), pool(), { pool, onDone: () => store.tick("done", x.id) }); }
+    if (x) { wireStrokes(x, page); const pool = () => K.shuffle(K.questions.filter((q) => q.l === x.id)).slice(0, 4); quiz($("[data-quiz]", page), pool(), { pool, onDone: () => store.tick("done", x.id) }); }
     if (at === "review") walk($(".walk-box", page));
     if (at === "bank") bank(page);
     const cur = $('#nav [aria-current]'); if (cur) $("#nav").scrollLeft = cur.offsetLeft - 16;
