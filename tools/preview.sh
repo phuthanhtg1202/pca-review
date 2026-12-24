@@ -17,6 +17,9 @@ for u in R.iterdir():
     if not (j/"unit.js").exists(): continue
     s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PICS[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
     faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s)}
+    for x,e in (("audio.js","window.PCA_AUDIO = {};\n"),("strokes.js","window.PCA_STROKES = {};\n")):
+        if not (j/x).exists(): (j/x).write_text(e)
+    (u/"assets/audio").mkdir(exist_ok=True)
     t=(j/"audio.js").read_text(); m=json.loads(t[t.index("{"):t.rindex("}")+1]); f=sorted(set(m.values()))
     au="window.PCA_AUDIO=(()=>{const d="+json.dumps([b64(u/x,"audio/mpeg") for x in f])+",m="+json.dumps({k:f.index(v) for k,v in m.items()},ensure_ascii=False)+";for(const k in m)m[k]=d[m[k]];return m})();\n"
     (j/"unit.js").write_text("window.PCA_FACES="+json.dumps(faces)+";\n"+s+au+(j/"strokes.js").read_text()); (j/"audio.js").unlink(); (j/"strokes.js").unlink(); shutil.rmtree(u/"assets/audio")
