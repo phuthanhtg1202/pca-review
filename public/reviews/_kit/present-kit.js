@@ -59,7 +59,7 @@
         (f) => (f === 0 ? (v === "listen" ? say : "") : f === 1 ? say : w.ex[0][0])).hear = v === "listen"; }); },
       dialogue() { const L = ch.L, D = L.dialogue; add("Bài khóa", D.length + 1, (f) => `<article class="duo s-talk">${pic(L.image)}<div class="txt">${f ? "" : `<p class="ask">${esc(L.place)}</p>`}<ol class="bubs">${D.map((d, i) => (i < f ? bubble(d, i === f - 1 ? "is-now is-new" : "") : "")).join("")}</ol></div></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); },
       /* a message or a diary page: the whole text on one sheet, read sentence by sentence */
-      passage() { const L = ch.L, D = L.dialogue; add("Bài đọc", D.length + 1, (f) => `<article class="s-pass${D.reduce((n, d) => n + d[1].length, 0) > 95 ? " is-long" : ""}"><p class="ask">${f ? esc(D[f - 1][2]) : esc(L.place)}</p><p class="sheet">${D.map((d, i) => `<button type="button" class="${i === f - 1 ? "is-now" : ""}" data-say="${esc(d[1])}" data-who="${d[0]}">${rich(d[1])}</button>`).join("")}</p></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); },
+      passage() { const L = ch.L, D = L.dialogue; add("Bài đọc", D.length + 1, (f) => `<article class="s-pass${((n) => (n > 125 ? " is-long is-xl" : n > 95 ? " is-long" : ""))(D.reduce((n, d) => n + d[1].length, 0))}"><p class="ask">${f ? esc(D[f - 1][2]) : esc(L.place)}</p><p class="sheet">${D.map((d, i) => `<button type="button" class="${i === f - 1 ? "is-now" : ""}" data-say="${esc(d[1])}" data-who="${d[0]}">${rich(d[1])}</button>`).join("")}</p></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); },
       roles() { const D = ch.L.dialogue, R = [...new Set(D.map((d) => d[0]))]; let role = R[1], open = new Set();
         const t = tap((r) => { role = r; open = new Set(); redraw(); }), show = tap((i) => { open.add(+i); redraw(); K.say(D[i][1], { who: D[i][0] }); });
         add("Phân vai", 1, () => `<article class="s-roles${D.length > 4 ? " is-many" : ""}"><h2>Phân vai</h2><div class="pick"><span>Cả lớp đóng vai:</span>${R.map((r) => `<button type="button" class="${r === role ? "is-on" : ""}"${t(r)}>${zh(U.cast[r].zh)}</button>`).join("")}</div>
@@ -135,8 +135,9 @@
 
     /* ---------- drawing ---------- */
     const stage = $("#pvStage"), scrub = $("#pvScrub");
-    function fit() { const a = stage.firstElementChild; if (!a || a.matches(".s-cover")) return; a.style.zoom = 1; a.style.width = a.style.height = ""; if (a.matches(".s-talk")) { const B = a.querySelectorAll(".bubs li"); for (let i = 0; i < B.length - 2 && a.scrollHeight > stage.clientHeight; i++) B[i].remove(); } const h = stage.clientHeight, w = stage.clientWidth; let k = 1;
-      for (let i = 0; i < 4; i++) { const z = Math.min(1, h / k / a.scrollHeight, w / k / a.scrollWidth); if (z > .998) break; k = Math.max(.4, k * z - .012); a.style.zoom = k; a.style.width = `${w / k}px`; a.style.height = `${h / k}px`; } }
+    function fit() { const a = stage.firstElementChild; if (!a || a.matches(".s-cover")) return; a.style.zoom = 1; a.style.width = a.style.height = ""; if (a.matches(".s-talk")) { const B = a.querySelectorAll(".bubs li"); for (let i = 0; i < B.length - 1 && a.scrollHeight > stage.clientHeight; i++) B[i].remove(); } const h = stage.clientHeight, w = stage.clientWidth;
+      const fits = (z) => { a.style.zoom = z; a.style.width = z === 1 ? "" : `${w / z}px`; a.style.height = z === 1 ? "" : `${h / z}px`; return a.scrollHeight <= h / z + 1 && a.scrollWidth <= w / z + 1; };
+      if (!fits(1)) { let lo = .4, hi = 1; for (let i = 0; i < 7; i++) { const m = (lo + hi) / 2; if (fits(m)) lo = m; else hi = m; } fits(lo); } }
     function redraw() { paint(false); }
     function paint(fresh = true) {
       const s = S[pos.s], f = pos.f; ch = s.ch; stage.innerHTML = s.draw(f, fresh); stage.classList.toggle("is-still", !fresh); fit(); if (s.after) s.after(f);

@@ -68,7 +68,8 @@ window.PCA_LIBRARY = [
   { id: "hsk3", book: "HSK 3", bookZh: "新HSK教程 3", lessons: [
     { n: 1, zh: "我们去机场接你们", py: "wǒ men qù jī chǎng jiē nǐ men", vi: "Chúng tôi ra sân bay đón các bạn", href: "reviews/hsk3-lesson1-arrivals/", id: "hsk3-lesson1-arrivals", total: 28, color: "#23305e",
       about: "Tả một người giữa đám đông, nói hình như thấy ở đâu rồi, trông thế nào với 看上去. Sảnh đón khách: chọn màu áo, chọn mái tóc để tìm ra bạn mình." },
-    { n: 2, zh: "你们想吃什么就点什么", py: "nǐ men xiǎng chī shén me jiù diǎn shén me", vi: "Các bạn muốn ăn gì thì gọi nấy" },
+    { n: 2, zh: "你们想吃什么就点什么", py: "nǐ men xiǎng chī shén me jiù diǎn shén me", vi: "Các bạn muốn ăn gì thì gọi nấy", href: "reviews/hsk3-lesson2-chopsticks/", id: "hsk3-lesson2-chopsticks", total: 28, color: "#2342b5",
+      about: "Nói vừa đói vừa khát, món nào cũng ngon, muốn ăn gì thì gọi nấy. Bàn ăn đồ sứ hoa lam: chạm vào món, đôi đũa gắp vào bát." },
     { n: 3, zh: "这个小区挺好的", py: "zhè gè xiǎo qū tǐng hǎo de", vi: "Khu nhà này khá ổn" },
     { n: 4, zh: "这家宾馆跟别的都不一样", py: "zhè jiā bīn guǎn gēn bié de dōu bù yí yàng", vi: "Khách sạn này không giống khách sạn nào" },
     { n: 5, zh: "这样的照片才好看", py: "zhè yàng de zhào piàn cái hǎo kàn", vi: "Ảnh như thế này mới đẹp" },

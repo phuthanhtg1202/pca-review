@@ -1,0 +1,383 @@
+{
+ "unit": "hsk3-lesson2-chopsticks",
+ "title": "HSK 3, Bài 2: 你们想吃什么就点什么",
+ "paper": "#dbe4fb",
+ "ink": "#131f5c",
+ "style": "Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Ảnh cảnh hiện trong khung hình cái bát: hai góc dưới bị bo tròn rất rộng, nên để mặt người ở nửa trên."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bữa cơm đón bạn",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{YIXUE}, {LIUMING}, {JIAYUE} and {LIWEN} raise teacups over a round table full of dishes, steam rises."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xem thực đơn",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} passes an open blank menu to {JIAYUE} and {LIWEN} at a white table, {LIUMING} pours tea."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Anh phục vụ mang đĩa trái cây",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{WAITER} brings a plate of fruit to the table where {YIXUE}, {LIUMING}, {JIAYUE} and {LIWEN} eat happily."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xem món trên điện thoại",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{YIXUE} shows {JIAYUE} colourful dishes on her phone, {LIWEN} still holds the paper menu."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ăn cơm mẹ nấu",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{LIWEN} eats at a small kitchen table with simple home dishes, his mother (a Chinese woman about 48, short hair, checked apron) smiles beside him."
+  },
+  {
+   "n": "w-caidan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quyển thực đơn",
+   "use": "Từ 菜单",
+   "p": "An open menu with small painted dishes and no writing lies on a table."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa cao vừa xinh",
+   "use": "Từ 又, ngữ pháp",
+   "p": "A very tall smiling girl in a pretty dress next to shorter friends."
+  },
+  {
+   "n": "w-e",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bụng đói",
+   "use": "Từ 饿",
+   "p": "A boy holds his empty tummy and looks at steaming buns in a window."
+  },
+  {
+   "n": "w-ke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khát nước",
+   "use": "Từ 渴",
+   "p": "A runner under a hot sun reaches for a glass of water."
+  },
+  {
+   "n": "w-keqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mời khách ăn",
+   "use": "Từ 客气",
+   "p": "A grandmother puts more food in a guest's bowl, the guest waves politely."
+  },
+  {
+   "n": "w-yinliao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều loại đồ uống",
+   "use": "Từ 饮料",
+   "p": "A row of different drinks: tea, juice, iced coffee, soda, water."
+  },
+  {
+   "n": "w-haojiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lâu ngày gặp lại",
+   "use": "Từ 好久",
+   "p": "Two old friends run towards each other with open arms at a train station."
+  },
+  {
+   "n": "w-fuwu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bưng khay phục vụ",
+   "use": "Từ 服务",
+   "p": "A waiter carries a tray with two dishes and bows slightly."
+  },
+  {
+   "n": "w-yuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba người ba nghề",
+   "use": "Từ 员",
+   "p": "Three people in work clothes stand together: a waiter, a shop assistant, a driver."
+  },
+  {
+   "n": "w-shuang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một đôi giày",
+   "use": "Từ 双",
+   "p": "A neat pair of white sports shoes on a box."
+  },
+  {
+   "n": "w-kuaizi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đôi đũa trên gác đũa",
+   "use": "Từ 筷子",
+   "p": "A pair of dark wooden chopsticks on a small porcelain rest."
+  },
+  {
+   "n": "w-shaozi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái thìa sứ",
+   "use": "Từ 勺子",
+   "p": "A porcelain soup spoon with a blue flower painted on it."
+  },
+  {
+   "n": "w-wan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bát cơm",
+   "use": "Từ 碗",
+   "p": "A blue-and-white bowl filled with steaming white rice."
+  },
+  {
+   "n": "w-mashang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy đi ngay",
+   "use": "Từ 马上",
+   "p": "A waiter dashes off so fast that his apron flies behind him."
+  },
+  {
+   "n": "w-reqing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đón khách niềm nở",
+   "use": "Từ 热情",
+   "p": "A family at an open door welcomes a guest with wide arms and smiles."
+  },
+  {
+   "n": "w-chang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếm canh",
+   "use": "Từ 尝, ngữ pháp",
+   "p": "A cook sips soup from a ladle with closed eyes."
+  },
+  {
+   "n": "w-ji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ghi vào sổ",
+   "use": "Từ 记",
+   "p": "A waitress writes in a small notepad while a guest speaks, the page has only squiggles."
+  },
+  {
+   "n": "w-yong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tập dùng đũa",
+   "use": "Từ 用",
+   "p": "A foreign student tries to pick up a peanut with chopsticks, tongue out in concentration."
+  },
+  {
+   "n": "w-jii",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con gà mái",
+   "use": "Từ 鸡",
+   "p": "A round hen with a red comb walks across a yard."
+  },
+  {
+   "n": "w-zhangg",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba tờ giấy",
+   "use": "Từ 张",
+   "p": "Three blank sheets of coloured paper fan out in a hand."
+  },
+  {
+   "n": "w-buyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xua tay không cần",
+   "use": "Từ 不用",
+   "p": "A smiling man waves off a plastic bag, he already has a cloth bag."
+  },
+  {
+   "n": "w-xuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chọn một trong ba",
+   "use": "Từ 选, ngữ pháp",
+   "p": "A girl's finger wavers between three cakes behind glass."
+  },
+  {
+   "n": "w-waimai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người giao đồ ăn",
+   "use": "Từ 外卖",
+   "p": "A delivery rider on a scooter with a big box behind him rides down a street."
+  },
+  {
+   "n": "w-fangbian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mọi thứ ngay dưới nhà",
+   "use": "Từ 方便",
+   "p": "A small street with a shop, a café and a bus stop right below an apartment door."
+  },
+  {
+   "n": "w-dangao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Miếng bánh kem",
+   "use": "Từ 蛋糕",
+   "p": "A slice of strawberry cream cake on a blue-and-white plate."
+  },
+  {
+   "n": "w-zhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ còn một cái",
+   "use": "Từ 只",
+   "p": "A big empty plate with one single dumpling left on it."
+  },
+  {
+   "n": "w-fangbianmian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cốc mì ăn liền",
+   "use": "Từ 方便面",
+   "p": "A steaming cup of instant noodles beside a laptop and open books at night."
+  },
+  {
+   "n": "w-jiandan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bữa cơm đơn giản",
+   "use": "Từ 简单",
+   "p": "A plain meal: rice, one egg, one plate of greens."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn xem thực đơn",
+   "use": "Nhìn hình nói câu",
+   "p": "Two women share one big dark menu in a cosy restaurant and smile."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người giao đồ ăn giữa phố",
+   "use": "Nhìn hình nói câu",
+   "p": "A delivery rider in a yellow jacket seen from behind, waiting at a crossing at dusk."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đôi bạn trẻ phân vân",
+   "use": "Nhìn hình nói câu",
+   "p": "A young couple at an outdoor café table study a menu, the woman rests her chin on her hand."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tự nấu trong bếp",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman in an apron cuts vegetables in a bright white kitchen."
+  }
+ ]
+}
