@@ -1,0 +1,372 @@
+{
+ "unit": "hsk3-lesson11-plug-in",
+ "title": "HSK 3, Bài 11: 看来我没办法解决这个问题",
+ "paper": "#d5f1ee",
+ "ink": "#2d1b3d",
+ "style": "Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phòng họp trước giờ bắt đầu",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TONGLE} untangles a huge knot of cables under a meeting table, {YIXUE} points at a dark screen."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn về buổi họp",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} stands with a blue folder at the desk of {TONGLE}, who turns from his blank screen to answer."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Loay hoay với máy tính",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{TONGLE} and {YIXUE} bend over a laptop on a long table, a big dark screen behind them."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Còn nhiều việc",
+   "use": "Mở đầu và bài khóa 3, ngữ pháp",
+   "p": "{YIXUE} types behind a tall stack of files, {TONGLE} taps his watch and points to the door for lunch."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Viết nhật ký buổi tối",
+   "use": "Mở đầu và bài khóa 4, ngữ pháp",
+   "p": "{YIXUE} writes in a diary at a kitchen table, through the door {LIUMING}, {XIAOXUE} and {XIAOMING} build a tower on the carpet."
+  },
+  {
+   "n": "w-huiyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuộc họp",
+   "use": "Từ 会议",
+   "p": "Six people around a long table, cups and blank papers in front of them."
+  },
+  {
+   "n": "w-jingli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giám đốc",
+   "use": "Từ 经理",
+   "p": "A woman in a dark suit signs a blank paper at a wide desk."
+  },
+  {
+   "n": "w-kaihui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đang họp",
+   "use": "Từ 开会",
+   "p": "A man speaks standing up, five people listen at the table."
+  },
+  {
+   "n": "w-houtian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày kia",
+   "use": "Từ 后天",
+   "p": "A blank wall calendar, a finger jumps over one day to the next one."
+  },
+  {
+   "n": "w-didian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Địa điểm",
+   "use": "Từ 地点",
+   "p": "A big coral pin stands on a simple town map without writing."
+  },
+  {
+   "n": "w-shi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Căn phòng",
+   "use": "Từ 室",
+   "p": "An empty bright meeting room with glass walls."
+  },
+  {
+   "n": "w-fa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gửi đi",
+   "use": "Từ 发",
+   "p": "A paper plane flies out of a phone screen."
+  },
+  {
+   "n": "w-bijiben",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy tính xách tay",
+   "use": "Từ 笔记本电脑",
+   "p": "A thin open laptop with a blank screen beside a small plant."
+  },
+  {
+   "n": "w-huozhe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái này hoặc cái kia",
+   "use": "Từ 或者, ngữ pháp",
+   "p": "Two open hands offer a cup of tea and a cup of coffee."
+  },
+  {
+   "n": "w-shengyin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiếng động",
+   "use": "Từ 声音",
+   "p": "A cat turns its ears towards sound waves from a door."
+  },
+  {
+   "n": "w-kanlai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem ra …",
+   "use": "Từ 看来",
+   "p": "A child looks at muddy paw prints leading to a wagging dog under the table."
+  },
+  {
+   "n": "w-banfa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghĩ ra cách",
+   "use": "Từ 办法",
+   "p": "A boy uses a broom to get a ball out of a tree."
+  },
+  {
+   "n": "w-jiejue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gỡ xong nút",
+   "use": "Từ 解决",
+   "p": "Two hands pull a tangled rope into one straight line."
+  },
+  {
+   "n": "w-zhineng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ còn một lối",
+   "use": "Từ 只能",
+   "p": "A walker stands before three paths, two are closed with fences."
+  },
+  {
+   "n": "w-bieren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người khác",
+   "use": "Từ 别人",
+   "p": "One person in colour, the people around in soft grey."
+  },
+  {
+   "n": "w-qingjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xin nghỉ",
+   "use": "Từ 请假",
+   "p": "A man with a scarf and red nose hands a blank note to his boss."
+  },
+  {
+   "n": "w-tongshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồng nghiệp",
+   "use": "Từ 同事",
+   "p": "Three office workers laugh at a coffee machine."
+  },
+  {
+   "n": "w-xiujia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghỉ phép",
+   "use": "Từ 休假",
+   "p": "A woman with a straw hat pulls a suitcase through an airport."
+  },
+  {
+   "n": "w-pa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sợ quá",
+   "use": "Từ 怕",
+   "p": "A child hides behind a sofa from a tiny spider."
+  },
+  {
+   "n": "w-youxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hộp thư",
+   "use": "Từ 邮箱",
+   "p": "An open mailbox full of coloured envelopes."
+  },
+  {
+   "n": "w-yuanyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bằng lòng",
+   "use": "Từ 愿意",
+   "p": "A boy raises his hand high with a smile to carry the heavy box."
+  },
+  {
+   "n": "w-chengshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thành phố",
+   "use": "Từ 城市",
+   "p": "A city by a river with tall towers and bridges at dusk."
+  },
+  {
+   "n": "w-likai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rời đi",
+   "use": "Từ 离开",
+   "p": "A woman waves from a train door to people on the platform."
+  },
+  {
+   "n": "w-jihui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cơ hội mở ra",
+   "use": "Từ 机会",
+   "p": "A door in a plain wall opens to bright light."
+  },
+  {
+   "n": "w-shenghuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuộc sống",
+   "use": "Từ 生活",
+   "p": "A family cooks, plays and waters plants in one warm home."
+  },
+  {
+   "n": "w-wei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm cho bạn",
+   "use": "Từ 为",
+   "p": "A girl ties a ribbon on a present and thinks of her friend."
+  },
+  {
+   "n": "w-huo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoặc … hoặc …",
+   "use": "Từ 或",
+   "p": "A signpost without writing points to a beach and to a mountain."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người ngồi nghĩ trong quán",
+   "use": "Nhìn hình nói câu",
+   "p": "Two men in shirts lean over papers in a dim cafe, one spreads his hands."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai chị nói chuyện ở văn phòng",
+   "use": "Nhìn hình nói câu",
+   "p": "Two women talk by a window in a bright office."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người đàn ông nghe điện thoại",
+   "use": "Nhìn hình nói câu",
+   "p": "A man in a dark suit holds a phone with his shoulder and types."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phơi áo trắng",
+   "use": "Nhìn hình nói câu",
+   "p": "A boy proudly hangs a very white shirt on a line."
+  }
+ ]
+}
