@@ -9,7 +9,7 @@
 (() => {
   const U = window.PCA_UNIT || {}, META = U.meta || {};
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  const HAN = /[\u3400-\u9fff]/, RUN = /[\u3400-\u9fff，。！？：；、]+/g;
+  const HAN = /[\u3007\u3400-\u9fff]/, RUN = /[\u3007\u3400-\u9fff，。！？：；、]+/g;
 
   /* ---------- pinyin ---------- */
   const MARK = { "\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4 };
@@ -40,7 +40,7 @@
     return out + esc(s.slice(at));
   }
   /* the pinyin of a Chinese string, phrases kept apart by commas */
-  const pinyinOf = (text) => String(text).split(/[，。！？,!?]/).map((p) => read(p.replace(/[^\u3400-\u9fff]/g, "")).map((x) => x[1]).join(" ").trim()).filter(Boolean).join(", ");
+  const pinyinOf = (text) => String(text).split(/[，。！？,!?]/).map((p) => read(p.replace(/[^\u3007\u3400-\u9fff]/g, "")).map((x) => x[1]).join(" ").trim()).filter(Boolean).join(", ");
 
   /* ---------- tones as pitch (levels 1 low to 5 high) ---------- */
   function voiced(text) {

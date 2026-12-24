@@ -1,0 +1,8 @@
+/* HSK 1 Lesson 4 on the class screen: every part opens with one big framed photo on the striped wall */
+:root { --main: #1d6b48; --main-d: #14503a; --deep: #0f3b28; --ink: #14251d; --pale: #fbe3ea; --pale-d: #f0bccb; --accent: #ffb347; --soft: #4d5a52; --display: "Grandstander", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 800 !important; }
+.s-cover { background: repeating-linear-gradient(90deg, #1d6b48 0 6vh, #23764f 6vh 12vh); } .s-cover > img { inset: 7vh auto auto 5vw; width: 52vw; height: calc(100% - 14vh); border: 2.6vh solid var(--accent); background: #fff; padding: 1.4vh; object-position: 50% 50%; box-shadow: 0 1.4vh 0 -.4vh rgba(8,34,22,.35); }
+.cv { inset: 0 0 0 60vw; background: none; flex-direction: column; justify-content: center; align-items: flex-start; gap: 3vh; padding: 0 3vw 0 1vw; } .cv-zh { font-size: min(calc(13 * var(--u)), 7.4vw); } .is-long .cv-zh { font-size: min(calc(9 * var(--u)), 4.9vw); }
+.duo > .pic { border: 2.2vh solid var(--accent); background: #fff; padding: 1vh; }
+.s-count .digits { font: 800 calc(34 * var(--u))/1 var(--display); color: var(--main); } .s-count .han { font-size: calc(17 * var(--u)); line-height: 1.6; min-height: 1.6em; }
+.flower .cord { stroke: var(--soft); } .flower .o { fill: var(--pale-d); } .flower .i { fill: #fff; } .flower .p { fill: var(--pale-d); } .is-got .flower .o { fill: var(--accent); } .is-got .flower .p { fill: var(--main); }

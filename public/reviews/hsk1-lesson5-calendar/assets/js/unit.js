@@ -1,0 +1,225 @@
+/* HSK 1 Lesson 5, 今天我休息. All content of the review page and the presentation. Source: 新HSK教程 1, pages 27–34. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`, face = (n) => `../_cast/assets/img/face-${n}.webp`;
+  const D = "〇一二三四五六七八九", num = (n) => (n < 10 ? D[n] : `${n < 20 ? "" : D[Math.floor(n / 10)]}十${n % 10 ? D[n % 10] : ""}`), WEEK = "日一二三四五六";
+  window.PCA_UNIT = {
+    num, WEEK,
+    meta: {
+      id: "hsk1-lesson5-calendar", course: "HSK 1", lesson: "Bài 5",
+      title: "今天我休息", titlePy: "jīn tiān wǒ xiū xi", titleVi: "Hôm nay tôi nghỉ",
+      hero: "今天几号？", heroPy: "jīn tiān jǐ hào", line: "Hỏi ngày, hỏi thứ, nói mình biết làm gì và thích gì.",
+      about: "Nói ngày tháng và thứ trong tuần, nói biết làm món gì bằng 会, khen một món đồ mới. Trang làm theo tờ lịch: chạm vào một ngày trong tháng để nghe đọc ngày đó, cả tuần là thanh điều hướng. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      theme: "#2b2d42", navLabel: "Bảy ngày trong tuần", startLabel: "Bắt đầu buổi học",
+    },
+    design: { concept: "a calendar: the landing is this month, tap a day and hear its date", navigation: "the seven days of one week", signature: "the tear-off date sheet with a hand-drawn red ring", fonts: ["Alfa Slab One", "LXGW WenKai GB", "Andika"], palette: ["#2b2d42", "#17182a", "#dff0fb", "#ffd60a", "#d62839"] },
+    hero: { image: img("hero"), focus: "50% 50%" },
+
+    lexicon: {
+      "今天": "jīn tiān", "明天": "míng tiān", "星期": "xīng qī", "星期日": "xīng qī rì", "星期天": "xīng qī tiān", "休息": "xiū xi", "做饭": "zuò fàn", "面条儿": "miàn tiáo r", "饺子": "jiǎo zi", "一些": "yì xiē", "下班": "xià bān", "上班": "shàng bān", "电脑": "diàn nǎo", "好看": "hǎo kàn", "喜欢": "xǐ huan", "不会": "bú huì", "星期几": "xīng qī jǐ", "几号": "jǐ hào", "两个": "liǎng gè", "一个": "yí gè", "不是": "bú shì", "不喜欢": "bù xǐ huan",
+      "哥哥": "gē ge", "姐姐": "jiě jie", "妹妹": "mèi mei", "爸爸": "bà ba", "妈妈": "mā ma", "学生": "xué shēng", "老师": "lǎo shī", "工作": "gōng zuò", "名字": "míng zi", "什么": "shén me", "你好": "nǐ hǎo", "再见": "zài jiàn", "谢谢": "xiè xie", "我们": "wǒ men", "你们": "nǐ men", "同学": "tóng xué", "课文": "kè wén", "练习": "liàn xí", "复习": "fù xí", "一月": "yī yuè", "一号": "yī hào", "今年": "jīn nián",
+      "刘明": "Liú Míng", "王一雪": "Wáng Yī xuě", "杨同乐": "Yáng Tóng lè", "同乐": "Tóng lè",
+      "号": "hào", "今": "jīn", "月": "yuè", "日": "rì", "会": "huì", "做": "zuò", "菜": "cài", "新": "xīn", "真": "zhēn", "它": "tā", "年": "nián", "岁": "suì",
+      "一": "yī", "二": "èr", "两": "liǎng", "三": "sān", "四": "sì", "五": "wǔ", "六": "liù", "七": "qī", "八": "bā", "九": "jiǔ", "十": "shí", "〇": "líng",
+      "我": "wǒ", "你": "nǐ", "您": "nín", "他": "tā", "她": "tā", "是": "shì", "的": "de", "不": "bù", "很": "hěn", "也": "yě", "这": "zhè", "人": "rén", "忙": "máng", "吗": "ma", "几": "jǐ", "有": "yǒu", "个": "gè", "好": "hǎo", "呢": "ne", "去": "qù", "中国菜": "Zhōng guó cài", "饭": "fàn", "会不会": "huì bu huì", "班": "bān", "些": "xiē", "没": "méi", "多少": "duō shao", "口": "kǒu", "电脑新": "diàn nǎo xīn", "日月": "rì yuè", "天": "tiān", "日历": "rì lì",
+    },
+
+    cast: {
+      yixue: { zh: "王一雪", vi: "Vương Nhất Tuyết", image: face("yixue"), voice: "zh-CN-XiaoxiaoNeural" },
+      liuming: { zh: "刘明", vi: "Lưu Minh", image: face("liuming"), voice: "zh-CN-YunyangNeural" },
+      tongle: { zh: "杨同乐", vi: "Dương Đồng Lạc", image: face("tongle"), voice: "zh-CN-YunxiNeural" },
+    },
+
+    lessons: [
+      {
+        id: "1", time: "课文 1", zh: "几号", tone: "jīn tiān jǐ hào", title: "Hôm nay ngày mấy?", say: "今天几号？", map: "今天几号？",
+        place: "Sáng Chủ nhật ở nhà, Vương Nhất Tuyết hỏi chồng hôm nay ngày mấy.", image: img("scene-1"), book: "Sách trang 28 đến 30",
+        dialogue: [
+          ["yixue", "今天几号？", "Hôm nay ngày mấy?"],
+          ["liuming", "今天九月八号。", "Hôm nay ngày 8 tháng 9."],
+          ["yixue", "星期几？", "Thứ mấy?"],
+          ["liuming", "星期日。今天我休息。", "Chủ nhật. Hôm nay anh nghỉ."],
+        ],
+        words: [
+          { zh: "今天", py: "jīntiān", pos: "danh từ", vi: "hôm nay", en: "today", hv: "kim thiên", image: img("w-jintian"), ex: [["今天五月一号。", "Hôm nay ngày 1 tháng 5."]] },
+          { zh: "号", py: "hào", pos: "lượng từ", vi: "ngày (trong tháng)", en: "date", hv: "hiệu", image: img("w-hao"), say: "八号", ex: [["今天几号？", "Hôm nay ngày mấy?"]], note: "Dùng khi nói. Khi viết hay dùng 日." },
+          { zh: "月", py: "yuè", pos: "danh từ", vi: "tháng", en: "month", hv: "nguyệt", image: img("w-yue"), say: "九月", ex: [["九月八号", "ngày 8 tháng 9"]], note: "Số + 月: 一月 là tháng Một." },
+          { zh: "日", py: "rì", pos: "lượng từ", vi: "ngày (khi viết)", en: "day", hv: "nhật", image: img("w-ri"), ex: [["十月二十二日", "ngày 22 tháng 10"]] },
+          { zh: "星期", py: "xīngqī", pos: "danh từ", vi: "tuần, thứ", en: "week", hv: "tinh kỳ", image: img("w-xingqi"), ex: [["今天星期几？", "Hôm nay thứ mấy?"]], note: "Thứ Hai là 星期一: trừ đi một so với tiếng Việt." },
+          { zh: "星期日", py: "Xīngqīrì", pos: "danh từ", vi: "Chủ nhật", en: "Sunday", image: img("w-xingqiri"), ex: [["今天星期日。", "Hôm nay Chủ nhật."]] },
+          { zh: "星期天", py: "Xīngqītiān", pos: "danh từ", vi: "Chủ nhật (hay dùng khi nói)", en: "Sunday", image: img("w-xingqitian"), ex: [["星期天我休息。", "Chủ nhật tôi nghỉ."]] },
+          { zh: "休息", py: "xiūxi", pos: "động từ", vi: "nghỉ ngơi", en: "have a rest", hv: "hưu tức", image: img("w-xiuxi"), ex: [["今天我休息。", "Hôm nay tôi nghỉ."]] },
+        ],
+        grammar: [
+          { title: "Ngày tháng: lớn trước, nhỏ sau", formula: ["năm + 年", "tháng + 月", "ngày + 号", "星期…"], join: "→", image: img("w-hao"),
+            vi: "Ngược với tiếng Việt. Năm đọc từng chữ số, giống đọc số điện thoại.",
+            arrows: [
+              { from: "八号九月", to: "九月八号", why: "Tháng luôn đứng trước ngày.", fix: true },
+              { from: "星期二", to: "星期一", why: "Thứ Ba là 星期二, thứ Hai là 星期一. Lấy số tiếng Việt trừ một." },
+              { from: "十月二十二号", to: "十月二十二日", why: "Nói thì dùng 号, viết thì dùng 日." },
+            ],
+            ex: [["二〇二四年十月二十二号，星期二", "thứ Ba, ngày 22 tháng 10 năm 2024"]],
+            build: [["明天", "ngày mai"], ["八月", "tháng 8"], ["十八号，", "ngày 18"], ["星期天。", "Chủ nhật"]], buildVi: "Ngày mai là Chủ nhật, ngày 18 tháng 8." },
+          { title: "Bảy ngày trong tuần", formula: ["星期", "số từ 一 đến 六"],
+            vi: "Tuần bắt đầu từ thứ Hai. Chủ nhật có hai cách nói.",
+            table: [["thứ Hai", "星期一", "thứ Ba", "星期二"], ["thứ Tư", "星期三", "thứ Năm", "星期四"], ["thứ Sáu", "星期五", "thứ Bảy", "星期六"], ["Chủ nhật", "星期日", "Chủ nhật", "星期天"]],
+            arrows: [], ex: [["今天星期几？", "Hôm nay thứ mấy?"]] },
+          { title: "Ngày, thứ, tuổi: không cần 是", formula: ["今天 / ai", "ngày, thứ, tuổi"], image: img("scene-1"),
+            vi: "Khi vị ngữ là ngày, thứ hoặc tuổi thì ghép thẳng.",
+            arrows: [
+              { from: "今天是星期日。", to: "今天星期日。", why: "Có 是 vẫn đúng, nhưng nói thường ngày hay bỏ." },
+              { from: "今天不星期日。", to: "今天不是星期日。", why: "Khi phủ định thì phải có 是.", fix: true },
+              { from: "我妹妹是十二岁。", to: "我妹妹十二岁。", why: "Nói tuổi cũng ghép thẳng.", fix: true },
+            ],
+            ex: [["今天五月一号。", "Hôm nay ngày 1 tháng 5."]] },
+        ],
+        chain: { frame: "今天___。", vi: "Đổi thứ, đổi ngày.", title: "Hôm nay thứ mấy?", items: [["星期一", "Hôm nay thứ Hai."], ["星期五", "Hôm nay thứ Sáu."], ["星期天", "Hôm nay Chủ nhật."], ["六月二十二号", "Hôm nay ngày 22 tháng 6."]] },
+        strokes: ["月", "日", "号"],
+      },
+      {
+        id: "2", time: "课文 2", zh: "做饭", tone: "nǐ huì zuò fàn ma", title: "Bạn biết nấu ăn không?", say: "你会做饭吗？", map: "我会做饺子",
+        place: "Giờ nghỉ ở công ty, Vương Nhất Tuyết hỏi Dương Đồng Lạc chuyện bếp núc.", image: img("scene-2"), book: "Sách trang 30 và 31",
+        dialogue: [
+          ["yixue", "你会做饭吗？", "Cậu biết nấu ăn không?"],
+          ["tongle", "我会做。", "Tôi biết nấu."],
+          ["yixue", "你会做什么？", "Cậu biết nấu gì?"],
+          ["tongle", "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。", "Tôi biết làm mì, sủi cảo, cũng biết nấu vài món. Chủ nhật tôi cũng nấu ăn."],
+        ],
+        words: [
+          { zh: "会", py: "huì", pos: "động từ năng nguyện", vi: "biết (làm gì, do học được)", en: "can; be able to", hv: "hội", image: img("w-hui"), ex: [["我会做菜。", "Tôi biết nấu ăn."]] },
+          { zh: "做饭", py: "zuò fàn", pos: "cụm động từ", vi: "nấu cơm, nấu ăn", en: "cook", image: img("w-zuofan"), ex: [["我爸爸会做饭。", "Bố tôi biết nấu ăn."]] },
+          { zh: "做", py: "zuò", pos: "động từ", vi: "làm", en: "make; do", hv: "tố", image: img("w-zuo"), ex: [["你会做什么？", "Bạn biết làm gì?"]] },
+          { zh: "面条儿", py: "miàntiáor", pos: "danh từ", vi: "mì sợi", en: "noodles", hv: "miến điều", image: img("w-miantiaor"), ex: [["我会做面条儿。", "Tôi biết nấu mì."]] },
+          { zh: "饺子", py: "jiǎozi", pos: "danh từ", vi: "sủi cảo", en: "dumplings", hv: "giáo tử", image: img("w-jiaozi"), ex: [["妈妈做饺子。", "Mẹ làm sủi cảo."]] },
+          { zh: "一些", py: "yìxiē", pos: "số lượng từ", vi: "một ít, vài", en: "some", image: img("w-yixie"), ex: [["一些菜", "vài món ăn"]] },
+          { zh: "菜", py: "cài", pos: "danh từ", vi: "món ăn, rau", en: "dish", hv: "thái", image: img("w-cai"), ex: [["我不会做菜。", "Tôi không biết nấu món."]] },
+        ],
+        grammar: [
+          { title: "会: biết làm vì đã học", formula: ["ai", "会 / 不会", "động từ"], image: img("scene-2"),
+            vi: "会 đứng ngay trước động từ, giống “biết” trong “biết nấu ăn”.",
+            arrows: [
+              { from: "我做饭。", to: "我会做饭。", why: "Thêm 会: từ “tôi nấu” thành “tôi biết nấu”." },
+              { from: "我会做饭。", to: "我不会做饭。", why: "Phủ định đặt 不 trước 会. Đọc bú huì." },
+              { from: "你会做饭吗？", to: "会。", why: "Trả lời ngắn chỉ cần 会 hoặc 不会." },
+            ],
+            ex: [["你会做饺子吗？", "Bạn biết làm sủi cảo không?"]],
+            build: [["我", "tôi"], ["也", "cũng"], ["会", "biết"], ["做", "làm"], ["一些菜。", "vài món"]], buildVi: "Tôi cũng biết nấu vài món." },
+        ],
+        chain: { frame: "我会做___。", vi: "Đổi món ăn.", title: "Bạn biết làm món gì?", items: [["饭", "Tôi biết nấu cơm.", img("w-zuofan")], ["面条儿", "Tôi biết nấu mì.", img("w-miantiaor")], ["饺子", "Tôi biết làm sủi cảo.", img("w-jiaozi")], ["中国菜", "Tôi biết nấu món Trung Quốc.", img("w-cai")]] },
+        strokes: ["会", "做"],
+      },
+      {
+        id: "3", time: "课文 3", zh: "新电脑", tone: "zhēn hǎo kàn", title: "Máy tính mới đẹp thật!", say: "真好看！", map: "真好看！",
+        place: "Tan làm, Vương Nhất Tuyết thấy máy tính mới trên bàn Dương Đồng Lạc.", image: img("scene-3"), book: "Sách trang 31 và 32",
+        dialogue: [
+          ["yixue", "同乐，下班吗？", "Đồng Lạc, tan làm chưa?"],
+          ["tongle", "下班。", "Tan rồi."],
+          ["yixue", "这是你的新电脑吗？", "Đây là máy tính mới của cậu à?"],
+          ["tongle", "是的，是我的新电脑。", "Đúng vậy, máy tính mới của tôi."],
+          ["yixue", "真好看！", "Đẹp thật!"],
+          ["tongle", "我也很喜欢它。", "Tôi cũng rất thích nó."],
+        ],
+        words: [
+          { zh: "下班", py: "xiàbān", pos: "động từ", vi: "tan làm", en: "get off work", hv: "hạ ban", image: img("w-xiaban"), ex: [["你下班吗？", "Bạn tan làm chưa?"]], note: "Đi làm là 上班." },
+          { zh: "新", py: "xīn", pos: "tính từ", vi: "mới", en: "new", hv: "tân", image: img("w-xin"), ex: [["新电脑", "máy tính mới"]], note: "Đứng trước danh từ, ngược với tiếng Việt." },
+          { zh: "电脑", py: "diànnǎo", pos: "danh từ", vi: "máy tính", en: "computer", hv: "điện não", image: img("w-diannao"), ex: [["这是我的电脑。", "Đây là máy tính của tôi."]] },
+          { zh: "真", py: "zhēn", pos: "phó từ", vi: "thật là, … thật", en: "really", hv: "chân", image: img("w-zhen"), say: "真好看！", ex: [["你真忙！", "Bạn bận thật đấy!"]] },
+          { zh: "好看", py: "hǎokàn", pos: "tính từ", vi: "đẹp, dễ nhìn", en: "good-looking", hv: "hảo khán", image: img("w-haokan"), ex: [["这个电脑很好看。", "Cái máy tính này rất đẹp."]] },
+          { zh: "喜欢", py: "xǐhuan", pos: "động từ", vi: "thích", en: "like", hv: "hỷ hoan", image: img("w-xihuan"), ex: [["我喜欢做饭。", "Tôi thích nấu ăn."]] },
+          { zh: "它", py: "tā", pos: "đại từ", vi: "nó (đồ vật, con vật)", en: "it", image: img("w-ta"), ex: [["我很喜欢它。", "Tôi rất thích nó."]], note: "Ba chữ 他, 她, 它 đọc giống hệt nhau." },
+        ],
+        grammar: [
+          { title: "真 để khen, 很 để kể", formula: ["đồ vật", "真 / 很", "tính từ"], image: img("scene-3"),
+            vi: "真 là lời khen bật ra tại chỗ, thường có dấu chấm than.",
+            arrows: [
+              { from: "你的电脑很好看。", to: "你的电脑真好看！", why: "Từ kể lại thành lời khen." },
+              { from: "电脑新", to: "新电脑", why: "Tính từ đứng trước danh từ.", fix: true },
+              { from: "我喜欢。", to: "我很喜欢它。", why: "Thêm 很 là “rất thích”, thêm 它 để chỉ rõ món đồ." },
+            ],
+            ex: [["这是你的新电脑吗？真好看！", "Đây là máy tính mới của bạn à? Đẹp thật!"]],
+            build: [["这是", "đây là"], ["你的", "của bạn"], ["新", "mới"], ["电脑", "máy tính"], ["吗？", "à?"]], buildVi: "Đây là máy tính mới của bạn à?" },
+        ],
+        strokes: ["新", "它"],
+      },
+      {
+        id: "4", time: "练习", zh: "会不会", tone: "nǐ men huì zuò fàn ma", title: "Luyện tập cả bài", say: "你们会做饭吗？", map: "你会吗？",
+        place: "Điền từ, nhìn ảnh nói câu, rồi chơi trò ai biết làm.", image: img("scene-4"), book: "Sách trang 33 và 34", kind: "sound",
+        words: [], grammar: [],
+        fill: [
+          ["今天___。", "六月二十二号", "Hôm nay ngày 22 tháng 6."],
+          ["杨同乐有一个___电脑。", "新", "Dương Đồng Lạc có một máy tính mới."],
+          ["你会做这两个___吗？", "菜", "Bạn biết nấu hai món này không?"],
+          ["你的电脑___好看！", "真", "Máy tính của bạn đẹp thật!"],
+          ["我也很___它。", "喜欢", "Tôi cũng rất thích nó."],
+        ],
+        look: [
+          { image: img("look-1"), zh: "今天___。", a: "九月七号", vi: "Hôm nay ngày 7 tháng 9." },
+          { image: img("look-2"), zh: "杨同乐会___。", a: "做饭", vi: "Dương Đồng Lạc biết nấu ăn." },
+          { image: img("look-3"), zh: "我___两个菜。", a: "会做", vi: "Tôi biết nấu hai món." },
+          { image: img("look-4"), zh: "今天五月一号，___。", a: "星期四", vi: "Hôm nay ngày 1 tháng 5, thứ Năm." },
+        ],
+        pairTitle: "Trò chơi nhóm: ai biết làm thì giơ tay thật nhanh",
+        pair: [["你们会做饭吗？", "Các bạn biết nấu ăn không?"], ["我会！", "Mình biết!"], ["你们会做饺子吗？", "Các bạn biết làm sủi cảo không?"], ["我不会做。", "Mình không biết làm."]],
+        strokes: ["今", "天"],
+      },
+    ],
+
+    walk: {
+      intro: "Một tuần của bạn, từ thứ Hai đến thứ Bảy. Mỗi ngày một câu, đúng thì khoanh tròn ngày đó.",
+      got: "Đúng rồi, khoanh tròn!",
+      stops: [
+        { time: "Thứ Hai", vi: "Đồng nghiệp hỏi: 今天星期几？", a: "今天星期一。", o: ["今天星期二。", "今天一号星期。"] },
+        { time: "Thứ Ba", vi: "Hỏi hôm nay ngày mấy.", a: "今天几号？", o: ["今天多少岁？", "今天几口？"] },
+        { time: "Thứ Tư", vi: "Bạn hỏi: 你会做饭吗？ Mình không biết.", a: "我不会做饭。", o: ["我没会做饭。", "我会不做饭。"] },
+        { time: "Thứ Năm", vi: "Khen máy tính mới của bạn.", a: "真好看！", o: ["真休息！", "好看真！"] },
+        { time: "Thứ Sáu", vi: "Hỏi bạn đã tan làm chưa.", a: "你下班吗？", o: ["你星期吗？", "你做什么菜吗？"] },
+        { time: "Thứ Bảy", vi: "Nói hôm nay mình nghỉ.", a: "今天我休息。", o: ["我休息几号。", "今天是我休息日月。"] },
+      ],
+      all: "Kín cả tuần rồi. Chủ nhật nghỉ ngơi thôi!",
+      some: "Được {n} ngày. Đi lại một vòng để khoanh đủ sáu ngày nhé.",
+    },
+
+    cando: [
+      ["Hỏi và nói ngày, thứ.", "今天几号？星期几？"],
+      ["Nói ngày tháng đúng thứ tự.", "今天九月八号。"],
+      ["Nói mình biết hay không biết làm gì.", "我会做饺子。"],
+      ["Khen một món đồ.", "真好看！"],
+      ["Nói mình thích gì.", "我很喜欢它。"],
+    ],
+
+    questions: [
+      { id: "q1", l: 1, mode: "mc", q: "“Ngày 8 tháng 9” nói thế nào?", a: "九月八号", o: ["八号九月", "八月九号"], why: "Tháng trước, ngày sau." },
+      { id: "q2", l: 1, mode: "mc", q: "Thứ Hai là gì?", a: "星期一", o: ["星期二", "星期日"], why: "Lấy số tiếng Việt trừ một." },
+      { id: "q3", l: 1, mode: "listen", say: "今天星期五。", q: "Nghe. Hôm nay thứ mấy?", a: "thứ Sáu", o: ["thứ Năm", "thứ Bảy"] },
+      { id: "q4", l: 1, mode: "listen", say: "十月二十二号", q: "Nghe và chọn ngày đúng.", a: "22/10", o: ["12/10", "20/2"] },
+      { id: "q5", l: 1, mode: "order", q: "Hôm nay Chủ nhật, tôi nghỉ.", a: ["今天", "星期日，", "我", "休息。"] },
+      { id: "q6", l: 1, mode: "tone", say: "休息", q: "Nghe và chọn pinyin đúng.", a: "xiūxi", o: ["xiùxi", "shūxi"] },
+      { id: "q7", l: 1, mode: "tf", q: "今天不星期日。 là câu đúng.", a: "Sai", why: "Phủ định phải có 是: 今天不是星期日。" },
+      { id: "q8", l: 1, mode: "mc", q: "Tối nay bạn viết thiệp. Sau con số ngày thường viết chữ nào?", a: "日", o: ["岁", "口"], why: "Nói dùng 号, viết dùng 日." },
+
+      { id: "q9", l: 2, mode: "mc", q: "“Tôi không biết nấu ăn” nói thế nào?", a: "我不会做饭。", o: ["我没会做饭。", "我会不做饭。"], why: "不 đứng trước 会." },
+      { id: "q10", l: 2, mode: "mc", q: "Bạn hỏi 你会做饺子吗？ Trả lời ngắn nhất là gì?", a: "会。", o: ["吗。", "做吗。"] },
+      { id: "q11", l: 2, mode: "listen", say: "我会做面条儿、饺子，也会做一些菜。", q: "Nghe. Người nói biết làm gì?", a: "mì, sủi cảo và vài món khác", o: ["chỉ biết làm mì", "không biết nấu ăn"] },
+      { id: "q12", l: 2, mode: "order", q: "Tôi cũng biết nấu vài món.", a: ["我", "也", "会", "做", "一些菜。"] },
+      { id: "q13", l: 2, mode: "tone", say: "饺子", q: "Nghe và chọn pinyin đúng.", a: "jiǎozi", o: ["jiàozi", "qiǎozi"] },
+      { id: "q14", l: 2, mode: "mc", q: "一些 nghĩa là gì?", a: "một ít, vài", o: ["một cái", "một tuần"] },
+      { id: "q15", l: 2, mode: "tf", q: "Chủ nhật Dương Đồng Lạc cũng nấu ăn.", a: "Đúng", why: "星期天我也做饭。" },
+
+      { id: "q16", l: 3, mode: "mc", q: "“Máy tính mới” nói thế nào?", a: "新电脑", o: ["电脑新", "新的是电脑"], why: "Tính từ đứng trước danh từ." },
+      { id: "q17", l: 3, mode: "mc", q: "Thấy đồ của bạn đẹp quá, buột miệng khen gì?", a: "真好看！", o: ["真下班！", "真星期！"] },
+      { id: "q18", l: 3, mode: "mc", q: "Nói về cái máy tính, “nó” viết chữ nào?", a: "它", o: ["他", "她"], why: "它 dùng cho đồ vật và con vật." },
+      { id: "q19", l: 3, mode: "listen", say: "我也很喜欢它。", q: "Nghe và chọn nghĩa đúng.", a: "Tôi cũng rất thích nó.", o: ["Tôi không thích nó.", "Nó rất đẹp."] },
+      { id: "q20", l: 3, mode: "order", q: "Đây là máy tính mới của bạn à?", a: ["这是", "你的", "新", "电脑", "吗？"] },
+      { id: "q21", l: 3, mode: "tone", say: "喜欢", q: "Nghe và chọn pinyin đúng.", a: "xǐhuan", o: ["xīhuān", "shǐhuan"] },
+      { id: "q22", l: 3, mode: "tf", q: "下班 nghĩa là đi làm.", a: "Sai", why: "下班 là tan làm, 上班 là đi làm." },
+
+      { id: "q23", l: 4, mode: "mc", q: "你会做这两个___吗？", a: "菜", o: ["号", "班"] },
+      { id: "q24", l: 4, mode: "mc", q: "你的电脑___好看！", a: "真", o: ["会", "些"] },
+      { id: "q25", l: 4, mode: "listen", say: "明天八月十八号，星期天。", q: "Nghe. Ngày mai là ngày nào?", a: "Chủ nhật, 18/8", o: ["thứ Bảy, 18/8", "Chủ nhật, 8/8"] },
+      { id: "q26", l: 4, mode: "order", q: "Hôm nay ngày 22 tháng 6.", a: ["今天", "六月", "二十二", "号。"] },
+      { id: "q27", l: 4, mode: "tone", say: "电脑", q: "Nghe và chọn pinyin đúng.", a: "diànnǎo", o: ["diānnǎo", "diǎnnào"] },
+      { id: "q28", l: 4, mode: "mc", q: "Chủ nhật có hai cách nói. Chọn cặp đúng.", a: "星期日，星期天", o: ["星期日，星期月", "星期天，今天"] },
+    ],
+
+    extraSay: ["今天", ...Array.from({ length: 12 }, (_, i) => `${num(i + 1)}月`), ...Array.from({ length: 31 }, (_, i) => `${num(i + 1)}号`), ...[..."一二三四五六日"].map((d) => `星期${d}`)],
+  };
+})();
