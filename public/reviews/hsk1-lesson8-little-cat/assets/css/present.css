@@ -1,0 +1,7 @@
+/* HSK 1 Lesson 8 on the class screen: a plum wall with the cat sitting on it */
+:root { --main: #8c1d55; --main-d: #6d1341; --deep: #3b0d2a; --ink: #2c0f20; --pale: #fbe9f1; --pale-d: #f0bdd3; --accent: #ffab57; --soft: #6b4458; --display: "Baloo 2", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 800 !important; }
+.s-cover > img { left: 40%; width: 60%; height: 100%; } .cv { inset: 0 60% 0 0; display: grid; align-content: end; justify-items: start; text-align: left; gap: 1.6vh; padding: 4vh 2vw 7vh 4vw; background: var(--main); color: #fff; } .cv .vi, .cv rt { color: #fff; } .cv-zh { font-size: calc(13 * var(--u)); } .is-long .cv-zh { font-size: min(calc(9 * var(--u)), 5vw); } .c-cat { position: absolute; z-index: 2; left: 4vw; top: 6vh; width: 30vh; } .c-cat svg { display: block; width: 100%; }
+.bub { border-radius: .7em; } li.is-b:not(.is-hid) .bub { background: var(--main); }
+.s-seek { gap: 2vh; } .s-seek .scene { height: calc(60 * var(--u)); width: auto; border-radius: 14px; } .s-seek .big { font-size: calc(9 * var(--u)); line-height: 1.55; min-height: 1.6em; }
+.flower .o { fill: var(--main); }

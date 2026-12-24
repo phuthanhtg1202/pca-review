@@ -108,5 +108,15 @@ window.PCA_ART = [
 "vi": "Dương Đồng Lạc (杨同乐), đồng nghiệp của Nhất Tuyết",
 "use": "Ảnh đại diện trong bài khóa",
 "t": "Head-and-shoulders portrait of Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt), open friendly smile, plain soft sand background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-hu",
+"s": [
+600,
+600
+],
+"vi": "Bác sĩ Hồ (胡医生), đồng nghiệp của Lưu Minh",
+"use": "Ảnh đại diện trong bài khóa",
+"t": "Head-and-shoulders portrait of Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt), tired but kind smile, plain soft teal background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
