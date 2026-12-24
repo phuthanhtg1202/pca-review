@@ -21,7 +21,9 @@
   "XIAOMING": "Liu Xiaoming (a Chinese boy of 5, round cheeks, short black hair, green dinosaur T-shirt, orange shorts)",
   "TONGLE": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt)",
   "HU": "Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt)",
-  "SELLER": "the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear)"
+  "SELLER": "the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear)",
+  "WAITRESS": "the waitress (a Chinese woman about 25, hair in a neat bun, small pearl earrings, white blouse, burgundy half apron, small notepad)",
+  "WAITER": "the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm)"
  },
  "art": [
   {
@@ -153,6 +155,26 @@
    "vi": "Người bán hàng (售货员)",
    "use": "Ảnh đại diện trong bài khóa",
    "p": "Head-and-shoulders portrait of {SELLER}, warm open smile, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-waitress",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô phục vụ",
+   "use": "Bài 13",
+   "p": "Head-and-shoulders portrait of {WAITRESS}, polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-waiter",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Anh phục vụ",
+   "use": "Bài 13",
+   "p": "Head-and-shoulders portrait of {WAITER}, polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle."
   }
  ]
 }

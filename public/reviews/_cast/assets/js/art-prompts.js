@@ -128,5 +128,25 @@ window.PCA_ART = [
 "vi": "Người bán hàng (售货员)",
 "use": "Ảnh đại diện trong bài khóa",
 "t": "Head-and-shoulders portrait of the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear), warm open smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-waitress",
+"s": [
+600,
+600
+],
+"vi": "Cô phục vụ",
+"use": "Bài 13",
+"t": "Head-and-shoulders portrait of the waitress (a Chinese woman about 25, hair in a neat bun, small pearl earrings, white blouse, burgundy half apron, small notepad), polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-waiter",
+"s": [
+600,
+600
+],
+"vi": "Anh phục vụ",
+"use": "Bài 13",
+"t": "Head-and-shoulders portrait of the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm), polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
