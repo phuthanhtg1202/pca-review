@@ -144,3 +144,5 @@ dialog { border: 0; border-radius: 22px; padding: 0; width: min(820px, 100% - 24
 .dg { display: inline-block; white-space: nowrap; } .dg + .dg { margin-left: .22em; }
 @media (max-width: 480px) { .say-table td { padding-inline: 2px; } .say-table button { padding-inline: 4px; font-size: 1.05rem; } .arrows .zh { white-space: normal !important; } }
 @media (max-width: 480px) { .say-table table:not(:has(th)) tr { display: grid; grid-template-columns: auto 1fr; } .say-table table:not(:has(th)), .say-table table:not(:has(th)) tbody { display: block; width: 100%; } .say-table td { min-width: 0 !important; } }
+@media (min-width: 761px) { .arrows .is-wide { grid-template-columns: auto 30px 1fr; } .arrows .is-wide .why { grid-column: 1 / -1; } .arrows .is-wide .zh, .arrows .is-wide .py { font-size: 1.45rem; } .arrows .from, .arrows .to { display: flex; align-items: center; gap: 8px; } }
+@media (min-width: 761px) { .arrows .is-wide .to, .arrows .is-wide .from { flex-wrap: nowrap; } .arrows .is-wide .zh, .arrows .is-wide .py { font-size: 1.35rem; } }
