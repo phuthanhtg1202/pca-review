@@ -1,0 +1,372 @@
+{
+ "unit": "hsk3-lesson9-net",
+ "title": "HSK 3, Bài 9: 打不好没关系",
+ "paper": "#f3d3bf",
+ "ink": "#33170f",
+ "style": "Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngày hội thể thao",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE} stretches for a tennis ball on a clay court, {LIWEN} and {TIAN} cheer behind the net."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chạy đến trả thẻ",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{LIWEN} in a sweaty sports shirt with a racket bag holds out a blank card and scratches his head, {JIAYUE} smiles in front of a library."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Rủ đánh cầu lông",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{LIWEN} offers a badminton racket, {JIAYUE} waves both hands shyly, friends play over a net behind them."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ba bạn xem bóng đá",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TIAN}, {LIWEN} and {JIAYUE} squeeze on a sofa, {JIAYUE} covers her eyes, light of a TV on their faces."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tập nói trước gương",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{LIWEN} practises a speech with blank cards in front of a mirror, above him a picture of a runner from the nineteen-thirties on a cinder track."
+  },
+  {
+   "n": "w-xiaoyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khuôn viên trường",
+   "use": "Từ 校园",
+   "p": "Students walk under tall trees between red brick school buildings."
+  },
+  {
+   "n": "w-ka",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tấm thẻ",
+   "use": "Từ 卡",
+   "p": "A hand holds a blank white card with a clay-red stripe."
+  },
+  {
+   "n": "w-qiuchang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sân bóng",
+   "use": "Từ 球场",
+   "p": "An outdoor ball court with white lines seen from above."
+  },
+  {
+   "n": "w-weile",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vì tấm huy chương",
+   "use": "Từ 为了, ngữ pháp",
+   "p": "A runner at dawn thinks of a golden medal in a thought bubble."
+  },
+  {
+   "n": "w-yundonghui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hội thao",
+   "use": "Từ 运动会",
+   "p": "A school stadium with runners, jumpers and colourful flags."
+  },
+  {
+   "n": "w-nansheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn nam",
+   "use": "Từ 男生",
+   "p": "Five teenage boys in sports clothes stand arm in arm."
+  },
+  {
+   "n": "w-lian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tập ném",
+   "use": "Từ 练",
+   "p": "A boy throws a ball at a hoop again and again, faint arcs show many tries."
+  },
+  {
+   "n": "w-canjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cho mình tham gia với",
+   "use": "Từ 参加",
+   "p": "A child runs towards a circle of children holding hands."
+  },
+  {
+   "n": "w-wangqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quần vợt",
+   "use": "Từ 网球",
+   "p": "A tennis racket and two lime balls on clay."
+  },
+  {
+   "n": "w-bisai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trận đấu",
+   "use": "Từ 比赛",
+   "p": "Two teams face each other in the middle of a field before a whistle."
+  },
+  {
+   "n": "w-lianxi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Luyện nhiều",
+   "use": "Từ 练习",
+   "p": "A girl plays piano, the pile of music sheets beside her is tall and blank."
+  },
+  {
+   "n": "w-haoduo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều ơi là nhiều",
+   "use": "Từ 好多",
+   "p": "Hundreds of lime tennis balls roll down a staircase."
+  },
+  {
+   "n": "w-jihu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gần như đầy",
+   "use": "Từ 几乎",
+   "p": "A glass filled with juice up to just below the rim."
+  },
+  {
+   "n": "w-zhishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ xem thôi",
+   "use": "Từ 只是",
+   "p": "A child presses the nose on a toy shop window."
+  },
+  {
+   "n": "w-pijiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cốc bia",
+   "use": "Từ 啤酒",
+   "p": "A cold glass of golden beer with foam."
+  },
+  {
+   "n": "w-hui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuyện gì thế này?",
+   "use": "Từ 回",
+   "p": "A man opens the door, his living room is full of balloons."
+  },
+  {
+   "n": "w-jinzhang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hồi hộp",
+   "use": "Từ 紧张",
+   "p": "A young player bites his nails on the bench."
+  },
+  {
+   "n": "w-zhuyao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người chính",
+   "use": "Từ 主要",
+   "p": "One player in the middle under a spotlight, others around in soft shade."
+  },
+  {
+   "n": "w-shoudao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhận được",
+   "use": "Từ 受到",
+   "p": "A girl on a stage receives a bunch of flowers from many hands."
+  },
+  {
+   "n": "w-yingxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hàng domino",
+   "use": "Từ 影响, ngữ pháp",
+   "p": "One domino falls and pushes a long curved row."
+  },
+  {
+   "n": "w-defen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ghi điểm!",
+   "use": "Từ 得分",
+   "p": "A ball hits the back of the goal net, fans jump."
+  },
+  {
+   "n": "w-tiyu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thể thao",
+   "use": "Từ 体育",
+   "p": "A ball, a rope, a racket and a whistle on a bench."
+  },
+  {
+   "n": "w-shijie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thế giới",
+   "use": "Từ 世界",
+   "p": "A globe on a desk, a child turns it with one finger."
+  },
+  {
+   "n": "w-yundongyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vận động viên",
+   "use": "Từ 运动员",
+   "p": "A swimmer, a runner and a gymnast stand in a row."
+  },
+  {
+   "n": "w-dedao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đạt được",
+   "use": "Từ 得到",
+   "p": "Two hands lift a golden cup."
+  },
+  {
+   "n": "w-chengji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thành tích tốt",
+   "use": "Từ 成绩",
+   "p": "A girl shows her parents a sheet with stars instead of marks."
+  },
+  {
+   "n": "w-aoyunhui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngọn đuốc",
+   "use": "Từ 奥运会",
+   "p": "A runner carries a burning torch into a huge stadium at night."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đội bóng rổ trường",
+   "use": "Nhìn hình nói câu",
+   "p": "School children in white shirts practise basketball in a gym."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cú thuận tay",
+   "use": "Nhìn hình nói câu",
+   "p": "A young man in a red shirt hits a tennis ball on a blue court."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem bóng ở quán",
+   "use": "Nhìn hình nói câu",
+   "p": "A crowd in a dark bar stares up at a bright blank screen."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà đọc báo",
+   "use": "Nhìn hình nói câu",
+   "p": "A grandmother holds a newspaper with blank pages far from her eyes."
+  }
+ ]
+}
