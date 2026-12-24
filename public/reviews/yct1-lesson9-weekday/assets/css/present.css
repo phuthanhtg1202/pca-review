@@ -1,0 +1,18 @@
+/* YCT 1 Lesson 9 on the class screen: each part opens with its picture in a round pond over the river; the stones and the bamboo come back on every slide */
+:root { --main: #0d6e85; --main-d: #0a586b; --deep: #063a46; --ink: #14262b; --pale: #eaf7f2; --pale-d: #cde9de; --accent: #ffc93c; --soft: #4a5d60; --bamboo: #7cbf4a; --display: "Fuzzy Bubbles", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700 !important; }
+.s-cover { background: linear-gradient(180deg, #c8ecf3 0 34%, #7fcfdf 34% 100%); }
+.s-cover > img { inset: 10vh auto auto 4vw; width: 54vw; height: calc(100% - 20vh); border-radius: 40% 44% 38% 42% / 46% 40% 44% 38%; border: 0; background: #fff; box-shadow: 0 0 0 1.4vh #fff, 0 0 0 3vh rgba(255,255,255,.45); object-position: 50% 50%; }
+.s-cover::after { content: ""; position: absolute; left: 60vw; right: 4vw; bottom: 7vh; height: 6vh; background: radial-gradient(ellipse at 8% 50%, #b9c6c4 0 6%, transparent 6.5%), radial-gradient(ellipse at 30% 50%, #b9c6c4 0 6%, transparent 6.5%), radial-gradient(ellipse at 52% 50%, var(--accent) 0 6%, transparent 6.5%), radial-gradient(ellipse at 74% 50%, #b9c6c4 0 6%, transparent 6.5%), radial-gradient(ellipse at 96% 50%, #b9c6c4 0 6%, transparent 6.5%); }
+.cv { inset: 0 0 0 61vw; background: none; color: var(--deep); flex-direction: column; justify-content: center; align-items: flex-start; gap: 3vh; padding: 0 3vw 0 1vw; } .cv rt { color: var(--deep); } .cv-zh { font-size: min(calc(12 * var(--u)), 7vw); } .is-long .cv-zh { font-size: min(calc(8.6 * var(--u)), 4.8vw); }
+.duo > .pic { border: 1.6vh solid #fff; border-radius: 4vh; background: #fff; box-shadow: 0 0 0 1vh var(--pale-d); }
+.s-week .tw.is-long, .s-chant .tw.is-long { font-size: calc(6 * var(--u)); line-height: 1.65; }
+.wk-stone { display: inline-flex; align-items: center; gap: 1.2vw; padding: .8vh 2vw .8vh .8vw; border-radius: 6vh; background: var(--accent); font: 700 calc(3.4 * var(--u))/1 var(--read); color: var(--ink); }
+.wk-stone b { display: grid; place-items: center; width: 9vh; height: 7vh; border-radius: 50% 46% 48% 52% / 56% 52% 48% 44%; background: #fff; font-size: calc(5 * var(--u)); } .wk-stone rt { display: none; }
+.ch-all .tw { font-size: calc(3.8 * var(--u)); } .ch-all .is-on { background: var(--accent); color: var(--ink); border-radius: 1vh; } .ch-all .is-on rt { color: var(--ink); }
+.bm-n { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: .5em; border-radius: 50%; background: var(--main); color: #fff; font: 700 .8em/1 var(--display); vertical-align: middle; }
+.is-pics .ask { display: grid; justify-items: center; gap: 1vh; font-size: calc(5.6 * var(--u)); } .is-pics small { font: 700 calc(3.2 * var(--u))/1.3 var(--read); color: var(--soft); }
+.is-pics .opts { max-width: 88vw; } .is-pics .opts button { position: relative; padding: 0; overflow: hidden; border-radius: 3vh; background: #fff; } .is-pics .opts img { width: 100%; height: 40vh; object-fit: cover; display: block; }
+.is-pics.n4 .opts img { height: 30vh; } .is-pics .opts b { position: absolute; left: 1.2vh; top: 1.2vh; width: 6vh; height: 6vh; display: grid; place-items: center; border-radius: 50%; background: #fff; color: var(--deep); font: 700 calc(3.6 * var(--u))/1 var(--display); }
+.flower .r { fill: #8e9d9b; } .flower .o { fill: #b9c6c4; } .flower .w { fill: none; stroke: rgba(255,255,255,.6); stroke-width: 2; stroke-linecap: round; } .flower .d { fill: transparent; }
+.is-got .flower .r { fill: #c99400; } .is-got .flower .o { fill: var(--accent); } .is-got .flower .d { fill: var(--ink); }
