@@ -1,0 +1,30 @@
+{
+ "unit": "hsk2-lesson6-birthday", "title": "HSK 2, Bài 6: 小雪，生日快乐！", "paper": "#e4d4fa", "ink": "#2a1040",
+ "style": "Cheerful crayon and coloured-pencil children's illustration on smooth paper: visible waxy strokes, wobbly confident outlines, candlelight glow, expressive original characters. Palette led by party purple #5b2a86, candle yellow #ffd84d and lilac #e4d4fa, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; cakes and cards stay blank.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh có mép dưới lượn sóng như kem, nên đừng để chi tiết quan trọng sát mép dưới."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Tiểu Tuyết thổi nến", "use": "Phần ôn tập, slide kết", "p": "{XIAOXUE} in a paper party hat blows out candles on a big cake, {XIAOMING}, {YIXUE} and {LIUMING} clap around the table in warm candlelight."},
+  {"n": "scene-1", "s": [1920, 1080], "vi": "Bố mẹ bàn chuyện mua quà", "use": "Mở đầu và bài khóa 1", "p": "{YIXUE} and {LIUMING} whisper on a sofa, behind them {XIAOXUE} draws at a table and does not notice. Wide view."},
+  {"n": "scene-2", "s": [1920, 1080], "vi": "Mở quà", "use": "Mở đầu và bài khóa 2", "p": "{XIAOXUE} opens a gift box full of colour pens, {XIAOMING} leans in, {YIXUE} and {LIUMING} watch happily, a black dog and a white cat beside them. Wide view."},
+  {"n": "scene-3", "s": [1920, 1080], "vi": "Bàn tiệc sinh nhật", "use": "Mở đầu và bài khóa 3", "p": "A round table with a tall cake, a bowl of long noodles, a whole steamed fish and meat dishes, {XIAOXUE} spreads her arms in joy, {LIUMING} and {YIXUE} laugh. Wide view."},
+  {"n": "scene-4", "s": [1920, 1080], "vi": "Mẹ viết nhật ký buổi tối", "use": "Mở đầu và bài khóa 4", "p": "Night bedroom, {YIXUE} writes in a notebook by a small lamp, through an open door two children sleep soundly. Wide view."},
+  {"n": "w-shengri", "s": [1200, 900], "vi": "Mũ giấy, bóng bay, nến", "use": "Từ 生日", "p": "A child in a paper party hat among balloons in front of a small cake with one candle."},
+  {"n": "w-wang", "s": [1200, 900], "vi": "Quên mất rồi!", "use": "Từ 忘", "p": "A man slaps his forehead at a bus stop, his bag left behind on a bench at home shown in a thought bubble."},
+  {"n": "w-hua", "s": [1200, 900], "vi": "Bé vẽ tranh", "use": "Từ 画", "p": "A little girl paints a sunny landscape on a large sheet of paper."},
+  {"n": "w-huabi", "s": [1200, 900], "vi": "Hộp bút màu", "use": "Từ 画笔, khởi động", "p": "A row of colourful felt pens standing in a tin box, one lies in front with its cap off."},
+  {"n": "w-dangao", "s": [1200, 900], "vi": "Bánh kem", "use": "Từ 蛋糕, ngữ pháp", "p": "A big cream cake with strawberries on a stand, one slice cut out."},
+  {"n": "w-kuaile", "s": [1200, 900], "vi": "Ba bạn cười vui", "use": "Từ 快乐, khởi động", "p": "Three children with arms around each other laugh out loud."},
+  {"n": "w-dakai", "s": [1200, 900], "vi": "Mở hộp quà", "use": "Từ 打开, ngữ pháp", "p": "Two hands lift the lid of a gift box, warm light shines out."},
+  {"n": "w-chang", "s": [1200, 900], "vi": "Tóc dài thật dài", "use": "Từ 长", "p": "A girl with very long black hair down to her knees combs it, side view."},
+  {"n": "w-yu", "s": [1200, 900], "vi": "Con cá", "use": "Từ 鱼, khởi động", "p": "One plump fish swims in clear water, side view."},
+  {"n": "w-rou", "s": [1200, 900], "vi": "Đĩa thịt", "use": "Từ 肉", "p": "A plate of braised pork in shiny brown sauce, steam rising."},
+  {"n": "w-guo", "s": [1200, 900], "vi": "Đón sinh nhật ở nhà", "use": "Từ 过", "p": "A family sings around a cake in a dim living room, faces lit by candles."},
+  {"n": "w-de", "s": [1200, 900], "vi": "Chạy chơi thật vui", "use": "Từ 地, ngữ pháp", "p": "Children run across a lawn with a kite, laughing, arms wide."},
+  {"n": "w-chuang", "s": [1200, 900], "vi": "Cái giường", "use": "Từ 床, khởi động", "p": "A tidy white bed with two pillows in a bright room."},
+  {"n": "w-shufu", "s": [1200, 900], "vi": "Nằm ghế thật êm", "use": "Từ 舒服", "p": "A man sinks into a big soft armchair, feet up, eyes closed, smiling."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Bạn bè mừng sinh nhật", "use": "Nhìn hình nói câu", "p": "Friends cheer while a young man with a short beard blows out candles on a cake."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Bàn làm việc", "use": "Nhìn hình nói câu", "p": "A desk by a window with a laptop, a cup, a notebook and a flower pot."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Sợi mì dài", "use": "Nhìn hình nói câu", "p": "Fresh long noodles hang over a rolling pin above a plate, ears of wheat beside."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Nghỉ bên lò sưởi", "use": "Nhìn hình nói câu", "p": "A man with headphones rests on a sofa beside a fireplace, a book on his lap."}
+ ]
+}
