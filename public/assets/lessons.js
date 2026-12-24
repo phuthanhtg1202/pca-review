@@ -98,7 +98,8 @@ window.PCA_LIBRARY = [
       about: "Nêu ý kiến, dựa theo điều gì, kể từng chút một. Dòng sông vàng giữa hai nửa thành phố: chạm vào một nơi, thuyền trôi tới đó." },
     { n: 16, zh: "我听说有的熊猫出国了", py: "wǒ tīng shuō yǒu de xióng māo chū guó le", vi: "Tôi nghe nói có gấu trúc đã ra nước ngoài", href: "reviews/hsk3-lesson16-restless-panda/", id: "hsk3-lesson16-restless-panda", total: 28, color: "#20262b",
       about: "Lúc thì, lúc thì; nói về một đề tài; sớm hơn bao nhiêu. Chú gấu trúc thật to làm lần lượt hai việc bạn chọn." },
-    { n: 17, zh: "我要多向认真的人学习", py: "wǒ yào duō xiàng rèn zhēn de rén xué xí", vi: "Tôi phải học hỏi người chăm chỉ nhiều hơn" },
+    { n: 17, zh: "我要多向认真的人学习", py: "wǒ yào duō xiàng rèn zhēn de rén xué xí", vi: "Tôi phải học hỏi người chăm chỉ nhiều hơn", href: "reviews/hsk3-lesson17-six-roads/", id: "hsk3-lesson17-six-roads", total: 28, color: "#f47b20",
+      about: "Hướng về ai, chẳng phải … sao, chỉ có … mới. Ngã sáu màu cam: chọn một con đường, mũi tên lớn quay về hướng đó." },
     { n: 18, zh: "我学会了包饺子", py: "wǒ xué huì le bāo jiǎo zi", vi: "Tôi đã học được cách gói sủi cảo" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [

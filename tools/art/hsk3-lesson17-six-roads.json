@@ -1,0 +1,375 @@
+{
+ "unit": "hsk3-lesson17-six-roads",
+ "title": "HSK 3, Bài 17: 我要多向认真的人学习",
+ "paper": "#ffe7d1",
+ "ink": "#33180a",
+ "style": "Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "cast": {
+  "XIAOXUE": "Liu Xiaoxue (a Chinese girl of 14, high ponytail, white school polo shirt)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngã sáu",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TIAN} stands with a backpack where six orange roads meet, a big white arrow on the ground, {JIAYUE} and {LIWEN} wave from two of the roads."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trước văn phòng cô giáo",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{XIAOXUE} points at an office door in a school hallway, {CLASSMATE} scratches his head near the stairs."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gặp nhau ở thư viện",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{JIAYUE} drops her jaw at {TIAN}, who sits behind a pile of books at a library table."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Điện thoại hết pin",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TIAN} shows a dead black phone to {LIWEN} on a campus path, a globe floats above them."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nghĩ về ngày mai",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{TIAN} rests his chin on one hand at a desk with an open laptop, three roads run out of the screen."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi về phía trước",
+   "use": "Từ 向, ngữ pháp",
+   "p": "A child walks straight ahead on a path with one big arrow."
+  },
+  {
+   "n": "w-louti",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cầu thang",
+   "use": "Từ 楼梯",
+   "p": "An orange staircase turns up through a bright hall."
+  },
+  {
+   "n": "w-haipa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sợ quá",
+   "use": "Từ 害怕",
+   "p": "A girl covers her eyes with one hand and peeks through her fingers."
+  },
+  {
+   "n": "w-shengqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giận dỗi",
+   "use": "Từ 生气",
+   "p": "A little girl with crossed arms and puffed cheeks."
+  },
+  {
+   "n": "w-changjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thường gặp",
+   "use": "Từ 常见",
+   "p": "The same small daisy grows along a road, by a wall and in a pot."
+  },
+  {
+   "n": "w-congming",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thông minh",
+   "use": "Từ 聪明",
+   "p": "A boy solves a wooden puzzle while adults look puzzled."
+  },
+  {
+   "n": "w-cuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lỗi của tôi",
+   "use": "Từ 错",
+   "p": "A boy with a ball stands beside a broken flower pot with a lowered head."
+  },
+  {
+   "n": "w-renwei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cho rằng",
+   "use": "Từ 认为",
+   "p": "A woman at a round table raises one finger to speak."
+  },
+  {
+   "n": "w-daochu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khắp nơi",
+   "use": "Từ 到处",
+   "p": "Flowers cover roofs, steps, cars and hats."
+  },
+  {
+   "n": "w-jixu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi tiếp",
+   "use": "Từ 继续",
+   "p": "Two hikers rest on a rock, a third walks on uphill."
+  },
+  {
+   "n": "w-tongyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồng ý",
+   "use": "Từ 同意",
+   "p": "Two people shake hands over a table and smile."
+  },
+  {
+   "n": "w-ke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhưng mà …",
+   "use": "Từ 可",
+   "p": "A man in a suit looks from a beach picture to a pile of papers."
+  },
+  {
+   "n": "w-wuzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Căn phòng",
+   "use": "Từ 屋子",
+   "p": "A small tidy room with a window seat and a lamp."
+  },
+  {
+   "n": "w-youguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sách về máy tính",
+   "use": "Từ 有关",
+   "p": "A book opens and a computer, a mouse and cables grow out of it."
+  },
+  {
+   "n": "w-guanji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tắt máy",
+   "use": "Từ 关机",
+   "p": "A thumb presses the side of a phone, the screen goes dark in a cinema."
+  },
+  {
+   "n": "w-qiantian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hôm kia",
+   "use": "Từ 前天",
+   "p": "Three calendar leaves in a row, the first one glows, no numbers."
+  },
+  {
+   "n": "w-liuxue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi du học",
+   "use": "Từ 留学",
+   "p": "A girl with a suitcase hugs her parents at an airport."
+  },
+  {
+   "n": "w-guojia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các quốc gia",
+   "use": "Từ 国家, ngữ pháp",
+   "p": "A globe with small flags of plain colours."
+  },
+  {
+   "n": "w-biru",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ví dụ như",
+   "use": "Từ 比如",
+   "p": "One open hand with small pictures above each finger: shoe, ball, swim cap."
+  },
+  {
+   "n": "w-cha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tra cứu",
+   "use": "Từ 查",
+   "p": "A finger moves down a page in a thick book beside a laptop."
+  },
+  {
+   "n": "w-youyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hữu ích",
+   "use": "Từ 有用",
+   "p": "A pocket knife with many small tools open."
+  },
+  {
+   "n": "w-rongyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dễ ợt",
+   "use": "Từ 容易",
+   "p": "A small boy lifts a huge balloon elephant with one finger."
+  },
+  {
+   "n": "w-huida",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trả lời",
+   "use": "Từ 回答",
+   "p": "A girl in class stands up and speaks, the teacher nods."
+  },
+  {
+   "n": "w-fangxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phương hướng",
+   "use": "Từ 方向",
+   "p": "A tiny man stands between four big coloured arrows."
+  },
+  {
+   "n": "w-zhiyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ một chìa khoá",
+   "use": "Từ 只有, ngữ pháp",
+   "p": "One key out of many opens a golden lock."
+  },
+  {
+   "n": "w-zhenzheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thật sự thích",
+   "use": "Từ 真正",
+   "p": "A man in office clothes paints at night with a happy face."
+  },
+  {
+   "n": "w-nanti",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Câu hỏi khó",
+   "use": "Từ 难题",
+   "p": "A student looks up at a huge knot of rope."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hội thảo du học",
+   "use": "Nhìn hình nói câu",
+   "p": "A speaker at a desk in a wooden lecture hall, students listen."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô gái khoe tấm vé",
+   "use": "Nhìn hình nói câu",
+   "p": "A smiling woman on the phone holds up a blank card."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi vào bóng cây",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman with a yellow bag walks away on a dark park path."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không gọi được",
+   "use": "Nhìn hình nói câu",
+   "p": "A worried man holds a phone to his ear at a bus stop."
+  }
+ ]
+}
