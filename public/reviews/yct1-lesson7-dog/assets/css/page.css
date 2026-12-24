@@ -1,0 +1,90 @@
+/* YCT 1 Lesson 7: a Sunday pet show in the park. Chestnut brown, grass green, sunny yellow, cream paper and a pink tongue. */
+:root { --main: #8a4a12; --main-d: #6b380c; --deep: #3d2108; --ink: #2b1806; --pale: #fff1dc; --pale-d: #f1d9b5; --accent: #ffb703; --accent-d: #d99400; --soft: #6e5640; --grass: #6cbf4a; --grass-d: #4d9a30; --pink: #ff7aa2; --display: "Grandstander", "Comic Sans MS", cursive; }
+body { font-size: 1.12rem; } h1, h2, h3, h4 { font-weight: 800; } .next, .result-n, .walk-end, .games span { font-weight: 800; }
+
+/* landing: the park picture, the question on a wooden sign and a bone-shaped name tag swinging on a collar */
+.landing { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: grid; align-items: end; background: var(--deep); isolation: isolate; }
+.land-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.landing::after { content: ""; position: absolute; inset: 45% 0 0; z-index: -1; background: linear-gradient(transparent, rgba(61,33,8,.88)); }
+.land-in { width: min(1180px, 100% - 40px); margin: 0 auto 6vh; display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; }
+.land-ask { display: grid; gap: 14px; background: var(--pale); color: var(--ink); border: 6px solid var(--main); border-radius: 26px; padding: 26px 30px; box-shadow: 0 10px 0 var(--main-d); }
+.land-kick { font: 800 1.05rem/1.2 var(--display); color: var(--grass-d); letter-spacing: .03em; }
+.land-ask h1 button { border: 0; background: none; color: var(--main-d); padding: 0; font: 400 clamp(2.8rem, 7vw, 5rem)/1.45 var(--kai); text-align: left; } .land-ask rt { color: var(--soft); font-size: .3em; } .land-ask > p { font-size: 1.2rem; max-width: 38ch; line-height: 1.5; }
+.collar { justify-self: center; display: grid; justify-items: center; transform-origin: 50% 0; animation: swing 3s ease-in-out infinite alternate; }
+.collar::before { content: ""; width: 230px; height: 34px; border-radius: 0 0 120px 120px; border: 10px solid var(--pink); border-top: 0; }
+@keyframes swing { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+.tag { position: relative; margin-top: -4px; min-width: 260px; padding: 26px 34px 22px; background: var(--accent); color: var(--ink); border-radius: 60px; text-align: center; box-shadow: inset 0 -6px 0 var(--accent-d), 0 14px 30px rgba(0,0,0,.35); }
+.tag-hole { position: absolute; top: 8px; left: 50%; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--deep); }
+.tag p { font-size: 2.3rem; line-height: 1.6; } .tag rt { color: var(--main-d); } .tag small { font: 700 1rem/1.2 var(--read); color: var(--main-d); }
+@media (prefers-reduced-motion: reduce) { .collar { animation: none; } }
+
+/* a trail of paw prints across the grass: one paw per part, the open one stamped yellow */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 6px; padding: 10px max(16px, (100% - 1240px) / 2); background: var(--grass-d) repeating-linear-gradient(100deg, transparent 0 18px, rgba(255,255,255,.07) 18px 20px); overflow-x: auto; scrollbar-width: none; }
+.table a { flex: 1 0 116px; display: grid; justify-items: center; text-align: center; gap: 2px; padding: 6px 6px 8px; border-radius: 14px; color: #eaffdf; text-decoration: none; line-height: 1.25; }
+.table a:nth-child(odd) .flower { transform: rotate(-14deg); } .table a:nth-child(even) .flower { transform: rotate(14deg) translateY(4px); }
+.table .flower { width: 34px; height: 34px; } .table .st { fill: #3d7a24; transition: fill .3s; } .table a:hover .st { fill: var(--main); }
+.table time { font: 400 1.2rem/1.3 var(--kai); color: #fff; } .table span { font-size: .9rem; }
+.table [aria-current] { background: rgba(0,0,0,.14); } .table [aria-current] .st { fill: var(--accent); } .table [aria-current] span { color: var(--accent); }
+html { scroll-padding-top: 110px; }
+
+/* lesson head: the picture with a wooden park sign holding the title */
+.l-head { position: relative; min-height: 430px; display: grid; align-items: end; background: var(--deep); overflow: hidden; isolation: isolate; } .l-head > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; }
+.l-sign { width: min(540px, 100% - 32px); margin: 0 0 28px max(16px, (100% - 1160px) / 2); padding: 22px 28px; color: var(--pale); background: var(--main) repeating-linear-gradient(0deg, transparent 0 22px, rgba(0,0,0,.08) 22px 24px); border: 5px solid var(--main-d); border-radius: 16px; display: grid; gap: 8px; box-shadow: 0 8px 0 var(--deep); }
+.l-sign h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.2; color: var(--accent); } .l-sign rt { color: var(--pale-d); }
+
+/* dialogue: Yueyue in pink, Xingxing and the others in grass green */
+.talk-in { display: grid; grid-template-columns: minmax(0, 440px) 1fr; gap: 44px; align-items: start; } .talk-pic { position: sticky; top: 130px; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 0 0 4px var(--pale-d); }
+.bubbles li:nth-child(even) { grid-template-columns: 1fr 84px; } .bubbles li:nth-child(even) > img { order: 2; } .bubbles li:nth-child(even) > div { justify-items: end; } .bubbles li:nth-child(even) .bubble { border-radius: 22px 6px 22px 22px; background: var(--pink); color: var(--ink); }
+.bubbles img { border-radius: 50%; border: 4px solid var(--accent); }
+
+/* words: name-tag cards */
+.ws-list { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; } .ws-list button { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 4px; border-radius: 50px 50px 22px 22px; padding: 14px 8px 12px; }
+.ws-list img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 4px solid var(--pale-d); } .ws-list [aria-pressed="true"] { box-shadow: 0 0 0 4px var(--accent); } .ws-stage { border-radius: 26px; }
+
+/* the owner game */
+.own-cols { display: grid; gap: 22px; } .own-cols ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.own-cols button { width: 100%; display: grid; justify-items: center; gap: 6px; border: 4px solid var(--pale-d); border-radius: 22px; background: #fff; color: var(--ink); padding: 10px; font-size: 1.9rem; line-height: 1.5; }
+.own-cols img { width: 100%; max-width: 150px; aspect-ratio: 1; object-fit: cover; border-radius: 50%; } .own-who button { background: var(--pale); }
+.own-cols .is-on { border-color: var(--main); box-shadow: 0 0 0 4px var(--accent); } .own-cols .is-got { border-color: var(--grass); background: var(--ok-pale); } .own-cols .is-wrong { animation: shake .4s; }
+.own-say { min-height: 3.2em; font-size: 1.9rem; line-height: 1.6; text-align: center; margin-top: 14px; } .own-say .vi { display: block; font-size: 1rem; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+/* Let's guess: a peek through a round hole */
+.gs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; } .gs button { position: relative; width: 100%; display: grid; justify-items: center; gap: 8px; border: 0; border-radius: 24px; background: #fff; padding: 14px; color: var(--ink); box-shadow: 0 4px 0 var(--pale-d); }
+.gs-pic { width: 100%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 8px dotted var(--main); } .gs-pic img { width: 100%; height: 100%; object-fit: cover; transform: scale(3.2); transition: transform .6s; }
+.gs [aria-expanded="true"] .gs-pic img { transform: none; } .gs-a { display: none; font-size: 1.8rem; line-height: 1.5; } .gs-a small { display: block; font: 1rem/1.2 var(--read); color: var(--soft); }
+.gs [aria-expanded="true"] .gs-a { display: block; } .gs [aria-expanded="true"] .gs-q { display: none; } .gs-q { font: 800 2.4rem/1 var(--display); color: var(--main); }
+.gs-box { margin-top: 24px; background: #fff; border: 3px dashed var(--main); border-radius: 20px; padding: 16px 22px; display: grid; gap: 6px; font-size: 1.5rem; line-height: 1.8; } .gs-box .vi { font-size: 1rem; }
+
+/* the chant */
+.chant ol { display: grid; gap: 12px; } .chant li { display: grid; grid-template-columns: 90px 1fr; gap: 14px; align-items: center; } .chant li > img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 4px solid var(--accent); grid-row: span 2; }
+.chant li.is-on button { background: var(--accent); color: var(--ink); }
+
+/* the 12 animals and the finder */
+.zd { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; } .zd button { width: 100%; display: grid; justify-items: center; gap: 2px; border: 0; border-radius: 18px; background: #fff3f0; padding: 8px 6px 10px; color: var(--ink); box-shadow: 0 3px 0 #f1c9c0; }
+.zd img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; } .zd b { font-weight: 400; font-size: 2rem; line-height: 1.5; } .zd span { font-size: .95rem; } .zd small { font-size: .72rem; color: var(--soft); }
+.zd .is-me { background: var(--accent); box-shadow: 0 0 0 4px var(--main); }
+.zf { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; } .zf-in { display: grid; gap: 10px; background: var(--pale); border-radius: 22px; padding: 20px; }
+.zf-in label { font: 800 1.2rem/1.2 var(--display); color: var(--main-d); } .zf-in input { font: 800 2rem/1.2 var(--display); width: 8ch; padding: 6px 12px; border: 3px solid var(--main); border-radius: 12px; } .zf-note { font-size: .95rem; color: var(--soft); }
+.ztag { display: grid; justify-items: center; gap: 6px; background: var(--accent); border-radius: 30px; padding: 18px; text-align: center; box-shadow: inset 0 -6px 0 var(--accent-d); } .ztag img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 6px solid #fff; }
+.zt-zh { font-size: 3rem; line-height: 1.5; } .zt-vi { font: 800 1.2rem/1.2 var(--display); } .zt-vn { font-size: .95rem; color: var(--main-d); }
+.zd-vn { margin-top: 20px; padding: 14px 18px; border-left: 6px solid var(--grass); background: #f1fae9; border-radius: 0 14px 14px 0; }
+
+/* the book's test */
+.bt { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; } .bt li { background: var(--pale); border-radius: 22px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+.bt img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .bt-q { padding: 14px; display: grid; gap: 12px; align-content: start; } .bt-say { font-size: 1.8rem; line-height: 1.6; }
+.tf { flex: 1; min-height: 52px; border: 3px solid var(--main); border-radius: 14px; background: #fff; color: var(--main-d); font: 800 1.15rem/1 var(--display); } .tf.is-right { background: var(--ok); border-color: var(--ok); color: #fff; } .tf.is-wrong { opacity: .45; } .bt .fb, .rd .fb { font-size: 1.05rem; }
+.rp { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; } .rp li { position: relative; } .rp img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 18px; border: 5px solid #fff; }
+.rp b { position: absolute; top: 8px; left: 8px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: var(--main); color: #fff; font: 800 1.3rem/1 var(--display); }
+.rd { display: grid; gap: 14px; padding-left: 1.6em; } .rd li { background: #fff; border-radius: 18px; padding: 12px 16px; display: grid; gap: 8px; } .rd-zh { font-size: 1.9rem; line-height: 1.6; } .rd-k { flex: 0 0 64px; }
+
+/* the walk's paws */
+.flowers .st { fill: var(--pale-d); } .flowers .is-got .st { fill: var(--main); } .flowers .is-at .st { fill: var(--accent); } .flowers li { text-align: center; line-height: 1.3; } .walk-in { grid-template-columns: 1fr; }
+
+@media (max-width: 860px) {
+  .land-in { grid-template-columns: 1fr; margin-bottom: 24px; gap: 22px; } .tag p { font-size: 1.9rem; }
+  .talk-in, .zf { grid-template-columns: 1fr; gap: 22px; } .talk-pic { position: static; aspect-ratio: 16/9; } .bubbles li:nth-child(even) { grid-template-columns: 1fr 58px; }
+  .bt, .rp { grid-template-columns: 1fr 1fr; } .gs { grid-template-columns: 1fr 1fr; } .zd { grid-template-columns: repeat(4, 1fr); } .own-cols ul { grid-template-columns: 1fr 1fr; }
+  .l-head { min-height: 340px; } .flowers { grid-template-columns: repeat(3, 1fr); } .ws-list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) { .bt { grid-template-columns: 1fr; } .zd { grid-template-columns: repeat(3, 1fr); } }
