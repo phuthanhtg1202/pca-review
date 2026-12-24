@@ -1,0 +1,367 @@
+{
+ "unit": "hsk3-lesson16-restless-panda",
+ "title": "HSK 3, Bài 16: 我听说有的熊猫出国了",
+ "paper": "#e8f1f2",
+ "ink": "#20262b",
+ "style": "Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "cast": {
+  "XIAOMING": "Liu Xiaoming (a Chinese boy of 7, round cheeks, short black hair, green dinosaur T-shirt, orange shorts)",
+  "XIAOXUE": "Liu Xiaoxue (a Chinese girl of 14, high ponytail, yellow hoodie, blue jeans)",
+  "WAITRESS": "the shop assistant of a pet shop (a young Chinese woman, hair in a bun, mint apron)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gấu trúc đi du lịch",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A giant panda with a small red suitcase and a bamboo stick waves goodbye at an airport window, {XIAOMING} and {XIAOXUE} wave back."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chú mèo mướp",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{XIAOXUE} strokes a tabby kitten on a round cushion, {WAITRESS} smiles behind it, {YIXUE} watches with folded arms."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trên đường đến nhà gấu trúc",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{XIAOMING} points in three directions with question marks in the eyes, {YIXUE} laughs, {XIAOXUE} covers both ears."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai chú gấu trúc",
+   "use": "Mở đầu và bài khóa 3, ngữ pháp",
+   "p": "One panda climbs a wooden frame with an open mouth, another sleeps on its back; {XIAOXUE}, {XIAOMING} and {YIXUE} watch."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cổng vườn thú",
+   "use": "Mở đầu và bài khóa 4, ngữ pháp",
+   "p": "{YIXUE}, {XIAOXUE} and {XIAOMING} walk out of a round white zoo gate at sunset with a panda balloon."
+  },
+  {
+   "n": "w-zang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bẩn",
+   "use": "Từ 脏",
+   "p": "A muddy puppy leaves paw prints on a white floor."
+  },
+  {
+   "n": "w-keai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đáng yêu",
+   "use": "Từ 可爱",
+   "p": "A round baby rabbit sits in a teacup."
+  },
+  {
+   "n": "w-yihuir",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lúc khóc lúc cười",
+   "use": "Từ 一会儿, ngữ pháp",
+   "p": "The same baby twice, crying on the left, laughing on the right."
+  },
+  {
+   "n": "w-jiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn chân",
+   "use": "Từ 脚",
+   "p": "Two bare feet in green grass, a ladybird on one toe."
+  },
+  {
+   "n": "w-zhaogu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chăm sóc",
+   "use": "Từ 照顾",
+   "p": "A girl puts a cool cloth on her sick sister's forehead."
+  },
+  {
+   "n": "w-haoxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hình như sắp mưa",
+   "use": "Từ 好像",
+   "p": "Two people under a grey sky hold out their palms."
+  },
+  {
+   "n": "w-rende",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhận ra nhau",
+   "use": "Từ 认得",
+   "p": "A dog jumps at its owner in a crowded street."
+  },
+  {
+   "n": "w-zhoumo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuối tuần",
+   "use": "Từ 周末",
+   "p": "A family packs bikes and a picnic basket on a car."
+  },
+  {
+   "n": "w-dongwuyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vườn thú",
+   "use": "Từ 动物园",
+   "p": "A zoo gate shaped like an elephant, families walk in."
+  },
+  {
+   "n": "w-dongwu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Động vật",
+   "use": "Từ 动物",
+   "p": "A lion, a giraffe, a monkey and a penguin stand in a row."
+  },
+  {
+   "n": "w-daxiongmao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc",
+   "use": "Từ 大熊猫",
+   "p": "A giant panda sits like a person and looks at us."
+  },
+  {
+   "n": "w-qiguai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lạ quá",
+   "use": "Từ 奇怪",
+   "p": "A cat looks at a cucumber with wide eyes."
+  },
+  {
+   "n": "w-qishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thực ra",
+   "use": "Từ 其实",
+   "p": "A big scary shadow on a wall, the owner is a tiny mouse."
+  },
+  {
+   "n": "w-zhuzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cây trúc",
+   "use": "Từ 竹子",
+   "p": "A tall bamboo grove in morning light."
+  },
+  {
+   "n": "w-guobao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quốc bảo",
+   "use": "Từ 国宝",
+   "p": "A panda sits on a red velvet cushion with a gold ribbon."
+  },
+  {
+   "n": "w-quan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả lớp",
+   "use": "Từ 全",
+   "p": "A whole class jumps together for a photo."
+  },
+  {
+   "n": "w-yesheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoang dã",
+   "use": "Từ 野生",
+   "p": "A deer and a panda in a misty mountain forest."
+  },
+  {
+   "n": "w-guanyu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sách về động vật",
+   "use": "Từ 关于, ngữ pháp",
+   "p": "An open picture book, a lion and a whale rise from the pages."
+  },
+  {
+   "n": "w-bao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "No rồi",
+   "use": "Từ 饱",
+   "p": "A boy leans back with a round belly beside empty bowls."
+  },
+  {
+   "n": "w-zhang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Há miệng",
+   "use": "Từ 张",
+   "p": "Three baby birds in a nest stretch their open beaks."
+  },
+  {
+   "n": "w-zui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái miệng",
+   "use": "Từ 嘴",
+   "p": "A close view of a laughing mouth with one missing tooth."
+  },
+  {
+   "n": "w-shenbian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bên cạnh tôi",
+   "use": "Từ 身边",
+   "p": "A dog leans on a reading girl."
+  },
+  {
+   "n": "w-bantian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi mãi",
+   "use": "Từ 半天",
+   "p": "A man at a bus stop checks his watch, snow piles on his hat."
+  },
+  {
+   "n": "w-lian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khuôn mặt",
+   "use": "Từ 脸",
+   "p": "A child with paint on both cheeks looks in a mirror."
+  },
+  {
+   "n": "w-daren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người lớn và trẻ con",
+   "use": "Từ 大人",
+   "p": "A tall father and a small daughter laugh at the same puppet."
+  },
+  {
+   "n": "w-xiai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Yêu thích",
+   "use": "Từ 喜爱",
+   "p": "A child hugs a panda toy with closed eyes."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ thú y",
+   "use": "Nhìn hình nói câu",
+   "p": "A vet with a mask holds a cream kitten on a table."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai chú gấu trúc nằm",
+   "use": "Nhìn hình nói câu",
+   "p": "Two pandas lie side by side on logs."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cổng vườn thú cũ",
+   "use": "Nhìn hình nói câu",
+   "p": "An old stone zoo gate with three arches and a blue sky."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo con đói",
+   "use": "Nhìn hình nói câu",
+   "p": "A kitten with a wide open mouth looks up at an empty bowl."
+  }
+ ]
+}
