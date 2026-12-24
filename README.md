@@ -1,17 +1,19 @@
 # PCA Review Library
 
-Chinese review pages for the books HSK 1 and HSK 2 (新HSK教程 1, 2), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
+Chinese review pages for the books HSK 1 and HSK 2 (新HSK教程 1, 2) and the children's book YCT 1 (YCT标准教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
 
-- `public/index.html`, `public/assets/lessons.js`: the library page and its list of 30 lessons, 15 per book. Give a lesson an `href` to open it.
+- `public/index.html`, `public/assets/lessons.js`: the library page and its list of lessons: 15 each for HSK 1 and HSK 2, 12 for YCT 1. Give a lesson an `href` to open it.
 - `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `review-kit.js` with `review-base.css` (the review page), `present-kit.js` with `present-base.css` (the class presentation), `art-page.js`, `fonts/`, `hanzi-writer`.
-- `public/reviews/_cast/`: the faces of the people in the book, used by every lesson, with their own prompt page. Make these pictures first.
-- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`, and `hsk2-lesson1-roast-duck/` to `hsk2-lesson15-suitcase/`: one folder per lesson. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
+- `public/reviews/_cast/`: the faces of the people in the books, used by every lesson, with their own prompt page. Make these pictures first. YCT 1 adds 星星 (`face-xingxing`), 月月 (`face-yueyue`) and the children's teacher (`face-yct-teacher`).
+- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`, `hsk2-lesson1-roast-duck/` to `hsk2-lesson15-suitcase/`, and `yct1-lesson1-hello/` to `yct1-lesson12-review/`: one folder per lesson. A YCT lesson sets `course: "YCT 1"` in `meta`, so its back link opens the YCT 1 shelf. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
   - `assets/js/unit.js` all content; `page.js` and `page.css` the look of the review page; `present.js` and `present.css` the order and look of the slides.
 - `tools/art/<lesson>.json`: the picture list and prompts of each lesson.
 
 Presentation keys: → or Space next, ← back, 1 to 5 jump to a part, F full screen, P pinyin, V meaning, A autoplay, S say again, M or H map, Esc close.
 
 ## Lesson size
+
+
 
 One book lesson is taught in one class session, so keep a presentation to about 50 slides: every text, word and task of the book once, then only the extras that beginners need. About 28 questions, 4 per part in the lesson practice. `flow` in `present.js` sets the slides.
 

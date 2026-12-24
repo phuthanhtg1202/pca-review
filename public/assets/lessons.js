@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book. To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, HSK 2, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -64,5 +64,31 @@ window.PCA_LIBRARY = [
       about: "Ở đâu có ai đang làm gì với 站着, khen chê với 多……啊, hướng đi với 跑上来. Thắp năm chiếc đèn lồng cho cả phố cùng đón Tết." },
     { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa", href: "reviews/hsk2-lesson15-suitcase/", id: "hsk2-lesson15-suitcase", total: 28, color: "#3f3650",
       about: "Đi đâu mấy lần với 去过一次, làm lại một lần nữa với 再吃一次, đã bao lâu với 有一年. Chiếc vali lớn dán nhãn những nơi đã đi." },
+  ] },
+  { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
+    { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",
+      about: "Chào bạn, chào thầy cô, tạm biệt, và đếm từ 1 đến 10." },
+    { n: 2, zh: "你叫什么？", py: "nǐ jiào shén me", vi: "Bạn tên là gì?", id: "yct1-lesson2-name", total: 24, color: "#5b3cc4",
+      about: "Hỏi tên, nói tên mình và làm quen với bạn mới." },
+    { n: 3, zh: "他是谁？", py: "tā shì shéi", vi: "Cậu ấy là ai?", id: "yct1-lesson3-who", total: 24, color: "#b0322f",
+      about: "Hỏi ai đây và người đó là người nước nào." },
+    { n: 4, zh: "我家有四口人。", py: "wǒ jiā yǒu sì kǒu rén", vi: "Nhà tôi có bốn người.", id: "yct1-lesson4-family", total: 24, color: "#1f7a46",
+      about: "Kể nhà mình có mấy người và đó là những ai." },
+    { n: 5, zh: "我6岁。", py: "wǒ liù suì", vi: "Tôi 6 tuổi.", id: "yct1-lesson5-age", total: 24, color: "#c2410c",
+      about: "Hỏi tuổi và nói tuổi của mình." },
+    { n: 6, zh: "你的个子真高！", py: "nǐ de gè zi zhēn gāo", vi: "Bạn cao thật đấy!", id: "yct1-lesson6-tall", total: 24, color: "#1d5fa8",
+      about: "Tả người cao, thấp và các bộ phận trên khuôn mặt." },
+    { n: 7, zh: "这是谁的狗？", py: "zhè shì shéi de gǒu", vi: "Đây là chó của ai?", id: "yct1-lesson7-dog", total: 24, color: "#8a4a12",
+      about: "Hỏi đồ vật, con vật là của ai." },
+    { n: 8, zh: "我去商店。", py: "wǒ qù shāng diàn", vi: "Tôi đi cửa hàng.", id: "yct1-lesson8-store", total: 24, color: "#a3166b",
+      about: "Nói mình đi đâu: cửa hàng, trường học, nhà bạn." },
+    { n: 9, zh: "今天星期几？", py: "jīn tiān xīng qī jǐ", vi: "Hôm nay thứ mấy?", id: "yct1-lesson9-weekday", total: 24, color: "#0d6e85",
+      about: "Hỏi và nói hôm nay, ngày mai là thứ mấy." },
+    { n: 10, zh: "现在几点？", py: "xiàn zài jǐ diǎn", vi: "Bây giờ là mấy giờ?", id: "yct1-lesson10-time", total: 24, color: "#3f4fb0",
+      about: "Hỏi giờ và nói giờ." },
+    { n: 11, zh: "你吃什么？", py: "nǐ chī shén me", vi: "Bạn ăn gì?", id: "yct1-lesson11-food", total: 24, color: "#4f6b0f",
+      about: "Hỏi bạn muốn ăn gì, uống gì." },
+    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", id: "yct1-lesson12-review", total: 24, color: "#13806f",
+      about: "Ôn lại cả quyển YCT 1." },
   ] },
 ];

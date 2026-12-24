@@ -1,11 +1,11 @@
 {
  "unit": "_cast",
- "title": "Nhân vật chung của sách HSK 1 và HSK 2",
+ "title": "Nhân vật chung của sách HSK 1, HSK 2 và YCT 1",
  "paper": "#e9e4f2",
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
  "tips": [
-  "Đây là các gương mặt dùng chung cho cả 30 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
+  "Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
   "Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài."
  ],
  "cast": {
@@ -24,7 +24,10 @@
   "SELLER": "the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear)",
   "WAITRESS": "the waitress (a Chinese woman about 25, hair in a neat bun, small pearl earrings, white blouse, burgundy half apron, small notepad)",
   "WAITER": "the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm)",
-  "GRANDPA": "Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt)"
+  "GRANDPA": "Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt)",
+  "XINGXING": "Xingxing, a friendly little alien child from a flying saucer (about the size of a 7-year-old, mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, silver-and-violet space suit with a round star badge on the chest, purple boots)",
+  "YUEYUE": "Yueyue, a cheerful Chinese girl about 7 (two short black braids with yellow hair ties, round face, pink T-shirt with white polka dots, denim skirt, white sneakers)",
+  "YCTTEACHER": "the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch)"
  },
  "art": [
   {
@@ -186,6 +189,36 @@
    "vi": "Ông Lưu (刘爷爷), bố của Lưu Minh",
    "use": "Ảnh đại diện trong bài khóa HSK 2",
    "p": "Head-and-shoulders portrait of {GRANDPA}, hearty laugh, plain soft apricot background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-xingxing",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tinh Tinh (星星), bạn nhỏ người ngoài hành tinh trong sách YCT 1",
+   "use": "Ảnh đại diện trong bài khóa YCT 1",
+   "p": "Head-and-shoulders portrait of {XINGXING}, waving and smiling at the viewer, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yueyue",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Nguyệt Nguyệt (月月), bạn gái trong sách YCT 1",
+   "use": "Ảnh đại diện trong bài khóa YCT 1",
+   "p": "Head-and-shoulders portrait of {YUEYUE}, facing the viewer with a big smile, plain soft pink background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-teacher",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1",
+   "use": "Ảnh đại diện trong bài khóa YCT 1",
+   "p": "Head-and-shoulders portrait of {YCTTEACHER}, facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle."
   }
  ]
 }

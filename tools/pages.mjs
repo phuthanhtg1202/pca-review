@@ -2,7 +2,7 @@
    meta used: lesson, title, hero, about (one sentence for search), theme (browser bar colour), navLabel */
 import fs from "node:fs"; import path from "node:path"; import { load } from "./unit.mjs";
 const dir = process.argv[2], CAST = path.basename(dir) === "_cast", { U } = CAST ? { U: { meta: { lesson: "nhân vật chung", theme: "#d23b41", hero: "", title: "", about: "" } } } : load(dir), M = U.meta, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
-const book = M.course || "HSK 1", base = `${book}, ${M.lesson}`, art = JSON.parse(fs.readFileSync(path.join("tools/art", `${path.basename(dir)}.json`), "utf8"));
+const book = M.course || "HSK 1", back = book === "HSK 1" ? "" : `#${book.toLowerCase().replace(/\s+/g, "")}`, base = `${book}, ${M.lesson}`, art = JSON.parse(fs.readFileSync(path.join("tools/art", `${path.basename(dir)}.json`), "utf8"));
 const scripts = (l) => l.map((x) => `  <script src="${x}"></script>`).join("\n"), data = ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/hanzi-writer.min.js", "../_kit/pca-kit.js"];
 const top = (title, about, css) => `<!doctype html>
 <html lang="vi">
@@ -21,7 +21,7 @@ if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn 
        Pictures in assets/img/ are blank placeholders until replaced; ART-PROMPTS.md has a prompt for each. Written by tools/pages.mjs. -->
   <a class="skip" href="#page">Đến bài học</a>
   <header class="topbar">
-    <a class="tb" href="../../index.html${book === "HSK 1" ? "" : "#hsk2"}"><span aria-hidden="true">‹</span> ${book}</a>
+    <a class="tb" href="../../index.html${back}"><span aria-hidden="true">‹</span> ${book}</a>
     <span class="gap"></span>
     <button class="tb" id="pyToggle" type="button" aria-pressed="true">Pinyin</button>
     <button class="tb" id="viToggle" type="button" aria-pressed="true">Nghĩa</button>
@@ -30,7 +30,7 @@ if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn 
   <section class="landing" id="landing" data-pea="landing"></section>
   <nav class="table" id="nav" aria-label="${esc(M.navLabel)}"></nav>
   <main id="page" tabindex="-1"></main>
-  <footer class="foot"><p>${base}: <span lang="zh-CN">${esc(M.title)}</span></p><p><a href="../../index.html${book === "HSK 1" ? "" : "#hsk2"}">Thư viện ôn tập PCA</a></p></footer>
+  <footer class="foot"><p>${base}: <span lang="zh-CN">${esc(M.title)}</span></p><p><a href="../../index.html${back}">Thư viện ôn tập PCA</a></p></footer>
   <dialog id="deck" aria-label="Ngữ pháp từng bước"></dialog>
 ${scripts([...data, "assets/js/page.js", "../_kit/review-kit.js"])}
 </body>
