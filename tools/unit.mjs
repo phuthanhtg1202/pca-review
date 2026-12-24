@@ -8,7 +8,7 @@ export function load(dir) {
   return { U: w.PCA_UNIT, K: w.PcaKit, AUDIO: w.PCA_AUDIO || {}, STROKES: w.PCA_STROKES || {} };
 }
 export function spoken(U, K) {
-  const out = new Map(), add = (t, who) => { t = String(t ?? "").trim(); if (K.HAN.test(t)) out.set(who ? `${who}|${t}` : t, { t, who }); };
+  const out = new Map(), add = (t, who) => { t = String(t ?? "").trim(); if (K.HAN.test(t) || /^\d{7,}$/.test(t)) out.set(who ? `${who}|${t}` : t, { t, who }); };
   const add1 = (t) => add(t);
   for (const L of U.lessons) {
     add(L.say); (L.dialogue || []).forEach(([w, t]) => { add(t, w); add(t); });

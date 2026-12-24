@@ -4,7 +4,9 @@
 import asyncio, hashlib, json, os, pathlib, subprocess, sys
 import certifi
 if os.environ.get("SSL_CERT_FILE"): certifi.where = lambda: os.environ["SSL_CERT_FILE"]
-import edge_tts
+import edge_tts, re
+def spoken(t):  # phone numbers digit by digit, 1 as yāo
+    return re.sub(r"\d{7,}", lambda m: "，".join("".join("零幺二三四五六七八九"[int(c)] for c in m[0][i:i + 4]) for i in range(0, len(m[0]), 4)), t)
 unit = pathlib.Path(sys.argv[1]); out = unit / "assets/audio"; out.mkdir(parents=True, exist_ok=True)
 here = pathlib.Path(__file__).parent
 rows = json.loads(subprocess.check_output(["node", str(here / "unit.mjs"), "spoken", str(unit)]))
@@ -16,7 +18,7 @@ async def one(r, sem):
     if p.exists() and p.stat().st_size > 900: return
     async with sem:
         for k in range(4):
-            try: await edge_tts.Communicate(r["t"], r["voice"], rate=rate).save(str(p)); return
+            try: await edge_tts.Communicate(spoken(r["t"]), r["voice"], rate=rate).save(str(p)); return
             except Exception as e:
                 if k == 3: raise
                 await asyncio.sleep(1 + k)

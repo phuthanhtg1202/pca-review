@@ -9,7 +9,7 @@
 (() => {
   const U = window.PCA_UNIT || {}, META = U.meta || {};
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  const HAN = /[\u3007\u3400-\u9fff]/, RUN = /[\u3007\u3400-\u9fff，。！？：；、]+/g;
+  const HAN = /[\u3007\u3400-\u9fff]/, RUN = /(?:[\u3007\u3400-\u9fff，。！？：；、]|\d{7,})+/g, PHONE = ["líng", "yāo", "èr", "sān", "sì", "wǔ", "liù", "qī", "bā", "jiǔ"]; // phone numbers are read digit by digit, 1 as yāo
 
   /* ---------- pinyin ---------- */
   const MARK = { "\u0304": 1, "\u0301": 2, "\u030c": 3, "\u0300": 4 };
@@ -28,15 +28,17 @@
     for (let i = 0; i < run.length;) {
       const hit = LEX.find(([k]) => run.startsWith(k, i));
       if (hit) { const s = hit[1].split(" "); [...hit[0]].forEach((c, j) => out.push([c, s[j] || ""])); i += hit[0].length; }
-      else { if (HAN.test(run[i])) missing.add(run[i]); out.push([run[i], ""]); i++; }
+      else { if (HAN.test(run[i])) missing.add(run[i]); out.push([run[i], PHONE[run[i]] || ""]); i++; }
     }
     return out;
   }
-  const zh = (run, { bare } = {}) => `<span class="zh" lang="zh-CN">${read(run).map(([c, s]) => (s && !bare ? `<ruby>${c}<rt class="t${toneOf(s)}">${esc(s)}</rt></ruby>` : esc(c))).join("")}</span>`;
+  /* a phone number shows in groups of four that stay on one line */
+  const group = (list, one) => { let out = "", n = 0; for (let i = 0; i < list.length; i++) { const d = /\d/.test(list[i][0]), next = (list[i + 1] || [""])[0], last = !/\d/.test(next); if (d && n % 4 === 0) out += '<span class="dg">'; out += one(list[i]); if (d) { n++; if (last && /[，。！？]/.test(next)) out += one(list[++i]); if (n % 4 === 0 || last) out += "</span>"; if (last) n = 0; } } return out; };
+  const zh = (run, { bare } = {}) => `<span class="zh" lang="zh-CN">${group(read(run), ([c, s]) => (s && !bare ? `<ruby>${c}<rt class="t${toneOf(s)}">${/^ā/.test(s) ? `<span style="display:inline-block">${s}</span>` : esc(s)}</rt></ruby>` : esc(c)))}</span>`;
   /* any text: the Chinese in it gets pinyin, the rest stays as it is */
   function rich(text, o) {
     const s = String(text ?? ""); let out = "", at = 0;
-    for (const m of s.matchAll(RUN)) { if (!HAN.test(m[0])) continue; out += esc(s.slice(at, m.index)) + zh(m[0], o); at = m.index + m[0].length; }
+    for (const m of s.matchAll(RUN)) { if (!HAN.test(m[0]) && !/\d/.test(m[0])) continue; out += esc(s.slice(at, m.index)) + zh(m[0], o); at = m.index + m[0].length; }
     return out + esc(s.slice(at));
   }
   /* the pinyin of a Chinese string, phrases kept apart by commas */

@@ -1,0 +1,8 @@
+/* HSK 1 Lesson 6 on the class screen: full-screen photo with a notification sliding over it */
+:root { --main: #5a2fd6; --main-d: #451fb0; --deep: #241155; --ink: #1c1433; --pale: #efeaff; --pale-d: #cdbffa; --accent: #7cf2ac; --soft: #564c74; --display: "Lexend", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700 !important; }
+.s-cover > img { height: 100%; object-position: 50% 30%; } .cv { inset: auto 6vw 5vh; min-height: 32vh; border-radius: 5vh; background: #fff; color: var(--ink); padding: 2vh 3vw 2vh 23vh; box-shadow: 0 2vh 6vh rgba(36,17,85,.35); } .cv .vi { color: var(--soft); } .cv-zh { font-size: calc(13 * var(--u)); } .is-long .cv-zh { font-size: calc(9.5 * var(--u)); } .cv rt.t1 { color: var(--t1); } .cv rt.t2 { color: var(--t2); } .cv rt.t3 { color: var(--t3); } .cv rt.t4 { color: var(--t4); } .cv rt.t5 { color: var(--t5); }
+.app { position: absolute; z-index: 2; left: calc(6vw + 3.5vh); bottom: calc(5vh + 8vh); width: 16vh; height: 16vh; border-radius: 4.4vh; background: var(--main); color: #fff; font: 400 10vh/16vh var(--kai); text-align: center; }
+.bub { border-radius: .6em .6em .6em .15em; } li.is-b:not(.is-hid) .bub { background: var(--main); }
+.s-dial { background: var(--deep); color: #fff; } .s-dial .nums { display: flex; gap: .8vw; justify-content: center; } .s-dial .nums span { display: grid; justify-items: center; font: 700 min(calc(17 * var(--u)), 6.6vw)/1.1 var(--display); min-width: .72em; } .s-dial .nums i { font: 400 min(calc(5.6 * var(--u)), 2.5vw)/1.5 var(--read); min-height: 1.5em; color: var(--accent); } .s-dial h2 { color: #fff; }
+.flower .o { fill: var(--pale-d); } .flower .p { stroke: transparent; } .is-got .flower .o { fill: var(--main); } .is-got .flower .p { stroke: var(--accent); }

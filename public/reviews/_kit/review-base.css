@@ -140,3 +140,5 @@ dialog { border: 0; border-radius: 22px; padding: 0; width: min(820px, 100% - 24
 }
 @media (max-width: 520px) { .four { gap: 14px; } .four-w { font-size: 1.5rem; gap: 10px; } .games { grid-template-columns: 1fr; } .pairs button { height: 104px; } .pairs em { font-size: 1rem; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+.dg { display: inline-block; white-space: nowrap; } .dg + .dg { margin-left: .22em; }
