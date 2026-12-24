@@ -1,0 +1,382 @@
+{
+ "unit": "hsk3-lesson8-pill-box",
+ "title": "HSK 3, Bài 8: 今天我出院了",
+ "paper": "#dff0e8",
+ "ink": "#143642",
+ "style": "Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngày ra viện",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TIAN} walks out of a bright hospital door with one crutch and a paper bag of medicine, {ANNI} waves with flowers."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai bạn trên máy chạy bộ",
+   "use": "Mở đầu và bài khóa 1, ngữ pháp",
+   "p": "{TIAN} jogs on a treadmill, sweating, {LIWEN} stands beside with a badminton racket on his shoulder."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hỏi thăm bạn",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{TIAN} sits at a school desk holding his ear, {ANNI} leans over with a worried face and touches her own forehead."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Thăm bạn ở bệnh viện",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TIAN} sits in a hospital bed with one leg on a pillow, {ANNI} puts yellow flowers in a vase on the bedside table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Về nhà uống thuốc",
+   "use": "Mở đầu và bài khóa 4, ngữ pháp",
+   "p": "{TIAN} sits on his bed at night with a glass of water and a pill box with coloured lids, crutches lean on the wall."
+  },
+  {
+   "n": "w-zuijin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dạo này",
+   "use": "Từ 最近",
+   "p": "A wall calendar with blank squares, the last few squares coloured in."
+  },
+  {
+   "n": "w-chang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khách quen",
+   "use": "Từ 常",
+   "p": "A barista already hands a cup to a smiling regular guest."
+  },
+  {
+   "n": "w-tiyuguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà thể thao",
+   "use": "Từ 体育馆",
+   "p": "A bright sports hall with a wooden floor, nets and balls."
+  },
+  {
+   "n": "w-xiguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sáng nào cũng thế",
+   "use": "Từ 习惯",
+   "p": "A man waters the same plant by a window in three small frames, three mornings."
+  },
+  {
+   "n": "w-pang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo mập",
+   "use": "Từ 胖",
+   "p": "A very round orange cat fills a small armchair."
+  },
+  {
+   "n": "w-jiankang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoẻ mạnh",
+   "use": "Từ 健康",
+   "p": "An old couple cycles side by side in a park, rosy cheeks."
+  },
+  {
+   "n": "w-yihou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sau giờ học",
+   "use": "Từ 以后",
+   "p": "Students leave a classroom, the clock hangs above the door without numbers."
+  },
+  {
+   "n": "w-yumaoqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cầu lông",
+   "use": "Từ 羽毛球",
+   "p": "A white shuttlecock flies over a net above a racket."
+  },
+  {
+   "n": "w-erduo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đôi tai to",
+   "use": "Từ 耳朵",
+   "p": "A puppy with two huge floppy ears looks up."
+  },
+  {
+   "n": "w-ganmao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bị cảm",
+   "use": "Từ 感冒",
+   "p": "A woman in a scarf sneezes into a tissue."
+  },
+  {
+   "n": "w-fashao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sốt",
+   "use": "Từ 发烧",
+   "p": "A child in bed with red cheeks and a wet cloth on the forehead."
+  },
+  {
+   "n": "w-di",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bay thấp",
+   "use": "Từ 低",
+   "p": "A small plane flies just above the tree tops."
+  },
+  {
+   "n": "w-guanxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quan tâm",
+   "use": "Từ 关心",
+   "p": "A nurse pulls a blanket over an old man and smiles."
+  },
+  {
+   "n": "w-zhuyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú ý!",
+   "use": "Từ 注意",
+   "p": "A father points at a wet floor, his child steps around it."
+  },
+  {
+   "n": "w-turan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bất ngờ",
+   "use": "Từ 突然",
+   "p": "People run as rain suddenly pours from a sunny sky."
+  },
+  {
+   "n": "w-zhuyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nằm viện",
+   "use": "Từ 住院",
+   "p": "A quiet hospital room with a made bed, slippers and a drip stand."
+  },
+  {
+   "n": "w-danxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lo lắng",
+   "use": "Từ 担心",
+   "p": "A mother looks out of a window at night, phone in hand."
+  },
+  {
+   "n": "w-tui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chân dài",
+   "use": "Từ 腿",
+   "p": "A flamingo stands on one long leg beside a ballet dancer."
+  },
+  {
+   "n": "w-bingren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bệnh nhân",
+   "use": "Từ 病人",
+   "p": "A patient in striped pyjamas talks with a doctor."
+  },
+  {
+   "n": "w-chabuduo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gần bằng nhau",
+   "use": "Từ 差不多, ngữ pháp",
+   "p": "Two sisters measure their height back to back, nearly equal."
+  },
+  {
+   "n": "w-dei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phải đi rồi",
+   "use": "Từ 得",
+   "p": "A guest puts on a coat at the door, the host waves."
+  },
+  {
+   "n": "w-kaixin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vui quá",
+   "use": "Từ 开心",
+   "p": "Three friends laugh on a swing."
+  },
+  {
+   "n": "w-chuyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ra viện",
+   "use": "Từ 出院",
+   "p": "A family helps a smiling grandmother out of a hospital door."
+  },
+  {
+   "n": "w-kai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ kê đơn",
+   "use": "Từ 开",
+   "p": "A doctor writes on a blank slip at a desk."
+  },
+  {
+   "n": "w-zhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn loại",
+   "use": "Từ 种",
+   "p": "Four different kinds of pills in four small glass dishes."
+  },
+  {
+   "n": "w-fangfa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cách làm hay",
+   "use": "Từ 方法",
+   "p": "A girl opens a tight jar with a rubber glove, a friend claps."
+  },
+  {
+   "n": "w-qita",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Những người khác",
+   "use": "Từ 其他",
+   "p": "One person in red stands apart from a group in blue."
+  },
+  {
+   "n": "w-xinli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong lòng",
+   "use": "Từ 心里",
+   "p": "A boy holds both hands on his chest, a small warm sun glows there."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ông nằm viện",
+   "use": "Nhìn hình nói câu",
+   "p": "An elderly man rests in a hospital bed by a window."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tập thái cực quyền",
+   "use": "Nhìn hình nói câu",
+   "p": "An old man in white practises tai chi on a park path among autumn trees."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chân bó bột",
+   "use": "Nhìn hình nói câu",
+   "p": "A person sits on a bench with a plaster cast on one leg and green crutches."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mưa mãi không dứt",
+   "use": "Nhìn hình nói câu",
+   "p": "A boy with a football looks sadly at rain on a window."
+  }
+ ]
+}
