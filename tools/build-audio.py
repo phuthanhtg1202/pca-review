@@ -1,0 +1,30 @@
+"""Record every Chinese string of a unit as MP3 with Microsoft's Mandarin voices (edge-tts).
+   python3 tools/build-audio.py public/reviews/<unit>      only new or changed strings are recorded
+   Only the lesson's Chinese text is sent. Needs: pip install edge-tts"""
+import asyncio, hashlib, json, os, pathlib, subprocess, sys
+import certifi
+if os.environ.get("SSL_CERT_FILE"): certifi.where = lambda: os.environ["SSL_CERT_FILE"]
+import edge_tts
+unit = pathlib.Path(sys.argv[1]); out = unit / "assets/audio"; out.mkdir(parents=True, exist_ok=True)
+here = pathlib.Path(__file__).parent
+rows = json.loads(subprocess.check_output(["node", str(here / "unit.mjs"), "spoken", str(unit)]))
+async def one(r, sem):
+    # a lone syllable reads clearer a little slower; whole sentences stay close to natural speed
+    rate = "-25%" if len(r["t"]) <= 2 else "-15%"
+    name = hashlib.sha1(f'{r["voice"]}|{rate}|{r["t"]}'.encode()).hexdigest()[:10] + ".mp3"
+    p = out / name; r["file"] = f"assets/audio/{name}"
+    if p.exists() and p.stat().st_size > 900: return
+    async with sem:
+        for k in range(4):
+            try: await edge_tts.Communicate(r["t"], r["voice"], rate=rate).save(str(p)); return
+            except Exception as e:
+                if k == 3: raise
+                await asyncio.sleep(1 + k)
+async def main():
+    sem = asyncio.Semaphore(6); await asyncio.gather(*(one(r, sem) for r in rows))
+asyncio.run(main())
+keep = {pathlib.Path(r["file"]).name for r in rows}
+for f in out.glob("*.mp3"):
+    if f.name not in keep: f.unlink()
+(unit / "assets/js/audio.js").write_text("/* made by tools/build-audio.py: Chinese text → recording */\nwindow.PCA_AUDIO = " + json.dumps({r["key"]: r["file"] for r in rows}, ensure_ascii=False, indent=0) + ";\n", encoding="utf8")
+print(len(rows), "strings,", len(keep), "clips,", sum(f.stat().st_size for f in out.glob("*.mp3")) // 1024, "KB")

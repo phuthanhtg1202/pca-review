@@ -1,0 +1,38 @@
+/* real-browser check: node tools/smoke.cjs <unit-dir> [shots-dir]   every slide and step, every view, the questions and games */
+const { chromium } = require("playwright"), path = require("path"), fs = require("fs");
+const dir = path.resolve(process.argv[2]), shots = process.argv[3], bad = []; const url = (f) => `file://${dir}/${f}`;
+const watch = (p, tag) => { p.on("pageerror", (e) => bad.push(`${tag} script: ${e.message}`)); p.on("requestfailed", (r) => { if (!/mp3/.test(r.url())) bad.push(`${tag} not loaded: ${r.url().slice(-60)}`); }); };
+const NOAUDIO = () => { HTMLMediaElement.prototype.play = function () { setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); }; };
+(async () => {
+  const b = await chromium.launch();
+  const show = async (w, h, snap) => { const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: "reduce" }); watch(p, `show ${w}`); await p.addInitScript(NOAUDIO); await p.goto(url("present.html")); await p.click("[data-go='0']"); await p.evaluate(() => document.fonts.ready);
+    const N = await p.evaluate(() => PcaShow.S.length); let steps = 0;
+    for (let i = 0; i < N; i++) { await p.evaluate((n) => PcaShow.jump(n), i); const k = await p.evaluate((n) => PcaShow.S[n].steps, i);
+      for (let f = 0; f < k; f++) { if (f) await p.evaluate(() => PcaShow.go(1)); steps++;
+        const r = await p.evaluate(() => { const st = document.querySelector("#pvStage"), a = st.firstElementChild, S = st.getBoundingClientRect(), out = [], z = +a.style.zoom || 1; if (/undefined|NaN|\[object/.test(a.innerText)) out.push("bad text"); if (z < .8) out.push("shrunk to " + z.toFixed(2));
+          for (const e of a.querySelectorAll("button, p, h2, li, .toneline")) { if (e.closest(".wheel-b, .p-hear")) continue; const q = e.getBoundingClientRect(); if (q.width && (q.right > S.right + 3 || q.bottom > S.bottom + 3 || q.left < S.left - 3 || q.top < S.top - 3)) { out.push(`outside: ${e.className || e.tagName} "${e.innerText?.slice(0, 20)}"`); break; } }
+          const x = PcaShow.pos(); return { out, at: x, name: PcaShow.S[x.s].name }; });
+        r.out.forEach((m) => bad.push(`show ${w}x${h} slide ${r.at.s + 1}.${r.at.f} ${r.name}: ${m}`)); }
+      if (snap) await p.screenshot({ path: `${snap}/s${String(i + 1).padStart(3, "0")}.png` }); }
+    console.log(`show ${w}x${h}: ${N} slides, ${steps} steps`); await p.close(); };
+  const page = async (w, h) => { const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: "reduce" }); watch(p, `page ${w}`); await p.addInitScript(NOAUDIO); await p.goto(url("index.html"));
+    for (const v of await p.evaluate(() => PcaPage.views())) { await p.evaluate((x) => PcaPage.show(x), v); const r = await p.evaluate(() => { const W = document.documentElement.clientWidth, o = []; if (document.documentElement.scrollWidth > W) o.push("scrolls sideways"); for (const e of document.querySelectorAll("main *")) { const q = e.getBoundingClientRect(); if (q.right > W + 2 && !e.closest("svg")) { o.push(`wide: ${e.className || e.tagName}`); break; } } if (/undefined|NaN|\[object/.test(document.body.innerText)) o.push("bad text");
+        for (const e of document.querySelectorAll("main button, main a, .topbar *")) { const q = e.getBoundingClientRect(); if (q.width && q.height < 44 && e.matches("button, a")) { o.push(`small target ${e.className || e.innerText.slice(0, 20)} ${Math.round(q.height)}`); break; } } for (const s of document.querySelectorAll("[data-say]")) if (!PcaKit.clip(s.dataset.say, s.dataset.who)) o.push(`no clip: ${s.dataset.say}`); return o; }); r.forEach((m) => bad.push(`page ${w} ${v}: ${m}`)); }
+    await p.close(); };
+  /* play: every question answered right through the bank, the walk, roles, games, the deck, saving after a reload */
+  const play = async () => { const p = await b.newPage({ viewport: { width: 1280, height: 800 }, reducedMotion: "reduce" }); watch(p, "play"); await p.addInitScript(NOAUDIO); await p.goto(url("index.html#bank"));
+    const log = await p.evaluate(async () => { const $ = (q) => document.querySelector(q), $$ = (q) => [...document.querySelectorAll(q)], K = PcaKit, wait = (t) => new Promise((r) => setTimeout(r, t)), out = [];
+      for (let i = 0; i < K.questions.length; i++) { const q = K.questions[i]; $(`[data-jump="${i}"]`).click(); if (q.mode === "order") { for (const part of q.a) { const t = $$("[data-use]:not([disabled])").find((x) => K.rich(part) === x.innerHTML); if (!t) { out.push("order tile " + q.id); break; } t.click(); } } else { const want = K.optHtml(q, q.a), t = $$("[data-pick]").find((x) => x.innerHTML.startsWith(want)); if (!t) out.push("option " + q.id); else t.click(); } if (!$(".fb.is-ok")) out.push("not judged right " + q.id); }
+      if ($$(".jump .is-ok").length !== K.questions.length) out.push("bank ticks");
+      PcaPage.show("review"); for (const s of K.U.walk.stops) { $$("[data-w]").find((x) => x.dataset.w === s.a).click(); $('[data-w="next"]').click(); } if ($$(".is-got").length !== 10 || !$(".walk-end")) out.push("walk");
+      PcaPage.show("lesson-2"); $('[data-role="students"]').click(); await wait(400); if (!$(".is-wait")) out.push("role does not wait"); $(".is-wait .bubble").click(); await wait(500); if (!$(".is-wait")) out.push("role stops after one"); $(".is-wait .bubble").click(); await wait(500); if (!/Hết bài/.test($(".talk-note").textContent)) out.push("role does not finish");
+      $$("[data-word]").forEach((x) => x.click()); if (!/7 trên 7/.test($("[data-count]").textContent)) out.push("heard count"); $("[data-deck]").click(); for (let i = 0; i < 3; i++) $('[data-dk="next"]').click(); if (!/Em chào/.test($("#deck").innerText)) out.push("deck"); $('[data-dk="next"]').click(); if ($("#deck").open) out.push("deck stays open");
+      $('[data-pad="quiz"]').click(); if (!/Viết nét 1/.test($(".pad-note").textContent)) out.push("stroke quiz");
+      PcaPage.show("games"); $('[data-game="tone"]').click(); for (let i = 0; i < 12; i++) { const c = $("[data-say]", $(".arena")) && $(".arena [data-say]").dataset.say; $(`[data-t="${K.toneOf(K.read(c)[0][1])}"]`).click(); $("[data-go]").click(); } if (!/12\/12/.test($(".arena").innerText)) out.push("tone game");
+      $('[data-game="pair"]').click(); const seen = {}; for (let i = 0; i < 12; i += 1) { const t = $(`[data-c="${i}"]`); t.click(); seen[i] = $(`[data-c="${i}"]`).getAttribute("aria-label"); await wait(3); } const w = K.words(); const pairs = {}; Object.entries(seen).forEach(([i, l]) => { const x = w.find((q) => q.zh === l || q.vi === l); if (x) (pairs[x.zh] ??= []).push(i); }); for (const [, [a, z]] of Object.entries(pairs)) if (!$(`[data-c="${a}"]`).classList.contains("is-right")) { await wait(1500); $(`[data-c="${a}"]`).click(); $(`[data-c="${z}"]`).click(); } if (!/Xong sau/.test($(".arena").innerText)) out.push("pair game");
+      $('[data-game="ear"]').click(); if (!$(".arena [data-pick]")) out.push("ear"); $('[data-game="row"]').click(); if (!$(".arena [data-use]")) out.push("row"); return out; });
+    log.forEach((m) => bad.push(`play: ${m}`)); await p.reload(); if (!(await p.evaluate(() => PcaKit.store.get("right", []).length === PcaKit.questions.length && PcaKit.store.get("flowers") === 10))) bad.push("play: progress lost after reload"); await p.close(); };
+  if (shots) fs.mkdirSync(shots, { recursive: true });
+  await Promise.all([show(1920, 1080), show(1366, 768, shots), show(1280, 640), page(1366, 768), page(360, 740), play()]); await b.close();
+  console.log(bad.length ? [...new Set(bad)].slice(0, 60).join("\n") : "smoke ok"); process.exit(bad.length ? 1 : 0);
+})();
