@@ -1,0 +1,10 @@
+/* YCT 1 Lesson 4 on the class screen: each part opens with its picture under a red roof, on sky and grass */
+:root { --main: #1f7a46; --main-d: #165c34; --deep: #0f4a2a; --ink: #1c2a22; --pale: #fff4dc; --pale-d: #f6deb0; --accent: #ffcf3f; --soft: #4f5d54; --roof: #e8553d; --display: "Mali", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700 !important; }
+.s-cover { background: linear-gradient(180deg, #bfe6f5 0 64%, #8fd17b 64% 100%); }
+.s-cover > img { inset: 20vh auto auto 5vw; width: 52vw; height: calc(100% - 27vh); border: 2vh solid var(--pale); background: #fff; object-position: 50% 50%; border-radius: 1vh; box-shadow: 0 1.4vh 0 -.4vh rgba(15,74,42,.35); }
+.s-cover::before { content: ""; position: absolute; left: 3vw; width: 56vw; top: 6vh; height: 14vh; background: var(--roof); clip-path: polygon(50% 0, 100% 100%, 0 100%); z-index: 1; }
+.cv { inset: 0 0 0 60vw; background: none; color: var(--deep); flex-direction: column; justify-content: center; align-items: flex-start; gap: 3vh; padding: 0 3vw 0 1vw; } .cv rt { color: var(--deep); } .cv-zh { font-size: min(calc(12 * var(--u)), 7vw); } .is-long .cv-zh { font-size: min(calc(8.6 * var(--u)), 4.8vw); }
+.duo > .pic { border: 2vh solid var(--pale-d); border-radius: 1vh; background: #fff; }
+.s-chant .tw.is-long { font-size: calc(6.4 * var(--u)); line-height: 1.6; } .ch-all .tw { font-size: calc(4.2 * var(--u)); } .ch-all .is-on { background: var(--accent); color: var(--ink); border-radius: 1vh; } .ch-all .is-on rt { color: var(--ink); }
+.flower .r { fill: var(--pale-d); } .flower .o { fill: var(--pale-d); } .flower .w, .flower .d { fill: #fff; } .is-got .flower .r { fill: var(--roof); } .is-got .flower .o { fill: var(--main); } .is-got .flower .w { fill: var(--accent); }

@@ -1,0 +1,345 @@
+{
+ "unit": "yct1-lesson4-family",
+ "title": "YCT 1, Bài 4: 我家有四口人。",
+ "paper": "#fff4dc",
+ "ink": "#165c34",
+ "style": "Bright children's picture-book illustration, soft rounded shapes, gentle gouache texture, warm cosy light, friendly expressive faces, original character design, natural skin tones. Palette led by leaf green #1f7a46, cream #fff4dc, roof red #e8553d and sunny yellow #ffcf3f. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung (Tinh Tinh, Nguyệt Nguyệt, cô giáo) ở trang prompt nhân vật (reviews/_cast/) trước, rồi đưa làm ảnh tham chiếu.",
+  "Ảnh trong bài được đặt dưới một mái nhà đỏ, nên giữ người và đồ vật chính ở giữa, chừa một chút lề.",
+  "Các ảnh nhãn dán (bố, mẹ, anh, chị, em gái, chó, mèo) nên cùng một phong cách để trang mở đầu trông đồng đều."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1600,
+    1280
+   ],
+   "vi": "Ngôi nhà búp bê mở tường, cả nhà Tinh Tinh trong các phòng",
+   "use": "Trang mở đầu, màn hình bắt đầu, slide kết",
+   "p": "A big wooden dollhouse with its front wall swung open like a door, standing on green grass under a blue sky, red roof with a round attic window. In the six cosy rooms we see a little family: a father reading in the living room, a mother cooking in the kitchen, a big brother of about ten playing on the stairs, and {XINGXING} waving happily from the bedroom window. {YUEYUE} stands in front of the house on the grass, peeking in and smiling. Keep the important figures in the upper 70 percent of the picture."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cầu thang nhà Tinh Tinh, tấm ảnh gia đình trên tường",
+   "use": "Bài khóa 1 và bìa phần 1",
+   "p": "A cosy wooden staircase inside a house with patterned wallpaper. On the wall hangs a framed family photo of four friendly green-skinned aliens like {XINGXING}: a father, a mother, a big brother and {XINGXING} himself. {YUEYUE} stands on the stairs pointing at the photo with a curious face; {XINGXING} stands beside the frame and proudly points at the people in it."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Dã ngoại trên cỏ, Nguyệt Nguyệt và em gái",
+   "use": "Bài khóa 2 và bìa phần 2",
+   "p": "A sunny family picnic on a blue-and-white checked cloth in a park, sandwiches, fruit and a teapot. {XINGXING} sits on the cloth and asks something. {YUEYUE} smiles and points at her mother, who holds a smiling baby girl in her arms. Trees and a little hill behind."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Phòng khách nhà bạn nhỏ, chó Đậu Đậu và mèo Đa Đa",
+   "use": "Truyện 我的家 và bìa phần 3",
+   "p": "A warm living room: a mother and a father sit on a sofa and hug their little boy of about seven (round face, short black hair, red jumper). A small white puppy with one black ear plays with a ball of yarn on the rug, and an orange tabby kitten sits on the cabinet watching it."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp hát và giơ tranh vẽ gia đình",
+   "use": "Bìa phần 4 và phần luyện tập",
+   "p": "A bright classroom of six- to eight-year-old children standing in a happy line, each holding up a crayon drawing of their own family (drawn as simple stick people and houses, no writing), singing with mouths open. {YCTTEACHER} claps along at the side."
+  },
+  {
+   "n": "face-kid",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bạn nhỏ kể chuyện",
+   "use": "Ảnh đại diện trong truyện 我的家",
+   "p": "Head-and-shoulders portrait of a cheerful Chinese boy of about seven, round face, short black hair, red jumper, holding a small white puppy with one black ear. Plain warm-yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "guide",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Tinh Tinh, ảnh tách nền",
+   "use": "Nhân vật đứng cạnh phần ôn tập “Thắp đèn cửa sổ” (cần nền trong suốt)",
+   "p": "Full-body character cut-out of {XINGXING} standing and facing the viewer, holding a tiny glowing lantern in one hand and waving with the other, big smile. The whole body is visible with a little space around it. Transparent background (or plain pure white, to be removed), no shadow on the ground.",
+   "cut": true
+  },
+  {
+   "n": "w-jia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngôi nhà và cả gia đình",
+   "use": "Từ 家",
+   "p": "A small cosy house with a red roof and lit windows; in front of the door a father, a mother and two children hold hands and smile."
+  },
+  {
+   "n": "w-ji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn tay giơ ngón, đoán mấy",
+   "use": "Từ 几",
+   "p": "A child holds up one hand with three fingers raised and tilts the head with a curious questioning face, a thought cloud with a question shape (no letters) above."
+  },
+  {
+   "n": "w-kou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn cái miệng ăn cơm quanh bàn",
+   "use": "Từ 口",
+   "p": "A family of four around a round dinner table, each with a bowl of rice, all with big open mouths eating happily, seen from slightly above."
+  },
+  {
+   "n": "w-baba",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố bế con",
+   "use": "Từ 爸爸, nhãn dán trên trang mở đầu",
+   "p": "A friendly father in a blue checked shirt, waist up, lifting his small son up high, both laughing. The father is in the centre."
+  },
+  {
+   "n": "w-mama",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ ôm con",
+   "use": "Từ 妈妈, nhãn dán trên trang mở đầu",
+   "p": "A smiling mother in a green apron, waist up, hugging her little daughter who rides on her shoulders. The mother is in the centre."
+  },
+  {
+   "n": "w-gege",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Anh trai đá bóng",
+   "use": "Từ 哥哥, nhãn dán trên trang mở đầu",
+   "p": "A boy of about eleven in a yellow T-shirt kicking a football and grinning, a younger child cheering behind him. The older brother is in the centre."
+  },
+  {
+   "n": "w-he",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố và mẹ đứng cạnh nhau",
+   "use": "Từ 和, ngữ pháp 和",
+   "p": "A father and a mother standing side by side holding hands, with a small plus-shaped bunch of flowers between their hands, plain light background."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ ôm quả bóng",
+   "use": "Từ 有",
+   "p": "A happy little girl hugging a big red ball with both arms, showing it proudly."
+  },
+  {
+   "n": "w-meiyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bàn tay trống trơn",
+   "use": "Từ 没有, ngữ pháp 有 và 没有",
+   "p": "A little boy shows both empty palms and shrugs with a puzzled smile; an empty open box at his feet."
+  },
+  {
+   "n": "w-jiejie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chị gái vẫy tay",
+   "use": "Từ 姐姐, nhãn dán trên trang mở đầu",
+   "p": "A girl of about twelve with long hair, lilac T-shirt and a pink polka-dot skirt, waving and smiling, a smaller sibling holding her other hand. The older sister is in the centre."
+  },
+  {
+   "n": "w-meimei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em gái bé xíu",
+   "use": "Từ 妹妹, nhãn dán trên trang mở đầu",
+   "p": "A toddler girl of about two with tiny pigtails, sitting on a rug and clapping, an older child kneeling beside her. The little sister is in the centre."
+  },
+  {
+   "n": "w-ge",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một quả táo trên đĩa",
+   "use": "Từ 个, ngữ pháp 一个",
+   "p": "Exactly one big red apple in the middle of an empty white plate on a wooden table."
+  },
+  {
+   "n": "w-ai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ ôm mẹ, trái tim bay lên",
+   "use": "Từ 爱",
+   "p": "A child hugging a mother tightly with eyes closed and a big smile, a few small red hearts floating above them."
+  },
+  {
+   "n": "w-ye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn cùng giơ tay",
+   "use": "Từ 也, ngữ pháp 也",
+   "p": "Two children side by side; the first raises a hand happily, and the second raises a hand too, copying, both grinning."
+  },
+  {
+   "n": "w-xiaogou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chó Đậu Đậu",
+   "use": "Từ 小狗, nhãn dán trên trang mở đầu",
+   "p": "A small fluffy white puppy with one black ear and a red collar, sitting and wagging its tail, looking at the viewer."
+  },
+  {
+   "n": "w-xiaomao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo Đa Đa",
+   "use": "Từ 小猫, nhãn dán trên trang mở đầu",
+   "p": "A small orange tabby kitten with big green eyes sitting on a cushion, one paw raised as if waving."
+  },
+  {
+   "n": "w-zhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một chú chó và một chú mèo",
+   "use": "Từ 只",
+   "p": "Exactly one puppy and one kitten sitting next to each other on a rug, each with a little food bowl."
+  },
+  {
+   "n": "chant-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố xách cặp đi làm",
+   "use": "Bài hát, dòng 1",
+   "p": "A cheerful father in a blue checked shirt holding a brown briefcase, a child hugging his leg and looking up at him lovingly."
+  },
+  {
+   "n": "chant-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ nấu ăn",
+   "use": "Bài hát, dòng 2",
+   "p": "A smiling mother in a green checked apron stirring a pot of soup, a child beside her sniffing the good smell."
+  },
+  {
+   "n": "chant-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Anh trai đá bóng",
+   "use": "Bài hát, dòng 3",
+   "p": "A boy of about eleven in a yellow T-shirt and blue shorts kicking a football in the garden, his little brother cheering."
+  },
+  {
+   "n": "chant-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chị gái vẫy tay",
+   "use": "Bài hát, dòng 4",
+   "p": "A girl of about twelve with long hair in a lilac T-shirt and pink polka-dot skirt waving hello, holding a little sibling's hand."
+  },
+  {
+   "n": "chant-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ làm hình trái tim",
+   "use": "Bài hát, dòng 5 (我爱我的家)",
+   "p": "A boy in a striped green jumper making a big heart shape with both arms over his head, standing in front of a cosy house, beaming."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gia đình bốn người",
+   "use": "Nhìn hình nói câu 1 (sách trang 18, hình C)",
+   "p": "A family of four standing close together and smiling: father, mother and two daughters."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai chị em gái",
+   "use": "Nhìn hình nói câu 2 (sách trang 18, hình A)",
+   "p": "Two sisters standing side by side with arms around each other, the older about eleven, the younger about seven."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Anh trai cõng em trai",
+   "use": "Nhìn hình nói câu 3 (sách trang 18, hình B)",
+   "p": "An older boy carrying his younger brother piggyback, both laughing."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ vẫy tay tạm biệt",
+   "use": "Nhìn hình nói câu 4 (sách trang 18, hình D)",
+   "p": "A schoolboy with a backpack at the front door, turning back and waving goodbye to someone inside the house."
+  }
+ ]
+}
