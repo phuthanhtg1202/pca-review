@@ -1,0 +1,75 @@
+/* YCT 1 Lesson 12 (review): a treasure island. Turquoise sea, warm sand, sun yellow, coral, and wooden chests with brass corners.
+   Every picture sits on a sand card with a scalloped wave under it; the navigation is a row of round islands on a wavy strip. */
+:root { --main: #13806f; --main-d: #0f6b5c; --deep: #0b4d43; --ink: #12302b; --pale: #fff7e6; --pale-d: #fde7bf; --accent: #ffd166; --accent-d: #c99a1c; --coral: #ff7a59; --wood: #8a5a2b; --soft: #4d6b64;
+  --display: "Playpen Sans", "Andika", sans-serif;
+  --sea: radial-gradient(circle at 14% 20%, #b8f0e4 0 6%, transparent 6.5%), radial-gradient(circle at 86% 74%, #fff1c9 0 8%, transparent 8.5%), linear-gradient(180deg, #dff7f1, #fff7e6 78%);
+  --wave: radial-gradient(circle at 50% 0, transparent 13px, var(--main) 14px) 0 0 / 36px 18px repeat-x; }
+h2, h3, h4 { font-weight: 700; }
+/* the sand card: a picture in a thick sandy frame with a wave under it */
+.hs, .tt-hero { position: relative; margin: 0 0 30px; background: var(--pale-d); border: 12px solid var(--pale-d); border-radius: 30px 30px 18px 18px; box-shadow: 0 0 0 4px var(--wood), 0 10px 0 0 var(--deep); }
+.hs::after, .tt-hero::after { content: ""; position: absolute; left: -16px; right: -16px; bottom: -36px; height: 18px; background: var(--wave); }
+.hs img, .tt-hero img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 18px; }
+
+/* landing: the sea on the left, the beach board with the four chests on the right */
+.landing { background: var(--sea); color: var(--ink); min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding: 92px 0 48px; position: relative; }
+.landing::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: var(--wave); }
+.tt-in { width: min(1240px, 100% - 40px); margin-inline: auto; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 30px 46px; align-items: center; }
+.tt-text { display: grid; gap: 12px; } .tt-text h1 { font: 400 clamp(2.6rem, 5vw, 4rem)/1.4 var(--kai); color: var(--deep); } .tt-text h1 small { font: 700 1.4rem/1 var(--display); color: var(--main); } .tt-text p { font-size: 1.2rem; }
+.tt-beach { background: var(--pale); border-radius: 30px; padding: 20px 22px 22px; box-shadow: 0 0 0 4px var(--wood), 0 12px 0 0 var(--deep); display: grid; gap: 12px; background-image: radial-gradient(circle, rgba(138,90,43,.12) 1.5px, transparent 2px); background-size: 16px 16px; }
+.tt-beach h2 { font-size: 1.2rem; color: var(--deep); }
+
+/* a sorting board: shells to pick, chests to fill */
+.shells { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+.shell { width: 100%; display: grid; gap: 4px; justify-items: center; padding: 6px 6px 8px; border: 3px solid var(--wood); border-radius: 22px 22px 12px 12px; background: #fff; color: var(--ink); min-height: 48px; transition: transform .2s; }
+.shell img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 16px; } .shell > span { font-size: 1.1rem; line-height: 1.4; text-align: center; } .shell em { display: block; font: 400 .85rem/1.2 var(--read); color: var(--soft); font-style: normal; }
+.shell[aria-pressed="true"] { transform: translateY(-6px) rotate(-2deg); border-color: var(--coral); box-shadow: 0 0 0 4px var(--accent); }
+.sb-all { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-weight: 700; color: var(--deep); } .sb-all p { margin: 0; }
+.chests { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; } .sort .chests { grid-template-columns: repeat(2, 1fr); max-width: 720px; }
+.chest { width: 100%; min-height: 150px; display: grid; justify-items: center; align-content: start; gap: 2px; padding: 8px 8px 10px; border: 0; border-radius: 16px; background: linear-gradient(180deg, #b07a43, var(--wood)); color: #fff; box-shadow: inset 0 0 0 4px var(--accent-d), 0 6px 0 0 #5a3a1a; }
+.chest .flower { width: 46px; height: 46px; } .chest .b { fill: #6b4420; } .chest .w { fill: var(--accent); } .chest .t { fill: var(--accent-d); }
+.chest b { font-size: 1.05rem; line-height: 1.2; text-align: center; } .chest small { font-size: .8rem; opacity: .85; }
+.chest .in { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin-top: 6px; } .chest .in img { width: 38px; height: 38px; object-fit: cover; border-radius: 10px; border: 2px solid var(--accent); background: #fff; }
+.chest:hover { box-shadow: inset 0 0 0 4px var(--accent), 0 6px 0 0 #5a3a1a; }
+.sb-say { margin: 12px 0 0; min-height: 1.8em; font-size: 1.15rem; font-weight: 700; color: var(--deep); }
+
+/* the islands */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 10px; justify-content: safe center; padding: 10px 20px 24px; background: var(--main); overflow-x: auto; scrollbar-width: none; }
+.table::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: radial-gradient(circle at 50% 100%, #fff 0 9px, transparent 10px) 0 0 / 28px 12px repeat-x; opacity: .35; } html { scroll-padding-top: 168px; }
+.table a { flex: none; width: 128px; display: grid; justify-items: center; gap: 4px; text-align: center; color: #fff; text-decoration: none; line-height: 1.2; }
+.isle { position: relative; width: 78px; height: 78px; border-radius: 50%; border: 5px solid var(--pale-d); background: var(--accent); overflow: hidden; box-shadow: 0 0 0 3px #2f9a87; } .isle img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .3; }
+.isle b { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; font-size: 1rem; line-height: 1.1; padding: 4px; color: var(--ink); }
+.isle.i1 { background: #ffb59f; } .isle.i2 { background: #c7ecc9; }
+.table .nm { font-size: .9rem; } .table time { font-size: .95rem; color: var(--accent); }
+.table [aria-current] .isle { border-color: #fff; box-shadow: 0 0 0 5px var(--coral); } .table [aria-current] .nm { font-weight: 700; } .table a:hover .isle { border-color: #fff; }
+
+/* lesson header */
+.l-head { background: var(--sea); color: var(--ink); padding: 40px 0 60px; } .l-head .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: 56px; align-items: center; }
+.l-head h2 { font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.15; margin-bottom: 14px; color: var(--deep); } .l-head p { font-size: 1.2rem; max-width: 40ch; }
+
+/* talk and words */
+.bubbles li:nth-child(even) { grid-template-columns: 1fr 84px; } .bubbles li:nth-child(even) img { order: 2; } .bubbles li:nth-child(even) > div { justify-items: end; text-align: right; } .bubbles li:nth-child(even) .bubble { border-radius: 22px 6px 22px 22px; } .bubbles li { max-width: 880px; } .bubbles li:nth-child(even) { justify-self: end; }
+.is-letter .bubbles li:nth-child(even) { grid-template-columns: 84px 1fr; justify-self: start; } .is-letter .bubbles li:nth-child(even) img { order: 0; } .is-letter .bubbles li:nth-child(even) > div { justify-items: start; text-align: left; }
+.bubbles img { border-radius: 50%; box-shadow: 0 0 0 5px var(--accent); } .is-on img { box-shadow: 0 0 0 6px var(--coral) !important; }
+.ws-list button { border-radius: 20px 20px 10px 10px; } .ws-list [aria-pressed="true"] { box-shadow: inset 0 -6px 0 var(--accent); } .ws-pic { border: 12px solid var(--pale-d); border-radius: 26px; background: var(--pale-d); box-shadow: 0 0 0 4px var(--wood); }
+
+/* the six picture cards */
+.ask .cards { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.ask .cards li { background: #fff; border-radius: 20px; padding: 10px 12px 14px; display: grid; gap: 8px; align-content: start; box-shadow: 0 0 0 3px var(--wood), 0 6px 0 0 var(--deep); }
+.ask .cards img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 14px; } .ak-w { margin: 0; font-size: 1.6rem; line-height: 1.5; } .ak-w .vi { font-size: 1rem; }
+.ak-q { justify-self: start; min-height: 44px; padding: 4px 16px; border-radius: 999px; border: 3px solid var(--main); background: var(--pale); color: var(--deep); font-weight: 700; }
+.ak-qa p { margin: 0 0 6px; } .ak-qa .ch-zh, .notrue .ch-zh { border: 0; background: none; padding: 0; text-align: left; font-size: 1.35rem; line-height: 1.7; color: var(--ink); min-height: 44px; } .ak-a .ch-zh { color: var(--main-d); }
+
+/* the picture that is not true */
+.nt { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.nt button { position: relative; width: 100%; padding: 8px; border: 4px solid var(--wood); border-radius: 18px; background: var(--pale); } .nt img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 12px; }
+.nt b { position: absolute; top: 2px; left: 2px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--main); color: #fff; font-size: 1.2rem; }
+.nt .is-right { border-color: var(--ok); box-shadow: 0 0 0 4px var(--ok); } .nt .is-wrong { border-color: #b3261e; opacity: .75; } .nt-v { margin: 8px 0 0; min-height: 1.6em; font-weight: 700; color: var(--deep); }
+
+.flower .b { fill: var(--pale-d); } .flower .w { fill: #fff; } .flower .t { fill: var(--pale-d); } .is-got .flower .b { fill: var(--wood); } .is-got .flower .w { fill: var(--accent); } .is-got .flower .t { fill: var(--accent-d); } .is-at .flower .b { fill: var(--main); }
+@media (max-width: 1100px) { .tt-in { grid-template-columns: 1fr; } .tt-text { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; column-gap: 30px; } .tt-hero { grid-row: 1 / 5; } .ask .cards { grid-template-columns: repeat(2, 1fr); } .nt { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 860px) {
+  .landing { padding-top: 76px; } .tt-text { grid-template-columns: 1fr; } .tt-hero { grid-row: auto; } .chests { grid-template-columns: repeat(2, 1fr); } .shells { grid-template-columns: repeat(3, 1fr); }
+  .table { justify-content: flex-start; } .table a { width: 112px; } .l-head { padding: 22px 0 44px; } .l-head .wrap { grid-template-columns: 1fr; gap: 16px; } .bubbles li:nth-child(even) { grid-template-columns: 1fr 58px; }
+}
+@media (max-width: 520px) { .ask .cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .shell { transition: none; } }
