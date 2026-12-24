@@ -1,0 +1,58 @@
+/* YCT 1 Lesson 3: a wax museum. Red velvet, gold picture frames, cream walls and a camera flash.
+   main/deep/pale/accent restyle ../_kit/review-base.css; t1–t4 stay the tone colours. */
+:root { --main: #b0322f; --main-d: #8a2320; --deep: #4a1418; --ink: #2a1414; --pale: #fff3e2; --pale-d: #f3d9bb; --accent: #f2b632; --accent-d: #c98d12; --soft: #6b4a42; --teal: #2a9d8f;
+  --display: "Baloo 2", "Arial Rounded MT Bold", sans-serif;
+  --velvet: repeating-linear-gradient(90deg, rgba(0,0,0,.22) 0 6px, rgba(255,255,255,.05) 6px 22px, rgba(0,0,0,.12) 22px 34px), linear-gradient(#8a2320, #5e1517);
+  --gold: linear-gradient(135deg, #f8d77a, #d99b1d 45%, #f6cf62 60%, #b7800f); }
+h2, h3, h4 { font-weight: 800; }
+
+/* landing: the hero picture between two velvet curtains, a ticket and a camera */
+.landing { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; background: var(--deep); isolation: isolate; }
+.land-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.curtain { position: absolute; top: 0; bottom: 0; width: 13vw; max-width: 190px; background: var(--velvet); z-index: -1; box-shadow: 0 0 40px rgba(0,0,0,.45); animation: open 1.4s ease-out both; }
+.curtain.is-l { left: 0; border-bottom-right-radius: 70% 22%; } .curtain.is-r { right: 0; border-bottom-left-radius: 70% 22%; transform-origin: right; }
+@keyframes open { from { width: 50vw; max-width: 50vw; } }
+.land-in { width: min(1160px, 100% - 40px); margin: 0 auto clamp(20px, 5vh, 48px); display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; }
+.ticket { position: relative; background: var(--pale); color: var(--ink); border-radius: 18px; padding: 26px 34px 28px; display: grid; gap: 10px; max-width: 640px; box-shadow: 0 16px 50px rgba(42,20,20,.45);
+  -webkit-mask: radial-gradient(circle 16px at 0 50%, transparent 15px, #000 16px) left / 51% 100% no-repeat, radial-gradient(circle 16px at 100% 50%, transparent 15px, #000 16px) right / 51% 100% no-repeat;
+          mask: radial-gradient(circle 16px at 0 50%, transparent 15px, #000 16px) left / 51% 100% no-repeat, radial-gradient(circle 16px at 100% 50%, transparent 15px, #000 16px) right / 51% 100% no-repeat; }
+.ticket::before { content: ""; position: absolute; inset: 9px; border: 2px dashed var(--accent-d); border-radius: 12px; pointer-events: none; }
+.tk-top { font-weight: 700; color: var(--main-d); display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; } .tk-top .zh { font-size: 1.4rem; }
+.ticket h1 { font: 400 clamp(3rem, 8vw, 5.6rem)/1.35 var(--kai); color: var(--main); } .tk-vi { font: 800 1.5rem/1.2 var(--display); color: var(--deep); } .ticket > p:not([class]) { font-size: 1.15rem; max-width: 44ch; }
+.snap { display: grid; justify-items: center; gap: 2px; width: clamp(170px, 20vw, 230px); padding: 22px 14px 16px; border: 0; border-radius: 24px; background: var(--gold); color: var(--deep); box-shadow: 0 14px 40px rgba(42,20,20,.45); transition: transform .15s; }
+.snap:hover { transform: rotate(-3deg) scale(1.03); } .snap:active { transform: scale(.96); }
+.cam { width: 96px; } .cam rect { fill: var(--deep); } .cam .lens { fill: var(--pale); } .cam .glass { fill: var(--teal); } .cam .dot { fill: var(--accent); }
+.snap b { font: 400 3.2rem/1.1 var(--kai); } .snap .py { font-size: 1.3rem; font-weight: 700; } .snap small { font-size: .95rem; }
+body::after { content: ""; position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 60; }
+body.is-flash::after { animation: flash .7s ease-out; } @keyframes flash { 0% { opacity: .95; } 100% { opacity: 0; } }
+
+/* rooms as gold-framed plaques */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 12px; justify-content: safe center; padding: 10px 16px; background: var(--velvet); border-bottom: 4px solid var(--accent-d); overflow-x: auto; scrollbar-width: none; } html { scroll-padding-top: 120px; }
+.table a { flex: none; display: grid; justify-items: center; min-width: 118px; padding: 8px 14px 9px; border-radius: 10px; background: var(--pale); color: var(--ink); text-decoration: none; line-height: 1.2; box-shadow: inset 0 0 0 4px #d99b1d, inset 0 0 0 6px #f8d77a; }
+.table time { font: 800 .95rem/1.2 var(--display); color: var(--main-d); } .table b { font-size: 1.35rem; } .table span { font-size: .85rem; color: var(--soft); text-align: center; max-width: 14ch; }
+.table a:hover:not([aria-current]) { transform: translateY(-2px); } .table [aria-current] { background: var(--accent); } .table [aria-current] time, .table [aria-current] span { color: var(--deep); }
+
+/* a lesson opens on a framed picture and its plaque, behind a velvet rope */
+.l-head { background: var(--velvet); color: #fff; padding: 40px 0 0; } .hd { display: grid; grid-template-columns: 1.3fr 1fr; gap: 34px; align-items: center; padding-bottom: 34px; }
+.frame { padding: 14px; background: var(--gold); border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.45); } .frame img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 4px solid var(--deep); }
+.plaque { display: grid; gap: 10px; } .pl-room { font: 800 1.1rem/1.2 var(--display); color: var(--accent); } .pl-room b { font-size: 1.35rem; font-weight: 400; }
+.l-head h2 { font-size: clamp(2rem, 4.4vw, 3.3rem); } .l-head p { font-size: 1.2rem; } .l-head rt { color: #fff; }
+.rope { height: 26px; background: radial-gradient(circle 10px at 10px 50%, var(--accent) 9px, transparent 10px) 0 0 / 140px 100% repeat-x, linear-gradient(transparent 9px, #d99b1d 9px 17px, transparent 17px); background-color: var(--deep); }
+
+/* the song corner */
+.song { background: var(--velvet); } .song .lead { color: #fff; max-width: 62ch; margin-bottom: 18px; } .song ol { grid-template-columns: 1fr; gap: 12px; } .song li:last-child .tw-zh { color: var(--accent); }
+
+/* talk: the child's lines in teal, everyone's line in gold */
+.bubbles li[data-by="yueyue"] .bubble { background: var(--teal); color: #fff; } .bubbles li[data-by="yueyue"] .bubble rt { color: #fff; }
+.bubbles li[data-by="dajia"] .bubble { background: var(--accent); }
+
+/* the badge: an instant photo */
+.flower .o { fill: #fff; stroke: var(--pale-d); stroke-width: 2; } .flower .i { fill: var(--pale); stroke: none; } .flower .p { fill: var(--pale-d); stroke: none; }
+.is-got .flower { transform: rotate(-6deg); } .is-got .flower .i { fill: var(--teal); } .is-got .flower .p { fill: var(--accent); } .is-got .flower .o { stroke: var(--accent-d); }
+.is-at .flower .o { stroke: var(--deep); stroke-width: 2.5; }
+
+@media (max-width: 860px) {
+  .land-in { grid-template-columns: 1fr; justify-items: center; } .ticket { padding: 22px 24px; } .snap { grid-template-columns: auto auto; align-items: center; width: auto; gap: 4px 12px; padding: 12px 20px; } .snap small { grid-column: 1 / -1; } .cam { width: 64px; grid-row: span 2; }
+  .curtain { width: 9vw; } .hd { grid-template-columns: 1fr; gap: 20px; } .table a { min-width: 100px; }
+}
+@media (prefers-reduced-motion: reduce) { .curtain { animation: none; } body.is-flash::after { animation: none; } }
