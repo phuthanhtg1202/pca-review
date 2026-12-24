@@ -148,5 +148,15 @@ window.PCA_ART = [
 "vi": "Anh phục vụ",
 "use": "Bài 13",
 "t": "Head-and-shoulders portrait of the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm), polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-grandpa",
+"s": [
+600,
+600
+],
+"vi": "Ông Lưu (刘爷爷), bố của Lưu Minh",
+"use": "Ảnh đại diện trong bài khóa HSK 2",
+"t": "Head-and-shoulders portrait of Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt), hearty laugh, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

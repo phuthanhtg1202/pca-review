@@ -23,7 +23,8 @@
   "HU": "Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt)",
   "SELLER": "the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear)",
   "WAITRESS": "the waitress (a Chinese woman about 25, hair in a neat bun, small pearl earrings, white blouse, burgundy half apron, small notepad)",
-  "WAITER": "the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm)"
+  "WAITER": "the waiter (a Chinese man about 28, short neat black hair, slim face, white shirt with rolled sleeves, burgundy apron, tea towel over his arm)",
+  "GRANDPA": "Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt)"
  },
  "art": [
   {
@@ -175,6 +176,16 @@
    "vi": "Anh phục vụ",
    "use": "Bài 13",
    "p": "Head-and-shoulders portrait of {WAITER}, polite friendly smile, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-grandpa",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ông Lưu (刘爷爷), bố của Lưu Minh",
+   "use": "Ảnh đại diện trong bài khóa HSK 2",
+   "p": "Head-and-shoulders portrait of {GRANDPA}, hearty laugh, plain soft apricot background, centred so it still works when cropped to a circle."
   }
  ]
 }

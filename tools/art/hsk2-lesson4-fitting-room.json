@@ -1,0 +1,32 @@
+{
+ "unit": "hsk2-lesson4-fitting-room", "title": "HSK 2, Bài 4: 你穿红色的很好看", "paper": "#f6d3da", "ink": "#3a0716",
+ "style": "Fashion-sketch watercolour: loose confident ink lines, transparent washes, generous white, fabrics with visible folds, lively original characters. Palette led by crimson #a8103a, blush #ffc9d2 and mint #9fe3c4, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tags and signs stay blank.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh hiện trong khung gương vòm, nên để đầu người thấp hơn mép trên khoảng một phần tư ảnh."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Hai mẹ con xách túi đồ ra về", "use": "Phần ôn tập, slide kết", "p": "{XIAOXUE} in new red trousers with a green schoolbag twirls in front of a mall mirror, {YIXUE} claps with shopping bags on her arm."},
+  {"n": "scene-1", "s": [1200, 1200], "vi": "Trước cửa trung tâm mới mở", "use": "Mở đầu và bài khóa 1", "p": "{XIAOXUE} points up at a brand-new shopping mall with balloons at the entrance, {YIXUE} beside her looks up. Faces below the top quarter."},
+  {"n": "scene-2", "s": [1200, 1200], "vi": "Quần trắng hay quần đỏ", "use": "Mở đầu và bài khóa 2", "p": "In a clothes shop {XIAOXUE} holds white trousers, {YIXUE} holds up red ones on a hanger and smiles. Faces below the top quarter."},
+  {"n": "scene-3", "s": [1200, 1200], "vi": "Hàng cặp sách nhiều màu", "use": "Mở đầu và bài khóa 3", "p": "{XIAOXUE} and {YIXUE} in front of a wall of schoolbags in red, green and black, she reaches for the green one. Faces below the top quarter."},
+  {"n": "scene-4", "s": [1200, 1200], "vi": "Viết nhật ký buổi tối", "use": "Mở đầu và bài khóa 4", "p": "{XIAOXUE} writes in a diary at her desk under a lamp, new red trousers over the chair, green schoolbag on the floor. Face below the top quarter."},
+  {"n": "w-guo", "s": [1200, 900], "vi": "Ảnh kỷ niệm các chuyến đi", "use": "Từ 过, ngữ pháp", "p": "A traveller proudly shows a wall of photos of places she has visited: a wall, a tower, a beach."},
+  {"n": "w-shangchang", "s": [1200, 900], "vi": "Trung tâm thương mại", "use": "Từ 商场", "p": "Inside a bright shopping mall, several floors, escalators, people with bags, blank signs."},
+  {"n": "w-jinqu", "s": [1200, 900], "vi": "Bước vào cửa kính", "use": "Từ 进去", "p": "Seen from outside, two people walk away from us through a glass door into a building."},
+  {"n": "w-tiao", "s": [1200, 900], "vi": "Quần, khăn, con cá", "use": "Từ 条", "p": "Long thin things in a row: trousers, a scarf, a river, a fish."},
+  {"n": "w-kuzi", "s": [1200, 900], "vi": "Quần bò trên móc", "use": "Từ 裤子, khởi động", "p": "Blue jeans on a hanger in front of folded trousers."},
+  {"n": "w-baise", "s": [1200, 900], "vi": "Áo trắng, hoa trắng", "use": "Từ 白色", "p": "A white shirt, a white cup and white flowers on pale grey."},
+  {"n": "w-yinwei", "s": [1200, 900], "vi": "Trời mưa nên ở nhà", "use": "Từ 因为, ngữ pháp", "p": "A two-part picture joined by an arrow: heavy rain on the left, a boy stays home with a book on the right."},
+  {"n": "w-shi", "s": [1200, 900], "vi": "Thử giày", "use": "Từ 试", "p": "A girl tries on one shoe in a shop and looks at it in a low mirror."},
+  {"n": "w-hongse", "s": [1200, 900], "vi": "Váy đỏ, táo đỏ", "use": "Từ 红色", "p": "A red dress, a red apple and a red lantern."},
+  {"n": "w-suoyi", "s": [1200, 900], "vi": "Quên ô nên ướt", "use": "Từ 所以", "p": "An umbrella left at home by the door, then its owner soaked in the rain, two joined scenes."},
+  {"n": "w-shubao", "s": [1200, 900], "vi": "Cặp sách", "use": "Từ 书包, khởi động", "p": "A sturdy blue schoolbag with side pockets on white."},
+  {"n": "w-guoqu", "s": [1200, 900], "vi": "Dắt con qua đường", "use": "Từ 过去, khởi động", "p": "Seen from behind, a parent leads a child over a zebra crossing, away from us."},
+  {"n": "w-lvse", "s": [1200, 900], "vi": "Lá xanh, ô xanh", "use": "Từ 绿色, ngữ pháp", "p": "Green leaves, a green umbrella and a green schoolbag."},
+  {"n": "w-heise", "s": [1200, 900], "vi": "Mèo đen, giày đen", "use": "Từ 黑色", "p": "A black cat sits beside black shoes and a black hat."},
+  {"n": "w-geng", "s": [1200, 900], "vi": "Hai chồng sách, một cao hơn", "use": "Từ 更", "p": "A boy with a tall pile of books looks at a girl with an even taller pile."},
+  {"n": "w-yanse", "s": [1200, 900], "vi": "Các hộp sơn màu", "use": "Từ 颜色, khởi động", "p": "Open paint tins in many bright colours seen from above."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Chụp ảnh ở Thiên Đàn", "use": "Nhìn hình nói câu", "p": "Two foreign women take a selfie in front of the Temple of Heaven."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Cặp đen và cặp đỏ", "use": "Nhìn hình nói câu", "p": "Two children, only hands and legs visible, one holds a black schoolbag, one a red schoolbag."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Nằm ốm trên giường", "use": "Nhìn hình nói câu", "p": "A woman lies in bed with a cooling cloth on her forehead, a phone and tissues beside her."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Chỉ sang bên kia đường", "use": "Nhìn hình nói câu", "p": "On a pavement a Chinese woman points across the street to a school building, a friend with a phone looks there."}
+ ]
+}
