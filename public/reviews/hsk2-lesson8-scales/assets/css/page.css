@@ -15,7 +15,7 @@ h1, h2, h3, h4 { font-weight: 700; }
 
 .l-head { background: linear-gradient(90deg, #eaecc0 50%, #ffc2d1 50%); display: grid; grid-template-columns: 1fr minmax(0, 760px) 1fr; align-items: center; gap: 28px; padding: 34px 28px 0; } .l-head img { width: 100%; height: min(62vh, 560px); object-fit: cover; display: block; border-radius: 400px 400px 0 0; } .l-t { text-align: right; } .l-t h2 { font-size: clamp(2rem, 3.200vw, 3.100rem); line-height: 1.200; } .l-u p { font-size: 1.150rem; max-width: 20ch; }
 .h3 h3 { font-size: 1.950rem; }
-.ws-list button { border: 0; border-radius: 10px; min-height: 58px; } .ws-list [aria-pressed="true"] { background: var(--accent); } .ws-list [aria-pressed="true"] :is(rt, .vi) { color: var(--ink); } .ws-pic img { border-radius: 12px; }
+.ws-list button { border: 0; border-radius: 10px; min-height: 58px; } .ws-list [aria-pressed="true"] { background: var(--accent); color: var(--ink); } .ws-list [aria-pressed="true"] :is(rt, .vi) { color: var(--ink); } .ws-pic img { border-radius: 12px; }
 .on-pale .bubbles li:nth-child(even) .bubble { background: var(--accent); } .on-pale .bubbles li:nth-child(even) .bubble rt { color: var(--ink); } .is-letter .bubbles li:nth-child(even) .bubble { background: none; }
 .flower .o { fill: var(--pale-d); } .flower .p { fill: #fff; } .is-got .flower .o { fill: #a9781a; } .is-got .flower .p { fill: #d9a521; } .is-at .flower .o { fill: var(--main); }
 @media (prefers-reduced-motion: reduce) { .bm, .pn { transition: none; } }

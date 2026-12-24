@@ -1,0 +1,28 @@
+{
+ "unit": "hsk2-lesson14-lanterns", "title": "HSK 2, Bài 14: 一个人过年多没意思啊", "paper": "#ffd9c4", "ink": "#4a0705",
+ "style": "Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh bị khoét hai góc bên trái, nên để người ở giữa và bên phải."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Cả nhà cùng ăn Tết", "use": "Phần ôn tập, slide kết", "p": "{WANG}, {TONGLE}, {LIWEN} and a neighbour family with a little girl share a New Year dinner under red lanterns, fireworks outside."},
+  {"n": "scene-1", "s": [1920, 1080], "vi": "Người lạ dưới nhà", "use": "Mở đầu và bài khóa 1", "p": "Dusk street: {LIWEN} points ahead, {WANG} squints, at the foot of an apartment building stands a man in black with a black bag, seen from afar."},
+  {"n": "scene-2", "s": [1920, 1080], "vi": "Bất ngờ gặp nhau", "use": "Mở đầu và bài khóa 2", "p": "In front of a building with lanterns {WANG} holds the hands of {TONGLE} with joy, {LIWEN} smiles beside them."},
+  {"n": "scene-3", "s": [1920, 1080], "vi": "Trong nhà mới", "use": "Mở đầu và bài khóa 3", "p": "Bright living room: {TONGLE} looks around impressed, {WANG} shows him the room, a little girl peeks in at the door."},
+  {"n": "scene-4", "s": [1920, 1080], "vi": "Viết nhật ký kể về anh ấy", "use": "Mở đầu và bài khóa 4", "p": "{WANG} writes in a diary with a dreamy smile, a small framed photo of {TONGLE} singing stands on the desk."},
+  {"n": "w-zhan", "s": [1200, 900], "vi": "Hai người đứng ở cửa", "use": "Từ 站, ngữ pháp", "p": "Two people stand side by side in front of a door."},
+  {"n": "w-bao", "s": [1200, 900], "vi": "Chiếc túi đen", "use": "Từ 包, khởi động", "p": "A black leather handbag stands on a stone step."},
+  {"n": "w-guonian", "s": [1200, 900], "vi": "Bữa cơm ngày Tết", "use": "Từ 过年", "p": "A family makes dumplings together, red paper cuttings on the window."},
+  {"n": "w-meiyisi", "s": [1200, 900], "vi": "Một mình buồn chán", "use": "Từ 没意思, ngữ pháp", "p": "A man alone at a table rests his chin on his hand, one bowl in front of him, a lantern behind."},
+  {"n": "w-wei", "s": [1200, 900], "vi": "Mời khách vào bàn", "use": "Từ 位", "p": "A waiter politely shows a table to two guests with an open hand."},
+  {"n": "w-qianmian", "s": [1200, 900], "vi": "Phía trước kìa", "use": "Từ 前面", "p": "A girl on a street points straight ahead to a building at the end of the road."},
+  {"n": "w-fangzi", "s": [1200, 900], "vi": "Ngôi nhà", "use": "Từ 房子", "p": "A two-storey house with a tiled roof, a garden and an open gate."},
+  {"n": "w-xiaohair", "s": [1200, 900], "vi": "Em bé cười", "use": "Từ 小孩儿", "p": "A toddler sits on the grass and laughs, holding a wooden toy."},
+  {"n": "w-nvhair", "s": [1200, 900], "vi": "Bé gái chạy lên cầu thang", "use": "Từ 女孩儿, khởi động, ngữ pháp", "p": "A girl of seven with two buns runs up a staircase, laughing."},
+  {"n": "w-xing", "s": [1200, 900], "vi": "Thẻ tên để trống", "use": "Từ 姓", "p": "A man bows slightly and hands over a blank business card with both hands."},
+  {"n": "w-yanjing", "s": [1200, 900], "vi": "Đôi mắt to", "use": "Từ 眼睛, khởi động", "p": "Close-up of two big bright brown eyes with long lashes."},
+  {"n": "w-tiaowu", "s": [1200, 900], "vi": "Nhảy múa", "use": "Từ 跳舞, khởi động", "p": "A couple dances, her wide skirt spins in a circle."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Đứng lên hát trước lớp", "use": "Nhìn hình nói câu", "p": "A girl in a red dress stands and sings in front of a blackboard, classmates listen."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Chơi siêu nhân cùng bạn", "use": "Nhìn hình nói câu", "p": "Four children with colourful capes run across a meadow with open arms."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Quyển vở vẽ ngôi nhà", "use": "Nhìn hình nói câu", "p": "A boy in a library shows an open notebook with a crayon drawing of a house."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Cả nhà đứng trước nhà", "use": "Nhìn hình nói câu", "p": "A family of four stands in front of a big house with a garage and a lawn."}
+ ]
+}

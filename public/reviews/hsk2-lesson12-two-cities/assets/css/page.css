@@ -15,7 +15,7 @@ h1, h2, h3, h4 { font-weight: 700; }
 
 .l-head { position: relative; background: var(--pale); } .l-head img { display: block; width: 100%; height: min(66vh, 580px); object-fit: cover; object-position: 50% 35%; } .l-s { position: absolute; left: 0; bottom: 74px; width: 100%; height: 150px; } .l-s path { fill: #fff; } .l-t { position: relative; background: #fff; margin-top: -40px; min-height: 110px; padding: 0 max(28px, calc(50vw - 600px)) 18px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 30px; } .l-t h2 { font-size: clamp(2.100rem, 4vw, 3.700rem); line-height: 1.250; } .l-t p { font-size: 1.120rem; }
 .h3 h3 { font-size: 1.700rem; }
-.ws-list button { border: 0; border-radius: 22px; min-height: 58px; } .ws-list [aria-pressed="true"] { background: var(--accent); } .ws-list [aria-pressed="true"] :is(rt, .vi) { color: var(--ink); } .ws-pic img { border-radius: 140px 140px 10px 10px; }
+.ws-list button { border: 0; border-radius: 22px; min-height: 58px; } .ws-list [aria-pressed="true"] { background: var(--accent); color: var(--ink); } .ws-list [aria-pressed="true"] :is(rt, .vi) { color: var(--ink); } .ws-pic img { border-radius: 140px 140px 10px 10px; }
 .on-pale .bubbles li:nth-child(even) .bubble { background: #ffd9ae; } .on-pale .bubbles li:nth-child(even) .bubble rt { color: var(--ink); } .is-letter .bubbles li:nth-child(even) .bubble { background: none; }
 .flower .o { fill: var(--pale-d); } .flower .p { fill: #fff; } .is-got .flower .o { fill: #ffc43d; } .is-got .flower .p { fill: #ff9d2e; } .is-at .flower .o { fill: var(--main); }
 @media (max-width: 1080px) { .table { justify-content: start; overflow-x: auto; scrollbar-width: none; } .table a { flex: none; padding-inline: 18px; } }

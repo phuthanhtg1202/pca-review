@@ -64,7 +64,8 @@
           ["anni", "学会了，没有问题。", "Thuộc rồi ạ, không vấn đề gì."],
           ["wang", "好。现在我来说，你们在本子上面写。", "Tốt. Bây giờ cô đọc, các em viết vào vở."],
           ["wang", "同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。", "Các em ơi, chữ 间 trong 洗手间 viết sai rồi, bên trong là 日, không phải 口."],
-          ["jiayue", "“日”比“口”多一笔，写“口”就是“问题”的“问”了。", "日 hơn 口 một nét, viết 口 thì thành chữ 问 trong 问题 rồi."],
+          ["jiayue", "“日”比“口”多一笔。", "日 hơn 口 một nét."],
+          ["jiayue", "写“口”就是“问题”的“问”了。", "Viết 口 thì thành chữ 问 trong 问题 rồi."],
           ["wang", "没错，你说得很对。", "Đúng vậy, em nói rất đúng."],
         ],
         words: [
@@ -158,7 +159,7 @@
         { time: "Đầu giờ", vi: "Nói năm mới sắp đến.", a: "新年就要到了。", o: ["新年到要就了。", "就要新年到了。"] },
         { time: "Tiệm hoa", vi: "Nói mong tiệm vẫn còn hoa đẹp.", a: "希望花店还有漂亮的花。", o: ["希望花店还是漂亮的花。", "花店希望漂亮还有花。"] },
         { time: "Trao hoa", vi: "Nói chúng em tặng cô hoa.", a: "我们送给您花。", o: ["我们送给花您。", "我们给送您花。"] },
-        { time: "Giờ chính tả", vi: "Nói 日 hơn 口 một nét.", a: "“日”比“口”多一笔。", o: ["“日”比“口”一笔多。", "“口”比“日”多一笔。"] },
+        { time: "Giờ chính tả", vi: "Nói 日 hơn 口 một nét.", a: "日比口多一笔。", o: ["日比口一笔多。", "口比日多一笔。"] },
         { time: "Mua vở", vi: "Nói quyển này đắt hơn một chút.", a: "这个比那个贵一点儿。", o: ["这个比那个有点儿贵。", "这个比那个一点儿贵。"] },
         { time: "Tan học", vi: "Chúc mọi người năm mới vui vẻ.", a: "新年快乐！", o: ["快乐新年！", "新年高兴地！"] },
       ],
