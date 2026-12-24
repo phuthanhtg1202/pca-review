@@ -21,7 +21,7 @@ for u in R.iterdir():
     au="window.PCA_AUDIO=(()=>{const d="+json.dumps([b64(u/x,"audio/mpeg") for x in f])+",m="+json.dumps({k:f.index(v) for k,v in m.items()},ensure_ascii=False)+";for(const k in m)m[k]=d[m[k]];return m})();\n"
     (j/"unit.js").write_text("window.PCA_FACES="+json.dumps(faces)+";\n"+s+au+(j/"strokes.js").read_text()); (j/"audio.js").unlink(); (j/"strokes.js").unlink(); shutil.rmtree(u/"assets/audio")
     for x in ("page.js","present.js"):
-        q=j/x; q.write_text(re.sub(r'"assets/img/([\w-]+)\.webp"',r'PCA_PICS["\1"]',q.read_text()))
+        q=j/x; q.write_text(re.sub(r'assets/img/\$\{(\w+)\}\.webp',r'${PCA_PICS[\1]}',re.sub(r'"assets/img/([\w-]+)\.webp"',r'PCA_PICS["\1"]',q.read_text())))
     for x in ("index.html","present.html"):
         q=u/x; q.write_text(q.read_text().replace('  <script src="assets/js/audio.js"></script>\n  <script src="assets/js/strokes.js"></script>\n','').replace('<script src="assets/js/unit.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/unit.js">'))
 used="".join(p.read_text() for p in O.rglob("fonts.css"))
@@ -29,5 +29,14 @@ for c in (R/"_kit/fonts").glob("*.css"):
     if c.name not in used:
         [x.unlink() for x in (R/"_kit/fonts").glob(c.stem+"-*.woff2")]; c.unlink()
 for x in list(O.rglob("ART-PROMPTS.md"))+list(O.rglob(".blank.json"))+list(O.rglob("*.LICENSE.txt")): x.unlink()
+# few files: small styles and scripts go into the page, kit fonts into their css
+for c in (R/"_kit/fonts").glob("*.css"): c.write_text(re.sub(r'url\("?([\w-]+\.woff2)"?\)',lambda k:"url("+b64(c.parent/k[1],"font/woff2")+")",c.read_text()))
+for x in (R/"_kit/fonts").glob("*.woff2"): x.unlink()
+for u in R.iterdir():
+    for h in u.glob("*.html"):
+        t=h.read_text(); t=t.replace('"assets/img/hero.webp"','"'+b64(u/"assets/img/hero.webp","image/webp")+'"') if (u/"assets/img/hero.webp").exists() else t
+        t=re.sub(r'<link rel="stylesheet" href="(assets/[^"]+\.css)">',lambda k:"<style>\n"+(u/k[1]).read_text().replace("../../../_kit/","../_kit/").replace('url("pca-kai','url("assets/fonts/pca-kai')+"</style>",t)
+        t=re.sub(r'<script src="(assets/js/(?!unit|pics)[^"]+)"></script>',lambda k:"<script>\n"+(u/k[1]).read_text().replace("</script","<\\/script")+"</script>",t); h.write_text(t)
+    for x in list(u.rglob("assets/css/*.css"))+list(u.rglob("assets/fonts/*.css"))+[y for y in u.rglob("assets/js/*.js") if y.name not in ("unit.js","pics.js")]: x.unlink()
 print(sum(1 for x in O.rglob("*") if x.is_file()),"files",sum(x.stat().st_size for x in O.rglob("*") if x.is_file())//1024,"KB")
 P

@@ -3,9 +3,11 @@
 Chinese review pages for the book HSK 1 (新HSK教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
 
 - `public/index.html`, `public/assets/lessons.js`: the library page and its list of 15 lessons. Give a lesson an `href` to open it.
-- `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `present-kit.js` and `present-base.css` (class presentation), `hanzi-writer`.
-- `public/reviews/hsk1-lesson1-first-day/`: Lesson 1. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
-  - `assets/js/unit.js` all content; `tone-line.js` and `tone-line.css` this lesson's look; `present.js` the order of the slides.
+- `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `review-kit.js` with `review-base.css` (the review page), `present-kit.js` with `present-base.css` (the class presentation), `art-page.js`, `fonts/`, `hanzi-writer`.
+- `public/reviews/_cast/`: the faces of the people in the book, used by every lesson, with their own prompt page. Make these pictures first.
+- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`: one folder per lesson. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
+  - `assets/js/unit.js` all content; `page.js` and `page.css` the look of the review page; `present.js` and `present.css` the order and look of the slides.
+- `tools/art/<lesson>.json`: the picture list and prompts of each lesson.
 
 Presentation keys: → or Space next, ← back, 1 to 5 jump to a part, F full screen, P pinyin, V meaning, A autoplay, S say again, M or H map, Esc close.
 
@@ -19,18 +21,16 @@ The pictures are blank placeholders. Save a finished picture over the placeholde
 
 ## After changing the text
 
-`U=public/reviews/hsk1-lesson1-first-day`
-
 ```bash
-python3 tools/build-audio.py $U                      # new recordings (edge-tts)
-node tools/build-strokes.mjs $U <hanzi-writer-data>   # npm package hanzi-writer-data, unpacked
-python3 -I tools/build-fonts.py LXGWWenKaiGB-Medium.ttf $U/assets/fonts/pca-kai.woff2 $U public/reviews/_kit
-node tools/check.mjs $U                              # pinyin, sound, pictures, questions
-node tools/smoke.cjs $U                              # opens every slide and view, plays the games (needs Playwright)
+node tools/expand-unit.mjs public/reviews/<lesson>   # fills in people and pinyin known from earlier lessons
+tools/build.sh <lesson> [folder for screenshots]     # pictures, pages, strokes, recordings, font, checks, opens every slide
+tools/preview.sh <folder>                            # a copy for the online preview
 ```
+
+`tools/build.sh` says at its top which tools and fonts it needs. It records only sentences that are new.
 
 Every Chinese character must be in `lexicon` in `unit.js`, or `check.mjs` fails. The hanzi font holds only the characters in use, so rebuild it when new ones appear (the library page has its own copy: read `public/index.html public/assets/lessons.js`, write `public/assets/fonts/pca-kai.woff2`).
 
 ## Licences
 
-LXGW WenKai GB, Andika and Dela Gothic One: SIL Open Font License. hanzi-writer: MIT. Stroke data: Arphic Public License (`_kit/*.LICENSE.txt`). Recordings: Microsoft neural voices through edge-tts.
+LXGW WenKai GB, Andika and the heading fonts in `_kit/fonts/`: SIL Open Font License. hanzi-writer: MIT. Stroke data: Arphic Public License (`_kit/*.LICENSE.txt`). Recordings: Microsoft neural voices through edge-tts.
