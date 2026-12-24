@@ -228,5 +228,25 @@ window.PCA_ART = [
 "vi": "Đồng nghiệp của Vương Nhất Tuyết",
 "use": "Ảnh đại diện trong bài khóa HSK 3",
 "t": "Head-and-shoulders portrait of Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt), friendly smile, plain soft pale mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-auntzhang",
+"s": [
+600,
+600
+],
+"vi": "Cô Trương, mẹ Lý Văn",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Aunt Zhang (Li Wen's mother, a Chinese woman of 55, short black permed hair, round glasses, red knit sweater), warm welcoming smile, plain soft lavender background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-uncleli",
+"s": [
+600,
+600
+],
+"vi": "Chú Lý, bố Lý Văn",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt), calm friendly smile, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

@@ -100,7 +100,8 @@ window.PCA_LIBRARY = [
       about: "Lúc thì, lúc thì; nói về một đề tài; sớm hơn bao nhiêu. Chú gấu trúc thật to làm lần lượt hai việc bạn chọn." },
     { n: 17, zh: "我要多向认真的人学习", py: "wǒ yào duō xiàng rèn zhēn de rén xué xí", vi: "Tôi phải học hỏi người chăm chỉ nhiều hơn", href: "reviews/hsk3-lesson17-six-roads/", id: "hsk3-lesson17-six-roads", total: 28, color: "#f47b20",
       about: "Hướng về ai, chẳng phải … sao, chỉ có … mới. Ngã sáu màu cam: chọn một con đường, mũi tên lớn quay về hướng đó." },
-    { n: 18, zh: "我学会了包饺子", py: "wǒ xué huì le bāo jiǎo zi", vi: "Tôi đã học được cách gói sủi cảo" },
+    { n: 18, zh: "我学会了包饺子", py: "wǒ xué huì le bāo jiǎo zi", vi: "Tôi đã học được cách gói sủi cảo", href: "reviews/hsk3-lesson18-dumpling-table/", id: "hsk3-lesson18-dumpling-table", total: 28, color: "#cdbcf5",
+      about: "Ước chừng bảy tám, vừa mới, chỉ cần … là. Bàn gói sủi cảo ngày Tết: chạm vào vỏ bánh, đếm khoảng mấy cái." },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",

@@ -1,0 +1,392 @@
+{
+ "unit": "hsk3-lesson18-dumpling-table",
+ "title": "HSK 3, Bài 18: 我学会了包饺子",
+ "paper": "#ece4fc",
+ "ink": "#2d1a52",
+ "style": "Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà gói sủi cảo",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE}, {LIWEN}, {AUNTZHANG} and {UNCLELI} fold dumplings around a table with lavender cloth, a steamer in the middle, red lanterns behind."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bay về ăn Tết",
+   "use": "Mở đầu và bài khóa 1, ngữ pháp",
+   "p": "{JIAYUE} and {LIWEN} chat in plane seats, a lit city lies under the window at dusk."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gửi quà Tết",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{JIAYUE} hands a gift box to {AUNTZHANG} and {UNCLELI} in a warm living room, {LIWEN} stands beside."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xem lại ảnh cũ",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{AUNTZHANG} and {JIAYUE} look at a photo album on a sofa and laugh."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bức ảnh bốn người",
+   "use": "Mở đầu và bài khóa 4, ngữ pháp",
+   "p": "{JIAYUE}, {LIWEN}, {AUNTZHANG} and {UNCLELI} squeeze together on a sofa for a photo."
+  },
+  {
+   "n": "w-zenyang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi thế nào nhỉ?",
+   "use": "Từ 怎样",
+   "p": "A girl with a suitcase looks at a bus, a taxi and a train."
+  },
+  {
+   "n": "w-guojie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Về nhà ăn lễ",
+   "use": "Từ 过节",
+   "p": "A man with gift boxes knocks at a door with plain red paper decorations."
+  },
+  {
+   "n": "w-jie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày lễ",
+   "use": "Từ 节",
+   "p": "A street at night full of round lanterns and children."
+  },
+  {
+   "n": "w-jieri",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày lễ lớn",
+   "use": "Từ 节日",
+   "p": "Three generations sit at a round table full of dishes."
+  },
+  {
+   "n": "w-lianhuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Liên hoan",
+   "use": "Từ 联欢",
+   "p": "Classmates sing and clap in a decorated classroom."
+  },
+  {
+   "n": "w-dagai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoảng chừng",
+   "use": "Từ 大概",
+   "p": "A boy counts a big jar of sweets with a pointing finger."
+  },
+  {
+   "n": "w-chunjie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tết Nguyên đán",
+   "use": "Từ 春节",
+   "p": "Fireworks over snowy roofs, a family watches from the yard."
+  },
+  {
+   "n": "w-ayi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô Trương",
+   "use": "Từ 阿姨",
+   "p": "A smiling woman in her fifties with a red sweater opens a door."
+  },
+  {
+   "n": "w-shushu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú uống trà",
+   "use": "Từ 叔叔",
+   "p": "A kind man in his fifties pours tea at a low table."
+  },
+  {
+   "n": "w-shou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhận quà",
+   "use": "Từ 收",
+   "p": "Two hands receive a wrapped gift box."
+  },
+  {
+   "n": "w-zong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lại muộn rồi",
+   "use": "Từ 总",
+   "p": "A boy runs into class, hair messy, everyone already sits."
+  },
+  {
+   "n": "w-qi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhắc đến bạn",
+   "use": "Từ 起",
+   "p": "A man talks and a friend's face floats in a bubble above him."
+  },
+  {
+   "n": "w-jianmian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gặp nhau",
+   "use": "Từ 见面",
+   "p": "Two friends run to each other under a clock tower."
+  },
+  {
+   "n": "w-kuangquanshui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nước khoáng",
+   "use": "Từ 矿泉水",
+   "p": "A clear water bottle with drops, mountains behind."
+  },
+  {
+   "n": "w-ganggang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa về đến nhà",
+   "use": "Từ 刚刚, ngữ pháp",
+   "p": "A woman takes off one shoe at the door, bag still on her shoulder."
+  },
+  {
+   "n": "w-chufa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xuất phát",
+   "use": "Từ 出发",
+   "p": "A family with backpacks waves from a car at sunrise."
+  },
+  {
+   "n": "w-bujiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không lâu nữa",
+   "use": "Từ 不久",
+   "p": "A dog waits by the door, steps show under it."
+  },
+  {
+   "n": "w-fasheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có chuyện gì thế?",
+   "use": "Từ 发生",
+   "p": "People lean out of windows and look down at the street."
+  },
+  {
+   "n": "w-gang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa đi khỏi",
+   "use": "Từ 刚",
+   "p": "A swinging door, a warm cup still steams on the table."
+  },
+  {
+   "n": "w-zhiyao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ cần bạn đến",
+   "use": "Từ 只要, ngữ pháp",
+   "p": "A granny lights up as a child appears at the gate."
+  },
+  {
+   "n": "w-xueqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học kỳ",
+   "use": "Từ 学期",
+   "p": "A school desk with books stacked from autumn leaves to spring flowers."
+  },
+  {
+   "n": "w-biye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tốt nghiệp",
+   "use": "Từ 毕业",
+   "p": "Students in gowns throw their caps into the air."
+  },
+  {
+   "n": "w-chusheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chào đời",
+   "use": "Từ 出生",
+   "p": "A newborn baby asleep in a soft blanket, two happy parents."
+  },
+  {
+   "n": "w-guoqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuyện ngày trước",
+   "use": "Từ 过去",
+   "p": "An old photo of a village lies beside a pair of glasses."
+  },
+  {
+   "n": "w-dongde",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hiểu ra rồi",
+   "use": "Từ 懂得",
+   "p": "A girl on a hill looks at the sunrise, eyes wide open."
+  },
+  {
+   "n": "w-jianchi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mưa vẫn chạy",
+   "use": "Từ 坚持",
+   "p": "A runner in a raincoat runs through heavy rain."
+  },
+  {
+   "n": "w-wancheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoàn thành",
+   "use": "Từ 完成",
+   "p": "A child puts the last piece into a large puzzle."
+  },
+  {
+   "n": "w-mubiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mục tiêu",
+   "use": "Từ 目标",
+   "p": "A climber looks up at a small flag on a mountain top."
+  },
+  {
+   "n": "w-fazhan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phát triển",
+   "use": "Từ 发展",
+   "p": "One river bank in two halves: small houses, then tall towers."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn nói chuyện Tết",
+   "use": "Nhìn hình nói câu",
+   "p": "Two young women with coats chat beside a red wooden door."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vali đợi bên cửa",
+   "use": "Nhìn hình nói câu",
+   "p": "A silver suitcase and a black backpack by a window."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thành phố bên sông",
+   "use": "Nhìn hình nói câu",
+   "p": "Tall towers mirror in a calm river under a blue sky."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn bè gặp nhau",
+   "use": "Nhìn hình nói câu",
+   "p": "Five friends hug at a cafe door in winter."
+  }
+ ]
+}

@@ -31,7 +31,9 @@
   "DRIVER": "Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest)",
   "CLASSMATE": "Xiaoxue's classmate (a Chinese boy of 14, short black hair, black square glasses, white polo school shirt)",
   "LI": "Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top)",
-  "COLLEAGUE": "Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt)"
+  "COLLEAGUE": "Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt)",
+  "AUNTZHANG": "Aunt Zhang (Li Wen's mother, a Chinese woman of 55, short black permed hair, round glasses, red knit sweater)",
+  "UNCLELI": "Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt)"
  },
  "art": [
   {
@@ -263,6 +265,26 @@
    "vi": "Đồng nghiệp của Vương Nhất Tuyết",
    "use": "Ảnh đại diện trong bài khóa HSK 3",
    "p": "Head-and-shoulders portrait of {COLLEAGUE}, friendly smile, plain soft pale mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-auntzhang",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô Trương, mẹ Lý Văn",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {AUNTZHANG}, warm welcoming smile, plain soft lavender background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-uncleli",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chú Lý, bố Lý Văn",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {UNCLELI}, calm friendly smile, plain soft apricot background, centred so it still works when cropped to a circle."
   }
  ]
 }
