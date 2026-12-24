@@ -1,6 +1,6 @@
 # Picture prompts: Nhân vật chung của cả sách HSK 1
 
-12 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+13 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Đây là các gương mặt dùng chung cho cả 15 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
@@ -101,4 +101,12 @@ Bác sĩ Hồ (胡医生), đồng nghiệp của Lưu Minh. Dùng cho: Ảnh đ
 
 ```text
 Head-and-shoulders portrait of Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt), tired but kind smile, plain soft teal background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-seller.webp` (600 × 600)
+
+Người bán hàng (售货员). Dùng cho: Ảnh đại diện trong bài khóa.
+
+```text
+Head-and-shoulders portrait of the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear), warm open smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

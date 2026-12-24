@@ -20,7 +20,8 @@
   "XIAOXUE": "Liu Xiaoxue (a Chinese girl of 12, long black hair in a high ponytail with a purple band, lilac hoodie, jeans)",
   "XIAOMING": "Liu Xiaoming (a Chinese boy of 5, round cheeks, short black hair, green dinosaur T-shirt, orange shorts)",
   "TONGLE": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt)",
-  "HU": "Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt)"
+  "HU": "Dr. Hu (a Chinese man about 28, short messy black hair, thin round glasses, tired but kind smile, white doctor's coat over a teal shirt)",
+  "SELLER": "the shopkeeper (a Chinese woman about 45, round cheerful face, short curly black hair, olive green apron over a pink checked shirt, pencil behind her ear)"
  },
  "art": [
   {
@@ -142,6 +143,16 @@
    "vi": "Bác sĩ Hồ (胡医生), đồng nghiệp của Lưu Minh",
    "use": "Ảnh đại diện trong bài khóa",
    "p": "Head-and-shoulders portrait of {HU}, tired but kind smile, plain soft teal background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-seller",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Người bán hàng (售货员)",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head-and-shoulders portrait of {SELLER}, warm open smile, plain soft yellow background, centred so it still works when cropped to a circle."
   }
  ]
 }

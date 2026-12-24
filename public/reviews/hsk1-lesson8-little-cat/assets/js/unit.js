@@ -122,7 +122,7 @@
           ["liuming", "小胡，还没吃饭呢？", "Tiểu Hồ, vẫn chưa ăn cơm à?"],
           ["hu", "没吃呢。", "Chưa ăn ạ."],
           ["liuming", "大医院病人多，医生非常忙。", "Bệnh viện lớn đông bệnh nhân, bác sĩ bận lắm."],
-          ["hu", "是的。我爸爸也在医院工作，他也非常忙。", "Vâng. Bố em cũng làm ở bệnh viện, ông cũng rất bận."],
+          ["hu", "是的。我爸爸也在医院工作，他也非常忙。", "Vâng. Bố em cũng làm ở bệnh viện, bố cũng rất bận."],
           ["liuming", "你家有两个医生？", "Nhà em có hai bác sĩ à?"],
           ["hu", "对。", "Đúng ạ."],
         ],
