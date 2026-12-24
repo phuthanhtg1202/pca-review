@@ -1,0 +1,362 @@
+{
+ "unit": "hsk3-lesson3-moving",
+ "title": "HSK 3, Bài 3: 这个小区挺好的",
+ "paper": "#f0d6a8",
+ "ink": "#2b1a0c",
+ "style": "Diorama built from corrugated cardboard and coloured paper: visible cut edges and corrugation, small painted paper people with natural skin tones, soft studio light, warm and tidy. Palette led by kraft brown #e3b877, packing-tape green #0b6b4f, red #e0452c and cream. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; boxes, screens, cards and signs stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhà mới",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{YIXUE}, {LIUMING}, a girl of 14 with a high ponytail and a boy of 7 in a green dinosaur T-shirt stand among moving boxes in front of a new house with a small garden."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tìm nhà trên mạng",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} and {LIUMING} sit on a sofa under a blanket and scroll through houses on a phone."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trong bếp nhà mới",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{YIXUE} holds vegetables in a half-unpacked kitchen and points at the open dark fridge, {LIUMING} comes in with two bags, tired."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tính tiền trong tháng",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{YIXUE} and {LIUMING} sit at a table with receipts, a calculator and shopping bags, she holds up a blank bank card."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn kế hoạch giữa đống thùng",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{LIUMING} spreads his arms confidently in front of towers of cardboard boxes, {YIXUE} counts on her fingers and looks doubtful."
+  },
+  {
+   "n": "w-chuzhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học sinh cấp hai",
+   "use": "Từ 初中",
+   "p": "A girl of 13 with a schoolbag walks through a middle school gate."
+  },
+  {
+   "n": "w-zanmen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà cùng đi",
+   "use": "Từ 咱们",
+   "p": "A family of four links arms and walks towards the viewer."
+  },
+  {
+   "n": "w-huan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thay bóng đèn",
+   "use": "Từ 换",
+   "p": "A man on a small ladder changes a light bulb."
+  },
+  {
+   "n": "w-fangzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngôi nhà nhỏ",
+   "use": "Từ 房子",
+   "p": "A small two-storey house with a red door and a chimney."
+  },
+  {
+   "n": "w-xiaoqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khu chung cư",
+   "use": "Từ 小区",
+   "p": "Six apartment blocks around a green yard with trees and a playground, seen from above."
+  },
+  {
+   "n": "w-huanjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lối đi rợp cây",
+   "use": "Từ 环境",
+   "p": "A clean shady path between trees with a bench and birds."
+  },
+  {
+   "n": "w-ting",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giơ ngón cái",
+   "use": "Từ 挺, ngữ pháp",
+   "p": "A man in a warm scarf gives a thumbs up beside a bowl of hot noodles."
+  },
+  {
+   "n": "w-kongtiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điều hòa",
+   "use": "Từ 空调",
+   "p": "A white wall air conditioner blows cool air, a hand holds the remote."
+  },
+  {
+   "n": "w-xiyiji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy giặt đang quay",
+   "use": "Từ 洗衣机",
+   "p": "A front-loading washing machine full of colourful clothes and foam."
+  },
+  {
+   "n": "w-ceng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tòa nhà nhiều tầng",
+   "use": "Từ 层",
+   "p": "A tall building cut open so that five floors can be seen."
+  },
+  {
+   "n": "w-huayuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vườn hoa",
+   "use": "Từ 花园",
+   "p": "A round garden with curved rows of tulips and a small path."
+  },
+  {
+   "n": "w-deng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đèn bàn sáng",
+   "use": "Từ 灯",
+   "p": "A bedside lamp with a warm yellow shade glows in a dark room."
+  },
+  {
+   "n": "w-guan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tắt đèn",
+   "use": "Từ 关, ngữ pháp",
+   "p": "A finger presses a wall switch and the room turns dark blue."
+  },
+  {
+   "n": "w-bingxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tủ lạnh đầy đồ",
+   "use": "Từ 冰箱",
+   "p": "An open fridge packed with fruit, milk, eggs and vegetables."
+  },
+  {
+   "n": "w-weishengjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phòng vệ sinh sạch",
+   "use": "Từ 卫生间",
+   "p": "A clean bright bathroom with a basin, round mirror and shower."
+  },
+  {
+   "n": "w-dasao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lau nhà",
+   "use": "Từ 打扫",
+   "p": "A woman with a headscarf mops a shiny floor, a bucket beside her."
+  },
+  {
+   "n": "w-banjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe chuyển nhà",
+   "use": "Từ 搬家",
+   "p": "A small truck piled with a sofa, a lamp and boxes drives along a road."
+  },
+  {
+   "n": "w-ban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm giấy tờ ở quầy",
+   "use": "Từ 办",
+   "p": "A woman fills in a blank form at a counter, a clerk helps her."
+  },
+  {
+   "n": "w-xinyongka",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba tấm thẻ",
+   "use": "Từ 信用卡",
+   "p": "Three blank bank cards in red, blue and green fan out in a hand."
+  },
+  {
+   "n": "w-huan2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trả sách",
+   "use": "Từ 还",
+   "p": "A boy hands a book back to his friend, both smile."
+  },
+  {
+   "n": "w-tingshuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghe kể chuyện",
+   "use": "Từ 听说",
+   "p": "Two women talk over a fence, one cups her ear in surprise."
+  },
+  {
+   "n": "w-yinhang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tòa nhà ngân hàng",
+   "use": "Từ 银行",
+   "p": "A solid bank building with columns, a round coin shape above the door."
+  },
+  {
+   "n": "w-cai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Muộn mới đến",
+   "use": "Từ 才, ngữ pháp",
+   "p": "A man arrives out of breath, the others at the table already finished their meal."
+  },
+  {
+   "n": "w-zhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xấp giấy và thùng giấy",
+   "use": "Từ 纸",
+   "p": "A stack of coloured paper beside a folded cardboard box and a roll of tape."
+  },
+  {
+   "n": "w-ban2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người khiêng tủ",
+   "use": "Từ 搬",
+   "p": "Two men carry a heavy bookshelf down the stairs."
+  },
+  {
+   "n": "w-xuyao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cần người giúp",
+   "use": "Từ 需要",
+   "p": "A small woman under a wobbling tower of boxes waves for help."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khu nhà gạch đỏ",
+   "use": "Nhìn hình nói câu",
+   "p": "Red-brick houses with small front gardens along a clean path."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm thẻ trên máy tính",
+   "use": "Nhìn hình nói câu",
+   "p": "A person holds a blank bank card in front of a laptop."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn ở cửa nhà mới",
+   "use": "Nhìn hình nói câu",
+   "p": "Two women stand at the open door of a new building and look around."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đống thùng giấy",
+   "use": "Nhìn hình nói câu",
+   "p": "Towers of closed cardboard boxes fill an empty room."
+  }
+ ]
+}
