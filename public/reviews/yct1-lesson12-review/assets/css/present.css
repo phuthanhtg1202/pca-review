@@ -1,0 +1,26 @@
+/* YCT 1 Lesson 12 (review) on the class screen: each part opens with its picture on a sand card above a wave, in the turquoise sea */
+:root { --main: #13806f; --main-d: #0f6b5c; --deep: #0b4d43; --ink: #12302b; --pale: #fff7e6; --pale-d: #fde7bf; --accent: #ffd166; --soft: #4d6b64; --wood: #8a5a2b; --coral: #ff7a59; --display: "Playpen Sans", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700 !important; }
+.s-cover { background: radial-gradient(circle at 10% 12%, #b8f0e4 0 8%, transparent 8.5%), linear-gradient(180deg, #dff7f1, #fff7e6); }
+.s-cover > img { inset: 9vh auto auto 5vw; width: 52vw; height: calc(100% - 30vh); border: 1.6vh solid var(--pale-d); background: var(--pale-d); object-position: 50% 50%; border-radius: 3vh; box-shadow: 0 0 0 .6vh var(--wood), 0 1.6vh 0 0 var(--deep); }
+.s-cover::after { content: ""; position: absolute; left: 2vw; width: 58vw; bottom: 8vh; height: 3vh; background: radial-gradient(circle at 50% 0, transparent 1.6vh, var(--main) 1.7vh) 0 0 / 4.4vh 2.2vh repeat-x; z-index: 1; }
+.cv { inset: 0 0 0 60vw; background: none; color: var(--deep); flex-direction: column; justify-content: center; align-items: flex-start; gap: 3vh; padding: 0 3vw 0 1vw; } .cv rt { color: var(--deep); } .cv-zh { font-size: min(calc(12 * var(--u)), 7vw); } .is-long .cv-zh { font-size: min(calc(7 * var(--u)), 4.2vw); }
+.duo > .pic { border: 1.4vh solid var(--pale-d); border-radius: 2.6vh; background: var(--pale-d); box-shadow: 0 0 0 .5vh var(--wood); }
+
+/* into the chests */
+.s-sort { display: grid; gap: 2.4vh; width: 100%; justify-items: center; text-align: center; }
+.s-sort .pile { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.2vw; justify-content: center; min-height: 18vh; align-items: center; }
+.s-sort .pile img { width: 10vh; height: 10vh; object-fit: cover; border-radius: 1.6vh; border: .5vh solid #fff; box-shadow: 0 0 0 .3vh var(--wood); opacity: .55; } .s-sort .pile .is-now img { width: 22vh; height: 22vh; opacity: 1; box-shadow: 0 0 0 .6vh var(--coral); }
+.s-sort .chests { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 2vw; width: min(92vw, 160vh); }
+.s-sort .chests > li { background: linear-gradient(180deg, #b07a43, var(--wood)); color: #fff; border-radius: 2vh; padding: 1.4vh 1.4vw 2vh; box-shadow: inset 0 0 0 .6vh var(--accent), 0 1vh 0 0 #5a3a1a; min-height: 30vh; }
+.s-sort .chests b { display: block; font-size: calc(4 * var(--u)); margin-bottom: 1vh; } .s-sort .chests div { display: flex; flex-wrap: wrap; gap: 1vw; justify-content: center; }
+.s-sort .chests span { display: grid; justify-items: center; background: var(--pale); color: var(--ink); border-radius: 1.4vh; padding: .6vh .8vw; font-size: calc(3.6 * var(--u)); } .s-sort .chests span img { width: 9vh; height: 9vh; object-fit: cover; border-radius: 1vh; } .s-sort .chests rt { color: var(--soft); }
+
+/* a picture card: question, then answer */
+.s-ask2 .w-zh { font-size: calc(9 * var(--u)); margin: 0; } .s-ask2 .qa { background: var(--pale); border-radius: 2vh; padding: 1vh 1.6vw; margin-top: 1.4vh; } .s-ask2 .qa.is-b { background: var(--main); color: #fff; } .s-ask2 .qa.is-b rt, .s-ask2 .qa.is-b .vi { color: #fff; }
+.s-ask2 .tw { font-size: calc(5.4 * var(--u)); line-height: 1.6; margin: 0; }
+
+/* the picture that is not true */
+.is-pics .opts button { position: relative; padding: .8vh; } .is-pics .opts img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 1.2vh; }
+.is-pics .opts b { position: absolute; top: .4vh; left: .4vw; width: 6vh; height: 6vh; border-radius: 50%; display: grid; place-items: center; background: var(--main); color: #fff; font-size: calc(4 * var(--u)); }
+.flower .b { fill: var(--pale-d); } .flower .w { fill: #fff; } .flower .t { fill: var(--pale-d); } .is-got .flower .b { fill: var(--wood); } .is-got .flower .w { fill: var(--accent); } .is-got .flower .t { fill: #c99a1c; }

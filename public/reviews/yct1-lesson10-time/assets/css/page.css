@@ -1,0 +1,92 @@
+/* YCT 1 Lesson 10: a night trip around the world. Night indigo, brass gold, cream paper, a coral minute hand and a sky-blue porthole glow. */
+:root { --main: #3f4fb0; --main-d: #2f3b8c; --deep: #161a46; --ink: #14173a; --pale: #fdf3dc; --pale-d: #f0dfb6; --accent: #d9a12b; --accent-d: #b07f14; --soft: #5a5f86; --coral: #e0532f; --sky: #7fd3f7; --display: "Rowdies", "Arial Rounded MT Bold", sans-serif; }
+body { font-size: 1.12rem; } h1, h2, h3, h4 { font-weight: 700; } .next, .result-n, .walk-end, .games span { font-weight: 700; }
+.clock { display: block; width: 100%; height: auto; }
+
+/* landing: the night picture, the question on a cream plaque and a giant brass clock that shows the real time now */
+.landing { position: relative; min-height: 100vh; min-height: 100svh; overflow: hidden; display: grid; align-items: end; background: var(--deep); isolation: isolate; }
+.land-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.landing::after { content: ""; position: absolute; inset: 40% 0 0; z-index: -1; background: linear-gradient(transparent, rgba(22,26,70,.9)); }
+.land-in { width: min(1180px, 100% - 40px); margin: 0 auto 6vh; display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: end; }
+.land-ask { display: grid; gap: 14px; background: var(--pale); color: var(--ink); border: 6px solid var(--accent); border-radius: 30px; padding: 26px 30px; box-shadow: 0 10px 0 var(--accent-d), 0 20px 40px rgba(0,0,0,.35); }
+.land-kick { font: 700 1.02rem/1.2 var(--display); color: var(--main); letter-spacing: .02em; }
+.land-ask h1 button { border: 0; background: none; color: var(--main-d); padding: 0; font: 400 clamp(2.8rem, 7vw, 5rem)/1.45 var(--kai); text-align: left; } .land-ask rt { color: var(--soft); font-size: .3em; } .land-ask > p { font-size: 1.2rem; max-width: 40ch; line-height: 1.5; }
+.land-clock { justify-self: center; display: grid; justify-items: center; gap: 12px; border: 0; background: none; color: #fff; padding: 0; cursor: pointer; }
+.land-clock .clock { width: min(330px, 70vw); filter: drop-shadow(0 0 30px rgba(217,161,43,.55)); animation: glow 4s ease-in-out infinite alternate; }
+.land-now { display: grid; justify-items: center; gap: 4px; background: rgba(22,26,70,.8); border: 3px solid var(--accent); border-radius: 22px; padding: 10px 22px; font-size: 2rem; line-height: 1.6; }
+.land-now rt { color: var(--sky); } .land-now small { font: 400 .95rem/1.3 var(--read); color: var(--pale-d); }
+@keyframes glow { from { filter: drop-shadow(0 0 18px rgba(217,161,43,.4)); } to { filter: drop-shadow(0 0 40px rgba(127,211,247,.6)); } }
+@media (prefers-reduced-motion: reduce) { .land-clock .clock { animation: none; } }
+
+/* a world-clock wall: one brass clock per part, the open one glows */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 6px; padding: 10px max(16px, (100% - 1240px) / 2); background: var(--deep) radial-gradient(circle at 20% 30%, rgba(255,255,255,.12) 1px, transparent 2px) 0 0 / 46px 46px; overflow-x: auto; scrollbar-width: none; border-bottom: 4px solid var(--accent); }
+.table a { flex: 1 0 112px; display: grid; justify-items: center; text-align: center; gap: 3px; padding: 6px 6px 8px; border-radius: 16px; color: #dfe4ff; text-decoration: none; line-height: 1.25; }
+.table .nav-ck { width: 44px; height: 44px; opacity: .78; transition: opacity .3s, transform .3s; } .table a:hover .nav-ck { opacity: 1; }
+.table time { font: 400 1.2rem/1.3 var(--kai); color: #fff; } .table span { font-size: .9rem; }
+.table [aria-current] { background: rgba(217,161,43,.18); } .table [aria-current] .nav-ck { opacity: 1; transform: scale(1.12); filter: drop-shadow(0 0 10px var(--accent)); } .table [aria-current] span { color: var(--accent); }
+html { scroll-padding-top: 116px; }
+
+/* lesson head: the picture with a brass plaque and its clock */
+.l-head { position: relative; min-height: 430px; display: grid; align-items: end; background: var(--deep); overflow: hidden; isolation: isolate; } .l-head > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; }
+.l-plate { width: min(600px, 100% - 32px); margin: 0 0 28px max(16px, (100% - 1160px) / 2); padding: 18px 24px; color: var(--pale); background: var(--deep); border: 5px solid var(--accent); border-radius: 26px; display: grid; grid-template-columns: 96px 1fr; gap: 18px; align-items: center; box-shadow: 0 8px 0 var(--accent-d); }
+.l-plate h2 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.2; color: var(--accent); } .l-plate rt { color: var(--sky); } .l-plate p { line-height: 1.5; }
+
+/* dialogue: Yueyue in sky blue, the others in cream */
+.talk-in { display: grid; grid-template-columns: minmax(0, 440px) 1fr; gap: 44px; align-items: start; } .talk-pic { position: sticky; top: 136px; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 50% 50% 26px 26px / 30% 30% 26px 26px; border: 6px solid var(--accent); }
+.bubbles li:nth-child(even) { grid-template-columns: 1fr 84px; } .bubbles li:nth-child(even) > img { order: 2; } .bubbles li:nth-child(even) > div { justify-items: end; } .bubbles li:nth-child(even) .bubble { border-radius: 22px 6px 22px 22px; background: var(--sky); color: var(--ink); }
+.bubbles img { border-radius: 50%; border: 4px solid var(--accent); }
+
+/* words: round porthole cards */
+.ws-list { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; } .ws-list button { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 4px; border-radius: 28px; padding: 14px 8px 12px; }
+.ws-list img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; border: 5px solid var(--accent); } .ws-list [aria-pressed="true"] { box-shadow: 0 0 0 4px var(--main); } .ws-stage { border-radius: 26px; }
+
+/* the clock game */
+.cg { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 40px; align-items: center; } .cg-face .clock { filter: drop-shadow(0 10px 0 var(--pale-d)); }
+.cg-side { display: grid; gap: 14px; } .cg-dig { font: 700 3.4rem/1 var(--display); color: var(--main); } .cg-zh { font-size: 2.4rem; line-height: 1.6; min-height: 1.6em; }
+.cg-keys { display: grid; grid-template-columns: auto 64px 64px; gap: 10px 12px; align-items: center; justify-content: start; } .cg-keys span { font: 700 1.1rem/1 var(--display); color: var(--soft); }
+.key { min-width: 64px; min-height: 56px; border: 3px solid var(--main); border-radius: 16px; background: #fff; color: var(--main); font: 700 1.6rem/1 var(--display); } .key:hover { background: var(--main); color: #fff; } .key.is-m { font-size: 1.1rem; }
+
+/* I am the clock */
+.ic { display: grid; grid-template-columns: 1fr minmax(0, 340px); gap: 40px; align-items: center; } .ic-ask { display: grid; gap: 12px; } .ic-zh { font-size: 3rem; line-height: 1.6; } .ic-dig { font: 700 2.6rem/1 var(--display); color: var(--coral); }
+.ic-fig { background: var(--pale); border-radius: 50%; aspect-ratio: 1; display: grid; place-items: center; padding: 14px; } .stick { width: 100%; height: auto; } .ic-wait { font: 700 5rem/1 var(--display); color: var(--main); }
+
+/* the song */
+.song ol { display: grid; gap: 12px; } .song li { display: grid; grid-template-columns: 90px 1fr; gap: 14px; align-items: center; } .song li > img { width: 90px; height: 90px; border-radius: 50%; object-fit: cover; border: 4px solid var(--accent); grid-row: span 2; }
+.song li.is-on button { background: var(--accent); color: var(--ink); }
+
+/* Let's write: my own times */
+.md { display: grid; gap: 16px; } .md li { display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; background: #fff; border-radius: 26px; padding: 16px 20px; border: 3px solid var(--pale-d); }
+.md-ck { width: 120px; } .md-b { display: grid; gap: 6px; } .md-vi { color: var(--soft); font-size: 1rem; } .md-zh { font-size: 2rem; line-height: 1.6; }
+.md-keys { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .md-keys b { font: 700 1.6rem/1 var(--display); color: var(--main); min-width: 4ch; text-align: center; } .md-keys .key { min-width: 52px; min-height: 48px; }
+
+/* the mini story */
+.sto { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; } .sto li { display: grid; gap: 8px; } .sto button { position: relative; width: 100%; display: grid; gap: 6px; justify-items: center; border: 0; border-radius: 24px; background: var(--deep); color: #fff; padding: 0 0 14px; overflow: hidden; }
+.sto img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .sto-ck { position: absolute; top: 10px; right: 10px; width: 74px; } .sto b { font: 400 2rem/1.5 var(--kai); } .sto b rt { color: var(--sky); } .sto-say { font-size: 1.3rem; line-height: 1.6; padding: 0 8px; } .sto-say rt { color: var(--pale-d); }
+.sto-q { margin-top: 20px; font-size: 1.6rem; line-height: 1.7; } .sto-q .vi { display: block; font-size: 1rem; }
+
+/* the live world clocks */
+.wc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; } .wc button { width: 100%; display: grid; justify-items: center; gap: 6px; border: 0; border-radius: 28px; background: rgba(255,255,255,.1); color: #fff; padding: 18px 12px; }
+.wc .clock { width: 78%; } .wc b { font: 400 2.2rem/1.5 var(--kai); } .wc rt { color: var(--sky); } .wc-vi { font: 700 1rem/1.2 var(--display); color: var(--accent); } .wc-zh { font-size: 1.25rem; line-height: 1.7; }
+
+/* the book's test */
+.bt { display: grid; gap: 20px; } .bt li { background: var(--pale); border-radius: 24px; padding: 16px; display: grid; grid-template-columns: 190px 1fr; gap: 10px 20px; align-items: center; }
+.bt-q { display: grid; gap: 10px; justify-items: start; } .bt-q > b { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: var(--main); color: #fff; font: 700 1.3rem/1 var(--display); }
+.bt-o { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; } .bt-o button { display: grid; justify-items: center; gap: 6px; border: 4px solid transparent; border-radius: 20px; background: #fff; padding: 12px; } .bt-o .clock { width: 82%; }
+.bt-o span { font: 700 1.3rem/1 var(--display); color: var(--main); } .bt-o .is-right { border-color: var(--ok); background: var(--ok-pale); } .bt-o .is-wrong { opacity: .4; } .bt .fb { grid-column: 1 / -1; font-size: 1.1rem; }
+.cal { position: relative; width: 82%; aspect-ratio: 1; display: grid; place-items: center; background: #fff; border: 3px solid var(--ink); border-radius: 8px 8px 8px 30px; box-shadow: 4px 4px 0 var(--pale-d); transform: rotate(-4deg); }
+.cal i { position: absolute; inset: 0 0 auto; height: 18%; background: var(--coral); border-radius: 5px 5px 0 0; } .cal b { font: 700 3.2rem/1 var(--display); color: var(--ink); margin-top: 14%; }
+.rb { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; } .rb li { background: #fff; border: 3px dashed var(--main); border-radius: 16px; padding: 6px 16px; font-size: 1.6rem; line-height: 1.7; } .rb b { font: 700 1.2rem/1 var(--display); color: var(--main); margin-right: 6px; }
+.rd { display: grid; gap: 16px; padding-left: 1.6em; } .rd li { background: #fff; border-radius: 22px; padding: 14px 18px; display: grid; grid-template-columns: 150px 1fr; gap: 20px; align-items: center; }
+.rd-pic img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 16px; } .rd-pic .clock { width: 100%; } .rd-txt { display: grid; gap: 6px; } .rd-zh { font-size: 1.8rem; line-height: 1.7; } .rd-zh > span { font: 700 1rem/1 var(--display); color: var(--soft); margin-right: 6px; }
+.tf { flex: 0 0 60px; min-height: 52px; border: 3px solid var(--main); border-radius: 14px; background: #fff; color: var(--main); font: 700 1.2rem/1 var(--display); } .tf.is-right { background: var(--ok); border-color: var(--ok); color: #fff; } .tf.is-wrong { opacity: .45; } .rd .fb { font-size: 1.05rem; }
+
+/* the walk's clocks */
+.flowers .st { fill: var(--pale-d); } .flowers .st-in { stroke: var(--soft); } .flowers .is-got .st { fill: var(--accent); } .flowers .is-got .st-in { stroke: var(--deep); } .flowers .is-at .st { fill: var(--sky); } .flowers li { text-align: center; line-height: 1.3; } .walk-in { grid-template-columns: 1fr; }
+
+@media (max-width: 860px) {
+  .land-in { grid-template-columns: 1fr; margin-bottom: 24px; gap: 22px; } .land-clock .clock { width: 220px; } .land-now { font-size: 1.6rem; }
+  .talk-in, .cg, .ic { grid-template-columns: 1fr; gap: 22px; } .talk-pic { position: static; aspect-ratio: 16/9; border-radius: 26px; } .bubbles li:nth-child(even) { grid-template-columns: 1fr 58px; }
+  .cg-face, .ic-fig { width: min(320px, 100%); justify-self: center; } .sto, .wc { grid-template-columns: 1fr 1fr; } .bt li { grid-template-columns: 1fr; }
+  .l-head { min-height: 340px; } .l-plate { grid-template-columns: 70px 1fr; } .flowers { grid-template-columns: repeat(3, 1fr); } .ws-list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) { .md li, .rd li { grid-template-columns: 1fr; } .md-ck { width: 100px; } .rd-pic { width: 150px; } }
