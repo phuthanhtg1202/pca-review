@@ -1,0 +1,242 @@
+/* HSK 1 Lesson 3, 我是中国人. All content of the review page and the presentation. Source: 新HSK教程 1, pages 10–17. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`, face = (n) => `../_cast/assets/img/face-${n}.webp`;
+  window.PCA_UNIT = {
+    meta: {
+      id: "hsk1-lesson3-passport", course: "HSK 1", lesson: "Bài 3",
+      title: "我是中国人", titlePy: "wǒ shì Zhōng guó rén", titleVi: "Tôi là người Trung Quốc",
+      hero: "我是…人", heroPy: "wǒ shì … rén", line: "Nói mình là người nước nào, giới thiệu người trong ảnh và hỏi thăm qua điện thoại.",
+      about: "Nói quốc tịch, dùng 是, 的 và câu hỏi 吗, gọi video hỏi thăm chị. Trang làm theo cuốn hộ chiếu: chọn nước trên trang thông tin, mỗi phần là một con dấu, có âm thanh, viết chữ, trò chơi và bản trình chiếu. Màu chàm, vàng và hồng mực dấu.",
+      theme: "#2c3a8f", navLabel: "Các con dấu", startLabel: "Bắt đầu buổi học",
+    },
+    design: { concept: "a passport: the data page is where the learner says which country they are from", navigation: "round ink stamps on a passport page", signature: "the ink stamp", fonts: ["Chonburi", "LXGW WenKai GB", "Andika"], palette: ["#2c3a8f", "#161f52", "#e9ecfa", "#ffc233", "#c42457"] },
+    hero: { image: img("hero"), focus: "50% 20%" },
+
+    lexicon: {
+      "女朋友": "nǚ péng you", "朋友": "péng you", "姐姐": "jiě jie", "妈妈": "mā ma", "我们": "wǒ men", "你们": "nǐ men", "工作": "gōng zuò", "中国": "Zhōng guó", "法国": "Fǎ guó", "泰国": "Tài guó", "越南": "Yuè nán", "加拿大": "Jiā ná dà", "日本": "Rì běn", "韩国": "Hán guó", "美国": "Měi guó", "中文": "Zhōng wén",
+      "不是": "bú shì", "不太": "bú tài", "名字": "míng zi", "什么": "shén me", "请问": "qǐng wèn", "认识": "rèn shi", "高兴": "gāo xìng", "学生": "xué shēng", "老师": "lǎo shī", "同学": "tóng xué", "你好": "nǐ hǎo", "再见": "zài jiàn", "谢谢": "xiè xie", "对不起": "duì bu qǐ", "没关系": "méi guān xi",
+      "课文": "kè wén", "练习": "liàn xí", "绕口令": "rào kǒu lìng", "护照": "hù zhào", "打电话": "dǎ diàn huà", "照片": "zhào piàn",
+      "陈天中": "Chén Tiān zhōng", "白家月": "Bái Jiā yuè", "王一飞": "Wáng Yī fēi", "一飞": "Yī fēi", "王一雪": "Wáng Yī xuě", "李文": "Lǐ Wén", "安妮": "Ān nī",
+      "人": "rén", "的": "de", "这": "zhè", "谁": "shéi", "哪": "nǎ", "国": "guó", "她": "tā", "他": "tā", "喂": "wèi", "还": "hái", "忙": "máng", "吗": "ma", "对": "duì", "太": "tài", "想": "xiǎng",
+      "我": "wǒ", "你": "nǐ", "您": "nín", "叫": "jiào", "是": "shì", "不": "bù", "很": "hěn", "也": "yě", "好": "hǎo", "中": "zhōng", "女": "nǚ", "四": "sì", "十": "shí", "小": "xiǎo", "们": "men", "和": "hé",
+    },
+
+    cast: {
+      liwen: { zh: "李文", vi: "Lý Văn", image: face("liwen"), voice: "zh-CN-YunxiNeural" },
+      jiayue: { zh: "白家月", vi: "Bạch Gia Nguyệt", image: face("jiayue"), voice: "zh-CN-XiaoyiNeural" },
+      anni: { zh: "安妮", vi: "Annie", image: face("anni"), voice: "zh-CN-XiaoxiaoNeural" },
+      tian: { zh: "陈天中", vi: "Trần Thiên Trung", image: face("tian"), voice: "zh-CN-YunjianNeural" },
+      yixue: { zh: "王一雪", vi: "Vương Nhất Tuyết", image: face("yixue"), voice: "zh-CN-XiaoyiNeural" },
+      wang: { zh: "王一飞", vi: "Vương Nhất Phi", image: face("wang"), voice: "zh-CN-XiaoxiaoNeural" },
+    },
+
+    lessons: [
+      {
+        id: "1", time: "课文 1", zh: "国人", tone: "wǒ shì Zhōng guó rén", title: "Bạn là người nước nào?", say: "我是中国人。", map: "我是法国人",
+        place: "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt vừa làm quen và nói chuyện tiếp.", image: img("scene-1"), book: "Sách trang 10 và 11",
+        dialogue: [
+          ["liwen", "我是中国人。", "Mình là người Trung Quốc."],
+          ["jiayue", "我是法国人。我的中文老师也是中国人。", "Mình là người Pháp. Cô giáo tiếng Trung của mình cũng là người Trung Quốc."],
+        ],
+        words: [
+          { zh: "人", py: "rén", pos: "danh từ", vi: "người", en: "person", hv: "nhân", image: img("w-ren"), ex: [["我是法国人。", "Tôi là người Pháp."]], note: "Tên nước + 人 = người nước đó." },
+          { zh: "的", py: "de", pos: "trợ từ", vi: "của", en: "possessive particle", hv: "đích", image: img("w-de"), say: "我的老师", ex: [["我的中文老师", "cô giáo tiếng Trung của tôi"]], note: "Luôn đọc nhẹ. Người sở hữu đứng trước 的." },
+          { zh: "中国", py: "Zhōngguó", pos: "tên riêng", vi: "Trung Quốc", en: "China", hv: "Trung Quốc", image: img("w-zhongguo"), ex: [["李文是中国人。", "Lý Văn là người Trung Quốc."]] },
+          { zh: "法国", py: "Fǎguó", pos: "tên riêng", vi: "Pháp", en: "France", hv: "Pháp quốc", image: img("w-faguo"), ex: [["白家月是法国人。", "Bạch Gia Nguyệt là người Pháp."]] },
+          { zh: "中文", py: "Zhōngwén", pos: "tên riêng", vi: "tiếng Trung", en: "Chinese (language)", hv: "Trung văn", image: img("w-zhongwen"), ex: [["她是中文老师。", "Cô ấy là giáo viên tiếng Trung."]] },
+        ],
+        grammar: [
+          { title: "Câu với 是: ai là người nước nào, làm nghề gì", formula: ["ai", "是 / 不是", "nước + 人, nghề"], image: img("scene-1"),
+            vi: "Thứ tự giống hệt “tôi là người Pháp”. Muốn phủ định thì dùng 不是.",
+            arrows: [
+              { from: "中国", to: "中国人", why: "Tên nước thêm 人 thành người nước đó." },
+              { from: "我是法国。", to: "我是法国人。", why: "法国 là nước Pháp. Nói về mình thì phải có 人.", fix: true },
+              { from: "我是中国人。", to: "我不是中国人。", why: "Phủ định: thêm 不 trước 是." },
+            ],
+            ex: [["我老师不是法国人。", "Cô giáo tôi không phải người Pháp."]],
+            build: [["我老师", "cô giáo tôi"], ["不是", "không phải là"], ["法国人。", "người Pháp"]], buildVi: "Cô giáo tôi không phải người Pháp." },
+          { title: "的 giống “của” nhưng đảo ngược", formula: ["người có", "的", "thứ thuộc về người đó"], image: img("w-de"),
+            vi: "Tiếng Việt nói “tên của tôi”. Tiếng Trung nói “tôi 的 tên”.",
+            arrows: [
+              { from: "名字的我", to: "我的名字", why: "Người sở hữu luôn đứng trước 的.", fix: true },
+              { from: "我的老师", to: "白家月的老师", why: "Đổi người sở hữu." },
+              { from: "我的老师", to: "我老师", why: "Với người thân quen, sau 我, 你, 她 có thể bỏ 的." },
+            ],
+            ex: [["你的名字", "tên của bạn"], ["白家月的中文老师", "cô giáo tiếng Trung của Bạch Gia Nguyệt"]],
+            build: [["我", "tôi"], ["的", "của"], ["中文老师", "cô giáo tiếng Trung"], ["也是", "cũng là"], ["中国人。", "người Trung Quốc"]], buildVi: "Cô giáo tiếng Trung của tôi cũng là người Trung Quốc." },
+        ],
+        chain: { frame: "我是___人。", vi: "Đổi nước, nói lại cả câu.", title: "Bạn là người nước nào?", items: [["越南", "Tôi là người Việt Nam."], ["中国", "Tôi là người Trung Quốc."], ["法国", "Tôi là người Pháp."], ["泰国", "Tôi là người Thái Lan."], ["加拿大", "Tôi là người Canada."]] },
+        strokes: ["中", "国", "人"],
+      },
+      {
+        id: "2", time: "课文 2", zh: "照片", tone: "zhè shì shéi", title: "Ai trong bức ảnh này?", say: "这是谁？", map: "这是谁？",
+        place: "Tan học, Annie xem ảnh trong điện thoại của Trần Thiên Trung.", image: img("scene-2"), book: "Sách trang 12 và 13",
+        dialogue: [
+          ["anni", "这是谁？", "Đây là ai?"],
+          ["tian", "这是我女朋友。", "Đây là bạn gái mình."],
+          ["anni", "你女朋友是哪国人？", "Bạn gái cậu là người nước nào?"],
+          ["tian", "她也是泰国人。", "Cô ấy cũng là người Thái Lan."],
+        ],
+        words: [
+          { zh: "这", py: "zhè", pos: "đại từ", vi: "đây, này", en: "this", image: img("w-zhe"), ex: [["这是我的老师。", "Đây là cô giáo của tôi."]] },
+          { zh: "谁", py: "shéi", pos: "đại từ", vi: "ai", en: "who", hv: "thùy", image: img("w-shei"), ex: [["她是谁？", "Cô ấy là ai?"]], note: "Cũng có người đọc là shuí." },
+          { zh: "女朋友", py: "nǚpéngyou", pos: "danh từ", vi: "bạn gái", en: "girlfriend", hv: "nữ bằng hữu", image: img("w-nvpengyou"), ex: [["她是我女朋友。", "Cô ấy là bạn gái tôi."]] },
+          { zh: "哪", py: "nǎ", pos: "đại từ", vi: "nào", en: "which", image: img("w-na"), ex: [["你是哪国人？", "Bạn là người nước nào?"]] },
+          { zh: "国", py: "guó", pos: "danh từ", vi: "nước, quốc gia", en: "country", hv: "quốc", image: img("w-guo"), ex: [["她是哪国人？", "Cô ấy là người nước nào?"]] },
+          { zh: "她", py: "tā", pos: "đại từ", vi: "cô ấy, chị ấy, bà ấy", en: "she; her", image: img("w-ta"), ex: [["她是中国人。", "Cô ấy là người Trung Quốc."]], note: "她 có bộ 女 (nữ). 他 là anh ấy, đọc giống hệt." },
+          { zh: "泰国", py: "Tàiguó", pos: "tên riêng", vi: "Thái Lan", en: "Thailand", hv: "Thái quốc", image: img("w-taiguo"), ex: [["陈天中是泰国人。", "Trần Thiên Trung là người Thái Lan."]] },
+        ],
+        grammar: [
+          { title: "谁 và 哪 đứng đúng chỗ của câu trả lời", formula: ["ai, cái gì", "是", "谁 / 哪国人"], join: "+", image: img("scene-2"),
+            vi: "Lấy câu trả lời, thay phần muốn biết bằng từ hỏi. Các từ khác đứng yên.",
+            arrows: [
+              { from: "这是我女朋友。", to: "这是谁？", why: "Muốn biết là ai: thay bằng 谁." },
+              { from: "她是泰国人。", to: "她是哪国人？", why: "Muốn biết nước nào: thay 泰国 bằng 哪国." },
+              { from: "你是人哪国？", to: "你是哪国人？", why: "哪国 đứng trước 人, ngược với “người nước nào”.", fix: true },
+            ],
+            ex: [["你女朋友是哪国人？", "Bạn gái cậu là người nước nào?"]],
+            build: [["你女朋友", "bạn gái cậu"], ["是", "là"], ["哪国", "nước nào"], ["人？", "người"]], buildVi: "Bạn gái cậu là người nước nào?" },
+        ],
+        strokes: ["这", "她"],
+      },
+      {
+        id: "3", time: "课文 3", zh: "打电话", tone: "nǐ máng ma", title: "Gọi video cho em gái", say: "你工作还忙吗？", map: "你忙吗？",
+        place: "Ở nhà, Vương Nhất Tuyết gọi video cho em gái là cô Vương Nhất Phi.", image: img("scene-3"), book: "Sách trang 13 và 14",
+        dialogue: [
+          ["yixue", "喂，一飞！", "A lô, Nhất Phi!"],
+          ["wang", "姐姐！", "Chị ơi!"],
+          ["yixue", "你工作还忙吗？", "Công việc của em vẫn bận chứ?"],
+          ["wang", "对，还很忙。你也很忙吗？", "Vâng, vẫn bận lắm. Chị cũng bận ạ?"],
+          ["yixue", "我不太忙。我们很想你。", "Chị không bận lắm. Cả nhà rất nhớ em."],
+          ["wang", "我也想你们。", "Em cũng nhớ cả nhà."],
+        ],
+        words: [
+          { zh: "喂", py: "wèi", pos: "thán từ", vi: "a lô", en: "hello (phone)", image: img("w-wei"), ex: [["喂，你好！", "A lô, xin chào!"]], note: "Khi nghe điện thoại, nhiều người đọc lên giọng: wéi." },
+          { zh: "姐姐", py: "jiějie", pos: "danh từ", vi: "chị gái", en: "elder sister", hv: "tỷ tỷ", image: img("w-jiejie"), ex: [["她是我姐姐。", "Chị ấy là chị gái tôi."]] },
+          { zh: "工作", py: "gōngzuò", pos: "danh từ", vi: "công việc", en: "job; work", hv: "công tác", image: img("w-gongzuo"), ex: [["你工作忙吗？", "Công việc của bạn có bận không?"]] },
+          { zh: "还", py: "hái", pos: "phó từ", vi: "vẫn, vẫn còn", en: "still", hv: "hoàn", image: img("w-hai"), ex: [["我还很忙。", "Tôi vẫn rất bận."]] },
+          { zh: "忙", py: "máng", pos: "tính từ", vi: "bận", en: "busy", hv: "mang", image: img("w-mang"), ex: [["老师很忙。", "Cô giáo rất bận."]] },
+          { zh: "吗", py: "ma", pos: "trợ từ", vi: "… không?, … à?", en: "question particle", image: img("w-ma"), say: "你忙吗？", ex: [["你是学生吗？", "Bạn là học sinh à?"]], note: "Đứng cuối câu, đọc nhẹ." },
+          { zh: "对", py: "duì", pos: "tính từ", vi: "đúng, phải", en: "right", hv: "đối", image: img("w-dui"), ex: [["对，我是越南人。", "Đúng, tôi là người Việt Nam."]] },
+          { zh: "太", py: "tài", pos: "phó từ", vi: "quá, lắm", en: "too", hv: "thái", image: img("w-tai"), ex: [["我不太忙。", "Tôi không bận lắm."]] },
+          { zh: "我们", py: "wǒmen", pos: "đại từ", vi: "chúng tôi, chúng ta", en: "we; us", hv: "ngã môn", image: img("w-women"), ex: [["我们是学生。", "Chúng tôi là học sinh."]] },
+          { zh: "想", py: "xiǎng", pos: "động từ", vi: "nhớ (ai đó)", en: "miss", hv: "tưởng", image: img("w-xiang"), ex: [["我很想你。", "Tôi rất nhớ bạn."]] },
+        ],
+        grammar: [
+          { title: "Thêm 吗 là thành câu hỏi", formula: ["câu kể", "吗？"], image: img("scene-3"),
+            vi: "Giữ nguyên câu kể, thêm 吗 ở cuối. Trả lời “đúng” bằng 对 hoặc 是.",
+            arrows: [
+              { from: "她是中国人。", to: "她是中国人吗？", why: "Câu kể + 吗 = câu hỏi có hay không." },
+              { from: "你很忙。", to: "你忙吗？", why: "Khi hỏi thường bỏ 很." },
+              { from: "你是哪国人吗？", to: "你是哪国人？", why: "Đã có 哪, 谁, 什么 thì không thêm 吗.", fix: true },
+            ],
+            ex: [["你也很忙吗？", "Bạn cũng bận à?"]],
+            build: [["你", "em"], ["工作", "công việc"], ["还", "vẫn"], ["忙", "bận"], ["吗？", "phải không"]], buildVi: "Công việc của em vẫn bận chứ?" },
+          { title: "Bận nhiều hay ít: không dùng 是", formula: ["ai", "很 / 不太 / 还很", "忙"], image: img("w-mang"),
+            vi: "Trước tính từ dùng 很, không dùng 是.",
+            arrows: [
+              { from: "我是忙。", to: "我很忙。", why: "Tính từ đi với 很, không đi với 是.", fix: true },
+              { from: "我很忙。", to: "我不太忙。", why: "不太 là “không … lắm”. Đọc bú tài." },
+              { from: "我很忙。", to: "我还很忙。", why: "还 là “vẫn còn”." },
+            ],
+            ex: [["我工作不太忙。", "Công việc của tôi không bận lắm."]] },
+        ],
+        strokes: ["忙", "对"],
+      },
+      {
+        id: "4", time: "练习", zh: "四和十", tone: "sì shì sì shí shì shí", title: "Bốn là bốn, mười là mười", say: "四是四，十是十。", map: "四是四",
+        place: "Bài vè nổi tiếng nhất để luyện s và sh, rồi luyện tập cả bài.", image: img("scene-4"), book: "Sách trang 15 và 16", kind: "sound",
+        twister: [
+          { zh: "四是四，", vi: "Bốn là bốn,", image: img("twister-1") },
+          { zh: "十是十。", vi: "mười là mười.", image: img("twister-2") },
+          { zh: "十四是十四，", vi: "Mười bốn là mười bốn,", image: img("twister-3") },
+          { zh: "四十是四十。", vi: "bốn mươi là bốn mươi.", image: img("twister-4") },
+        ],
+        words: [],
+        grammar: [
+          { title: "s thẳng lưỡi, sh cong lưỡi", formula: ["s: đầu lưỡi chạm răng", "sh: đầu lưỡi cong lên"], join: "→",
+            vi: "Đọc sì rồi từ từ cong đầu lưỡi lên phía vòm miệng, âm sẽ đổi thành shì.",
+            arrows: [
+              { from: "sì", to: "shì", why: "四 (bốn) và 是 (là): cùng thanh 4, chỉ khác lưỡi." },
+              { from: "sì", to: "shí", why: "四 (bốn) đi xuống, 十 (mười) đi lên." },
+              { from: "shísì", to: "sìshí", why: "十四 là 14, 四十 là 40." },
+            ], ex: [["十四是十四，四十是四十。", "Mười bốn là mười bốn, bốn mươi là bốn mươi."]] },
+        ],
+        fill: [
+          ["你工作忙___？", "吗", "Công việc của bạn có bận không?"],
+          ["我很___你们。", "想", "Tôi rất nhớ các bạn."],
+          ["你是___国人？", "哪", "Bạn là người nước nào?"],
+          ["我是___。", "中国人", "Tôi là người Trung Quốc."],
+          ["她是___？她是陈天中的女朋友。", "谁", "Cô ấy là ai? Cô ấy là bạn gái của Trần Thiên Trung."],
+        ],
+        look: [
+          { image: img("look-1"), zh: "他叫陈天中，他___泰国人。", a: "是", vi: "Anh ấy tên là Trần Thiên Trung, anh ấy là người Thái Lan." },
+          { image: img("look-2"), zh: "王一飞是中文老师，她很___。", a: "忙", vi: "Vương Nhất Phi là giáo viên tiếng Trung, cô ấy rất bận." },
+        ],
+        pairTitle: "Nhóm 3 hoặc 4 người: giới thiệu mình và bạn mình",
+        pair: [["我叫白家月，我是法国人。", "Mình tên là Bạch Gia Nguyệt, mình là người Pháp."], ["陈天中是我同学，他是泰国人。", "Trần Thiên Trung là bạn học của mình, bạn ấy là người Thái Lan."], ["你是哪国人？", "Bạn là người nước nào?"], ["我是越南人。", "Mình là người Việt Nam."]],
+        strokes: ["四", "十"],
+      },
+    ],
+
+    walk: {
+      intro: "Đi qua sáu cửa kiểm tra. Mỗi lần nói đúng, hộ chiếu có thêm một con dấu.",
+      got: "Đúng rồi, đóng dấu!",
+      stops: [
+        { time: "Cửa 1", vi: "Nhân viên hỏi: 你是哪国人？", a: "我是越南人。", o: ["我是越南。", "我是哪国人。"] },
+        { time: "Cửa 2", vi: "Họ hỏi có phải mình là học sinh không. Mình là học sinh.", a: "对，我是学生。", o: ["我不是学生。", "你是学生吗？"] },
+        { time: "Cửa 3", vi: "Chỉ vào ảnh một người mình chưa biết.", a: "这是谁？", o: ["谁是这国？", "你是谁吗？"] },
+        { time: "Cửa 4", vi: "Giới thiệu cô giáo tiếng Trung của mình.", a: "这是我的中文老师。", o: ["这是中文老师的我。", "这是我的中文名字。"] },
+        { time: "Cửa 5", vi: "Chị gọi điện hỏi: 你忙吗？ Mình chỉ hơi bận.", a: "我不太忙。", o: ["我是忙。", "我不忙吗？"] },
+        { time: "Cửa 6", vi: "Chị nói: 我们很想你。", a: "我也想你们。", o: ["你们也想我吗，对不起！", "我不认识你们。"] },
+      ],
+      all: "Đủ sáu con dấu. Hộ chiếu kín trang, mời đi tiếp!",
+      some: "Được {n} con dấu. Đi lại một vòng để đủ sáu dấu nhé.",
+    },
+
+    cando: [
+      ["Nói mình là người nước nào.", "我是越南人。"],
+      ["Hỏi người khác là người nước nào.", "你是哪国人？"],
+      ["Giới thiệu người trong ảnh.", "这是我的老师。"],
+      ["Hỏi có hay không bằng 吗.", "你忙吗？"],
+      ["Nói mình nhớ ai đó.", "我很想你们。"],
+    ],
+
+    questions: [
+      { id: "q1", l: 1, mode: "mc", q: "“Tôi là người Pháp” nói thế nào?", a: "我是法国人。", o: ["我是法国。", "我是人法国。"], why: "Tên nước + 人." },
+      { id: "q2", l: 1, mode: "mc", q: "“Tên của tôi” nói thế nào?", a: "我的名字", o: ["名字的我", "我是名字"], why: "Người sở hữu đứng trước 的." },
+      { id: "q3", l: 1, mode: "listen", say: "我的中文老师也是中国人。", q: "Nghe và chọn nghĩa đúng.", a: "Cô giáo tiếng Trung của tôi cũng là người Trung Quốc.", o: ["Cô giáo tiếng Trung của tôi không phải người Trung Quốc.", "Bạn học của tôi cũng là người Trung Quốc."] },
+      { id: "q4", l: 1, mode: "tone", say: "中国", q: "Nghe và chọn pinyin đúng.", a: "Zhōngguó", o: ["Zhòngguǒ", "Zhōngguō"] },
+      { id: "q5", l: 1, mode: "order", q: "Cô giáo tôi không phải người Pháp.", a: ["我", "老师", "不是", "法国人。"] },
+      { id: "q6", l: 1, mode: "tf", q: "我老师 và 我的老师 cùng nghĩa.", a: "Đúng", why: "Với người thân quen, sau 我 có thể bỏ 的." },
+      { id: "q7", l: 1, mode: "mc", q: "Trong bài, Bạch Gia Nguyệt là người nước nào?", a: "法国人", o: ["中国人", "泰国人"] },
+
+      { id: "q8", l: 2, mode: "mc", q: "Muốn biết người trong ảnh là ai. Hỏi thế nào?", a: "这是谁？", o: ["谁这是？", "这是什么人吗？"] },
+      { id: "q9", l: 2, mode: "mc", q: "Chọn câu hỏi quốc tịch đúng.", a: "你是哪国人？", o: ["你是人哪国？", "哪国你是人？"], why: "哪国 đứng trước 人." },
+      { id: "q10", l: 2, mode: "listen", say: "这是我女朋友。", q: "Nghe và chọn câu đúng.", a: "这是我女朋友。", o: ["这是我的老师。", "她是我女朋友吗？"] },
+      { id: "q11", l: 2, mode: "mc", q: "Nói về một người phụ nữ, dùng chữ nào?", a: "她", o: ["他", "你"], why: "Chữ 她 có bộ 女." },
+      { id: "q12", l: 2, mode: "order", q: "Bạn gái cậu là người nước nào?", a: ["你女朋友", "是", "哪国", "人？"] },
+      { id: "q13", l: 2, mode: "tone", say: "泰国", q: "Nghe và chọn pinyin đúng.", a: "Tàiguó", o: ["Dàiguó", "Tāiguǒ"] },
+      { id: "q14", l: 2, mode: "tf", q: "Bạn gái của Trần Thiên Trung là người Thái Lan.", a: "Đúng", why: "她也是泰国人。" },
+
+      { id: "q15", l: 3, mode: "mc", q: "Biến 她是老师。 thành câu hỏi.", a: "她是老师吗？", o: ["吗她是老师？", "她吗是老师？"], why: "吗 đứng cuối câu." },
+      { id: "q16", l: 3, mode: "mc", q: "Chọn câu đúng.", a: "我很忙。", o: ["我是忙。", "我忙很。"], why: "Trước tính từ dùng 很." },
+      { id: "q17", l: 3, mode: "mc", q: "Nghe điện thoại, câu đầu tiên là gì?", a: "喂，你好！", o: ["对，你好！", "再见！"] },
+      { id: "q18", l: 3, mode: "listen", say: "我不太忙。", q: "Nghe và chọn nghĩa đúng.", a: "Tôi không bận lắm.", o: ["Tôi rất bận.", "Tôi vẫn bận."] },
+      { id: "q19", l: 3, mode: "tf", q: "Có thể nói 你是哪国人吗？ để hỏi bạn là người nước nào.", a: "Sai", why: "Đã có 哪 thì không thêm 吗." },
+      { id: "q20", l: 3, mode: "order", q: "Công việc của em vẫn bận chứ?", a: ["你", "工作", "还", "忙", "吗？"] },
+      { id: "q21", l: 3, mode: "tone", say: "姐姐", q: "Nghe và chọn pinyin đúng.", a: "jiějie", o: ["jiéjie", "jièjie"] },
+      { id: "q22", l: 3, mode: "mc", q: "想 trong 我很想你 nghĩa là gì?", a: "nhớ", o: ["thích", "biết"] },
+
+      { id: "q23", l: 4, mode: "tone", say: "四", q: "Nghe và chọn âm đúng.", a: "sì", o: ["shì", "shí"] },
+      { id: "q24", l: 4, mode: "tone", say: "十", q: "Nghe và chọn âm đúng.", a: "shí", o: ["sì", "shì"] },
+      { id: "q25", l: 4, mode: "listen", say: "四十", q: "Nghe và chọn số đúng.", a: "40", o: ["14", "44"] },
+      { id: "q26", l: 4, mode: "listen", say: "十四", q: "Nghe và chọn số đúng.", a: "14", o: ["40", "10"] },
+      { id: "q27", l: 4, mode: "mc", q: "白家月：她是___？ 安妮：她是陈天中的女朋友。", a: "谁", o: ["哪", "吗"] },
+      { id: "q28", l: 4, mode: "order", q: "Mười bốn là mười bốn.", a: ["十四", "是", "十四。"] },
+    ],
+
+    countries: [["越南", "Việt Nam", "VNM"], ["中国", "Trung Quốc", "CHN"], ["法国", "Pháp", "FRA"], ["泰国", "Thái Lan", "THA"], ["加拿大", "Canada", "CAN"], ["日本", "Nhật Bản", "JPN"], ["韩国", "Hàn Quốc", "KOR"], ["美国", "Mỹ", "USA"]],
+    extraSay: ["我是越南人。", "我是中国人。", "我是法国人。", "我是泰国人。", "我是加拿大人。", "我是日本人。", "我是韩国人。", "我是美国人。"],
+  };
+})();
