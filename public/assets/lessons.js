@@ -36,7 +36,7 @@ window.PCA_LIBRARY = [
   { id: "hsk2", book: "HSK 2", bookZh: "新HSK教程 2", lessons: [
     { n: 1, zh: "她请我们吃了北京烤鸭", py: "tā qǐng wǒ men chī le Běi jīng kǎo yā", vi: "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh", href: "reviews/hsk2-lesson1-roast-duck/", id: "hsk2-lesson1-roast-duck", total: 28, color: "#0d5f52",
       about: "Đoán bằng 吧, hỏi kỹ chuyến đi bằng 是……的, nhờ và mời bằng 请, 让, 叫. Bàn tròn quay món bạn chọn tới trước mặt." },
-    { n: 2, zh: "还是打车去北大吧", py: "hái shi dǎ chē qù Běi dà ba", vi: "Thôi, bắt taxi đến Đại học Bắc Kinh đi", href: "reviews/hsk2-lesson2-taxi/", id: "hsk2-lesson2-taxi", total: 28, color: "#ffd21f",
+    { n: 2, zh: "还是打车去北大吧", py: "hái shi dǎ chē qù Běi dà ba", vi: "Thôi, bắt taxi đến Đại học Bắc Kinh đi", href: "reviews/hsk2-lesson2-taxi/", id: "hsk2-lesson2-taxi", total: 28, color: "#0b2140",
       about: "Chọn cách tốt hơn bằng 还是……吧, nói số ước chừng bằng 多. Chọn lý do, chiếc xe hợp lý chạy tới." },
     { n: 3, zh: "我想去西安旅游", py: "wǒ xiǎng qù Xī ān lǚ yóu", vi: "Tôi muốn đi du lịch Tây An", href: "reviews/hsk2-lesson3-xian/", id: "hsk2-lesson3-xian", total: 28, color: "#933a1f",
       about: "Nói việc đã xong chưa, lặp động từ: 看看, 想一想, 看了看. Đội quân đất nung xếp hàng thành câu." },
@@ -62,7 +62,7 @@ window.PCA_LIBRARY = [
       about: "Tặng ai cái gì với 送给, hơn đúng bao nhiêu với 多一笔, hơn một chút với 贵一点儿. Bảng đen vẽ phấn, quà bày trên khay gỗ." },
     { n: 14, zh: "一个人过年多没意思啊", py: "yí gè rén guò nián duō méi yì si a", vi: "Ăn Tết một mình chán biết mấy!", href: "reviews/hsk2-lesson14-lanterns/", id: "hsk2-lesson14-lanterns", total: 28, color: "#c4201a",
       about: "Ở đâu có ai đang làm gì với 站着, khen chê với 多……啊, hướng đi với 跑上来. Thắp năm chiếc đèn lồng cho cả phố cùng đón Tết." },
-    { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa", href: "reviews/hsk2-lesson15-suitcase/", id: "hsk2-lesson15-suitcase", total: 28, color: "#8ee3c8",
+    { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa", href: "reviews/hsk2-lesson15-suitcase/", id: "hsk2-lesson15-suitcase", total: 28, color: "#3f3650",
       about: "Đi đâu mấy lần với 去过一次, làm lại một lần nữa với 再吃一次, đã bao lâu với 有一年. Chiếc vali lớn dán nhãn những nơi đã đi." },
   ] },
 ];
