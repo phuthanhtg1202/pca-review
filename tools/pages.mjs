@@ -21,7 +21,7 @@ if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn 
        Pictures in assets/img/ are blank placeholders until replaced; ART-PROMPTS.md has a prompt for each. Written by tools/pages.mjs. -->
   <a class="skip" href="#page">Đến bài học</a>
   <header class="topbar">
-    <a class="tb" href="../../index.html${book === "HSK 1" ? "" : "#hsk2"}"><span aria-hidden="true">‹</span> ${book}</a>
+    <a class="tb" href="../../index.html${book === "HSK 1" ? "" : `#${book.toLowerCase().replace(" ", "")}`}"><span aria-hidden="true">‹</span> ${book}</a>
     <span class="gap"></span>
     <button class="tb" id="pyToggle" type="button" aria-pressed="true">Pinyin</button>
     <button class="tb" id="viToggle" type="button" aria-pressed="true">Nghĩa</button>
@@ -30,7 +30,7 @@ if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn 
   <section class="landing" id="landing" data-pea="landing"></section>
   <nav class="table" id="nav" aria-label="${esc(M.navLabel)}"></nav>
   <main id="page" tabindex="-1"></main>
-  <footer class="foot"><p>${base}: <span lang="zh-CN">${esc(M.title)}</span></p><p><a href="../../index.html${book === "HSK 1" ? "" : "#hsk2"}">Thư viện ôn tập PCA</a></p></footer>
+  <footer class="foot"><p>${base}: <span lang="zh-CN">${esc(M.title)}</span></p><p><a href="../../index.html${book === "HSK 1" ? "" : `#${book.toLowerCase().replace(" ", "")}`}">Thư viện ôn tập PCA</a></p></footer>
   <dialog id="deck" aria-label="Ngữ pháp từng bước"></dialog>
 ${scripts([...data, "assets/js/page.js", "../_kit/review-kit.js"])}
 </body>
