@@ -1,0 +1,362 @@
+{
+ "unit": "hsk3-lesson6-fast-train",
+ "title": "HSK 3, Bài 6: 高铁上还可以点外卖",
+ "paper": "#bfe6ef",
+ "ink": "#26323d",
+ "style": "Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trên tàu cao tốc",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE} and {LIWEN} sit in soft raspberry train seats with a hot takeaway meal on the tray table, green hills rush past the big window."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đặt vé trên điện thoại",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{LIWEN} and {JIAYUE} at a café table, he holds out his hand for her blank passport and points at his phone."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trong xe ra ga",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIUMING} drives and scratches his head, {JIAYUE} points at a busy crossing with traffic lights, {LIWEN} sits in the back."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xếp hàng vào ga",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{LIWEN} hands a small power bank to {JIAYUE} in a long queue in front of ticket gates, an escalator behind."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Kể chuyện qua điện thoại",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{JIAYUE} lies on a sofa with a phone at her ear, above her a thought picture of a quiet train seat with a takeaway box."
+  },
+  {
+   "n": "w-gai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đến giờ dậy",
+   "use": "Từ 该, ngữ pháp",
+   "p": "An alarm clock rings beside a sleepy boy, the sun is already high."
+  },
+  {
+   "n": "w-dasuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lên kế hoạch",
+   "use": "Từ 打算",
+   "p": "A woman pins small pictures of places on a wall map."
+  },
+  {
+   "n": "w-gaotie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tàu cao tốc",
+   "use": "Từ 高铁",
+   "p": "A long white high-speed train with a pointed nose crosses a bridge."
+  },
+  {
+   "n": "w-xing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ra dấu đồng ý",
+   "use": "Từ 行",
+   "p": "A young man makes an OK sign with his fingers."
+  },
+  {
+   "n": "w-lukou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngã tư",
+   "use": "Từ 路口",
+   "p": "A city crossing seen from above with zebra stripes and cars."
+  },
+  {
+   "n": "w-xiaoxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cẩn thận!",
+   "use": "Từ 小心",
+   "p": "A mother holds a child back at the kerb while a car passes."
+  },
+  {
+   "n": "w-chidao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đến lớp muộn",
+   "use": "Từ 迟到",
+   "p": "A boy opens a classroom door, everyone already sits and looks at him."
+  },
+  {
+   "n": "w-honglvdeng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đèn đỏ",
+   "use": "Từ 红绿灯",
+   "p": "A traffic light with the red lamp glowing above a waiting car."
+  },
+  {
+   "n": "w-houlai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lúc trước, về sau",
+   "use": "Từ 后来",
+   "p": "Two frames: a small seedling, then a tall tree in the same place."
+  },
+  {
+   "n": "w-ji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sốt ruột",
+   "use": "Từ 急",
+   "p": "A man in a car drums on the wheel, small motion lines around his head."
+  },
+  {
+   "n": "w-ruguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếu mưa, nếu nắng",
+   "use": "Từ 如果, ngữ pháp",
+   "p": "One woman imagines two days: one bubble with rain, one bubble with sun."
+  },
+  {
+   "n": "w-yiqian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ảnh ngày xưa",
+   "use": "Từ 以前",
+   "p": "An old woman shows a small faded picture of a little house."
+  },
+  {
+   "n": "w-erji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tai nghe",
+   "use": "Từ 耳机",
+   "p": "White headphones lying beside a keyboard."
+  },
+  {
+   "n": "w-chongdianbao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sạc dự phòng",
+   "use": "Từ 充电宝",
+   "p": "A small raspberry power bank with a cable charges a phone."
+  },
+  {
+   "n": "w-changyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồ hay dùng",
+   "use": "Từ 常用",
+   "p": "An open handbag with keys, tissues, a cup, a phone and headphones neatly inside."
+  },
+  {
+   "n": "w-yue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Càng lúc càng cao",
+   "use": "Từ 越, ngữ pháp",
+   "p": "A line of five trees, each one taller than the one before."
+  },
+  {
+   "n": "w-fenkai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mỗi người một ngả",
+   "use": "Từ 分开",
+   "p": "Two friends wave at a fork and walk two different paths."
+  },
+  {
+   "n": "w-jiancha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kiểm tra hành lý",
+   "use": "Từ 检查",
+   "p": "A woman ticks a blank list beside an open suitcase."
+  },
+  {
+   "n": "w-shua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quét thẻ",
+   "use": "Từ 刷",
+   "p": "A hand holds a blank card to a reader that glows green."
+  },
+  {
+   "n": "w-jianpiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cổng soát vé",
+   "use": "Từ 检票",
+   "p": "A row of ticket gates, a traveller walks through one of them."
+  },
+  {
+   "n": "w-dianti",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thang máy",
+   "use": "Từ 电梯",
+   "p": "An open lift with three people and a suitcase inside."
+  },
+  {
+   "n": "w-fangjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Được nghỉ rồi",
+   "use": "Từ 放假",
+   "p": "Children run out of a school gate with bags in the air."
+  },
+  {
+   "n": "w-shafa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ghế sofa",
+   "use": "Từ 沙发",
+   "p": "A soft raspberry sofa with two cushions and a sleeping cat."
+  },
+  {
+   "n": "w-anjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Suỵt",
+   "use": "Từ 安静",
+   "p": "A librarian holds a finger to her lips, readers bend over books."
+  },
+  {
+   "n": "w-xuanze",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chọn một trong ba",
+   "use": "Từ 选择",
+   "p": "A girl stands in front of three doors in three colours."
+  },
+  {
+   "n": "w-bixu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phải thắt dây an toàn",
+   "use": "Từ 必须",
+   "p": "A father clicks the seat belt of a child in a car seat."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đường tắc",
+   "use": "Nhìn hình nói câu",
+   "p": "A wide motorway full of cars in the evening."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xếp túi đi tàu",
+   "use": "Nhìn hình nói câu",
+   "p": "Hands put a shirt and a tablet into an open travel bag."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiễn bạn ở ga",
+   "use": "Nhìn hình nói câu",
+   "p": "A young man with a backpack waves goodbye to friends in a station hall."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồ ăn trên bàn gấp",
+   "use": "Nhìn hình nói câu",
+   "p": "A steaming takeaway bowl and chopsticks on a train tray table."
+  }
+ ]
+}
