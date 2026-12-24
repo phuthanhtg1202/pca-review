@@ -1,0 +1,373 @@
+{
+ "unit": "hsk3-lesson4-grassland",
+ "title": "HSK 3, Bài 4: 这家宾馆跟别的都不一样",
+ "paper": "#bfe3c4",
+ "ink": "#0a2a36",
+ "style": "Soft felt and wool craft illustration: needle-felted figures and landscapes with visible wool fibres, simple rounded forms, gentle evening light, tidy composition. Palette led by grass green #2f9e57, night teal #0f3d4c, moon yellow #ffe07a and orange #f0592a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, screens, tickets and clocks stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Trong bản trình chiếu, thẻ chìa khóa có tên bài treo ở mép trái ảnh cảnh, nên để trống khoảng một phần ba bên trái."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đến thảo nguyên rồi",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TONGLE} and {WANG} stand with a suitcase beside a white round yurt with an orange door on a wide green grassland, sheep and a brown horse around them, a big moon rising."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn chuyện đi chơi",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{WANG} and {TONGLE} sit on a sofa on the right side with a tablet that shows a green grassland and a river."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xếp hành lý",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{TONGLE} packs an open suitcase on a bed on the right side, {WANG} holds a new camera and smiles."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tài xế đón ở sân bay",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{DRIVER} takes a big suitcase from {TONGLE} in an airport hall on the right side, {WANG} waves."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Viết nhật ký trong lều",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{WANG} writes in a notebook by lamplight inside a cosy round tent room on the right side, the moon and sheep outside the round window."
+  },
+  {
+   "n": "w-jiaqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kỳ nghỉ bắt đầu",
+   "use": "Từ 假期",
+   "p": "A woman closes her laptop and throws a sun hat in the air, a suitcase beside her."
+  },
+  {
+   "n": "w-hai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biển xanh",
+   "use": "Từ 海",
+   "p": "A calm blue sea with a small white boat and soft waves."
+  },
+  {
+   "n": "w-caoyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thảo nguyên rộng",
+   "use": "Từ 草原, ngữ pháp",
+   "p": "An endless green grassland with a winding river under a wide sky."
+  },
+  {
+   "n": "w-zhuyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nảy ra ý hay",
+   "use": "Từ 主意",
+   "p": "A man points upward with bright eyes, a glowing felt light bulb above his head."
+  },
+  {
+   "n": "w-qi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đạp xe",
+   "use": "Từ 骑",
+   "p": "A girl rides a red bicycle along a green path."
+  },
+  {
+   "n": "w-ma",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con ngựa nâu",
+   "use": "Từ 马",
+   "p": "A brown horse with a dark mane stands on the grass."
+  },
+  {
+   "n": "w-yang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đàn cừu",
+   "use": "Từ 羊",
+   "p": "Three fluffy white sheep graze on a green hill."
+  },
+  {
+   "n": "w-yueliang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng tròn",
+   "use": "Từ 月亮",
+   "p": "A huge round yellow moon over dark hills."
+  },
+  {
+   "n": "w-yiding",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngoéo tay hứa",
+   "use": "Từ 一定",
+   "p": "Two friends link little fingers to make a promise."
+  },
+  {
+   "n": "w-ke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồng hồ mười lăm phút",
+   "use": "Từ 刻",
+   "p": "A round wall clock without numbers, one quarter of its face coloured orange."
+  },
+  {
+   "n": "w-qifei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy bay cất cánh",
+   "use": "Từ 起飞",
+   "p": "A small white plane lifts off a runway into the evening sky."
+  },
+  {
+   "n": "w-binguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khách sạn lều",
+   "use": "Từ 宾馆",
+   "p": "A row of white round tent houses with warm lights and orange doors."
+  },
+  {
+   "n": "w-tebie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con cừu khác màu",
+   "use": "Từ 特别",
+   "p": "One orange sheep stands among many white sheep."
+  },
+  {
+   "n": "w-biede",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chọn cái khác",
+   "use": "Từ 别的",
+   "p": "A woman puts back one hat and points at the other hats on a shelf."
+  },
+  {
+   "n": "w-yiyang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai chiếc túi giống hệt",
+   "use": "Từ 一样, ngữ pháp",
+   "p": "Two girls look in surprise at their identical yellow bags."
+  },
+  {
+   "n": "w-niu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con bò",
+   "use": "Từ 牛",
+   "p": "A brown and white cow chews grass."
+  },
+  {
+   "n": "w-xiangji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy ảnh",
+   "use": "Từ 相机",
+   "p": "A black camera with a strap on a wooden table."
+  },
+  {
+   "n": "w-huanying",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mở cửa đón khách",
+   "use": "Từ 欢迎",
+   "p": "A family opens an orange door with wide arms and flowers."
+  },
+  {
+   "n": "w-siji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tài xế trong xe",
+   "use": "Từ 司机",
+   "p": "{DRIVER} smiles out of the window of a dark blue car."
+  },
+  {
+   "n": "w-wandian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chờ máy bay trễ",
+   "use": "Từ 晚点",
+   "p": "Tired travellers sit on suitcases in an airport hall, night in the windows."
+  },
+  {
+   "n": "w-jiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi rất lâu",
+   "use": "Từ 久",
+   "p": "A man fell asleep on a bench beside a tall hourglass."
+  },
+  {
+   "n": "w-chule",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trừ một ghế trống",
+   "use": "Từ 除了, ngữ pháp",
+   "p": "Five children sit in a row of six chairs, one chair is empty."
+  },
+  {
+   "n": "w-yiwai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả bóng ngoài vòng",
+   "use": "Từ 以外",
+   "p": "A ring of blue balls on the grass and one orange ball outside it."
+  },
+  {
+   "n": "w-xian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhường đi trước",
+   "use": "Từ 先",
+   "p": "A boy holds a door open and lets an old lady walk first."
+  },
+  {
+   "n": "w-yizhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi từ ngày đến đêm",
+   "use": "Từ 一直",
+   "p": "A man stands at the same spot in three moments: morning, afternoon and night."
+  },
+  {
+   "n": "w-ganjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Căn phòng sạch bong",
+   "use": "Từ 干净",
+   "p": "A bright tidy hotel room with white bedding and a shiny floor."
+  },
+  {
+   "n": "w-manyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khách hài lòng",
+   "use": "Từ 满意",
+   "p": "A guest leans back in an armchair with a happy smile and a cup of tea."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm việc khuya",
+   "use": "Nhìn hình nói câu",
+   "p": "A tired woman rubs her forehead at a computer at night."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn ở sân bay",
+   "use": "Nhìn hình nói câu",
+   "p": "Two women in coats laugh and walk through an airport."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa sổ nhìn ra biển",
+   "use": "Nhìn hình nói câu",
+   "p": "A hotel window with curtains, blue sea and palm trees outside."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi ở cửa máy bay",
+   "use": "Nhìn hình nói câu",
+   "p": "A family waits at an airport window, a plane stands in the rain."
+  }
+ ]
+}

@@ -1,9 +1,9 @@
-# Picture prompts: Nhân vật chung của sách HSK 1 và HSK 2
+# Picture prompts: Nhân vật chung của sách HSK 1, 2 và 3
 
-16 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+17 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
-- Đây là các gương mặt dùng chung cho cả 30 bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
+- Đây là các gương mặt dùng chung cho tất cả các bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
 - Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài.
 - No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
 
@@ -133,4 +133,12 @@ Head-and-shoulders portrait of the waiter (a Chinese man about 28, short neat bl
 
 ```text
 Head-and-shoulders portrait of Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt), hearty laugh, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-driver.webp` (600 × 600)
+
+Tài xế Tiểu Lý (小李). Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest), wide friendly grin, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

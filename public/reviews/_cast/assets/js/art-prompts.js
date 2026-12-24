@@ -158,5 +158,15 @@ window.PCA_ART = [
 "vi": "Ông Lưu (刘爷爷), bố của Lưu Minh",
 "use": "Ảnh đại diện trong bài khóa HSK 2",
 "t": "Head-and-shoulders portrait of Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt), hearty laugh, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-driver",
+"s": [
+600,
+600
+],
+"vi": "Tài xế Tiểu Lý (小李)",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest), wide friendly grin, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

@@ -1,7 +1,11 @@
 /* Fill a new unit.js from the lessons already written: node tools/expand-unit.mjs public/reviews/<unit>
    CAST("liwen", "jiayue") becomes those people's entries; every word of earlier lessons that occurs in the unit joins its lexicon. */
 import fs from "node:fs"; import path from "node:path"; import vm from "node:vm";
-const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = {};
+/* people who first speak in HSK 3 */
+const NEW = {
+  driver: { zh: "小李", vi: "Tiểu Lý", image: "../_cast/assets/img/face-driver.webp", voice: "zh-CN-YunjianNeural" },
+};
+const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
 for (const d of fs.readdirSync(root).filter((x) => /^hsk\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
 const f = path.join(dir, "assets/js/unit.js"); let t = fs.readFileSync(f, "utf8").normalize("NFC");
 t = t.replace(/CAST\(([^)]*)\)/, (_, a) => `{\n${a.match(/\w+/g).map((k) => { const c = cast[k]; return `      ${k}: { zh: ${JSON.stringify(c.zh)}, vi: ${JSON.stringify(c.vi.replace(/ \(.*/, ""))}, image: ${JSON.stringify(c.image)}, voice: ${JSON.stringify(c.voice)} },`; }).join("\n")}\n    }`);
