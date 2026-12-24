@@ -114,7 +114,7 @@ window.PCA_LIBRARY = [
       about: "Hỏi giờ và nói giờ." },
     { n: 11, zh: "你吃什么？", py: "nǐ chī shén me", vi: "Bạn ăn gì?", href: "reviews/yct1-lesson11-food/", id: "yct1-lesson11-food", total: 24, color: "#4f6b0f",
       about: "Hỏi bạn ăn gì, uống gì với 吃, 喝, 什么 và 哪个, nói món mình thích với 爱 và 喜欢, nghe truyện 你喜欢吃什么？ và đọc vè 熊猫爱吃竹子 trên tấm khăn picnic của Tinh Tinh." },
-    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", id: "yct1-lesson12-review", total: 24, color: "#13806f",
-      about: "Ôn lại cả quyển YCT 1." },
+    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", href: "reviews/yct1-lesson12-review/", id: "yct1-lesson12-review", total: 24, color: "#13806f",
+      about: "Ôn cả sách: gọi tên và xếp 14 hình vào bốn rương báu, hỏi đáp với 号, 长, 在, 有, 岁, 喜欢 và đọc truyện chú rùa nhỏ 小小 trên một hòn đảo kho báu." },
   ] },
 ];
