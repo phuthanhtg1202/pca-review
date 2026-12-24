@@ -38,5 +38,10 @@ for u in R.iterdir():
         t=re.sub(r'<link rel="stylesheet" href="(assets/[^"]+\.css)">',lambda k:"<style>\n"+(u/k[1]).read_text().replace("../../../_kit/","../_kit/").replace('url("pca-kai','url("assets/fonts/pca-kai')+"</style>",t)
         t=re.sub(r'<script src="(assets/js/(?!unit|pics)[^"]+)"></script>',lambda k:"<script>\n"+(u/k[1]).read_text().replace("</script","<\\/script")+"</script>",t); h.write_text(t)
     for x in list(u.rglob("assets/css/*.css"))+list(u.rglob("assets/fonts/*.css"))+[y for y in u.rglob("assets/js/*.js") if y.name not in ("unit.js","pics.js")]: x.unlink()
+H={f"reviews/{u.name}/":b64(u/"assets/img/hero.webp","image/webp") for u in R.iterdir() if (u/"assets/img/hero.webp").exists()}
+q=O/"assets/lessons.js"; q.write_text("window.PCA_HERO="+json.dumps(H)+";\n"+q.read_text()); q=O/"index.html"; q.write_text(q.read_text().replace("${L.href}assets/img/hero.webp","${PCA_HERO[L.href]}"))
+for h in R.glob("*/*.html"):
+    k=h.parent/"assets/fonts/pca-kai.woff2"; h.write_text(h.read_text().replace('url("assets/fonts/pca-kai.woff2")',"url("+b64(k,"font/woff2")+")") if k.exists() else h.read_text())
+for x in list(R.glob("*/assets/fonts/pca-kai.woff2"))+list(R.glob("*/assets/img/hero.webp")): x.unlink()
 print(sum(1 for x in O.rglob("*") if x.is_file()),"files",sum(x.stat().st_size for x in O.rglob("*") if x.is_file())//1024,"KB")
 P
