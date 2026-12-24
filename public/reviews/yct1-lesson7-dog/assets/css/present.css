@@ -1,0 +1,23 @@
+/* YCT 1 Lesson 7 on the class screen: chestnut, grass green and sunny yellow. Every part opens on a wooden park sign. */
+:root { --main: #8a4a12; --main-d: #6b380c; --deep: #3d2108; --ink: #2b1806; --pale: #fff1dc; --pale-d: #f1d9b5; --accent: #ffb703; --soft: #6e5640; --grass: #6cbf4a; --pink: #ff7aa2; --display: "Grandstander", "Comic Sans MS", cursive; }
+h2, .ask, .w-vi, .cards .is-box, .s-warm b { font-weight: 800; }
+.s-cover > img { height: 100%; } .cv { inset: auto auto 8% 6%; width: 56vw; background: var(--main) repeating-linear-gradient(0deg, transparent 0 3vh, rgba(0,0,0,.08) 3vh 3.3vh); border: .8vh solid var(--main-d); border-radius: 3vh; box-shadow: 0 1.2vh 0 var(--deep); color: var(--pale); flex-direction: column; align-items: flex-start; gap: 1.4vh; padding: 3vh 3vw; }
+.cv h2 { color: var(--accent); font-size: calc(5 * var(--u)); } .cv .vi { color: var(--pale); } .cv rt { color: var(--pale-d); } .is-long .cv-zh { font-size: min(calc(10 * var(--u)), 6vw); } .cv-zh rt { font-size: .32em; }
+.bubs .by-yueyue .bub { background: var(--pink); color: var(--ink); } .bubs img { border-radius: 50%; border: .5vh solid var(--accent); }
+.flower .st { fill: var(--pale-d); } .is-got .flower .st { fill: var(--main); }
+/* the owner game */
+.s-own ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2vw; width: 86vw; } .s-own li { display: grid; justify-items: center; gap: 1vh; background: var(--pale); border-radius: 3vh; padding: 2vh 1vw; text-align: center; }
+.s-own .pet { width: 70%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; } .s-own .who { width: 38%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: .6vh solid var(--accent); }
+.s-own li p { font-size: calc(3.6 * var(--u)); line-height: 1.6; } .s-own .q { font: 800 calc(8 * var(--u))/1 var(--display); color: var(--main); } .s-own .is-open { background: #f1fae9; }
+/* Let's guess */
+.s-guess ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2vh 2vw; width: 80vw; } .s-guess button { width: 100%; display: grid; justify-items: center; gap: 1vh; border: 0; background: none; }
+.s-guess .pk { width: 26vh; height: 26vh; border-radius: 50%; overflow: hidden; border: 1vh dotted var(--main); } .s-guess .pk img { width: 100%; height: 100%; object-fit: cover; transform: scale(3.2); transition: transform .6s; } .s-guess .is-open .pk img { transform: none; }
+.s-guess b { font: 800 calc(4 * var(--u))/1.5 var(--display); color: var(--main); } .s-guess .is-open b { font: 400 calc(4.4 * var(--u))/1.6 var(--kai); color: var(--ink); }
+/* the 12 animals */
+.s-zod ol { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.6vh 1.2vw; width: 90vw; } .s-zod button { width: 100%; display: grid; justify-items: center; border: 0; border-radius: 2.4vh; background: #fff3f0; padding: 1vh; }
+.s-zod img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 1.6vh; } .s-zod b { font: 400 calc(6 * var(--u))/1.4 var(--kai); } .s-zod span { font-size: calc(2.6 * var(--u)); } .s-zod .is-open { background: var(--accent); }
+/* the book's test */
+.bm-n { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: .5em; border-radius: 50%; background: var(--main); color: #fff; font: 800 .8em/1 var(--display); vertical-align: middle; }
+.is-tf .ask, .is-rd .ask { display: grid; justify-items: center; gap: 1vh; font-size: calc(6 * var(--u)); } .is-rd small { font: 800 calc(3.2 * var(--u))/1.3 var(--read); color: var(--soft); }
+.is-tf .opts button { font: 800 calc(4.6 * var(--u))/1.2 var(--display); }
+.is-rd .opts button { display: grid; justify-items: center; gap: .6vh; padding: 1vh; } .is-rd .opts img { width: 100%; max-height: 20vh; object-fit: cover; border-radius: 1.6vh; } .is-rd .opts b { font: 800 calc(4 * var(--u))/1 var(--display); }

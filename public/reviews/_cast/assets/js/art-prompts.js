@@ -168,5 +168,35 @@ window.PCA_ART = [
 "vi": "Tài xế Tiểu Lý (小李)",
 "use": "Ảnh đại diện trong bài khóa HSK 3",
 "t": "Head-and-shoulders portrait of Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest), wide friendly grin, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-xingxing",
+"s": [
+600,
+600
+],
+"vi": "Tinh Tinh (星星), bạn nhỏ người ngoài hành tinh trong sách YCT 1",
+"use": "Ảnh đại diện trong bài khóa YCT 1",
+"t": "Head-and-shoulders portrait of Xingxing, a friendly little alien child from a flying saucer (about the size of a 7-year-old, mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, silver-and-violet space suit with a round star badge on the chest, purple boots), waving and smiling at the viewer, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yueyue",
+"s": [
+600,
+600
+],
+"vi": "Nguyệt Nguyệt (月月), bạn gái trong sách YCT 1",
+"use": "Ảnh đại diện trong bài khóa YCT 1",
+"t": "Head-and-shoulders portrait of Yueyue, a cheerful Chinese girl about 7 (two short black braids with yellow hair ties, round face, pink T-shirt with white polka dots, denim skirt, white sneakers), facing the viewer with a big smile, plain soft pink background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-teacher",
+"s": [
+600,
+600
+],
+"vi": "Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1",
+"use": "Ảnh đại diện trong bài khóa YCT 1",
+"t": "Head-and-shoulders portrait of the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch), facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

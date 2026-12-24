@@ -6,7 +6,8 @@ const NEW = {
   driver: { zh: "小李", vi: "Tiểu Lý", image: "../_cast/assets/img/face-driver.webp", voice: "zh-CN-YunjianNeural" },
 };
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
-for (const d of fs.readdirSync(root).filter((x) => /^hsk\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
+const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */
+for (const d of fs.readdirSync(root).filter((x) => /^(hsk|yct)\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; if (d.startsWith(series)) for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
 const f = path.join(dir, "assets/js/unit.js"); let t = fs.readFileSync(f, "utf8").normalize("NFC");
 t = t.replace(/CAST\(([^)]*)\)/, (_, a) => `{\n${a.match(/\w+/g).map((k) => { const c = cast[k]; return `      ${k}: { zh: ${JSON.stringify(c.zh)}, vi: ${JSON.stringify(c.vi.replace(/ \(.*/, ""))}, image: ${JSON.stringify(c.image)}, voice: ${JSON.stringify(c.voice)} },`; }).join("\n")}\n    }`);
 const all = t + ["page.js", "present.js"].map((x) => path.join(dir, "assets/js", x)).filter(fs.existsSync).map((x) => fs.readFileSync(x, "utf8")).join("\n");

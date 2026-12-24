@@ -1,0 +1,9 @@
+/* YCT 1 Lesson 1 on the class screen: the counting slides. Everything else is ../../_kit/present-base.css. */
+.s-balloons { display: grid; place-items: center; gap: 4vh; height: 100%; padding: 4vh 4vw; }
+.bunch { display: flex; flex-wrap: wrap; justify-content: center; gap: 2vw; max-width: 80vw; }
+.bunch li { width: clamp(60px, 9vw, 130px); aspect-ratio: 5/6; border-radius: 50% 50% 46% 46% / 55% 55% 45% 45%; background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.65) 0 9%, transparent 10%), var(--c); box-shadow: inset -8px -10px 0 rgba(0,0,0,.12); animation: rise .8s cubic-bezier(.2,.9,.3,1.2) var(--d) both; }
+@keyframes rise { from { transform: translateY(40vh); opacity: 0; } }
+.count-ask { font-size: clamp(1.6rem, 3.4vw, 2.8rem); font-weight: 800; text-align: center; } .count-ask b { font-size: 1.6em; margin-right: .3em; }
+.zh-big { font-size: clamp(3rem, 8vw, 7rem); line-height: 1.5; } .hand-n { font-size: clamp(3rem, 7vw, 6rem); font-weight: 800; line-height: 1; }
+.s-hand .pic img { object-fit: contain; background: #fff; }
+@media (prefers-reduced-motion: reduce) { .bunch li { animation: none; } }

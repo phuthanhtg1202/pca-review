@@ -1,0 +1,466 @@
+{
+ "unit": "yct1-lesson8-store",
+ "title": "YCT 1, Bài 8: 我去商店。",
+ "paper": "#fff1f7",
+ "ink": "#84105a",
+ "style": "Bright children's picture-book illustration, soft rounded toy-like shapes, gentle gouache texture, sunny daylight, friendly expressive faces, original character design, natural skin tones. Palette led by berry magenta #a3166b, pale pink #fff1f7, butter yellow #ffc93c and asphalt grey #3d4451, with small touches of sky blue and leaf green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung (Tinh Tinh, Nguyệt Nguyệt, cô giáo) ở trang prompt nhân vật (reviews/_cast/) trước, rồi đưa làm ảnh tham chiếu.",
+  "Mỗi ảnh trong bài đứng trong một khối đồ chơi bo tròn trên một dải đường, nên giữ người và đồ vật chính ở giữa, chừa một chút lề.",
+  "Bốn ảnh ngôi nhà, trường học, cửa hàng, bệnh viện (warm-jia, w-xuexiao, w-shangdian, w-yiyuan) là các khối nhà trên trang mở đầu, nên cùng một phong cách và cùng góc nhìn.",
+  "Tạo ảnh chân dung các con vật (face-panda, face-cat, face-dog, face-turtle, face-bear) trước, rồi đưa làm ảnh tham chiếu cho scene-3 và w-jiayou."
+ ],
+ "cast": {
+  "LELE": "Lele, a cheerful Chinese boy about 7 (messy brown hair, round face, green-and-white striped T-shirt, blue trousers)",
+  "ALIENMUM": "Xingxing's mother, a friendly grown-up alien (mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, a coral-orange dress with a round star brooch)",
+  "ALIENDAD": "Xingxing's father, a friendly grown-up alien (mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, a yellow checked shirt and blue overalls)",
+  "PANDA": "a big friendly cartoon panda standing upright like a child",
+  "CAT": "a slim pink cartoon cat with a long curly tail, standing upright",
+  "DOG": "a lively orange cartoon dog with long floppy ears, standing upright",
+  "TURTLE": "a small green cartoon turtle with a round brown shell",
+  "BEAR": "Doctor Bear, a kind brown cartoon bear in a white doctor's coat with a stethoscope and round glasses"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1600,
+    1280
+   ],
+   "vi": "Thị trấn đồ chơi trên tấm thảm, xe buýt hồng chở Tinh Tinh và Nguyệt Nguyệt",
+   "use": "Trang mở đầu, màn hình bắt đầu, bìa phần ôn tập, slide kết",
+   "p": "A bird's-eye, slightly tilted view of a cheerful toy town laid out on a soft pink play mat: the same little toy town: rounded toy-block buildings in candy colours, a grey road with a dashed yellow centre line, a small berry-magenta toy bus. Four buildings stand along the road: a cosy home with a yellow door, a school with a little bell tower, a shop with a striped awning and fruit boxes outside, and a small hospital with a red cross on a white flag. The magenta bus drives along the road; {XINGXING} waves from one bus window and {YUEYUE} from another, both smiling. Keep the bus and the two children in the upper 70 percent of the picture."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt bấm chuông nhà Lạc Lạc, Lạc Lạc mở cửa",
+   "use": "Bài khóa 1 và bìa phần 1",
+   "p": "The front steps of a red-brick house with a white door, flower pots and a little railing. {YUEYUE} stands on the doorstep, waving and asking something politely. A boy of about seven with messy brown hair and a green-and-white striped T-shirt ({LELE}) holds the open door and answers, pointing away down the street towards a school with a little bell tower in the distance."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Trước nhà Tinh Tinh: mẹ cầm túi đi cửa hàng, bố cắt cỏ",
+   "use": "Bài khóa 2 và bìa phần 2",
+   "p": "A sunny front garden of a family of friendly mint-green aliens like {XINGXING}, in front of a rounded house. The alien mother ({ALIENMUM}) walks towards the gate with a shopping bag over her arm, turning back to ask the family. The alien father ({ALIENDAD}) pushes a lawn mower and shakes his head with a smile. A bigger alien brother bounces a basketball by the hoop. {XINGXING} runs towards his mother with a hand raised, eager to come along."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bác sĩ Gấu băng chân cho Rùa, các bạn thú chào ra về",
+   "use": "Truyện 你们去哪儿？ và bìa phần 3",
+   "p": "Inside a cosy hospital room built in the trunk of a huge tree. A kind brown bear doctor ({BEAR}) with a stethoscope wraps a bandage around the leg of a little green turtle ({TURTLE}) sitting on a bed. In the doorway a panda ({PANDA}), a pink cat ({CAT}) and an orange dog ({DOG}) wave goodbye; the cat wears a tiny school backpack, the panda holds an empty shopping basket, and the dog points towards home."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp đọc vè, chỉ vào mũi, tai, mắt, tóc",
+   "use": "Bìa phần 4 và phần luyện tập",
+   "p": "A bright classroom of six- to eight-year-old children standing in a row and playing a pointing game: one touches her nose, one his ears, one points at her eyes, one pats his hair, and one stretches a hand far away, all laughing. {YCTTEACHER} at the front shows the same moves."
+  },
+  {
+   "n": "face-lele",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung Lạc Lạc, bạn hàng xóm của Nguyệt Nguyệt",
+   "use": "Ảnh đại diện trong bài khóa 1",
+   "p": "Head-and-shoulders portrait of {LELE}, friendly open smile, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-mama",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung mẹ của Tinh Tinh",
+   "use": "Ảnh đại diện trong bài khóa 2",
+   "p": "Head-and-shoulders portrait of {ALIENMUM}, warm smile, plain soft pink background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-baba",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bố của Tinh Tinh",
+   "use": "Ảnh đại diện trong bài khóa 2",
+   "p": "Head-and-shoulders portrait of {ALIENDAD}, cheerful smile, plain soft blue background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-panda",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung Gấu trúc",
+   "use": "Ảnh đại diện trong truyện",
+   "p": "Head-and-shoulders portrait of {PANDA}, big friendly grin, plain soft green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-cat",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung Mèo nhỏ",
+   "use": "Ảnh đại diện trong truyện",
+   "p": "Head-and-shoulders portrait of {CAT}, sweet smile, plain soft lilac background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-dog",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung Chó nhỏ",
+   "use": "Ảnh đại diện trong truyện",
+   "p": "Head-and-shoulders portrait of {DOG}, happy open mouth, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-turtle",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung Rùa",
+   "use": "Ảnh đại diện trong truyện",
+   "p": "Head-and-shoulders portrait of {TURTLE} with a small bandage on its head, grateful smile, plain soft blue background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-bear",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bác sĩ Gấu",
+   "use": "Ảnh đại diện trong truyện",
+   "p": "Head-and-shoulders portrait of {BEAR}, kind smile, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "guide",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Tinh Tinh làm tài xế xe buýt",
+   "use": "Nhân vật đứng cạnh phần ôn tập “Xe buýt đi đâu?”",
+   "p": "Full-body character cut-out of {XINGXING} wearing a small magenta bus-driver cap, standing and facing the viewer, holding a toy steering wheel in one hand and waving with the other, big happy smile.",
+   "cut": true
+  },
+  {
+   "n": "warm-jia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngôi nhà (家)",
+   "use": "Khởi động phần 1, ngôi nhà trên trang mở đầu",
+   "p": "A cosy little toy-block house with a yellow door, round windows with lit lamps and a small garden with flowers, on a strip of grey road. Nobody outside."
+  },
+  {
+   "n": "warm-jiejie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chị gái (姐姐)",
+   "use": "Khởi động phần 1",
+   "p": "A girl of about twelve with a long ponytail and a purple sweater, smiling and holding the hand of her little brother of about six, who looks up at her."
+  },
+  {
+   "n": "warm-gege",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Anh trai (哥哥)",
+   "use": "Khởi động phần 1",
+   "p": "A boy of about eleven in a blue T-shirt giving his little sister a piggyback ride, both laughing."
+  },
+  {
+   "n": "w-zai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 在 (ở)",
+   "use": "Từ 在, ngữ pháp 在",
+   "p": "A girl of about twelve with a long ponytail and a purple sweater sitting at her desk inside a bright school classroom, seen through a big open window, writing happily; the school building frames her."
+  },
+  {
+   "n": "w-xuexiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 学校 (trường học)",
+   "use": "Từ 学校, ngôi nhà trường học trên trang mở đầu",
+   "p": "A friendly primary school building with a little bell tower, a flag pole with a plain flag, a sunny playground and children walking in with backpacks."
+  },
+  {
+   "n": "w-xiexie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 谢谢 (cảm ơn)",
+   "use": "Từ 谢谢, ngữ pháp 谢谢你们",
+   "p": "A small girl receiving a red balloon from a friend and putting her hands together with a grateful bow and a big smile."
+  },
+  {
+   "n": "w-qu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 去 (đi)",
+   "use": "Từ 去, ngữ pháp 去",
+   "p": "A boy with a backpack walking briskly along a path with a big forward stride, his arm pointing ahead to a shop at the end of the road; small footprints behind him."
+  },
+  {
+   "n": "w-shangdian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 商店 (cửa hàng)",
+   "use": "Từ 商店, ngôi nhà cửa hàng trên trang mở đầu",
+   "p": "A colourful corner shop with a pink-and-white striped awning, crates of apples, oranges and bananas outside and shelves of toys and snacks seen through the big window. No writing on the shop."
+  },
+  {
+   "n": "w-nimen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 你们 (các bạn)",
+   "use": "Từ 你们",
+   "p": "A teacher's hand in the foreground opens towards a group of four smiling children standing together, as if speaking to all of them at once."
+  },
+  {
+   "n": "w-women",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 我们 (chúng tớ)",
+   "use": "Từ 我们, ngữ pháp 们",
+   "p": "Four children in a tight group hug each other's shoulders and point at themselves with their free hands, grinning together."
+  },
+  {
+   "n": "w-naar",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 哪儿 (ở đâu)",
+   "use": "Từ 哪儿",
+   "p": "A child standing at a crossroads with signposts pointing in four directions (blank signs), scratching the head with a puzzled face; a small question-mark-shaped cloud above."
+  },
+  {
+   "n": "w-jiayou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 加油 (cố lên)",
+   "use": "Từ 加油",
+   "p": "A crowd of cheering animal friends (a cat, a dog and a panda) waving their arms and shouting encouragement beside a running track as a little turtle runs past determined."
+  },
+  {
+   "n": "w-yiyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 医院 (bệnh viện)",
+   "use": "Từ 医院, ngôi nhà bệnh viện trên trang mở đầu",
+   "p": "A small, friendly hospital building with a white wall, a red cross on a white flag, big windows and a kind nurse waving at the door."
+  },
+  {
+   "n": "w-huijia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 回家 (về nhà)",
+   "use": "Từ 回家, ngữ pháp 回家",
+   "p": "In the evening light, {DOG} trots happily up a garden path towards a cosy house with a lit window, where a family member waves at the open door."
+  },
+  {
+   "n": "w-bizi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 鼻子 (mũi)",
+   "use": "Từ 鼻子",
+   "p": "Close-up of a smiling child touching the tip of her own nose with one finger, eyes crossed playfully."
+  },
+  {
+   "n": "w-erduo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 耳朵 (tai)",
+   "use": "Từ 耳朵",
+   "p": "Close-up of a smiling boy cupping one hand behind his ear as if listening carefully."
+  },
+  {
+   "n": "w-yanjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 眼睛 (mắt)",
+   "use": "Từ 眼睛",
+   "p": "Close-up of a girl with big bright eyes pointing at her eyes with two fingers and winking."
+  },
+  {
+   "n": "w-toufa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 头发 (tóc)",
+   "use": "Từ 头发",
+   "p": "A laughing child patting her fluffy curly hair with both hands."
+  },
+  {
+   "n": "w-shou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 小手 (bàn tay nhỏ)",
+   "use": "Từ 小手",
+   "p": "Two small open hands of a child held up towards the viewer, palms facing out, with a little paint on the fingertips."
+  },
+  {
+   "n": "w-zher",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 这儿 (ở đây)",
+   "use": "Từ 这儿",
+   "p": "A child pointing down at a red ball lying right at her own feet, looking at the viewer."
+  },
+  {
+   "n": "w-naer",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ 那儿 (ở đằng kia)",
+   "use": "Từ 那儿, ngữ pháp 这儿 và 那儿",
+   "p": "A child standing in a park stretching an arm far out to point at a small blue bird sitting on a tree far away."
+  },
+  {
+   "n": "chant-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bài vè, dòng 1: mũi",
+   "use": "Bài vè, dòng 1",
+   "p": "A cheerful boy with orange hair pointing at his own nose with one finger, big smile."
+  },
+  {
+   "n": "chant-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bài vè, dòng 2: tai",
+   "use": "Bài vè, dòng 2",
+   "p": "The same cheerful boy with orange hair holding both his ears and laughing."
+  },
+  {
+   "n": "chant-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bài vè, dòng 3: mắt",
+   "use": "Bài vè, dòng 3",
+   "p": "The same cheerful boy with orange hair pointing at his wide-open eyes with two fingers."
+  },
+  {
+   "n": "chant-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bài vè, dòng 4: tóc",
+   "use": "Bài vè, dòng 4",
+   "p": "The same cheerful boy with orange hair patting his spiky hair with both hands."
+  },
+  {
+   "n": "chant-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bài vè, dòng 5: bàn tay ở đằng kia",
+   "use": "Bài vè, dòng 5",
+   "p": "The same cheerful boy with orange hair stretching one open hand far towards the viewer, so the hand looks big and far from his face."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn hình nói câu 1: con chim nhỏ ở đằng kia (sách trang 38, câu 5)",
+   "use": "Nhìn hình nói câu 1",
+   "p": "A teacher and a little boy in a sunny schoolyard; the boy points up to a small yellow bird sitting on a branch far away, and the teacher looks where he points."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn hình nói câu 2: bạn đi đâu? đến trường à? (sách trang 38, câu 6)",
+   "use": "Nhìn hình nói câu 2",
+   "p": "A mother kneeling down to a little girl with a school backpack at the front gate in the morning, asking her something; a school is visible at the end of the street."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn hình nói câu 3: bạn ấy cùng bố mẹ đi cửa hàng (sách trang 38, câu 7)",
+   "use": "Nhìn hình nói câu 3",
+   "p": "A little girl swinging between her father and mother, holding both their hands, the three walking happily towards a shop with a striped awning."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn hình nói câu 4: thưa cô, Trung Quốc ở đây ạ (sách trang 38, câu 8)",
+   "use": "Nhìn hình nói câu 4",
+   "p": "A girl in a classroom pointing proudly at a spot on a big colourful globe while her teacher and two classmates look on. The globe shows only coloured land shapes, no writing."
+  }
+ ]
+}

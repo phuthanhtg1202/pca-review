@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book. To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, HSK 2, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -90,5 +90,31 @@ window.PCA_LIBRARY = [
     { n: 16, zh: "我听说有的熊猫出国了", py: "wǒ tīng shuō yǒu de xióng māo chū guó le", vi: "Tôi nghe nói có gấu trúc đã ra nước ngoài" },
     { n: 17, zh: "我要多向认真的人学习", py: "wǒ yào duō xiàng rèn zhēn de rén xué xí", vi: "Tôi phải học hỏi người chăm chỉ nhiều hơn" },
     { n: 18, zh: "我学会了包饺子", py: "wǒ xué huì le bāo jiǎo zi", vi: "Tôi đã học được cách gói sủi cảo" },
+  ] },
+  { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
+    { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",
+      about: "Đếm từ 1 đến 10 bằng lời và bằng một bàn tay, chào bạn, chào cô, nói tạm biệt và hát bài 你好 giữa một chùm bóng bay." },
+    { n: 2, zh: "你叫什么？", py: "nǐ jiào shén me", vi: "Bạn tên là gì?", href: "reviews/yct1-lesson2-name/", id: "yct1-lesson2-name", total: 24, color: "#5b3cc4",
+      about: "Hỏi tên, nói tên mình, hỏi có quen ai không, và tự chọn một tên tiếng Trung để làm thẻ tên." },
+    { n: 3, zh: "他是谁？", py: "tā shì shéi", vi: "Cậu ấy là ai?", href: "reviews/yct1-lesson3-who/", id: "yct1-lesson3-who", total: 24, color: "#b0322f",
+      about: "Hỏi ai đây và người đó là người nước nào." },
+    { n: 4, zh: "我家有四口人。", py: "wǒ jiā yǒu sì kǒu rén", vi: "Nhà tôi có bốn người.", href: "reviews/yct1-lesson4-family/", id: "yct1-lesson4-family", total: 24, color: "#1f7a46",
+      about: "Kể nhà mình có mấy người và đó là ai, có hay không có anh chị em, nghe truyện 我的家 và hát 我爱我的家 trong ngôi nhà búp bê." },
+    { n: 5, zh: "我6岁。", py: "wǒ liù suì", vi: "Tôi 6 tuổi.", id: "yct1-lesson5-age", total: 24, color: "#c2410c",
+      about: "Hỏi tuổi và nói tuổi của mình." },
+    { n: 6, zh: "你的个子真高！", py: "nǐ de gè zi zhēn gāo", vi: "Bạn cao thật đấy!", href: "reviews/yct1-lesson6-tall/", id: "yct1-lesson6-tall", total: 24, color: "#1d5fa8",
+      about: "Gọi tên tóc, mắt, mũi, tai, tay; tả to, nhỏ, dài với 很, 不 và khen bạn với 真. Hát bài 身体部位, nghe truyện nòng nọc tìm mẹ ở sở thú có cây thước đo thật cao." },
+    { n: 7, zh: "这是谁的狗？", py: "zhè shì shéi de gǒu", vi: "Đây là chó của ai?", href: "reviews/yct1-lesson7-dog/", id: "yct1-lesson7-dog", total: 24, color: "#8a4a12",
+      about: "Hỏi con vật là của ai, chỉ gần xa với 这, 那, 这儿, 那儿, hát bài con vật và tìm con giáp của mình." },
+    { n: 8, zh: "我去商店。", py: "wǒ qù shāng diàn", vi: "Tôi đi cửa hàng.", href: "reviews/yct1-lesson8-store/", id: "yct1-lesson8-store", total: 24, color: "#a3166b",
+      about: "Hỏi ai đó có ở nhà không, nói mình ở đâu, đi đâu và về nhà, chỉ 这儿 và 那儿." },
+    { n: 9, zh: "今天星期几？", py: "jīn tiān xīng qī jǐ", vi: "Hôm nay thứ mấy?", id: "yct1-lesson9-weekday", total: 24, color: "#0d6e85",
+      about: "Hỏi và nói hôm nay, ngày mai là thứ mấy." },
+    { n: 10, zh: "现在几点？", py: "xiàn zài jǐ diǎn", vi: "Bây giờ là mấy giờ?", id: "yct1-lesson10-time", total: 24, color: "#3f4fb0",
+      about: "Hỏi giờ và nói giờ." },
+    { n: 11, zh: "你吃什么？", py: "nǐ chī shén me", vi: "Bạn ăn gì?", id: "yct1-lesson11-food", total: 24, color: "#4f6b0f",
+      about: "Hỏi bạn muốn ăn gì, uống gì." },
+    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", id: "yct1-lesson12-review", total: 24, color: "#13806f",
+      about: "Ôn lại cả quyển YCT 1." },
   ] },
 ];

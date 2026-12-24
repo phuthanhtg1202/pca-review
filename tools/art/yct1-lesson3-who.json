@@ -1,0 +1,349 @@
+{
+ "unit": "yct1-lesson3-who",
+ "title": "YCT 1, Bài 3: 他是谁？",
+ "paper": "#f3d9bb",
+ "ink": "#4a1418",
+ "style": "Children's picture-book illustration for ages 6 to 10, round friendly shapes with soft textured gouache fills and clean outlines, warm museum lighting, cheerful and cosy, original character design. Palette led by velvet red #b0322f, cream #fff3e2, gold #f2b632 and teal #2a9d8f, with natural skin tones. Wax statues are invented people, never a real person's likeness. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "cast": {
+  "MAMA": "Yueyue's mum (a kind Chinese woman about 35, black hair in a low bun, purple dress, pink handbag)",
+  "AIMA": "Emma (a friendly young woman about 25 with long wavy brown hair, a flowing green dress)"
+ },
+ "tips": [
+  "Tạo gương mặt chung 月月 và 星星 ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Tượng sáp trong sách là người nổi tiếng thật; ở đây chỉ vẽ tượng người được sáng tác, không giống người thật.",
+  "Ở hero.webp, tấm vé che góc dưới bên trái và hai bên có rèm nhung, nên giữ gương mặt ở giữa."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nguyệt Nguyệt và mẹ trong bảo tàng tượng sáp",
+   "use": "Trang mở đầu, màn hình bắt đầu",
+   "p": "Wide, bright hall of a children's wax museum with red velvet walls, gold picture frames and velvet ropes on gold posts. Several wax statues of invented famous people stand on round red podiums. {YUEYUE} points excitedly at the nearest statue, {MAMA} smiles beside her. Keep both faces in the middle of the picture; the lower-left quarter can be plain floor because a ticket covers it, and the far left and right edges are hidden by curtains."
+  },
+  {
+   "n": "guide",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Nguyệt Nguyệt cầm máy ảnh",
+   "use": "Bên cạnh vòng ôn tập, slide kết",
+   "p": "Full-body {YUEYUE} holding a big friendly camera up and grinning, about to take a photo.",
+   "cut": true
+  },
+  {
+   "n": "face-mama",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mẹ của Nguyệt Nguyệt",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head-and-shoulders portrait of {MAMA}, facing the viewer with a warm smile, plain soft cream background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-aima",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô Emma (艾玛)",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head-and-shoulders portrait of {AIMA}, friendly smile, plain soft green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-dajia",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cả ba người cùng cười chụp ảnh",
+   "use": "Ảnh đại diện cho câu 一、二、三，茄子！",
+   "p": "{YUEYUE}, {MAMA} and {AIMA} squeezed together cheek to cheek, all smiling widely at the viewer as if for a selfie, plain warm yellow background, centred for a circle crop."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt chỉ vào tượng sáp và hỏi mẹ",
+   "use": "Bài khóa 1 và mở đầu phòng 1",
+   "p": "Inside the wax museum: a wax statue of a smiling Chinese movie star in a tan jacket over a white shirt, hands on hips (a generic invented face, not any real person), on a round red podium in front of a red wall with a golden dragon pattern. {YUEYUE} on the left points up at him with a curious face; {MAMA} on the right, with a pink handbag, leans in to answer."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ kể chú diễn viên là người nước nào",
+   "use": "Bài khóa 2 và mở đầu phòng 2",
+   "p": "Same wax museum corner, closer view: a wax statue of a smiling Chinese movie star in a tan jacket over a white shirt, hands on hips (a generic invented face, not any real person) on the red podium. {YUEYUE} looks up at {MAMA} with an open hand as if asking a question; {MAMA} gently touches the statue's sleeve and smiles."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn nhỏ đứng thành vòng tròn vỗ tay hát",
+   "use": "Mở đầu phần hát",
+   "p": "Bright classroom with the desks pushed back. Six children of different looks, {YUEYUE} among them and {XINGXING} too, stand in a circle clapping and singing happily; two of them shake hands in the middle."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chụp ảnh ở bảo tàng",
+   "use": "Truyện và mở đầu phần truyện",
+   "p": "The exit hall of the wax museum. A camera on a tripod in the front points at {YUEYUE}, {MAMA} and {AIMA}, who pose together smiling widely; behind them, wax statues of invented famous people on red podiums."
+  },
+  {
+   "n": "w-ta",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một bạn trai, có mũi tên chỉ vào",
+   "use": "Từ 他",
+   "p": "A cheerful boy about 8 waving, and a big friendly hand in the foreground pointing at him."
+  },
+  {
+   "n": "w-shi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dấu bằng giữa một em bé và tấm ảnh của em",
+   "use": "Từ 是",
+   "p": "A little girl holding up a framed photo of herself next to her face, both faces smiling the same way, a big friendly equals-sign shape made of two gold ribbons between them."
+  },
+  {
+   "n": "w-shei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bóng một người sau tấm rèm, có dấu hỏi",
+   "use": "Từ 谁",
+   "p": "A child peeking from behind a red velvet curtain, only the shoes and a bit of the face visible; a big glowing question-mark shape made of stars floats above."
+  },
+  {
+   "n": "w-ta2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một bạn gái, có mũi tên chỉ vào",
+   "use": "Từ 她",
+   "p": "{YUEYUE} waving, and a big friendly hand in the foreground pointing at her."
+  },
+  {
+   "n": "w-na",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba cánh cửa, chọn cửa nào?",
+   "use": "Từ 哪",
+   "p": "A child standing in front of three colourful doors (red, yellow, teal), finger on chin, wondering which one to open."
+  },
+  {
+   "n": "w-guo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả địa cầu có nhiều nước",
+   "use": "Từ 国",
+   "p": "A big friendly globe on a stand with countries in different soft colours, two children spinning it."
+  },
+  {
+   "n": "w-ren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một người đang bước đi",
+   "use": "Từ 人",
+   "p": "A simple cheerful figure of a person walking in big steps, legs wide apart like an upside-down V, on a plain background."
+  },
+  {
+   "n": "w-zhongguoren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Những người Trung Quốc vẫy tay",
+   "use": "Từ 中国人",
+   "p": "A smiling Chinese family (grandma, father, mother, a boy) waving in front of a Chinese-style red gate with lanterns."
+  },
+  {
+   "n": "w-zhao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ cầm kính lúp đi tìm",
+   "use": "Từ 找",
+   "p": "{YUEYUE} tiptoeing with a big magnifying glass, searching the floor of a playground."
+  },
+  {
+   "n": "w-pengyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn thân khoác vai nhau",
+   "use": "Từ 朋友",
+   "p": "Two best friends, a girl and a boy about 7, arms around each other's shoulders, laughing."
+  },
+  {
+   "n": "w-mama",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ ôm con",
+   "use": "Từ 妈妈",
+   "p": "{MAMA} hugging {YUEYUE}, both with eyes closed and smiling."
+  },
+  {
+   "n": "w-ne",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một bạn quay sang chỉ người tiếp theo",
+   "use": "Từ 呢",
+   "p": "{YUEYUE} has just asked about one wax statue and now turns and points at the next statue in the row, eyebrows up, curious."
+  },
+  {
+   "n": "w-tamen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một nhóm bạn đứng cạnh nhau",
+   "use": "Từ 他们",
+   "p": "A group of four children standing side by side, all waving, with a big friendly hand pointing at the whole group."
+  },
+  {
+   "n": "w-dou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn bạn đều đội mũ đỏ",
+   "use": "Từ 都",
+   "p": "Four different children in a row, all wearing the same red cap and all giving a thumbs-up."
+  },
+  {
+   "n": "w-piaoliang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một cô mặc váy xanh rất xinh",
+   "use": "Từ 漂亮",
+   "p": "{AIMA} twirling in her flowing green dress, sparkles around her; {YUEYUE} looks at her with starry eyes."
+  },
+  {
+   "n": "w-qiezi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả cà tím vui vẻ và nụ cười khi chụp ảnh",
+   "use": "Từ 茄子",
+   "p": "A shiny purple eggplant with a happy cartoon face, next to a child giving a huge toothy smile at a camera."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ đi tìm bạn",
+   "use": "Câu hát 1",
+   "p": "{YUEYUE} walking in a circle of clapping children, looking left and right for a friend."
+  },
+  {
+   "n": "song-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tìm được một người bạn",
+   "use": "Câu hát 2",
+   "p": "{YUEYUE} stopping in front of a smiling boy; they shake hands happily."
+  },
+  {
+   "n": "song-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tượng chú diễn viên vẫy tay",
+   "use": "Câu hát 3",
+   "p": "a wax statue of a smiling Chinese movie star in a tan jacket over a white shirt, hands on hips (a generic invented face, not any real person) on his red podium, now playfully waving like a friend, with children cheering below."
+  },
+  {
+   "n": "song-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn tốt nắm tay nhau",
+   "use": "Câu hát 4",
+   "p": "Two children holding hands and jumping for joy, small hearts floating above."
+  },
+  {
+   "n": "song-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vẫy tay tạm biệt",
+   "use": "Câu hát 5",
+   "p": "Children waving goodbye at the classroom door, smiling."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nguyệt Nguyệt cười",
+   "use": "Nhìn hình nói câu 1",
+   "p": "{YUEYUE} smiling and waving, standing alone in a sunny school yard."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tinh Tinh vẫy tay",
+   "use": "Nhìn hình nói câu 2",
+   "p": "{XINGXING} waving next to his little flying saucer parked in a garden."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tượng sáp chú diễn viên Trung Quốc",
+   "use": "Nhìn hình nói câu 3",
+   "p": "a wax statue of a smiling Chinese movie star in a tan jacket over a white shirt, hands on hips (a generic invented face, not any real person) on his red podium in front of a red wall with a golden dragon pattern, alone, in a spotlight."
+  }
+ ]
+}

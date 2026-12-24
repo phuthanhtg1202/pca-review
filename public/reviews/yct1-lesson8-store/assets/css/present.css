@@ -1,0 +1,10 @@
+/* YCT 1 Lesson 8 on the class screen: each part opens with its picture as a toy block on a strip of road, on the pink play mat */
+:root { --main: #a3166b; --main-d: #84105a; --deep: #5e0b3d; --ink: #2b1424; --pale: #fff1f7; --pale-d: #f9d3e6; --accent: #ffc93c; --soft: #6b4a5e; --asphalt: #3d4451; --display: "Grandstander", "Andika", sans-serif; }
+h2, .ask, .w-vi { font-weight: 800 !important; }
+.s-cover { background: radial-gradient(circle at 10% 12%, #ffe3f0 0 8%, transparent 8.5%), linear-gradient(180deg, #ffeef6, #fde4f0); }
+.s-cover > img { inset: 9vh auto auto 5vw; width: 52vw; height: calc(100% - 30vh); border: 1.6vh solid #fff; background: #fff; object-position: 50% 50%; border-radius: 3vh; box-shadow: 0 0 0 .6vh var(--main), 0 1.6vh 0 0 var(--deep); }
+.s-cover::after { content: ""; position: absolute; left: 2vw; width: 58vw; bottom: 8vh; height: 4vh; border-radius: 2vh; background: linear-gradient(90deg, var(--accent) 0 50%, transparent 50% 100%) center / 6vh .8vh repeat-x, var(--asphalt); z-index: 1; }
+.cv { inset: 0 0 0 60vw; background: none; color: var(--deep); flex-direction: column; justify-content: center; align-items: flex-start; gap: 3vh; padding: 0 3vw 0 1vw; } .cv rt { color: var(--deep); } .cv-zh { font-size: min(calc(12 * var(--u)), 7vw); } .is-long .cv-zh { font-size: min(calc(8.6 * var(--u)), 4.8vw); }
+.duo > .pic { border: 1.4vh solid #fff; border-radius: 2.6vh; background: #fff; box-shadow: 0 0 0 .5vh var(--main); }
+.s-chant .tw.is-long { font-size: calc(6 * var(--u)); line-height: 1.6; } .ch-all .tw { font-size: calc(4.2 * var(--u)); } .ch-all .is-on { background: var(--accent); color: var(--ink); border-radius: 1vh; } .ch-all .is-on rt { color: var(--ink); }
+.flower .b { fill: var(--pale-d); } .flower .w { fill: #fff; } .flower .t { fill: var(--pale-d); } .is-got .flower .b { fill: var(--main); } .is-got .flower .w { fill: var(--accent); } .is-got .flower .t { fill: var(--asphalt); }

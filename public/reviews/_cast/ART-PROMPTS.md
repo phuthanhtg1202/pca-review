@@ -1,9 +1,9 @@
-# Picture prompts: Nhân vật chung của sách HSK 1, 2 và 3
+# Picture prompts: Nhân vật chung của sách HSK 1, 2, 3 và YCT 1
 
-17 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+20 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
-- Đây là các gương mặt dùng chung cho tất cả các bài. Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
+- Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
 - Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài.
 - No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
 
@@ -141,4 +141,28 @@ Tài xế Tiểu Lý (小李). Dùng cho: Ảnh đại diện trong bài khóa H
 
 ```text
 Head-and-shoulders portrait of Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest), wide friendly grin, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-xingxing.webp` (600 × 600)
+
+Tinh Tinh (星星), bạn nhỏ người ngoài hành tinh trong sách YCT 1. Dùng cho: Ảnh đại diện trong bài khóa YCT 1.
+
+```text
+Head-and-shoulders portrait of Xingxing, a friendly little alien child from a flying saucer (about the size of a 7-year-old, mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, silver-and-violet space suit with a round star badge on the chest, purple boots), waving and smiling at the viewer, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yueyue.webp` (600 × 600)
+
+Nguyệt Nguyệt (月月), bạn gái trong sách YCT 1. Dùng cho: Ảnh đại diện trong bài khóa YCT 1.
+
+```text
+Head-and-shoulders portrait of Yueyue, a cheerful Chinese girl about 7 (two short black braids with yellow hair ties, round face, pink T-shirt with white polka dots, denim skirt, white sneakers), facing the viewer with a big smile, plain soft pink background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-teacher.webp` (600 × 600)
+
+Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1. Dùng cho: Ảnh đại diện trong bài khóa YCT 1.
+
+```text
+Head-and-shoulders portrait of the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch), facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

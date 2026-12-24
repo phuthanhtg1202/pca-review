@@ -1,0 +1,60 @@
+/* YCT 1 Lesson 4: a dollhouse with its front wall open. Leaf-green walls, cream rooms, a red roof, warm yellow window light.
+   Every picture sits in a house shape (a roof on top); the navigation is a row of windows. */
+:root { --main: #1f7a46; --main-d: #165c34; --deep: #0f4a2a; --ink: #1c2a22; --pale: #fff4dc; --pale-d: #f6deb0; --accent: #ffcf3f; --accent-d: #c99400; --soft: #4f5d54; --roof: #e8553d; --display: "Mali", "Andika", sans-serif;
+  --sky: linear-gradient(180deg, #bfe6f5 0 62%, #8fd17b 62% 100%); }
+h2, h3, h4 { font-weight: 700; }
+/* the house shape: a roof triangle above a framed picture */
+.hs, .dh-hero { position: relative; margin: 0; background: #fff; border: 12px solid var(--pale); border-top-width: 14px; border-radius: 6px; box-shadow: 0 10px 0 -4px rgba(15,74,42,.35); }
+.hs::before, .dh-hero::before { content: ""; position: absolute; left: -26px; right: -26px; bottom: 100%; height: 64px; background: var(--roof); clip-path: polygon(50% 0, 100% 100%, 0 100%); margin-bottom: 12px; }
+.hs img, .dh-hero img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+
+/* landing: sky and grass, the opened dollhouse in the middle, the family stickers on the right */
+.landing { background: var(--sky); color: var(--ink); min-height: 100vh; min-height: 100svh; display: grid; align-items: center; padding: 92px 0 36px; border-bottom: 16px solid var(--deep); }
+.dh-in { width: min(1240px, 100% - 40px); margin-inline: auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 5fr); gap: 30px 40px; align-items: center; }
+.dh-text { display: grid; gap: 12px; } .dh-hero { margin: 50px 12px 8px; } .dh-text h1 { font: 400 clamp(2.2rem, 3.6vw, 3.2rem)/1.5 var(--kai); } .dh-text p { font-size: 1.2rem; }
+.dh-house { position: relative; padding-top: 110px; } .dh-house .roof { position: absolute; top: 0; left: -18px; right: -18px; height: 120px; background: var(--roof); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.dh-house .roof::after { content: ""; position: absolute; left: calc(50% - 26px); top: 46px; width: 52px; height: 52px; border-radius: 50%; background: var(--accent); }
+.rooms { list-style: none; margin: 0; padding: 12px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; background: var(--main); border-radius: 0 0 8px 8px; }
+.room { aspect-ratio: 1; border-radius: 6px; background: rgba(255,255,255,.14); border: 3px dashed rgba(255,255,255,.45); display: grid; grid-template-rows: 1fr auto; overflow: hidden; }
+.room.is-in { background: var(--pale); border: 0; box-shadow: inset 0 0 0 4px var(--accent); animation: lit .5s ease-out both; } .room img { width: 100%; height: 100%; object-fit: cover; min-height: 0; }
+.room .me { display: grid; place-items: center; font-size: 2.6rem; color: var(--accent-d); } .room .nm { text-align: center; font-size: 1.15rem; line-height: 1.5; padding: 0 2px 2px; background: var(--pale); }
+@keyframes lit { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+.garden { list-style: none; margin: 10px 0 0; padding: 0; display: flex; gap: 10px; justify-content: center; min-height: 64px; } .garden li { display: grid; justify-items: center; } .garden img { width: 76px; height: 64px; object-fit: cover; border-radius: 50% 50% 12px 12px; border: 4px solid #fff; } .garden span { font-size: 1rem; }
+.dh-pick h2 { font-size: 1.3rem; margin-bottom: 12px; } .fam { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; } .fam li { display: grid; }
+.stk { position: relative; display: grid; gap: 2px; justify-items: center; padding: 6px 6px 8px; border: 3px solid var(--main); border-radius: 12px; background: #fff; color: var(--ink); min-height: 44px; }
+.stk img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; } .stk > span { font-size: 1.15rem; line-height: 1.45; text-align: center; } .stk em { display: block; font: 400 .9rem/1.2 var(--read); color: var(--soft); }
+.stk[aria-pressed="false"] { border-style: dashed; background: rgba(255,255,255,.55); } .stk[aria-pressed="false"] img { opacity: .35; } .stk[aria-pressed="true"] { background: var(--accent); border-color: var(--deep); }
+.w-say { margin-top: 16px; background: #fff; border-radius: 14px; padding: 12px 18px; box-shadow: 0 6px 0 -2px rgba(15,74,42,.25); } .say-all { border: 0; background: none; padding: 0; text-align: left; font-size: clamp(1.35rem, 2vw, 1.7rem); line-height: 1.7; min-height: 48px; color: var(--ink); }
+
+/* the windows */
+.table { position: sticky; top: 0; z-index: 4; display: flex; gap: 12px; justify-content: safe center; padding: 10px 20px 12px; background: var(--main); overflow-x: auto; scrollbar-width: none; border-top: 8px solid var(--roof); } html { scroll-padding-top: 150px; }
+.table a { flex: none; width: 132px; display: grid; justify-items: center; gap: 6px; text-align: center; color: #fff; text-decoration: none; line-height: 1.2; }
+.win { position: relative; width: 104px; height: 74px; border: 5px solid var(--pale); border-radius: 8px 8px 4px 4px; background: var(--deep); overflow: hidden; } .win::before, .win::after { content: ""; position: absolute; background: var(--pale); z-index: 1; } .win::before { left: calc(50% - 2px); top: 0; bottom: 0; width: 4px; } .win::after { top: calc(50% - 2px); left: 0; right: 0; height: 4px; }
+.win img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .35; } .win b { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; font-size: 1.3rem; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); }
+.win.w1 { border-radius: 50px 50px 4px 4px; } .win.w2 { border-radius: 4px; }
+.table .nm { font-size: .92rem; } .table time { font-size: .95rem; color: var(--accent); }
+.table [aria-current] .win { background: var(--accent); border-color: #fff; } .table [aria-current] .win img { opacity: .25; } .table [aria-current] .win b { color: var(--ink); text-shadow: none; } .table [aria-current] .nm { font-weight: 700; } .table a:hover .win { border-color: var(--accent); }
+
+/* lesson header: the room's picture under its own roof */
+.l-head { background: var(--sky); color: var(--ink); padding: 40px 0 46px; } .l-head .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: 50px; align-items: center; } .l-head .hs { margin-top: 56px; }
+.l-head h2 { font-size: clamp(2rem, 4.4vw, 3.3rem); line-height: 1.15; margin-bottom: 14px; color: var(--deep); } .l-head p { font-size: 1.2rem; max-width: 40ch; }
+
+/* talk */
+.bubbles li:nth-child(even) { grid-template-columns: 1fr 84px; } .bubbles li:nth-child(even) img { order: 2; } .bubbles li:nth-child(even) > div { justify-items: end; text-align: right; } .bubbles li:nth-child(even) .bubble { border-radius: 20px 4px 20px 20px; } .bubbles li { max-width: 880px; } .bubbles li:nth-child(even) { justify-self: end; }
+.bubbles img { border-radius: 50%; box-shadow: 0 0 0 5px var(--accent); } .is-letter .bubbles li:nth-child(even) { grid-template-columns: 84px 1fr; justify-self: start; } .is-letter .bubbles li:nth-child(even) img { order: 0; } .is-letter .bubbles li:nth-child(even) > div { justify-items: start; text-align: left; }
+.is-on img { box-shadow: 0 0 0 6px var(--roof) !important; }
+/* words: little rooms */
+.ws-list button { border-radius: 10px 10px 4px 4px; } .ws-list [aria-pressed="true"] { box-shadow: inset 0 6px 0 var(--roof); } .ws-pic { border: 14px solid var(--pale-d); border-radius: 6px; background: #fff; }
+
+/* the chant */
+.ch-lines { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 14px; } .ch-lines li { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: center; background: #fff; border-radius: 16px; padding: 10px 16px 10px 10px; box-shadow: 0 5px 0 -2px rgba(15,74,42,.2); }
+.ch-lines img { width: 150px; aspect-ratio: 4/3; object-fit: cover; border-radius: 10px; } .ch-zh { border: 0; background: none; padding: 0; text-align: left; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.7; color: var(--ink); min-height: 48px; }
+.ch-lines .is-on { background: var(--accent); }
+
+.flower .r { fill: var(--pale-d); } .flower .o { fill: var(--pale-d); } .flower .w, .flower .d { fill: #fff; } .is-got .flower .r { fill: var(--roof); } .is-got .flower .o { fill: var(--main); } .is-got .flower .w { fill: var(--accent); } .is-at .flower .o { fill: var(--deep); }
+@media (max-width: 1100px) { .dh-in { grid-template-columns: 1fr 1fr; } .dh-text { grid-column: 1 / -1; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; column-gap: 30px; } .dh-hero { grid-row: 1 / 5; } }
+@media (max-width: 860px) {
+  .landing { padding-top: 76px; } .dh-in { grid-template-columns: 1fr; gap: 22px; } .dh-text { grid-template-columns: 1fr; } .dh-hero { grid-row: auto; } .fam { grid-template-columns: repeat(4, 1fr); gap: 8px; } .stk > span { font-size: 1rem; }
+  .table { justify-content: flex-start; } .table a { width: 118px; } .l-head { padding: 22px 0 28px; } .l-head .wrap { grid-template-columns: 1fr; gap: 16px; } .bubbles li:nth-child(even) { grid-template-columns: 1fr 58px; } .is-letter .bubbles li:nth-child(even) { grid-template-columns: 58px 1fr; }
+  .ch-lines li { grid-template-columns: 1fr; } .ch-lines img { width: 100%; aspect-ratio: 16/9; }
+}
