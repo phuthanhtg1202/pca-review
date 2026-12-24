@@ -1,0 +1,372 @@
+{
+ "unit": "hsk3-lesson5-camera",
+ "title": "HSK 3, Bài 5: 这样的照片才好看",
+ "paper": "#e2d2f3",
+ "ink": "#2b1048",
+ "style": "Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ảnh nhóm trên đỉnh núi",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE}, {YIXUE} and {LIWEN} laugh on a hilltop, {JIAYUE} holds up a phone to photograph all three, sun and trees behind."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Dạo phố ngày nắng",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{JIAYUE} and {LIWEN} walk down wide steps in bright sun and point at a hill far away."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xem ảnh trong taxi",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{YIXUE} and {JIAYUE} sit in the back of a taxi and look at photo prints spread on their knees."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chụp ảnh giữa hàng cây",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{YIXUE} stands between tall trees looking up at small birds, {JIAYUE} photographs her with a phone."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhắn tin trong quán cà phê",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{YIXUE} sits in a cosy café, types on her phone and laughs, two blank tickets lie beside her cup."
+  },
+  {
+   "n": "w-zongshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lúc nào cũng mưa",
+   "use": "Từ 总是",
+   "p": "A man under an umbrella on five rainy days in a row, shown as five small panels."
+  },
+  {
+   "n": "w-zhongyu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuối cùng cũng tới đích",
+   "use": "Từ 终于",
+   "p": "A tired runner crosses the finish ribbon with raised arms."
+  },
+  {
+   "n": "w-pa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo trèo cây",
+   "use": "Từ 爬",
+   "p": "A small cat climbs up a tree trunk."
+  },
+  {
+   "n": "w-shan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngọn núi",
+   "use": "Từ 山, ngữ pháp",
+   "p": "A tall violet mountain with a winding path and the sun behind it."
+  },
+  {
+   "n": "w-duanlian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tập thể dục",
+   "use": "Từ 锻炼",
+   "p": "An old man and a young woman stretch in a park in the morning."
+  },
+  {
+   "n": "w-zhao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bấm máy",
+   "use": "Từ 照",
+   "p": "Close-up of a finger on a camera shutter button, a flash of light."
+  },
+  {
+   "n": "w-xie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đôi giày thể thao",
+   "use": "Từ 鞋",
+   "p": "A pair of white and coral sports shoes with laces."
+  },
+  {
+   "n": "w-dayi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Áo khoác dài",
+   "use": "Từ 大衣",
+   "p": "A long violet overcoat with big buttons on a hanger."
+  },
+  {
+   "n": "w-paizhao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chụp ảnh bằng điện thoại",
+   "use": "Từ 拍照",
+   "p": "Two hands hold a phone and photograph a plate of food."
+  },
+  {
+   "n": "w-ganxingqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mắt sáng lên",
+   "use": "Từ 感兴趣",
+   "p": "A boy presses his nose to a museum glass case, eyes shining."
+  },
+  {
+   "n": "w-zhaoxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chụp hình cả nhà",
+   "use": "Từ 照相",
+   "p": "A family stands in front of a camera on a tripod and smiles."
+  },
+  {
+   "n": "w-nankan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chiếc áo khó coi",
+   "use": "Từ 难看",
+   "p": "A man in a badly fitting patterned jacket frowns at a mirror."
+  },
+  {
+   "n": "w-bijiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "So hai món",
+   "use": "Từ 比较, ngữ pháp",
+   "p": "A woman holds a coral shoe and a yellow shoe side by side."
+  },
+  {
+   "n": "w-shuiping",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lên từng bậc",
+   "use": "Từ 水平",
+   "p": "A student climbs steps made of books towards a small flag."
+  },
+  {
+   "n": "w-taiyang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mặt trời mọc",
+   "use": "Từ 太阳",
+   "p": "A big yellow sun rises behind dark hills."
+  },
+  {
+   "n": "w-shu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cây to",
+   "use": "Từ 树, ngữ pháp",
+   "p": "One big round tree on a green field."
+  },
+  {
+   "n": "w-gan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đang làm gì thế?",
+   "use": "Từ 干",
+   "p": "A father looks into a kitchen where two children are covered in flour."
+  },
+  {
+   "n": "w-dian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điện thoại hết pin",
+   "use": "Từ 电",
+   "p": "A phone with a dark screen and an empty battery shape, a person looks shocked."
+  },
+  {
+   "n": "w-shoudao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhận gói quà",
+   "use": "Từ 收到",
+   "p": "A woman opens her door and receives a wrapped parcel with joy."
+  },
+  {
+   "n": "w-feng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lá thư",
+   "use": "Từ 封",
+   "p": "One sealed yellow envelope with a coral heart sticker."
+  },
+  {
+   "n": "w-youjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Email bay đi",
+   "use": "Từ 邮件",
+   "p": "A laptop on a desk, small paper envelopes fly out of its blank screen."
+  },
+  {
+   "n": "w-nanguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Buồn",
+   "use": "Từ 难过",
+   "p": "A girl sits on a step hugging her knees, a friend puts a hand on her shoulder."
+  },
+  {
+   "n": "w-haha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cười ha ha",
+   "use": "Từ 哈哈",
+   "p": "Three friends laugh so hard that they hold their stomachs."
+  },
+  {
+   "n": "w-yinyue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghe nhạc",
+   "use": "Từ 音乐",
+   "p": "A boy with big headphones dances, coloured waves flow around him."
+  },
+  {
+   "n": "w-xingqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều sở thích",
+   "use": "Từ 兴趣",
+   "p": "A shelf with a football, a guitar, paint brushes and a chessboard."
+  },
+  {
+   "n": "w-hui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Buổi hòa nhạc",
+   "use": "Từ 会",
+   "p": "A small orchestra on a stage in warm light, people listen."
+  },
+  {
+   "n": "w-jieshu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hết phim",
+   "use": "Từ 结束, ngữ pháp",
+   "p": "People stand up in a cinema, the curtain closes over the screen."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cùng xem một quyển sách",
+   "use": "Nhìn hình nói câu",
+   "p": "Two men on a sofa bend over one book with excitement."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ảnh trải trên bàn",
+   "use": "Nhìn hình nói câu",
+   "p": "Many small photo prints spread on a wooden table, a hand picks one."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người trước máy tính",
+   "use": "Nhìn hình nói câu",
+   "p": "A couple on a sofa with a laptop, she points at the blank screen."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố con leo núi",
+   "use": "Nhìn hình nói câu",
+   "p": "A father and child with backpacks climb to a rocky top."
+  }
+ ]
+}
