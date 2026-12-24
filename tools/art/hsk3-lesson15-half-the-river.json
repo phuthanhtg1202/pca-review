@@ -1,0 +1,345 @@
+{
+ "unit": "hsk3-lesson15-half-the-river",
+ "title": "HSK 3, Bài 15: 我是半个南京人",
+ "paper": "#e4f1dc",
+ "ink": "#17402d",
+ "style": "Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "cast": {
+  "XIAOMING": "Liu Xiaoming (a Chinese boy of 7, round cheeks, short black hair, green dinosaur T-shirt, orange shorts)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai nửa thành phố",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A golden river runs down the middle between an old town with grey roofs and new glass towers, {TONGLE} and {YIXUE} wave from a small wooden boat."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Khu nhà nhiều cây",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} shows {TONGLE} photos on a phone at an office desk, a green housing garden with children under trees floats above."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Thành cổ Nam Kinh",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "{TONGLE} draws a city wall in the air with both hands, {YIXUE} listens with a notebook, grey roofs and plane trees behind."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bên thác Hoàng Hà",
+   "use": "Mở đầu và bài khóa 3, ngữ pháp",
+   "p": "{YIXUE} and {XIAOMING} look at a big picture book, golden river water rushes out of the open pages."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngồi dưới gốc cây",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{YIXUE} sits under a tall tree by a calm river, birds and spring flowers around."
+  },
+  {
+   "n": "w-lan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời xanh",
+   "use": "Từ 蓝",
+   "p": "A deep blue sky with one white cloud over a rooftop."
+  },
+  {
+   "n": "w-duan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một đoạn đường",
+   "use": "Từ 段",
+   "p": "A long path with one part coloured gold between two trees."
+  },
+  {
+   "n": "w-fujin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gần nhà",
+   "use": "Từ 附近",
+   "p": "A small house with a park, a shop and a bus stop close around it."
+  },
+  {
+   "n": "w-malu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đường phố",
+   "use": "Từ 马路",
+   "p": "A wide road with a zebra crossing between green trees."
+  },
+  {
+   "n": "w-pingshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày thường",
+   "use": "Từ 平时",
+   "p": "A row of five equal days: the same boy walks to school each time."
+  },
+  {
+   "n": "w-fangxue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tan học",
+   "use": "Từ 放学",
+   "p": "Children run out of a school gate in the afternoon sun."
+  },
+  {
+   "n": "w-youxi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trò chơi",
+   "use": "Từ 游戏",
+   "p": "Four children play tag on grass, one holds a paper plane."
+  },
+  {
+   "n": "w-laoren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người già",
+   "use": "Từ 老人",
+   "p": "Grandparents play music and dance in a yard."
+  },
+  {
+   "n": "w-genju",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dựa theo thời tiết",
+   "use": "Từ 根据, ngữ pháp",
+   "p": "A girl looks at rain in the window and picks a coat from two on a rail."
+  },
+  {
+   "n": "w-liaojie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tìm hiểu",
+   "use": "Từ 了解",
+   "p": "A girl reads about a temple with a magnifying glass."
+  },
+  {
+   "n": "w-keshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Muốn mà không được",
+   "use": "Từ 可是",
+   "p": "A boy looks from a swimming pool sign to a tall pile of homework."
+  },
+  {
+   "n": "w-yishang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ vạch này trở lên",
+   "use": "Từ 以上",
+   "p": "Children stand beside a height pole with one gold line, the taller ones smile."
+  },
+  {
+   "n": "w-youming",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nổi tiếng",
+   "use": "Từ 有名",
+   "p": "A long queue in front of a tiny noodle shop."
+  },
+  {
+   "n": "w-jingdian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điểm tham quan",
+   "use": "Từ 景点",
+   "p": "A pagoda on a hill with visitors on the steps."
+  },
+  {
+   "n": "w-youke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Du khách",
+   "use": "Từ 游客",
+   "p": "A group with hats and cameras follows a small flag."
+  },
+  {
+   "n": "w-waidi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ nơi khác đến",
+   "use": "Từ 外地",
+   "p": "A young man with a suitcase looks up at new streets."
+  },
+  {
+   "n": "w-liao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nói chuyện",
+   "use": "Từ 聊",
+   "p": "Two friends talk over tea until the moon comes up."
+  },
+  {
+   "n": "w-he",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con sông",
+   "use": "Từ 河",
+   "p": "A golden river bends between green hills."
+  },
+  {
+   "n": "w-guanxi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mối liên quan",
+   "use": "Từ 关系",
+   "p": "Two hands hold the ends of one red thread."
+  },
+  {
+   "n": "w-yang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nuôi chim, trồng hoa",
+   "use": "Từ 养",
+   "p": "A grandfather waters flowers and a bird sings in a cage beside him."
+  },
+  {
+   "n": "w-xibei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tây bắc",
+   "use": "Từ 西北",
+   "p": "A compass rose without letters, the upper left point is gold."
+  },
+  {
+   "n": "w-jingguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi ngang qua",
+   "use": "Từ 经过",
+   "p": "A girl on a bike rides past a small shop."
+  },
+  {
+   "n": "w-caodi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bãi cỏ",
+   "use": "Từ 草地",
+   "p": "A wide green meadow with a dog and a ball."
+  },
+  {
+   "n": "w-yujian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tình cờ gặp",
+   "use": "Từ 遇见",
+   "p": "Two old friends meet at a crossing and open their arms."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô gái cầm máy ảnh",
+   "use": "Nhìn hình nói câu",
+   "p": "A young woman with a camera beside a white stone bridge post and a red wall."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chơi cờ",
+   "use": "Nhìn hình nói câu",
+   "p": "Five friends lean over a chess board outdoors."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phố nhiều cây",
+   "use": "Nhìn hình nói câu",
+   "p": "A zebra crossing under tall plane trees and old buildings."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngồi bên sông",
+   "use": "Nhìn hình nói câu",
+   "p": "Two friends sit on a river bank and watch ducks."
+  }
+ ]
+}
