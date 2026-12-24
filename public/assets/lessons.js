@@ -28,7 +28,9 @@ window.PCA_LIBRARY = [
       about: "Đổi thời tiết trên ngọn đồi, than lạnh than nóng và đóng vai đi khám bệnh." },
     { n: 13, zh: "请给我一杯茶", py: "qǐng gěi wǒ yì bēi chá", vi: "Cho tôi một tách trà", href: "reviews/hsk1-lesson13-cafe/", id: "hsk1-lesson13-cafe", total: 28, color: "#7d2230",
       about: "Chọn món trên thực đơn, xin phép hỏi và gọi bữa sáng ở quán." },
-    { n: 14, zh: "我看了一个电影", py: "wǒ kàn le yí ge diàn yǐng", vi: "Tôi đã xem một bộ phim" },
-    { n: 15, zh: "大兴机场见！", py: "Dà xīng jī chǎng jiàn", vi: "Hẹn gặp ở sân bay Đại Hưng!" },
+    { n: 14, zh: "我看了一个电影", py: "wǒ kàn le yí ge diàn yǐng", vi: "Tôi đã xem một bộ phim", href: "reviews/hsk1-lesson14-train/", id: "hsk1-lesson14-train", total: 28, color: "#2a56d6",
+      about: "Chạm vào cửa sổ đoàn tàu, kể ai đã làm gì, và nói cả lớp đều biết." },
+    { n: 15, zh: "大兴机场见！", py: "Dà xīng jī chǎng jiàn", vi: "Hẹn gặp ở sân bay Đại Hưng!", href: "reviews/hsk1-lesson15-airport/", id: "hsk1-lesson15-airport", total: 28, color: "#b5127f",
+      about: "Tự chọn tấm vé: đi đâu, bằng gì, mấy giờ đến, rồi hẹn gặp ở sân bay." },
   ] },
 ];
