@@ -4,6 +4,8 @@ import fs from "node:fs"; import path from "node:path"; import vm from "node:vm"
 /* people who first speak in HSK 3 */
 const NEW = {
   driver: { zh: "小李", vi: "Tiểu Lý", image: "../_cast/assets/img/face-driver.webp", voice: "zh-CN-YunjianNeural" },
+  classmate: { zh: "同学", vi: "Bạn cùng lớp", image: "../_cast/assets/img/face-classmate.webp", voice: "zh-CN-YunxiaNeural" },
+  li: { zh: "李老师", vi: "Cô Lý", image: "../_cast/assets/img/face-li.webp", voice: "zh-CN-XiaoxiaoNeural" },
 };
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
 const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */

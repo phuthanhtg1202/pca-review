@@ -198,5 +198,25 @@ window.PCA_ART = [
 "vi": "Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1",
 "use": "Ảnh đại diện trong bài khóa YCT 1",
 "t": "Head-and-shoulders portrait of the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch), facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-classmate",
+"s": [
+600,
+600
+],
+"vi": "Bạn cùng lớp của Tiểu Tuyết",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Xiaoxue's classmate (a Chinese boy of 14, short black hair, black square glasses, white polo school shirt), curious smile, plain soft pale green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-li",
+"s": [
+600,
+600
+],
+"vi": "Cô Lý, giáo viên của Tiểu Tuyết",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top), patient warm smile, plain soft pale peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

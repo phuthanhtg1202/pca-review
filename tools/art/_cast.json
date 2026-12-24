@@ -1,6 +1,6 @@
 {
  "unit": "_cast",
- "title": "Nhân vật chung của sách HSK 1, 2, 3 và YCT 1",
+ "title": "Nhân vật chung của sách HSK 1, 2 và 3",
  "paper": "#e9e4f2",
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
@@ -28,7 +28,9 @@
   "XINGXING": "Xingxing, a friendly little alien child from a flying saucer (about the size of a 7-year-old, mint-green skin, big round dark eyes, two short antennae with tiny glowing tips, silver-and-violet space suit with a round star badge on the chest, purple boots)",
   "YUEYUE": "Yueyue, a cheerful Chinese girl about 7 (two short black braids with yellow hair ties, round face, pink T-shirt with white polka dots, denim skirt, white sneakers)",
   "YCTTEACHER": "the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch)",
-  "DRIVER": "Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest)"
+  "DRIVER": "Xiao Li, the driver and guide (a Chinese man about 26, short black hair, tanned face, light-blue shirt, dark-green outdoor vest)",
+  "CLASSMATE": "Xiaoxue's classmate (a Chinese boy of 14, short black hair, black square glasses, white polo school shirt)",
+  "LI": "Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top)"
  },
  "art": [
   {
@@ -230,6 +232,26 @@
    "vi": "Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1",
    "use": "Ảnh đại diện trong bài khóa YCT 1",
    "p": "Head-and-shoulders portrait of {YCTTEACHER}, facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-classmate",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn cùng lớp của Tiểu Tuyết",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {CLASSMATE}, curious smile, plain soft pale green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-li",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô Lý, giáo viên của Tiểu Tuyết",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {LI}, patient warm smile, plain soft pale peach background, centred so it still works when cropped to a circle."
   }
  ]
 }

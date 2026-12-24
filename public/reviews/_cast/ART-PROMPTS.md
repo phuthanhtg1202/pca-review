@@ -1,6 +1,6 @@
-# Picture prompts: Nhân vật chung của sách HSK 1, 2, 3 và YCT 1
+# Picture prompts: Nhân vật chung của sách HSK 1, 2 và 3
 
-20 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+22 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
@@ -165,4 +165,20 @@ Cô giáo dạy tiếng Trung của các bạn nhỏ (老师) trong sách YCT 1.
 
 ```text
 Head-and-shoulders portrait of the children's Chinese teacher (a kind Chinese woman about 35, shoulder-length black hair, lilac blouse, teal trousers, a small flower brooch), facing the viewer with a warm smile, plain soft lilac background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-classmate.webp` (600 × 600)
+
+Bạn cùng lớp của Tiểu Tuyết. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Xiaoxue's classmate (a Chinese boy of 14, short black hair, black square glasses, white polo school shirt), curious smile, plain soft pale green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-li.webp` (600 × 600)
+
+Cô Lý, giáo viên của Tiểu Tuyết. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top), patient warm smile, plain soft pale peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```
