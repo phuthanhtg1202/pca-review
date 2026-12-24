@@ -1,0 +1,16 @@
+/* YCT 1 Lesson 2 on the class screen: night violet, the saucer's mint light, yellow stars. Every part opens under a cone of light. */
+:root { --main: #5b3cc4; --main-d: #45299f; --deep: #241a5c; --ink: #1d163f; --pale: #ece7ff; --pale-d: #d5ccf7; --accent: #ffd23f; --soft: #5a5280; --mint: #7fe0c4; --pink: #ff8fb1; --display: "Grandstander", "Comic Sans MS", cursive; }
+h2, .ask, .w-vi, .cards .is-box, .s-warm b { font-weight: 800; }
+.s-cover > img { height: 100%; } .cv { inset: 8% auto auto 50%; transform: translateX(-50%); width: 58vw; min-height: 74%; background: linear-gradient(rgba(127,224,196,.12), rgba(36,26,92,.9) 42%); clip-path: polygon(34% 0, 66% 0, 100% 100%, 0 100%); color: #fff; flex-direction: column; justify-content: flex-end; align-items: center; text-align: center; gap: 1.6vh; padding: 0 8vw 5vh; }
+.cv h2 { color: var(--accent); font-size: calc(5.2 * var(--u)); } .cv .vi { color: #fff; } .cv rt { color: var(--accent); } .is-long .cv-zh { font-size: min(calc(11 * var(--u)), 6vw); } .cv-zh rt { font-size: .32em; }
+.bubs .by-yueyue .bub { background: var(--pink); color: var(--ink); } .bubs img { border-radius: 50%; border: .5vh solid var(--mint); }
+/* the walk's and the can-do's stars */
+.flower .st { fill: var(--pale-d); } .is-got .flower .st { fill: var(--accent); filter: drop-shadow(0 0 .6vh var(--accent)); }
+/* the book's names */
+.s-sur ul { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.8vh 1.4vw; width: 88vw; } .s-sur ul.n4 { grid-template-columns: repeat(4, 1fr); width: 70vw; }
+.s-sur button { width: 100%; min-height: calc(26 * var(--u)); border: 0; border-radius: 3vh; background: var(--pale); display: grid; place-content: center; justify-items: center; font-size: calc(3.6 * var(--u)); line-height: 1.3; }
+.s-sur .zh { font-size: calc(10 * var(--u)); line-height: 1.35; } .s-sur .is-open { background: var(--accent); } .s-sur .is-open rt { color: var(--ink); } .is-boy .is-open { background: var(--mint); } .is-girl .is-open { background: var(--pink); }
+/* the book's match and test */
+.bm-n { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: .5em; border-radius: 50%; background: var(--main); color: #fff; font: 800 .8em/1 var(--display); vertical-align: middle; }
+.is-bm .ask, .is-tf .ask { display: grid; justify-items: center; gap: 1vh; font-size: calc(6 * var(--u)); } .is-bm small, .is-tf small { font: 800 calc(3.2 * var(--u))/1.3 var(--read); color: var(--soft); }
+.is-tf .opts button { font: 800 calc(4.6 * var(--u))/1.2 var(--display); }

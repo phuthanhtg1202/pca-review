@@ -1,0 +1,1 @@
+window.PCA_STROKES = {};
