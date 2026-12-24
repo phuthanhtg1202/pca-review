@@ -1,0 +1,372 @@
+{
+ "unit": "hsk3-lesson14-gone-from-the-shelf",
+ "title": "HSK 3, Bài 14: 这本书被别人借走了",
+ "paper": "#ffe6d5",
+ "ink": "#3a0f20",
+ "style": "Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Khoảng trống trên kệ",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{LIWEN} points at an empty gap in a tall bookshelf with a surprised face, {JIAYUE} smiles and holds a book behind the back."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhờ trả từ điển",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{LIWEN} hands a thick dictionary with a blank cover to {JIAYUE} across a cafeteria table with two juices."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tìm thẻ sinh viên",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{JIAYUE} empties a bag on a bench by a brick wall, {ANNI} leans over to help look."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cây đàn nhỏ",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{LIWEN} plays a small ukulele with a shy face, {JIAYUE} cheers with chopsticks in the air."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả hội trường cùng nhảy",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{JIAYUE}, {LIWEN}, students, teachers and the principal dance together under paper flags at night."
+  },
+  {
+   "n": "w-cidian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ điển",
+   "use": "Từ 词典",
+   "p": "A very thick open dictionary with blank columns and a magnifying glass."
+  },
+  {
+   "n": "w-zuihao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tốt nhất là mang ô",
+   "use": "Từ 最好",
+   "p": "A mother holds out an umbrella to a boy at the door, dark clouds outside."
+  },
+  {
+   "n": "w-jie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba tiết học",
+   "use": "Từ 节",
+   "p": "A day strip with three small pictures of classrooms."
+  },
+  {
+   "n": "w-tushuguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thư viện",
+   "use": "Từ 图书馆",
+   "p": "A tall reading hall with rows of lamps."
+  },
+  {
+   "n": "w-bei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ô bị lấy mất",
+   "use": "Từ 被, ngữ pháp",
+   "p": "An empty umbrella stand, a stranger walks off in the rain with a yellow umbrella."
+  },
+  {
+   "n": "w-mingren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người nổi tiếng",
+   "use": "Từ 名人",
+   "p": "A smiling man in a suit signs papers for a crowd."
+  },
+  {
+   "n": "w-gushi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kể chuyện",
+   "use": "Từ 故事",
+   "p": "A mother reads to a child in bed, a small dragon rises from the book."
+  },
+  {
+   "n": "w-ranhou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rửa tay rồi ăn",
+   "use": "Từ 然后, ngữ pháp",
+   "p": "Two small pictures: hands under a tap, then a bowl of rice."
+  },
+  {
+   "n": "w-baozhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tờ báo",
+   "use": "Từ 报纸",
+   "p": "A grandfather reads a wide newspaper with grey blank columns."
+  },
+  {
+   "n": "w-wangji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quên mất rồi",
+   "use": "Từ 忘记",
+   "p": "A boy at the bus stop slaps his forehead, his bag stands at home in a thought bubble."
+  },
+  {
+   "n": "w-dianzishu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sách điện tử",
+   "use": "Từ 电子书",
+   "p": "Hands hold a thin e-reader with a blank glowing page."
+  },
+  {
+   "n": "w-nvsheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mấy bạn nữ",
+   "use": "Từ 女生",
+   "p": "Three girl students with books laugh on the stairs."
+  },
+  {
+   "n": "w-biaoyan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biểu diễn",
+   "use": "Từ 表演",
+   "p": "A dancer turns under a spotlight."
+  },
+  {
+   "n": "w-jiemu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiết mục",
+   "use": "Từ 节目",
+   "p": "A stage with a red curtain, a magician pulls out a rabbit."
+  },
+  {
+   "n": "w-zenmeban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm sao đây?",
+   "use": "Từ 怎么办",
+   "p": "A girl looks at a broken shoe on a wet road."
+  },
+  {
+   "n": "w-xiaozhang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hiệu trưởng",
+   "use": "Từ 校长",
+   "p": "A kind older woman in a blue suit greets pupils at a school gate."
+  },
+  {
+   "n": "w-mianqian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trước mặt mọi người",
+   "use": "Từ 面前",
+   "p": "Seen from behind, a girl stands on stage and looks at rows of people."
+  },
+  {
+   "n": "w-youxie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hơi mệt",
+   "use": "Từ 有些",
+   "p": "A student rests chin on hand over an open book."
+  },
+  {
+   "n": "w-xiangxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tôi tin bạn",
+   "use": "Từ 相信, ngữ pháp",
+   "p": "A coach puts a hand on a young runner's shoulder."
+  },
+  {
+   "n": "w-xinnian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Năm mới",
+   "use": "Từ 新年",
+   "p": "Fireworks over a river city, paper lanterns in front."
+  },
+  {
+   "n": "w-banji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lớp học",
+   "use": "Từ 班级",
+   "p": "A bright classroom full of pupils who wave."
+  },
+  {
+   "n": "w-tiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhảy lên",
+   "use": "Từ 跳",
+   "p": "A boy jumps over a puddle in yellow boots."
+  },
+  {
+   "n": "w-liuxuesheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Du học sinh",
+   "use": "Từ 留学生",
+   "p": "Four students from different countries with backpacks at a campus gate."
+  },
+  {
+   "n": "w-zuihou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuối cùng",
+   "use": "Từ 最后",
+   "p": "The last runner crosses the line, everybody claps."
+  },
+  {
+   "n": "w-yikuair",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cùng nhau",
+   "use": "Từ 一块儿",
+   "p": "Two friends share one big umbrella."
+  },
+  {
+   "n": "w-wangzhan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang web",
+   "use": "Từ 网站",
+   "p": "A laptop shows a page with blank picture boxes."
+  },
+  {
+   "n": "w-shipin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Video",
+   "use": "Từ 视频",
+   "p": "Two friends laugh at a phone with a play triangle."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô gái cầm mi-crô",
+   "use": "Nhìn hình nói câu",
+   "p": "A girl with a bob in an orange T-shirt sings into a microphone."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lấy sách trên kệ",
+   "use": "Nhìn hình nói câu",
+   "p": "A hand takes one book from a wooden shelf."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đèn ngủ",
+   "use": "Nhìn hình nói câu",
+   "p": "A dark bedroom with one small warm lamp and a sleeping child."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trước giờ diễn",
+   "use": "Nhìn hình nói câu",
+   "p": "A girl pats a nervous friend's back behind a stage curtain."
+  }
+ ]
+}
