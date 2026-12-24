@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#d23b41">
-  <title>你好！ Trình chiếu HSK 1, Bài 1</title>
-  <meta name="claude:search" content="Bản trình chiếu trên lớp cho HSK 1 Bài 1: từ mới, bài khóa, cấu trúc, viết chữ, thanh điệu, vè líu lưỡi và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.">
-  <!-- The slideshow is ../_kit/present-kit.js with ../_kit/present-base.css; the running order is assets/js/present.js. -->
+  <title>你好 Trình chiếu HSK 1, Bài 1</title>
+  <meta name="claude:search" content="Bản trình chiếu trên lớp cho HSK 1, Bài 1 (AI小语，你好！): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="../_kit/present-base.css">
 </head>
 <body>
+  <!-- The slideshow is ../_kit/present-kit.js with ../_kit/present-base.css; the running order is assets/js/present.js. Written by tools/pages.mjs. -->
   <section class="p-start" id="pvStart">
     <img class="p-bg" src="assets/img/hero.webp" alt="">
     <a class="p-btn is-plain p-home" href="index.html"><span aria-hidden="true">‹</span> Trang ôn tập</a>
     <div class="p-card">
-      <div class="p-title"><h1 lang="zh-CN">AI小语，你好！</h1><p>HSK 1, Bài 1. Chọn một tiết để bắt đầu.</p>
+      <div class="p-title"><h1 lang="zh-CN">AI小语，你好！</h1><p>HSK 1, Bài 1. Chọn một phần để bắt đầu.</p>
         <div class="row"><button class="p-btn" type="button" data-go="0">Bắt đầu từ 8:00</button><button class="p-btn is-plain" type="button" id="pvResume" hidden></button></div></div>
-      <ol id="pvChapters" aria-label="Các tiết"></ol>
-      <details><summary>Phím tắt</summary><p><kbd>→</kbd> hoặc <kbd>Space</kbd> tiếp, <kbd>←</kbd> lùi, <kbd>1</kbd>–<kbd>5</kbd> chọn tiết, <kbd>F</kbd> toàn màn hình, <kbd>P</kbd> pinyin, <kbd>V</kbd> nghĩa, <kbd>A</kbd> tự đọc, <kbd>S</kbd> đọc lại, <kbd>M</kbd> sơ đồ slide, <kbd>H</kbd> ẩn thanh dưới.</p></details>
+      <ol id="pvChapters" aria-label="Các phần"></ol>
+      <details><summary>Phím tắt</summary><p><kbd>→</kbd> hoặc <kbd>Space</kbd> tiếp, <kbd>←</kbd> lùi, <kbd>1</kbd>–<kbd>5</kbd> chọn phần, <kbd>F</kbd> toàn màn hình, <kbd>P</kbd> pinyin, <kbd>V</kbd> nghĩa, <kbd>A</kbd> tự đọc, <kbd>S</kbd> đọc lại, <kbd>M</kbd> sơ đồ slide, <kbd>H</kbd> ẩn thanh dưới.</p></details>
     </div>
   </section>
   <div class="p-show" id="pvShow" hidden>
@@ -27,7 +27,7 @@
       <button type="button" data-act="map">Sơ đồ</button><button type="button" data-act="full">Toàn màn hình</button><button type="button" data-act="close">Đóng</button></div></header>
     <main id="pvStage" aria-live="polite"></main>
     <footer class="p-foot"><button type="button" class="round" data-act="back" aria-label="Lùi lại">‹</button>
-      <div class="trail"><ol id="pvTrail" aria-label="Các tiết"></ol><input type="range" id="pvScrub" min="0" value="0" aria-label="Kéo để chuyển slide"></div>
+      <div class="trail"><ol id="pvTrail" aria-label="Các phần"></ol><input type="range" id="pvScrub" min="0" value="0" aria-label="Kéo để chuyển slide"></div>
       <p id="pvCount"></p><button type="button" class="round is-next" data-act="next" aria-label="Tiếp">›</button></footer>
     <button type="button" id="pvBarShow" data-act="bar" hidden>Hiện thanh dưới</button>
     <div class="p-map" id="pvMap" role="dialog" aria-label="Sơ đồ slide" hidden><div class="p-map-in"><div class="p-map-h"><h2>Sơ đồ slide</h2><button type="button" class="p-btn is-plain" data-act="mapx">Đóng</button></div><div id="pvMapBody"></div></div></div>

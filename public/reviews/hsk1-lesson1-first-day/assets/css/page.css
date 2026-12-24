@@ -1,0 +1,32 @@
+/* HSK 1 Lesson 1: a school day on a timetable. The red field's top edge is the pitch of the words in front of it.
+   Colours are the defaults of ../_kit/review-base.css (the printed book's red and blush). */
+/* landing: the picture, then a red field whose top edge is the pitch of nǐ hǎo */
+.landing { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; background: var(--pale-d); }
+.land-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.land-red { position: relative; color: #fff; } .land-red .fill, .l-head .fill { fill: var(--main); }
+.land-red .tonefield { height: clamp(90px, 24vh, 260px); margin-bottom: -1px; } .land-red .narrow { display: none; }
+.land-in { background: var(--main); display: grid; grid-template-columns: 44% 54%; padding: 0 0 clamp(20px, 4vh, 44px); align-items: end; }
+.land-text { padding-left: max(20px, (100vw - 1160px) / 2); display: grid; gap: 14px; } .land-text p { max-width: 34ch; font-size: 1.25rem; line-height: 1.45; }
+h1 { font-size: clamp(1.9rem, 3.4vw, 3.1rem); } .land-red rt, .on-main rt { color: inherit; }
+.land-hanzi { display: grid; grid-template-columns: 1fr 1fr; background: none; border: 0; color: #fff; padding: 0; margin-top: -3.4vh; }
+.land-hanzi span { display: grid; justify-items: center; } .land-hanzi b { font-size: min(29.5vh, 22vw); line-height: 1; } .land-hanzi i { font: 700 clamp(1.3rem, 3.4vh, 2.2rem)/1.2 var(--read); }
+.land-red .edge { animation: draw 1.6s ease-out both; } @keyframes draw { from { clip-path: inset(-20px 100% -20px 0); } to { clip-path: inset(-20px 0 -20px 0); } }
+
+/* the timetable */
+.table { position: sticky; top: 0; z-index: 4; display: grid; grid-template-columns: repeat(7, 1fr); background: #fff; border-bottom: 2px solid var(--deep); overflow-x: auto; scrollbar-width: none; }
+.table a { display: grid; grid-template-columns: auto 1fr; align-items: baseline; column-gap: 8px; padding: 10px 12px; min-height: 76px; align-content: center; text-decoration: none; color: var(--ink); border-left: 1px solid var(--pale-d); line-height: 1.25; } .table a:first-child { border-left: 0; }
+.table time { font-size: 1rem; color: var(--main-d); font-weight: 700; } .table b { font-size: 1.3rem; } .table span { grid-column: 1 / -1; font-size: .94rem; color: var(--soft); }
+.table a:hover:not([aria-current]) { background: var(--pale); } .table [aria-current] { background: var(--main); } .table [aria-current] * { color: #fff; }
+
+/* lesson header */
+.l-head { position: relative; background: var(--pale-d); } .l-head > img { width: 100%; height: clamp(230px, 52vh, 540px); object-fit: cover; object-position: 50% 28%; }
+.l-head .tonefield { height: 110px; margin-top: -110px; position: relative; } .l-head .wrap { padding: 6px 0 34px; display: grid; gap: 10px; }
+.l-head::after { content: ""; position: absolute; inset: auto 0 0; z-index: 0; } .l-head .wrap { width: 100%; padding-inline: max(20px, (100% - 1160px) / 2); background: var(--main); color: #fff; }
+.l-head h2 { font-size: clamp(1.9rem, 4.6vw, 3.4rem); } .l-head p { font-size: 1.2rem; max-width: 60ch; } .l-head rt { color: #fff; }
+
+.bubbles li[data-by="students"] .bubble { background: var(--deep); color: #fff; } .bubbles li[data-by="students"] .bubble rt { color: #fff; }
+.land-red :focus-visible { outline-color: var(--accent); }
+@media (max-width: 1080px) { .table { grid-template-columns: repeat(7, minmax(150px, 1fr)); } }
+@media (max-width: 860px) {
+  .land-red .wide { display: none; } .land-red .narrow { display: block; height: 15vh; } .land-in { grid-template-columns: 1fr; padding-inline: 20px; gap: 14px; } .land-text { padding: 0; order: 2; } .land-hanzi { margin-top: -1vh; } .land-hanzi b { font-size: min(20vh, 38vw); } .land-text p { font-size: 1.125rem; }
+}

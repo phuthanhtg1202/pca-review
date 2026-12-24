@@ -3,8 +3,8 @@
 30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
-- Make `face-wang`, `face-xiaoyu` and `face-students` first and give them to the image tool as references, so the characters stay the same in every picture.
-- `xiaoyu.webp` needs a transparent background. In `hero.webp` the lower 45% is covered by the red title panel.
+- Tạo face-wang, face-xiaoyu và face-students trước. Đưa ba ảnh đó làm ảnh tham chiếu để nhân vật giống nhau ở mọi ảnh.
+- xiaoyu.webp cần nền trong suốt. Ở hero.webp, 45% phía dưới bị khung đỏ che, nên giữ mặt người ở phần trên.
 - No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
 
 ## `hero.webp` (1920 × 1080)

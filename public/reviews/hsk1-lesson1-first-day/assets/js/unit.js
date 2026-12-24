@@ -11,6 +11,8 @@
       title: "AI小语，你好！", titlePy: "AI Xiǎoyǔ, nǐ hǎo!", titleVi: "Xin chào, AI Tiểu Ngữ!",
       hero: "你好", heroPy: "nǐ hǎo",
       line: "Ngày đầu tiên đi học. Chào hỏi, cảm ơn và tạm biệt bằng tiếng Trung.",
+      about: "Bài khóa có âm thanh và phân vai, từ mới với pinyin và đường thanh điệu, ngữ pháp từng bước, viết chữ Hán theo thứ tự nét, luyện tập, trò chơi và bản trình chiếu trên lớp. Màu đỏ, hồng nhạt và vàng.",
+      theme: "#d23b41", navLabel: "Thời khóa biểu", startLabel: "Bắt đầu từ 8:00",
       home: "../../index.html",
     },
     design: {
@@ -85,7 +87,7 @@
           { zh: "大家", py: "dàjiā", pos: "đại từ", vi: "mọi người, cả lớp", en: "everybody", hv: "đại gia", image: img("w-dajia"), ex: [["大家好！", "Chào mọi người!"]] },
           { zh: "好", py: "hǎo", pos: "tính từ", vi: "tốt, khỏe, ổn", en: "good; fine", hv: "hảo", image: img("w-hao"), ex: [["你们好！", "Chào các bạn!"]] },
           { zh: "学生", py: "xuéshēng", pos: "danh từ", vi: "học sinh, học viên", en: "student", hv: "học sinh", image: img("w-xuesheng"), ex: [["学生们好！", "Chào các học sinh!"]] },
-          { zh: "们", py: "men", pos: "hậu tố", vi: "các, những (chỉ dùng cho người)", en: "plural suffix", hv: "môn", image: img("w-men"), say: "你们，学生们，老师们",
+          { zh: "们", py: "men", pos: "hậu tố", vi: "các, những (chỉ dùng cho người)", en: "plural suffix", hv: "môn", image: img("w-men"), skip: true, say: "你们，学生们，老师们",
             ex: [["老师们好！", "Chào các thầy cô!"]], note: "Không đứng một mình. Luôn gắn sau từ chỉ người và đọc nhẹ." },
           { zh: "老师", py: "lǎoshī", pos: "danh từ", vi: "thầy giáo, cô giáo", en: "teacher", hv: "lão sư", image: img("w-laoshi"), ex: [["老师，您好！", "Em chào thầy / cô ạ!"]] },
           { zh: "您", py: "nín", pos: "đại từ", vi: "ông, bà, thầy, cô… (gọi kính trọng)", en: "you (polite)", image: img("w-nin"), ex: [["您好！", "Xin chào ạ!"]], note: "Chữ 您 là 你 đặt trên chữ 心 (trái tim)." },
@@ -200,6 +202,7 @@
         { time: "11:20", vi: "Thầy Lý vừa giảng lại bài giúp mình.", a: "谢谢老师！", o: ["不客气，老师！", "同学们，再见！"] },
         { time: "11:30", vi: "Hết giờ. Chào cô trước khi về.", a: "老师，再见！", o: ["老师，您好！", "同学们，再见！"] },
       ],
+      got: "Đúng rồi, thêm một bông hoa đỏ!",
       all: "Đủ sáu bông hoa đỏ. Hết một ngày đi học trọn vẹn!",
       some: "Được {n} bông hoa đỏ. Đi lại một vòng để đủ sáu bông nhé.",
     },
@@ -211,6 +214,8 @@
       ["Chào tạm biệt.", "老师，再见！"],
       ["Nghe và phân biệt bốn thanh của âm ma.", "妈"],
     ],
+
+    toneGame: ["妈", "麻", "马", "骂", "您", "学", "家", "大", "好", "再", "见", "吃"],
 
     /* mode: mc (choose), listen (hear `say`, choose), tone (hear `say`, choose the pinyin), tf, order (tiles) */
     questions: [

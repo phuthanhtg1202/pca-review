@@ -141,8 +141,9 @@
   const STROKES = window.PCA_STROKES || {};
   function writer(el, char, size, colors = {}) {
     if (!window.HanziWriter || !STROKES[char]) { el.textContent = char; return null; }
+    const css = getComputedStyle(el), v = (n, d) => css.getPropertyValue(n).trim() || d;
     return window.HanziWriter.create(el, char, { width: size, height: size, padding: size * 0.06, showOutline: true, strokeAnimationSpeed: 1.1, delayBetweenStrokes: 160,
-      strokeColor: colors.ink || "#2a1216", outlineColor: colors.outline || "#ecd5d1", drawingColor: colors.ink || "#2a1216", highlightColor: colors.hot || "#d23b41", drawingWidth: size / 14,
+      strokeColor: colors.ink || v("--ink", "#2a1216"), outlineColor: colors.outline || v("--pale-d", "#ecd5d1"), drawingColor: colors.ink || v("--ink", "#2a1216"), highlightColor: colors.hot || v("--main", "#d23b41"), drawingWidth: size / 14,
       charDataLoader: (c, ok) => ok(STROKES[c]) });
   }
 

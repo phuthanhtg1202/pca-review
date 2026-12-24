@@ -12,6 +12,7 @@ PcaPresent.start({
   plan: { 1: [["课文", "Ba đoạn ngắn: chào nhau, cảm ơn, tạm biệt"], ["生词", "13 từ mới"], ["语法", "Gọi 王老师, chọn 你, 您, 你们 hay 大家"], ["绕口令", "Bốn thanh và bài vè 妈麻马骂"]] },
   names: { 3: [["Tên bạn kia", "你好！", "Chào …!"], ["Tên mình", "你好！", "Chào …!"], ["Tên bạn kia", "谢谢！", "…, cảm ơn bạn!"], ["", "不客气！再见！", "Không có gì! Tạm biệt!"]] },
   replies: [["谢谢！", "不客气！", "Không có gì!"], ["同学们，再见！", "老师，再见！", "Em chào thầy / cô ạ!"], ["大家好！", "老师，您好！", "Chúng em chào thầy / cô ạ!"], ["谢谢你们！", "不客气！", "Không có gì!"]],
+  me: "students", mapTitle: "Một ngày đi học",
   teams: ["Đội Đỏ", "Đội Vàng"],
   flow: {
     1: ["cover", "plan", "words:reveal", "dialogue", "structure:1", "structure:2", "write"],
