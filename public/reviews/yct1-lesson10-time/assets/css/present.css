@@ -1,0 +1,27 @@
+/* YCT 1 Lesson 10 on the class screen: night indigo, brass gold and cream. Every part opens on a brass plaque under the night sky. */
+:root { --main: #3f4fb0; --main-d: #2f3b8c; --deep: #161a46; --ink: #14173a; --pale: #fdf3dc; --pale-d: #f0dfb6; --accent: #d9a12b; --soft: #5a5f86; --coral: #e0532f; --sky: #7fd3f7; --display: "Rowdies", "Arial Rounded MT Bold", sans-serif; }
+h2, .ask, .w-vi, .cards .is-box, .s-warm b { font-weight: 700; }
+.clock, .stick { display: block; width: 100%; height: auto; }
+.s-cover > img { height: 100%; } .cv { inset: auto auto 8% 6%; width: 56vw; background: var(--deep); border: .8vh solid var(--accent); border-radius: 4vh; box-shadow: 0 1.2vh 0 #b07f14; color: var(--pale); flex-direction: column; align-items: flex-start; gap: 1.4vh; padding: 3vh 3vw; }
+.cv h2 { color: var(--accent); font-size: calc(5 * var(--u)); } .cv .vi { color: var(--pale); } .cv rt { color: var(--sky); } .is-long .cv-zh { font-size: min(calc(10 * var(--u)), 6vw); } .cv-zh rt { font-size: .32em; }
+.bubs .by-yueyue .bub { background: var(--sky); color: var(--ink); } .bubs img { border-radius: 50%; border: .5vh solid var(--accent); }
+.flower .st { fill: var(--pale-d); } .flower .st-in { stroke: var(--soft); } .is-got .flower .st { fill: var(--accent); } .is-got .flower .st-in { stroke: var(--deep); }
+/* clocks on a slide */
+.pic.is-clock { display: grid; place-items: center; background: var(--pale); border-radius: 50%; aspect-ratio: 1; padding: 3vh; max-height: 70vh; } .ck-dig { font: 700 calc(7 * var(--u))/1 var(--display); color: var(--main); margin: 2vh 0; }
+.ic-wait { font: 700 calc(16 * var(--u))/1 var(--display); color: var(--main); }
+/* Let's write */
+.s-md ol { display: grid; gap: 3vh; width: 80vw; } .s-md li { background: var(--pale); border-radius: 3vh; padding: 2vh 3vw; } .s-md .big { font-size: calc(6 * var(--u)); line-height: 1.7; }
+.s-md .gap { display: inline-block; min-width: 4em; border-bottom: .6vh solid var(--main); margin: 0 .3em; text-align: center; } .s-md .gap.is-in { color: var(--coral); border-color: var(--coral); }
+/* the mini story */
+.s-sto ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6vw; width: 92vw; } .s-sto li { position: relative; display: grid; justify-items: center; gap: 1vh; background: var(--deep); color: #fff; border-radius: 3vh; overflow: hidden; padding-bottom: 2vh; opacity: .45; } .s-sto .is-open { opacity: 1; }
+.s-sto img { width: 100%; aspect-ratio: 4/3; object-fit: cover; } .s-sto b { font: 400 calc(5 * var(--u))/1.5 var(--kai); } .s-sto rt { color: var(--sky); } .s-sto .ck { position: absolute; top: 1vh; right: 1vh; width: 9vh; } .s-sto p { font-size: calc(2.8 * var(--u)); line-height: 1.7; padding: 0 .6vw; }
+/* the live clocks */
+.s-wc ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2vw; width: 88vw; } .s-wc button { width: 100%; display: grid; justify-items: center; gap: 1vh; border: 0; border-radius: 3vh; background: var(--pale); padding: 2.4vh 1vw; }
+.s-wc .clock { width: 80%; } .s-wc b { font: 400 calc(6 * var(--u))/1.5 var(--kai); } .s-wc span { font: 700 calc(2.6 * var(--u))/1.2 var(--display); color: var(--main); } .s-wc p { font-size: calc(3 * var(--u)); line-height: 1.7; }
+/* the book's test */
+.bm-n { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: .5em; border-radius: 50%; background: var(--main); color: #fff; font: 700 .8em/1 var(--display); vertical-align: middle; }
+.is-bt .ask, .is-rd .ask { display: grid; justify-items: center; gap: 1vh; font-size: calc(5.4 * var(--u)); } .is-bt .opts button, .is-rd .opts button { display: grid; justify-items: center; gap: .8vh; padding: 1.2vh; }
+.is-bt .opts .clock { width: 22vh; } .is-bt .opts b, .is-rd .opts b { font: 700 calc(4 * var(--u))/1 var(--display); } .is-rd .opts button { font-size: calc(5 * var(--u)); }
+.rd-ck { width: 22vh; } .rd-l { display: block; }
+.cal { position: relative; width: 22vh; aspect-ratio: 1; display: grid; place-items: center; background: #fff; border: .4vh solid var(--ink); border-radius: 1vh 1vh 1vh 4vh; transform: rotate(-4deg); }
+.cal i { position: absolute; inset: 0 0 auto; height: 18%; background: var(--coral); } .cal b { font: 700 calc(9 * var(--u))/1 var(--display); color: var(--ink); margin-top: 14%; }
