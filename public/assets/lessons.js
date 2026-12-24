@@ -62,6 +62,7 @@ window.PCA_LIBRARY = [
       about: "Tặng ai cái gì với 送给, hơn đúng bao nhiêu với 多一笔, hơn một chút với 贵一点儿. Bảng đen vẽ phấn, quà bày trên khay gỗ." },
     { n: 14, zh: "一个人过年多没意思啊", py: "yí gè rén guò nián duō méi yì si a", vi: "Ăn Tết một mình chán biết mấy!", href: "reviews/hsk2-lesson14-lanterns/", id: "hsk2-lesson14-lanterns", total: 28, color: "#c4201a",
       about: "Ở đâu có ai đang làm gì với 站着, khen chê với 多……啊, hướng đi với 跑上来. Thắp năm chiếc đèn lồng cho cả phố cùng đón Tết." },
-    { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa" },
+    { n: 15, zh: "我想再去一次中国", py: "wǒ xiǎng zài qù yí cì Zhōng guó", vi: "Tôi muốn đi Trung Quốc lần nữa", href: "reviews/hsk2-lesson15-suitcase/", id: "hsk2-lesson15-suitcase", total: 28, color: "#8ee3c8",
+      about: "Đi đâu mấy lần với 去过一次, làm lại một lần nữa với 再吃一次, đã bao lâu với 有一年. Chiếc vali lớn dán nhãn những nơi đã đi." },
   ] },
 ];

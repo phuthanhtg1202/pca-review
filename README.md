@@ -1,11 +1,11 @@
 # PCA Review Library
 
-Chinese review pages for the book HSK 1 (新HSK教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
+Chinese review pages for the books HSK 1 and HSK 2 (新HSK教程 1, 2), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
 
-- `public/index.html`, `public/assets/lessons.js`: the library page and its list of 15 lessons. Give a lesson an `href` to open it.
+- `public/index.html`, `public/assets/lessons.js`: the library page and its list of 30 lessons, 15 per book. Give a lesson an `href` to open it.
 - `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `review-kit.js` with `review-base.css` (the review page), `present-kit.js` with `present-base.css` (the class presentation), `art-page.js`, `fonts/`, `hanzi-writer`.
 - `public/reviews/_cast/`: the faces of the people in the book, used by every lesson, with their own prompt page. Make these pictures first.
-- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`: one folder per lesson. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
+- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`, and `hsk2-lesson1-roast-duck/` to `hsk2-lesson15-suitcase/`: one folder per lesson. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
   - `assets/js/unit.js` all content; `page.js` and `page.css` the look of the review page; `present.js` and `present.css` the order and look of the slides.
 - `tools/art/<lesson>.json`: the picture list and prompts of each lesson.
 

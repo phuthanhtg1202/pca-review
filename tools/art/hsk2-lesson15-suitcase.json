@@ -1,0 +1,27 @@
+{
+ "unit": "hsk2-lesson15-suitcase", "title": "HSK 2, Bài 15: 我想再去一次中国", "paper": "#c9ecdf", "ink": "#2a2338",
+ "style": "1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Tranh nơi chốn ở Bắc Kinh nên giống thật: hồ và Phật Hương Các của Di Hòa Viên."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Cả nhóm ra sân bay", "use": "Phần ôn tập, slide kết", "p": "{JIAYUE} and {LIWEN} with suitcases wave goodbye in a bright departure hall, {WANG} and {TIAN} wave back, a plane outside the window."},
+  {"n": "scene-1", "s": [1920, 1080], "vi": "Phòng thi", "use": "Mở đầu và bài khóa 1, ngữ pháp", "p": "Classroom exam: {WANG} hands out papers, {JIAYUE} raises her hand with a finished paper, {TIAN} puts his pen down."},
+  {"n": "scene-2", "s": [1920, 1080], "vi": "Kế hoạch đi Bắc Kinh", "use": "Mở đầu và bài khóa 2", "p": "Café: {JIAYUE} shows {LIWEN} her phone, above her float a roast duck, a bubble tea, a cinema seat and a lakeside palace tower."},
+  {"n": "scene-3", "s": [1920, 1080], "vi": "Nhớ lần ra sân bay", "use": "Mở đầu và bài khóa 3", "p": "Café terrace: {JIAYUE} and {LIWEN} laugh over coffee, a memory cloud shows her seeing him off at an airport."},
+  {"n": "scene-4", "s": [1920, 1080], "vi": "Viết nhật ký trước chuyến bay", "use": "Mở đầu và bài khóa 4", "p": "{LIWEN} writes a diary at night beside a packed suitcase, two small birds sit on the window sill."},
+  {"n": "w-xingming", "s": [1200, 900], "vi": "Ghi họ tên vào phiếu", "use": "Từ 姓名", "p": "Close-up of a hand with a pen above the empty name line of a blank form."},
+  {"n": "w-chuguo", "s": [1200, 900], "vi": "Ra nước ngoài", "use": "Từ 出国", "p": "A traveller with a backpack stands before a large globe, a small plane circles it."},
+  {"n": "w-menpiao", "s": [1200, 900], "vi": "Vé vào cửa công viên", "use": "Từ 门票, ngữ pháp", "p": "Two hands hold blank entrance tickets in front of a palace gate."},
+  {"n": "w-gaozhong", "s": [1200, 900], "vi": "Bạn học cấp ba", "use": "Từ 高中", "p": "Teenagers in school uniform walk out of a school gate together."},
+  {"n": "w-chumen", "s": [1200, 900], "vi": "Ra khỏi nhà buổi sáng", "use": "Từ 出门, khởi động", "p": "A mother and her small son leave through the front door, he waves back into the house."},
+  {"n": "w-lu", "s": [1200, 900], "vi": "Con đường dài", "use": "Từ 路, khởi động", "p": "A long straight road runs to distant hills under a bright sun."},
+  {"n": "w-jichang", "s": [1200, 900], "vi": "Sảnh sân bay", "use": "Từ 机场, khởi động", "p": "Airport hall with tall windows, rows of seats, a parked plane outside."},
+  {"n": "w-jipiao", "s": [1200, 900], "vi": "Vé máy bay", "use": "Từ 机票, ngữ pháp", "p": "A blank boarding pass sticks out of a closed passport on a suitcase."},
+  {"n": "w-fei", "s": [1200, 900], "vi": "Máy bay cất cánh", "use": "Từ 飞", "p": "A plane rises above the clouds at sunset."},
+  {"n": "w-haoxiang", "s": [1200, 900], "vi": "Đám mây giống con thỏ", "use": "Từ 好像", "p": "A girl on the grass points at a cloud that looks like a rabbit."},
+  {"n": "w-niao", "s": [1200, 900], "vi": "Con chim nhỏ", "use": "Từ 鸟, khởi động", "p": "Two colourful small birds sit on a branch."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Tiếp viên trên chuyến bay", "use": "Nhìn hình nói câu", "p": "A flight attendant with a scarf serves a cup of tea to an older passenger."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Lớp học cấp ba", "use": "Nhìn hình nói câu", "p": "A full classroom of teenagers in dark uniforms, one girl smiles at the viewer."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Đường ra sân bay", "use": "Nhìn hình nói câu", "p": "Dusk outside an airport terminal, a long wet road with taxis, a plane in the sky."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Đá bóng", "use": "Nhìn hình nói câu", "p": "Boys in white shirts chase a football on a green pitch."}
+ ]
+}
