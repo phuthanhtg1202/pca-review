@@ -1,0 +1,362 @@
+{
+ "unit": "hsk3-lesson12-four-seasons",
+ "title": "HSK 3, Bài 12: 这个季节天气变化很快",
+ "paper": "#d9eefa",
+ "ink": "#2a2f5b",
+ "style": "Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Một cái cây bốn mùa",
+   "use": "Phần ôn tập, slide kết",
+   "p": "One big tree on a hill split into four parts: blossoms, green leaves, red leaves, snow, {WANG} and {JIAYUE} walk below with one umbrella."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phố đầy hoa",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{JIAYUE} and {WANG} walk under pink blossoming trees along a wide street, petals on the ground."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gió nổi, mưa rơi",
+   "use": "Mở đầu và bài khóa 2, ngữ pháp",
+   "p": "Sudden wind bends the trees, {JIAYUE} holds her hair, {WANG} runs with her to a parked car, first raindrops on the street."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trú mưa trong lớp",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{WANG} and {JIAYUE} look out of a classroom window at the rain, in the glass a faint picture of falling snow."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhật ký bốn mùa",
+   "use": "Mở đầu và bài khóa 4, ngữ pháp",
+   "p": "{WANG} writes at a window desk at night, four small framed pictures of a tree in four seasons on the wall."
+  },
+  {
+   "n": "w-jie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con phố",
+   "use": "Từ 街, Từ 借",
+   "p": "A sunny street with small shops with blank signs and bicycles."
+  },
+  {
+   "n": "w-kaihua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nở hoa",
+   "use": "Từ 开花",
+   "p": "A close branch, buds on the left, open pink flowers on the right."
+  },
+  {
+   "n": "w-gongyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Công viên",
+   "use": "Từ 公园, ngữ pháp",
+   "p": "A green park with a pavilion, a path and benches."
+  },
+  {
+   "n": "w-chuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con thuyền",
+   "use": "Từ 船",
+   "p": "A small wooden rowing boat on a calm lake."
+  },
+  {
+   "n": "w-gongzuori",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày làm việc",
+   "use": "Từ 工作日",
+   "p": "People with bags stream out of a metro station in the morning."
+  },
+  {
+   "n": "w-difang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một chỗ đẹp",
+   "use": "Từ 地方",
+   "p": "A hidden spot by a river with one bench under a tree."
+  },
+  {
+   "n": "w-gangcai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa nãy",
+   "use": "Từ 刚才",
+   "p": "A cup still steaming on a table, the chair is pushed back, nobody there."
+  },
+  {
+   "n": "w-gua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gió thổi",
+   "use": "Từ 刮",
+   "p": "A man leans against the wind, his scarf flies straight back."
+  },
+  {
+   "n": "w-feng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gió",
+   "use": "Từ 风",
+   "p": "Kites high in the sky, grass bends in waves."
+  },
+  {
+   "n": "w-xinwen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem tin tức",
+   "use": "Từ 新闻",
+   "p": "A father on a sofa watches a TV with a blank screen glow."
+  },
+  {
+   "n": "w-san",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái ô",
+   "use": "Từ 伞",
+   "p": "A clear umbrella with raindrops."
+  },
+  {
+   "n": "w-ba",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai cái ô",
+   "use": "Từ 把",
+   "p": "Two closed umbrellas lean on a door, one red, one blue."
+  },
+  {
+   "n": "w-yuyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Áo mưa",
+   "use": "Từ 雨衣",
+   "p": "A child in a yellow raincoat jumps into a puddle."
+  },
+  {
+   "n": "w-bian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biến đổi",
+   "use": "Từ 变",
+   "p": "A caterpillar, a cocoon and a butterfly on one twig."
+  },
+  {
+   "n": "w-jijie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các mùa",
+   "use": "Từ 季节",
+   "p": "A round window divided in four with four kinds of trees."
+  },
+  {
+   "n": "w-bianhua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thay đổi nhiều",
+   "use": "Từ 变化",
+   "p": "One street corner, left half old small houses, right half new towers."
+  },
+  {
+   "n": "w-dongtian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa đông",
+   "use": "Từ 冬天, ngữ pháp",
+   "p": "A village roof landscape under thick snow, smoke from one chimney."
+  },
+  {
+   "n": "w-changchang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hay đến đây",
+   "use": "Từ 常常",
+   "p": "An old man feeds birds on the same bench, many soft shadows of other days."
+  },
+  {
+   "n": "w-guanzhu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Theo dõi",
+   "use": "Từ 关注",
+   "p": "A boy looks through binoculars at a bird nest."
+  },
+  {
+   "n": "w-siji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn mùa",
+   "use": "Từ 四季",
+   "p": "Four children stand in a row, dressed for four seasons."
+  },
+  {
+   "n": "w-chuntian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa xuân",
+   "use": "Từ 春天",
+   "p": "Fresh green shoots and tulips, a bird builds a nest."
+  },
+  {
+   "n": "w-xiatian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa hè",
+   "use": "Từ 夏天",
+   "p": "Children splash at a beach under a strong sun."
+  },
+  {
+   "n": "w-liangkuai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mát mẻ",
+   "use": "Từ 凉快",
+   "p": "A girl dangles her feet in a stream under a shady tree."
+  },
+  {
+   "n": "w-qiutian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa thu",
+   "use": "Từ 秋天",
+   "p": "A path covered with orange leaves, a dog runs through."
+  },
+  {
+   "n": "w-yezi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chiếc lá",
+   "use": "Từ 叶子",
+   "p": "One big red maple leaf held in a small hand."
+  },
+  {
+   "n": "w-biancheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biến thành",
+   "use": "Từ 变成",
+   "p": "A pumpkin half changed into a golden coach."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hàng dừa trong gió bão",
+   "use": "Nhìn hình nói câu",
+   "p": "Palm trees bend in a storm wind under dark purple clouds."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ban công sau cơn mưa",
+   "use": "Nhìn hình nói câu",
+   "p": "A balcony with a wet table and chair, clouds over a valley."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vườn hoa trong công viên",
+   "use": "Nhìn hình nói câu",
+   "p": "A wide bed of red and white flowers in a park."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cây phong đỏ",
+   "use": "Nhìn hình nói câu",
+   "p": "A single red maple stands by a dark lake."
+  }
+ ]
+}
