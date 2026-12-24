@@ -1,0 +1,30 @@
+{
+ "unit": "hsk2-lesson10-countdown", "title": "HSK 2, Bài 10: 就要考试了", "paper": "#cde4e6", "ink": "#052f36",
+ "style": "Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only.",
+ "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh hiện như tấm ảnh dán vào vở, nên nền có thể để trắng nhiều."],
+ "art": [
+  {"n": "hero", "s": [1920, 1080], "vi": "Cả nhà cười vui", "use": "Phần ôn tập, slide kết", "p": "{XIAOXUE} asks a cheeky question with hands on hips, {YIXUE} and {LIUMING} hold school things and burst out laughing, {XIAOMING} wears an oversized school bag."},
+  {"n": "scene-1", "s": [1920, 1080], "vi": "Tìm đồ đi học", "use": "Mở đầu và bài khóa 1", "p": "Messy child's bedroom: {XIAOMING} searches everywhere, {LIUMING} points at a school bag behind the door, books on the bed, pens on the desk."},
+  {"n": "scene-2", "s": [1920, 1080], "vi": "Mẹ nhắc ôn bài", "use": "Mở đầu và bài khóa 2", "p": "Evening desk with a lamp: {XIAOXUE} studies, {YIXUE} leans over and flips eagerly through her notebook, the girl looks up amused."},
+  {"n": "scene-3", "s": [1920, 1080], "vi": "Về nhà sau khi thi", "use": "Mở đầu và bài khóa 3", "p": "{XIAOXUE} comes in with her school bag, {YIXUE} in an apron holds out a cup of milk tea, {XIAOMING} runs past with wet hands."},
+  {"n": "scene-4", "s": [1920, 1080], "vi": "Viết nhật ký", "use": "Mở đầu và bài khóa 4", "p": "{XIAOXUE} writes in a diary on her bed, small sketches float above: a father packing a school bag, a mother holding a pile of books."},
+  {"n": "w-kaixue", "s": [1200, 900], "vi": "Ngày khai giảng", "use": "Từ 开学", "p": "Children with school bags stream through a school gate under blank coloured flags."},
+  {"n": "w-men", "s": [1200, 900], "vi": "Cánh cửa", "use": "Từ 门, khởi động", "p": "A white door half open in a blue wall."},
+  {"n": "w-houmian", "s": [1200, 900], "vi": "Mèo sau cánh cửa", "use": "Từ 后面, ngữ pháp", "p": "A kitten peeks out from behind a door, only head and tail visible."},
+  {"n": "w-bi", "s": [1200, 900], "vi": "Mấy cây bút", "use": "Từ 笔", "p": "A fountain pen, a ball pen and a pencil lie side by side."},
+  {"n": "w-bang", "s": [1200, 900], "vi": "Giúp bà xách đồ", "use": "Từ 帮", "p": "A boy helps an old lady carry a heavy shopping bag up some steps."},
+  {"n": "w-kaoshi", "s": [1200, 900], "vi": "Ngồi làm bài thi", "use": "Từ 考试, khởi động", "p": "Two students in uniform bend over test papers at separate desks."},
+  {"n": "w-ci", "s": [1200, 900], "vi": "Thẻ từ vựng", "use": "Từ 词", "p": "A hand holds a fan of flash cards, each with a small drawing of an apple, a cat, a cup and no writing."},
+  {"n": "w-benzi", "s": [1200, 900], "vi": "Quyển vở mở", "use": "Từ 本子, khởi động", "p": "An open notebook with blank lined pages and a closed one beside it."},
+  {"n": "w-cuo", "s": [1200, 900], "vi": "Dấu gạch chéo đỏ", "use": "Từ 错", "p": "A big red cross mark in a circle over a page of squiggles, a boy scratches his head."},
+  {"n": "w-ti", "s": [1200, 900], "vi": "Trang bài tập", "use": "Từ 题", "p": "A worksheet with rows of blank boxes and squiggles, a pencil points at one box."},
+  {"n": "w-haishi", "s": [1200, 900], "vi": "Trà hay cà phê?", "use": "Từ 还是, ngữ pháp", "p": "A person looks left at a glass of tea and right at a cup of coffee, unable to choose."},
+  {"n": "w-kao", "s": [1200, 900], "vi": "Cầm bài thi mừng rỡ", "use": "Từ 考", "p": "A girl jumps with a test paper covered in ticks."},
+  {"n": "w-kuaiyao", "s": [1200, 900], "vi": "Mây đen kéo tới", "use": "Từ 快要, ngữ pháp", "p": "Dark clouds roll in over a street, people look up and open umbrellas, no rain yet."},
+  {"n": "w-xiao", "s": [1200, 900], "vi": "Hai người cười to", "use": "Từ 笑, khởi động", "p": "A couple on a sofa laugh heartily, holding their sides."},
+  {"n": "look-1", "s": [1200, 900], "vi": "Ngã rẽ trong rừng", "use": "Nhìn hình nói câu", "p": "A man stands with his back to us at a fork in a forest road."},
+  {"n": "look-2", "s": [1200, 900], "vi": "Rửa hoa quả", "use": "Nhìn hình nói câu", "p": "Two hands rinse a red apple under a tap, a bowl of clean fruit beside."},
+  {"n": "look-3", "s": [1200, 900], "vi": "Chơi cát, trời sắp mưa", "use": "Nhìn hình nói câu", "p": "Two small children play on sand under heavy grey clouds."},
+  {"n": "look-4", "s": [1200, 900], "vi": "Gọi điện trong rạp phim", "use": "Nhìn hình nói câu", "p": "In a full cinema a woman whispers into her phone and looks back at the door, the seat beside her empty."}
+ ]
+}
