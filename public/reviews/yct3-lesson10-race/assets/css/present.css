@@ -1,0 +1,4 @@
+/* a finish banner across the bottom of the cover */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 6vh 0; background: repeating-linear-gradient(90deg, var(--pop) 0 6vw, #c94428 6vw 12vw); color: #fff; padding: 2.4vh 6vw; justify-content: center; gap: 4vw; border-block: 1vh solid #fff; } .cv .vi, .cv rt { color: inherit; } .cv h2 { font-family: var(--display); color: var(--accent); } .cv-zh { font-size: calc(12 * var(--u)); } .is-long .cv-zh { font-size: calc(9.2 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-race { background: var(--deep); color: #fff; } .s-w-race .vi, .s-w-race rt { color: #fff; } .s-w-race .rc-lanes li { height: calc(13 * var(--u)); } .s-w-race .rc-lanes button { height: calc(12 * var(--u)); } .s-w-race .rc-lanes button img { height: calc(12 * var(--u)); width: calc(12 * var(--u)); }
+.s-w-guess { background: var(--pale); } .s-w .gs-card { min-height: calc(46 * var(--u)); }
