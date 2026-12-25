@@ -1,0 +1,408 @@
+{
+ "unit": "yct3-lesson5-eat-more",
+ "title": "YCT 3, Bài 5: 再吃几个。",
+ "paper": "#d9ecd2",
+ "ink": "#0f3d24",
+ "style": "Bright children's picture-book illustration of grandma's warm kitchen and a little toy train full of food, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by jade green #1f7a46 and deep green #0f3d24, steamed-bun cream #eef7ea, dumpling yellow #f2b134 and train red #d9572b, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "cast": {
+  "NAINAI": "Grandma (a kind Chinese grandmother of about 65, short curly grey hair, round red-framed glasses, rosy cheeks, a soft green cardigan over a cream blouse and a yellow apron)"
+ },
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh. Bà (face-nainai) chỉ có trong bài này: tạo face-nainai trước rồi dùng làm ảnh tham chiếu cho các ảnh có bà.",
+  "Ở hero.webp, nửa dưới bị chữ và đoàn tàu che, nên đặt mọi người ở nửa trên. Ở các ảnh scene, tờ vé ghi tên bài nằm bên trái, nên đặt nhân vật ở giữa và bên phải.",
+  "f-*, d-*, p-engine, p-plate, kid-tummy là ảnh nhỏ trên nền kem trơn, dùng cho đoàn tàu và bảng khảo sát. Các món trong toa tàu nên cùng góc nhìn và cùng cỡ.",
+  "Không vẽ lại tranh trong sách: chỉ lấy ý, bố cục và nhân vật là của trang này."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bếp của bà buổi chiều, đoàn tàu đồ chơi chở bánh chẻo chạy quanh bàn ăn, Tinh Tinh giơ tay reo",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A sunny family kitchen in the late afternoon with a long wooden dinner table covered by a green checked tablecloth. A little red and yellow toy train runs in a loop on the table, each open carriage carrying a small bowl: dumplings, noodles, steamed buns, rice. {NAINAI} carries a steaming plate of dumplings from the stove; {XINGXING}, schoolbag still on, throws up his arms with joy. All faces are in the upper half; the lower half is only table top and tablecloth, because text and the train game cover it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh đi học về, giơ tay kêu đói, bà bưng đĩa bánh chẻo",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{XINGXING} with his schoolbag bursts into the kitchen and raises both arms, hungry; {NAINAI} turns from the counter holding a plate of fresh dumplings and smiles. Both in the centre and right; the left 40% is only kitchen wall, a window with plants and cupboards."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh ôm bà cảm ơn, đĩa bánh đã hết, bà định gắp thêm",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "At the kitchen table {XINGXING} hugs {NAINAI} with eyes closed and a happy full tummy; an empty plate is on the table and she holds a pair of chopsticks with one more dumpling, offering it. Both in the centre and right; the left 40% is only kitchen wall and cupboards."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp ngồi quanh bàn dài, giơ hình món ăn để khảo sát và chơi cờ",
+   "use": "Mở đầu phần 3",
+   "p": "Children in a bright classroom sit round a long table; {YUEYUE} holds up a picture card of dumplings and {XINGXING} a card of noodles while classmates raise their hands and a dice and a paper board game lie on the table. All in the centre and right; the left 40% is only classroom wall and a window."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bạn trai bụng tròn cười tươi, đoàn tàu nhỏ chở đồ ăn chạy về phía bụng",
+   "use": "Mở đầu phần 4, bài vè",
+   "p": "A funny dream picture: a smiling round-cheeked boy pats his big round tummy while a tiny toy train loaded with rice, noodles, dumplings and steamed buns chugs along a winding track towards him through puffy clouds. Gentle and silly, not gross. The boy in the centre and right; the left 40% is only sky and clouds."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bàn ăn đã dọn gọn, sách và bút chì chờ làm bài",
+   "use": "Mở đầu phần 5",
+   "p": "The cleared kitchen table with an open workbook, pencils, a cup of tea and a small toy train parked at the edge; {XINGXING} sits down ready to write, {NAINAI} reads glasses on behind him. Both in the centre and right; the left 40% is only kitchen wall."
+  },
+  {
+   "n": "face-nainai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bà (gương mặt dùng trong bài khóa)",
+   "use": "Bong bóng lời nói của bà",
+   "p": "Head-and-shoulders portrait of {NAINAI}, warm smile, on a plain soft cream background."
+  },
+  {
+   "n": "kid-tummy",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tinh Tinh xoa bụng, mặt chờ ăn",
+   "use": "Trò chơi đoàn tàu",
+   "p": "Head-and-shoulders portrait of {XINGXING} rubbing his tummy with a hopeful hungry grin, a napkin tucked into his collar, on a plain soft cream background."
+  },
+  {
+   "n": "p-engine",
+   "s": [
+    800,
+    640
+   ],
+   "vi": "Đầu tàu đồ chơi màu đỏ, nhìn ngang",
+   "use": "Đầu đoàn tàu trong trò chơi",
+   "p": "A cute red and yellow toy steam engine seen from the side, facing right, a little puff of white steam, on a plain soft cream background."
+  },
+  {
+   "n": "p-plate",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chiếc đĩa trống, chỉ còn đôi đũa",
+   "use": "Toa tàu đã ăn hết",
+   "p": "An empty white plate with a pair of chopsticks resting on it, seen from above, on a plain soft cream background."
+  },
+  {
+   "n": "w-e",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ôm bụng đói",
+   "use": "Thẻ từ 饿",
+   "p": "A child holds his rumbling tummy with a pleading face, looking at an empty bowl."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ chống cằm nghĩ, bóng nghĩ có bánh chẻo",
+   "use": "Thẻ từ 想, ngữ pháp 想吃",
+   "p": "A child rests her chin on her hand and thinks, with a thought bubble showing a plate of dumplings."
+  },
+  {
+   "n": "w-zui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba món ăn, món bánh chẻo đứng bục cao nhất",
+   "use": "Thẻ từ 最, ngữ pháp 我最爱吃",
+   "p": "Three dishes on a little winners' podium: noodles and rice on the lower steps, a plate of dumplings on the top step with a gold star."
+  },
+  {
+   "n": "w-gei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bà đưa đĩa bánh cho cháu bằng hai tay",
+   "use": "Thẻ từ 给, phần 3",
+   "p": "{NAINAI} hands a plate of dumplings to {XINGXING} with both hands; he takes it with both hands."
+  },
+  {
+   "n": "w-mian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát mì sợi nóng",
+   "use": "Thẻ từ 面条儿",
+   "p": "A steaming bowl of Chinese noodle soup with green vegetables and a few slices of egg, chopsticks lifting some noodles."
+  },
+  {
+   "n": "w-jiaozi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa bánh chẻo",
+   "use": "Thẻ từ 饺子",
+   "p": "A round plate of plump white Chinese dumplings with a small dish of dipping sauce."
+  },
+  {
+   "n": "w-zai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đôi đũa gắp thêm một cái bánh vào bát",
+   "use": "Thẻ từ 再, ngữ pháp 再吃几个",
+   "p": "A pair of chopsticks drops one more dumpling into a child's bowl that already has two, a small plus-shaped sparkle beside it (no numbers)."
+  },
+  {
+   "n": "w-bao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ngả lưng, bụng căng tròn, đẩy bát ra",
+   "use": "Thẻ từ 饱, ngữ pháp 太…了",
+   "p": "A boy leans back in his chair with a big round full tummy, happily waving one hand to say no more, pushing his bowl away."
+  },
+  {
+   "n": "w-baozi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xửng bánh bao hấp",
+   "use": "Thẻ từ 包子",
+   "p": "Round white steamed buns in a bamboo steamer basket with a little steam."
+  },
+  {
+   "n": "w-mifan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát cơm trắng",
+   "use": "Thẻ từ 米饭",
+   "p": "A bowl of white rice with a pair of chopsticks on a small rest."
+  },
+  {
+   "n": "f-jiaozi",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bánh chẻo trong toa tàu, nhìn gần",
+   "use": "Toa tàu, khảo sát",
+   "p": "Close-up of a small bowl of steamed dumplings, seen slightly from above, on a plain soft cream background."
+  },
+  {
+   "n": "f-mian",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bát mì nhỏ",
+   "use": "Toa tàu, khảo sát",
+   "p": "Close-up of a small bowl of noodles, seen slightly from above, on a plain soft cream background."
+  },
+  {
+   "n": "f-baozi",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Hai cái bánh bao",
+   "use": "Toa tàu",
+   "p": "Two white steamed buns on a little plate, on a plain soft cream background."
+  },
+  {
+   "n": "f-rice",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bát cơm nhỏ",
+   "use": "Toa tàu, khảo sát",
+   "p": "Close-up of a small bowl of white rice, on a plain soft cream background."
+  },
+  {
+   "n": "f-apple",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Quả táo đỏ",
+   "use": "Toa tàu",
+   "p": "One shiny red apple with a leaf, on a plain soft cream background."
+  },
+  {
+   "n": "f-banana",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Nải chuối nhỏ",
+   "use": "Toa tàu",
+   "p": "Two ripe yellow bananas, on a plain soft cream background."
+  },
+  {
+   "n": "d-water",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cốc nước lọc",
+   "use": "Khảo sát đồ uống",
+   "p": "A clear glass of water, on a plain soft cream background."
+  },
+  {
+   "n": "d-tea",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tách trà xanh",
+   "use": "Khảo sát đồ uống",
+   "p": "A small cup of green tea with a few tea leaves, seen from above, on a plain soft cream background."
+  },
+  {
+   "n": "d-milk",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cốc sữa",
+   "use": "Khảo sát đồ uống",
+   "p": "A tall glass of white milk, on a plain soft cream background."
+  },
+  {
+   "n": "game-board",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn cờ món ăn hình trái tim, xúc xắc và các thẻ món ăn",
+   "use": "Trò chơi cờ món ăn (sách trang 26)",
+   "p": "A hand-drawn paper board game shaped like a big heart, a ring of blank pastel squares, lying on a table with one dice and three small piles of picture cards showing dumplings, noodles and rice; children's hands reach in. The squares are empty, no writing."
+  },
+  {
+   "n": "song-train",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn gái hỏi, bạn trai bụng tròn xoa bụng, tàu đồ ăn chạy giữa hai bạn",
+   "use": "Bài vè 我饿了",
+   "p": "{YUEYUE} points at a plate of dumplings and asks with a grin; {XINGXING} pats a round full tummy and laughs; between them a toy train carries rice, noodles, dumplings and steamed buns."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi học về, bụng đói, mẹ đưa đĩa bánh chẻo",
+   "use": "Đóng vai 1",
+   "p": "{XINGXING} comes home holding his tummy; {YCTMAMA} in the doorway of the kitchen hands him a plate of dumplings."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giờ ra chơi, bạn gái đưa cho bạn trai một quả táo",
+   "use": "Đóng vai 2",
+   "p": "In the school playground {YUEYUE} offers {XINGXING} a red apple; he holds out his hands."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà gắp thêm bánh chẻo vào bát cháu",
+   "use": "Đóng vai 3",
+   "p": "At the dinner table {NAINAI} uses chopsticks to put one more dumpling into {XINGXING}'s bowl; he nods happily."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ăn ba bát mì, bụng căng, bố mời ăn thêm, con xua tay",
+   "use": "Đóng vai 4",
+   "p": "{YCTBABA} offers a plate of dumplings; {XINGXING}, three empty noodle bowls stacked in front of him, leans back with a round tummy and waves no."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chống cằm suy nghĩ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl puts one finger on her chin and looks up, thinking hard."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo đưa tờ giấy cho bạn trai",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A woman teacher hands a sheet of paper to a schoolboy who takes it with a polite smile."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngồi trước đĩa thức ăn, đã no, đẩy đĩa ra",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl sits at a table with a plate still holding some food, rests her head on one hand and gently pushes the plate away, full."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái vui vẻ ăn bên bát",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two girls smile and lean together over bowls of food, about to eat with spoons."
+  }
+ ]
+}
