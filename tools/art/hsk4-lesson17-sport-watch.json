@@ -1,0 +1,512 @@
+{
+ "unit": "hsk4-lesson17-sport-watch",
+ "title": "HSK 4B, Bài 17: 运动让我更健康",
+ "paper": "#e9fbb2",
+ "ink": "#0f2a22",
+ "style": "Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả công viên tập",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A park at sunrise: runners, table tennis players of all ages and a man with dumbbells, all in motion."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tan làm",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} holds car keys at an office door, {TONGLE} smiles with a sports bag on the shoulder."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trước thang máy",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{TONGLE} holds biscuits and juice before a lift, {YIXUE} listens with interest."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trên máy chạy",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TONGLE} runs on a treadmill in a modern gym, a coach gives a thumbs up."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đội trong mơ",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A table tennis player leans in for a fast serve, the crowd is a soft blur."
+  },
+  {
+   "n": "w-luguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi ngang qua",
+   "use": "Từ 路过",
+   "p": "A cyclist rolls past a cosy bookshop window."
+  },
+  {
+   "n": "w-tang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một chuyến",
+   "use": "Từ 趟",
+   "p": "A dotted loop path from a house to a post box and back, a woman walks on it."
+  },
+  {
+   "n": "w-jianshenfang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phòng tập",
+   "use": "Từ 健身房",
+   "p": "A bright gym with treadmills and weights in a row."
+  },
+  {
+   "n": "w-jianshen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nâng tạ",
+   "use": "Từ 健身",
+   "p": "A man lifts two small dumbbells before a mirror."
+  },
+  {
+   "n": "w-tizhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đứng cân",
+   "use": "Từ 体重",
+   "p": "Two bare feet on a round bathroom scale without numbers."
+  },
+  {
+   "n": "w-huiyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thẻ hội viên",
+   "use": "Từ 会员",
+   "p": "A hand gives a shiny blank card over a counter."
+  },
+  {
+   "n": "w-binggan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bánh quy",
+   "use": "Từ 饼干",
+   "p": "A stack of chocolate chip cookies with crumbs."
+  },
+  {
+   "n": "w-suannai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sữa chua",
+   "use": "Từ 酸奶",
+   "p": "A glass bowl of white yogurt with a wooden spoon."
+  },
+  {
+   "n": "w-guozhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nước ép",
+   "use": "Từ 果汁",
+   "p": "Orange juice pours from a jug into a glass beside cut oranges."
+  },
+  {
+   "n": "w-jiaolian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Huấn luyện viên",
+   "use": "Từ 教练",
+   "p": "A coach with a cap and a whistle claps for a class."
+  },
+  {
+   "n": "w-dongzuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Động tác",
+   "use": "Từ 动作",
+   "p": "A dancer shown in four steps of one move, side by side."
+  },
+  {
+   "n": "w-kexue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thí nghiệm",
+   "use": "Từ 科学",
+   "p": "A girl in safety glasses looks at a bubbling blue flask."
+  },
+  {
+   "n": "w-shoushang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Băng đầu gối",
+   "use": "Từ 受伤",
+   "p": "A doctor puts a bandage on a small girl's knee."
+  },
+  {
+   "n": "w-caochang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sân trường",
+   "use": "Từ 操场",
+   "p": "A school running track under a wide sky, city behind."
+  },
+  {
+   "n": "w-qizhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong số đó",
+   "use": "Từ 其中",
+   "p": "Ten green apples in a box, one of them is red."
+  },
+  {
+   "n": "w-zhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một trong những",
+   "use": "Từ 之",
+   "p": "A row of friends, one steps forward and waves."
+  },
+  {
+   "n": "w-huo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quán đang hot",
+   "use": "Từ 火",
+   "p": "A tiny noodle shop with a very long queue outside."
+  },
+  {
+   "n": "w-haochu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngủ sớm khoẻ",
+   "use": "Từ 好处",
+   "p": "A fresh smiling woman stretches in bed at sunrise."
+  },
+  {
+   "n": "w-shebei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thiết bị",
+   "use": "Từ 设备",
+   "p": "Shiny new exercise machines still with ribbons."
+  },
+  {
+   "n": "w-quanshen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Toàn thân",
+   "use": "Từ 全身",
+   "p": "A runner soaked with sweat from head to foot, smiling."
+  },
+  {
+   "n": "w-zhunque",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trúng đích",
+   "use": "Từ 准确",
+   "p": "An arrow exactly in the centre of a target."
+  },
+  {
+   "n": "w-jinjin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ năm phút",
+   "use": "Từ 仅仅",
+   "p": "A cook finishes a tall sandwich while a sand timer has hardly started."
+  },
+  {
+   "n": "w-biaoyang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khen ngợi",
+   "use": "Từ 表扬",
+   "p": "A teacher gives a big thumbs up to a shy proud boy."
+  },
+  {
+   "n": "w-jinbu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiến bộ",
+   "use": "Từ 进步",
+   "p": "A child climbs a wall of steps, much higher than the first mark."
+  },
+  {
+   "n": "w-guli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Động viên",
+   "use": "Từ 鼓励",
+   "p": "A mother holds both hands out to a child on roller skates."
+  },
+  {
+   "n": "w-shuai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đẹp trai",
+   "use": "Từ 帅",
+   "p": "A young man in a new jacket fixes his collar and smiles."
+  },
+  {
+   "n": "w-pingpangqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bóng bàn",
+   "use": "Từ 乒乓球",
+   "p": "A bat hits a small white ball over a low net."
+  },
+  {
+   "n": "w-dui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một đội",
+   "use": "Từ 队",
+   "p": "Five players in the same shirt put their hands together."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các môn thi",
+   "use": "Từ 项",
+   "p": "A ball, a pair of skates and swimming goggles in a row."
+  },
+  {
+   "n": "w-yingde",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giành chiến thắng",
+   "use": "Từ 赢得",
+   "p": "A skater raises both arms under falling confetti."
+  },
+  {
+   "n": "w-jiaozuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoa này tên gì",
+   "use": "Từ 叫作",
+   "p": "A girl holds up one rose, a gardener explains."
+  },
+  {
+   "n": "w-meng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giấc mơ",
+   "use": "Từ 梦",
+   "p": "A sleeping boy flies on a paper plane over clouds."
+  },
+  {
+   "n": "w-buduan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không ngừng",
+   "use": "Từ 不断",
+   "p": "A long stair spirals up, a tiny figure keeps climbing."
+  },
+  {
+   "n": "w-duiyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người mới",
+   "use": "Từ 队员",
+   "p": "A new girl with a sports bag is welcomed by a team."
+  },
+  {
+   "n": "w-xunlian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tập luyện",
+   "use": "Từ 训练",
+   "p": "Swimmers push off the wall together, a coach with a stopwatch."
+  },
+  {
+   "n": "w-qiudui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đội bóng",
+   "use": "Từ 球队",
+   "p": "A young football team poses for a photo on grass."
+  },
+  {
+   "n": "w-qiumi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cổ động viên",
+   "use": "Từ 球迷",
+   "p": "Fans with painted cheeks shout and jump in the stands."
+  },
+  {
+   "n": "w-mengxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ước mơ",
+   "use": "Từ 梦想",
+   "p": "A small girl with a toy stethoscope, her shadow is a doctor."
+  },
+  {
+   "n": "w-dasai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giải lớn",
+   "use": "Từ 大赛",
+   "p": "A lone athlete walks into a huge lit stadium."
+  },
+  {
+   "n": "w-ying",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thắng rồi",
+   "use": "Từ 赢",
+   "p": "Two old men at a chess board, one jumps up with joy."
+  },
+  {
+   "n": "w-lian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngay cả ông",
+   "use": "Từ 连",
+   "p": "A grandfather with glasses taps on a phone, grandchildren stare."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ con ăn mừng",
+   "use": "Nhìn hình nói câu",
+   "p": "A mother hugs her daughter who holds up a small cup on a sofa."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ giúp",
+   "use": "Nhìn hình nói câu",
+   "p": "A doctor bandages the knee of a small girl on a clinic bed."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khán đài",
+   "use": "Nhìn hình nói câu",
+   "p": "Shouting happy fans with raised fists in the stands."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cố lên",
+   "use": "Nhìn hình nói câu",
+   "p": "A coach claps beside a tired man who does one more push-up."
+  }
+ ]
+}

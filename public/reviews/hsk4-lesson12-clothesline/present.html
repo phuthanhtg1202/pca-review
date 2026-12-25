@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b9e2f5">
+  <title>老妈高兴比什么都强！ Trình chiếu HSK 4B, Bài 12</title>
+  <meta name="claude:search" content="Bản trình chiếu trên lớp cho HSK 4B, Bài 12 (幸福的家庭): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="../_kit/present-base.css">
+  <link rel="stylesheet" href="assets/css/present.css">
+</head>
+<body>
+  <!-- The slideshow is ../_kit/present-kit.js with ../_kit/present-base.css; the running order is assets/js/present.js. Written by tools/pages.mjs. -->
+  <section class="p-start" id="pvStart">
+    <img class="p-bg" src="assets/img/hero.webp" alt="">
+    <a class="p-btn is-plain p-home" href="index.html"><span aria-hidden="true">‹</span> Trang ôn tập</a>
+    <div class="p-card">
+      <div class="p-title"><h1 lang="zh-CN">幸福的家庭</h1><p>HSK 4B, Bài 12. Chọn một phần để bắt đầu.</p>
+        <div class="row"><button class="p-btn" type="button" data-go="0">Bắt đầu buổi học</button><button class="p-btn is-plain" type="button" id="pvResume" hidden></button></div></div>
+      <ol id="pvChapters" aria-label="Các phần"></ol>
+      <details><summary>Phím tắt</summary><p><kbd>→</kbd> hoặc <kbd>Space</kbd> tiếp, <kbd>←</kbd> lùi, <kbd>1</kbd>–<kbd>5</kbd> chọn phần, <kbd>F</kbd> toàn màn hình, <kbd>P</kbd> pinyin, <kbd>V</kbd> nghĩa, <kbd>A</kbd> tự đọc, <kbd>S</kbd> đọc lại, <kbd>M</kbd> sơ đồ slide, <kbd>H</kbd> ẩn thanh dưới.</p></details>
+    </div>
+  </section>
+  <div class="p-show" id="pvShow" hidden>
+    <header class="p-top"><p id="pvWhere"></p><div class="tools">
+      <button type="button" data-act="say">Đọc lại</button><button type="button" id="pv-py" data-act="py" aria-pressed="true">Pinyin</button><button type="button" id="pv-vi" data-act="vi" aria-pressed="true">Nghĩa</button><button type="button" id="pv-auto" data-act="auto" aria-pressed="false">Tự đọc</button>
+      <button type="button" data-act="map">Sơ đồ</button><button type="button" data-act="full">Toàn màn hình</button><button type="button" data-act="close">Đóng</button></div></header>
+    <main id="pvStage" aria-live="polite"></main>
+    <footer class="p-foot"><button type="button" class="round" data-act="back" aria-label="Lùi lại">‹</button>
+      <div class="trail"><ol id="pvTrail" aria-label="Các phần"></ol><input type="range" id="pvScrub" min="0" value="0" aria-label="Kéo để chuyển slide"></div>
+      <p id="pvCount"></p><button type="button" class="round is-next" data-act="next" aria-label="Tiếp">›</button></footer>
+    <button type="button" id="pvBarShow" data-act="bar" hidden>Hiện thanh dưới</button>
+    <div class="p-map" id="pvMap" role="dialog" aria-label="Sơ đồ slide" hidden><div class="p-map-in"><div class="p-map-h"><h2>Sơ đồ slide</h2><button type="button" class="p-btn is-plain" data-act="mapx">Đóng</button></div><div id="pvMapBody"></div></div></div>
+  </div>
+  <script src="assets/js/unit.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/strokes.js"></script>
+  <script src="../_kit/hanzi-writer.min.js"></script>
+  <script src="../_kit/pca-kit.js"></script>
+  <script src="../_kit/present-kit.js"></script>
+  <script src="assets/js/present.js"></script>
+</body>
+</html>

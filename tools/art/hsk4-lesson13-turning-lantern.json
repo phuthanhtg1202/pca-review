@@ -1,0 +1,532 @@
+{
+ "unit": "hsk4-lesson13-turning-lantern",
+ "title": "HSK 4B, Bài 13: 美好的日子",
+ "paper": "#e9f0ea",
+ "ink": "#06363a",
+ "style": "Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bữa cơm dưới trăng",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A big family round a table on a balcony under a huge full moon, mooncakes and grapes, small lanterns, everyone laughs."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xe trong khu thú dữ",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{LIUMING}, {YIXUE} and {XIAOMING} look out of the window of a safari bus, a tiger walks through golden grass beside it."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trung thu ở nhà bạn",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{WANG} and {TONGLE} serve mooncakes, grapes and tea to {JIAYUE}, {ANNI} and {TIAN} in a cosy living room, full moon outside."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bố mẹ lên thăm con",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "A railway worker in an orange vest opens his flat door and finds his parents and a table full of dishes, he covers his mouth."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đêm giao thừa",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A family of eight eats New Year's Eve dinner in front of a glowing television, red lanterns, fireworks in the window."
+  },
+  {
+   "n": "w-xiong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu nâu",
+   "use": "Từ 熊",
+   "p": "A big brown bear stands in a shallow river."
+  },
+  {
+   "n": "w-laohu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hổ",
+   "use": "Từ 老虎",
+   "p": "A tiger walks through tall golden grass and looks at us."
+  },
+  {
+   "n": "w-han",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gọi to",
+   "use": "Từ 喊",
+   "p": "A man cups his hands round his mouth and shouts across a valley."
+  },
+  {
+   "n": "w-ji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từng bậc",
+   "use": "Từ 级",
+   "p": "A flight of wide stone steps, a child on the lowest, a woman on the top."
+  },
+  {
+   "n": "w-shulin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rừng cây",
+   "use": "Từ 树林",
+   "p": "Tall straight trees in evening light, a path runs between them."
+  },
+  {
+   "n": "w-jingqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khu tham quan",
+   "use": "Từ 景区",
+   "p": "Visitors with umbrellas walk along a lake below green peaks."
+  },
+  {
+   "n": "w-qu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chia thành khu",
+   "use": "Từ 区",
+   "p": "A park seen from above, four areas in four different colours."
+  },
+  {
+   "n": "w-mei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cảnh đẹp",
+   "use": "Từ 美",
+   "p": "A woman stands before a lake at sunrise, arms open."
+  },
+  {
+   "n": "w-jiejiari",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngày lễ đông người",
+   "use": "Từ 节假日",
+   "p": "A crowded old street with strings of lanterns overhead."
+  },
+  {
+   "n": "w-qianwan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dặn kỹ",
+   "use": "Từ 千万",
+   "p": "A mother at the door raises one finger, her son with a rucksack nods."
+  },
+  {
+   "n": "w-kaiwanxiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nói đùa",
+   "use": "Từ 开玩笑",
+   "p": "A man tells a joke with a banana as a phone, two friends laugh."
+  },
+  {
+   "n": "w-yuebing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bánh trung thu",
+   "use": "Từ 月饼",
+   "p": "Four round golden mooncakes on a plate, one cut open."
+  },
+  {
+   "n": "w-putao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chùm nho",
+   "use": "Từ 葡萄",
+   "p": "A heavy bunch of purple grapes hangs from a vine."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thơm quá",
+   "use": "Từ 香",
+   "p": "A man closes his eyes above a steaming cup and smiles."
+  },
+  {
+   "n": "w-jiedao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đường phố",
+   "use": "Từ 街道",
+   "p": "A clean narrow street with trees, bicycles and small shops."
+  },
+  {
+   "n": "w-juyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà hát",
+   "use": "Từ 剧院",
+   "p": "A grand theatre with a round roof lit at night."
+  },
+  {
+   "n": "w-yanchu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trên sân khấu",
+   "use": "Từ 演出",
+   "p": "Dancers with long silk sleeves on a bright stage."
+  },
+  {
+   "n": "w-gan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đúng lúc",
+   "use": "Từ 赶",
+   "p": "A woman steps off a bus just as a parade passes by."
+  },
+  {
+   "n": "w-qiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trùng hợp",
+   "use": "Từ 巧",
+   "p": "Two friends in the very same yellow coat meet at a street corner."
+  },
+  {
+   "n": "w-zhizhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong số đó",
+   "use": "Từ 之中",
+   "p": "Five green apples in a row and one bright red one among them."
+  },
+  {
+   "n": "w-tielu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đường sắt",
+   "use": "Từ 铁路",
+   "p": "Rails curve through a green valley toward a tunnel."
+  },
+  {
+   "n": "w-renyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhân viên",
+   "use": "Từ 人员",
+   "p": "Three railway workers in orange vests check a track with lamps."
+  },
+  {
+   "n": "w-fanxiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngược chiều",
+   "use": "Từ 反向",
+   "p": "A crowd walks left, one woman with a suitcase walks right."
+  },
+  {
+   "n": "w-tuanyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đoàn tụ",
+   "use": "Từ 团圆",
+   "p": "A family round a table under a full moon, seen from above."
+  },
+  {
+   "n": "w-zuoyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoảng chừng",
+   "use": "Từ 左右",
+   "p": "A round wall clock without digits, hands near ten, a soft halo around them."
+  },
+  {
+   "n": "w-dayue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Áng chừng",
+   "use": "Từ 大约",
+   "p": "A man shows a length between his two hands and squints."
+  },
+  {
+   "n": "w-kao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nướng cá",
+   "use": "Từ 烤",
+   "p": "A whole fish on a charcoal grill, glowing coals, smoke."
+  },
+  {
+   "n": "w-xihongshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cà chua",
+   "use": "Từ 西红柿",
+   "p": "A basket of shiny red tomatoes, one cut in half."
+  },
+  {
+   "n": "w-chuxian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bất ngờ xuất hiện",
+   "use": "Từ 出现",
+   "p": "An elderly couple pop out from behind a door with a cake."
+  },
+  {
+   "n": "w-zuowei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong vai người thầy",
+   "use": "Từ 作为",
+   "p": "A teacher kneels beside a pupil's desk and listens."
+  },
+  {
+   "n": "w-chuantong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Truyền thống",
+   "use": "Từ 传统",
+   "p": "An old woman shows a girl how to cut red paper."
+  },
+  {
+   "n": "w-youzhe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có lịch sử lâu đời",
+   "use": "Từ 有着",
+   "p": "A bronze vessel in a glass case, an ancient city painted behind."
+  },
+  {
+   "n": "w-yiyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Món quà ý nghĩa",
+   "use": "Từ 意义",
+   "p": "Two hands hold an old wristwatch in a small open box."
+  },
+  {
+   "n": "w-daolai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xuân đến",
+   "use": "Từ 到来",
+   "p": "Swallows fly over a field where the snow is melting."
+  },
+  {
+   "n": "w-meishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Món ngon",
+   "use": "Từ 美食",
+   "p": "A night market stall full of skewers, buns and noodles."
+  },
+  {
+   "n": "w-nianyefan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cơm tất niên",
+   "use": "Từ 年夜饭",
+   "p": "A table with a whole fish, dumplings and a hotpot, red lanterns above."
+  },
+  {
+   "n": "w-huiyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhớ lại",
+   "use": "Từ 回忆",
+   "p": "An old man looks at a photo album, faded pictures float up."
+  },
+  {
+   "n": "w-tongnian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tuổi thơ",
+   "use": "Từ 童年",
+   "p": "Three barefoot children fly a kite on a river bank."
+  },
+  {
+   "n": "w-jiyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ký ức",
+   "use": "Từ 记忆",
+   "p": "A glass jar with a tiny house and snow inside, held in a palm."
+  },
+  {
+   "n": "w-yi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời đã tối",
+   "use": "Từ 已",
+   "p": "The last light on the horizon, street lamps already on."
+  },
+  {
+   "n": "w-zhongnian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tuổi trung niên",
+   "use": "Từ 中年",
+   "p": "A man of fifty with grey temples paints at an easel."
+  },
+  {
+   "n": "w-rengran",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vẫn chạy",
+   "use": "Từ 仍然",
+   "p": "A runner in heavy rain, everyone else hides under a roof."
+  },
+  {
+   "n": "w-xiongdi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai anh em",
+   "use": "Từ 兄弟",
+   "p": "Two small brothers laugh, one rides on the other's back."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà hát lớn",
+   "use": "Nhìn hình nói câu",
+   "p": "The inside of a huge round theatre, rows of red seats, an orchestra on stage."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trên núi",
+   "use": "Nhìn hình nói câu",
+   "p": "A long stone wall climbs over misty mountains, few visitors."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phố ngày lễ",
+   "use": "Nhìn hình nói câu",
+   "p": "A crowded old street with lanterns, families with children walk toward us."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gọi bạn",
+   "use": "Nhìn hình nói câu",
+   "p": "A young man on a hill calls with his hands round his mouth, a friend far below turns round."
+  }
+ ]
+}

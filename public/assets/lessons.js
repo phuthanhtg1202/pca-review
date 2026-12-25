@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -124,6 +124,26 @@ window.PCA_LIBRARY = [
       about: "Một bức tranh tách làm đôi: chọn một lần gặp gỡ, hai nửa trượt lại và khớp vào nhau. 不……也……, 尽管……但是……, 此, 从来." },
     { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc", href: "reviews/hsk4-lesson10-north-south/", id: "hsk4-lesson10-north-south", total: 28, color: "#12406b",
       about: "Một ngày mùa đông, năm thành phố: bấm 往北走, bức tranh trượt lên phía bắc và lạnh thêm mười độ. 说什么也得……, 有的是, 而, 再次." },
+  ] },
+  { id: "hsk4b", book: "HSK 4B", bookZh: "新HSK教程 4下", lessons: [
+    { n: 11, zh: "活到老学到老", py: "huó dào lǎo xué dào lǎo", vi: "Còn sống là còn học", href: "reviews/hsk4-lesson11-piano-keys/", id: "hsk4-lesson11-piano-keys", total: 28, color: "#6d1f56",
+      about: "Dù … cũng, có … thì cũng vẫn, không phải … mà là, tức là. Cây đàn piano, mỗi phím một tuổi: chạm phím nào, người ở tuổi ấy kể mình đang học gì." },
+    { n: 12, zh: "幸福的家庭", py: "xìng fú de jiā tíng", vi: "Gia đình hạnh phúc", href: "reviews/hsk4-lesson12-clothesline/", id: "hsk4-lesson12-clothesline", total: 28, color: "#c9291f",
+      about: "不怎么, 不是不 / 不能不 / 不得不, 无论……都……, 为了……而……. Trang là một dây phơi quần áo: chạm vào món nào, món ấy đung đưa và kể chuyện của người mặc." },
+    { n: 13, zh: "美好的日子", py: "měi hǎo de rì zi", vi: "Những ngày tươi đẹp", href: "reviews/hsk4-lesson13-turning-lantern/", id: "hsk4-lesson13-turning-lantern", total: 28, color: "#b5381b",
+      about: "怎么都 / 也 + 不 / 没, 一年比一年, 大约 và 左右, 作为. Trang là chiếc đèn kéo quân sáu mặt: chọn ngày lễ nào, đèn quay đến mặt ấy và kể một câu." },
+    { n: 14, zh: "合适才买", py: "hé shì cái mǎi", vi: "Hợp thì mới mua", href: "reviews/hsk4-lesson14-long-receipt/", id: "hsk4-lesson14-long-receipt", total: 28, color: "#0b7a4b",
+      about: "究竟, 首先……然后 / 其次……, 加上, 对于. Trang là một tờ hoá đơn dài: chạm vào món nào, máy in món ấy ra và đọc một câu mua sắm." },
+    { n: 15, zh: "我去应聘了", py: "wǒ qù yìng pìn le", vi: "Tôi đi xin việc rồi", href: "reviews/hsk4-lesson15-ready-mirror/", id: "hsk4-lesson15-ready-mirror", total: 28, color: "#2746d8",
+      about: "再也不 / 再也没, 由, 把 + động từ lặp, A不如B. Trang là một tấm gương lớn: chạm từng việc, người trong gương gọn gàng dần cho buổi phỏng vấn." },
+    { n: 16, zh: "计划赶不上变化", py: "jì huà gǎn bú shàng biàn huà", vi: "Kế hoạch không theo kịp thay đổi", href: "reviews/hsk4-lesson16-flap-board/", id: "hsk4-lesson16-flap-board", total: 28, color: "#f2542d",
+      about: "把……了, 并且, 说不定, 却. Trang là một tấm bảng lật chữ kiểu nhà ga: chạm vào dòng nào, kế hoạch dòng ấy lật thành chuyện đã xảy ra." },
+    { n: 17, zh: "运动让我更健康", py: "yùn dòng ràng wǒ gèng jiàn kāng", vi: "Thể thao giúp tôi khoẻ hơn", href: "reviews/hsk4-lesson17-sport-watch/", id: "hsk4-lesson17-sport-watch", total: 28, color: "#c4f135",
+      about: "你走你的吧, 一A一B, 表扬 / 批评 + người + việc, 连……都……，……更……. Trang là một chiếc đồng hồ thể thao khổng lồ: chạm vào từng việc để khép kín vòng tròn." },
+    { n: 18, zh: "科技改变生活", py: "kē jì gǎi biàn shēng huó", vi: "Công nghệ thay đổi cuộc sống", href: "reviews/hsk4-lesson18-tech-printer/", id: "hsk4-lesson18-tech-printer", total: 28, color: "#10b9ad",
+      about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, đầu in chạy và món đồ hiện dần từ dưới lên." },
+    { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất tuyệt" },
+    { n: 20, zh: "看不完也读不完", py: "kàn bù wán yě dú bù wán", vi: "Xem không hết, đọc cũng không hết" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",

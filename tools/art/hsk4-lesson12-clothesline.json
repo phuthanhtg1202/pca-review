@@ -1,0 +1,532 @@
+{
+ "unit": "hsk4-lesson12-clothesline",
+ "title": "HSK 4B, Bài 12: 幸福的家庭",
+ "paper": "#d5edf8",
+ "ink": "#17315c",
+ "style": "Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà bên dây phơi",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{GRANDPA}, a grandmother in a lilac cardigan, {LIUMING}, {YIXUE}, {XIAOXUE} and {XIAOMING} hang washing on a line in a sunny yard and laugh."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chọn áo len",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{WANG} holds up a soft sweater in a mall shop, {TONGLE} tilts his head, {SELLER} smiles beside the rack."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nói chuyện trong bếp",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIUMING} in office clothes and {YIXUE} talk at a kitchen counter, a small coat lies on the floor by the door."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Dạo bộ buổi sáng",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "An elderly couple in tracksuits jog through a leafy park, their son and his wife walk behind them."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bát canh gà",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A young woman in office clothes holds a steaming bowl of chicken soup at a small table, an open parcel next to her, night city in the window."
+  },
+  {
+   "n": "w-maoyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Áo len đỏ",
+   "use": "Từ 毛衣",
+   "p": "A thick red knitted sweater on a wooden hanger."
+  },
+  {
+   "n": "w-yangzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba kiểu váy",
+   "use": "Từ 样子",
+   "p": "Three dresses of different cut on dress forms."
+  },
+  {
+   "n": "w-shihe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa khéo hợp",
+   "use": "Từ 适合",
+   "p": "A man tries on a hat before a mirror and smiles, it fits perfectly."
+  },
+  {
+   "n": "w-shouhuoyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người bán hàng",
+   "use": "Từ 售货员",
+   "p": "A shop assistant with a tape measure round her neck folds shirts."
+  },
+  {
+   "n": "w-zhiliang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bền thật",
+   "use": "Từ 质量",
+   "p": "Hands pull hard at a sturdy boot, it does not tear."
+  },
+  {
+   "n": "w-qiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mạnh hơn",
+   "use": "Từ 强",
+   "p": "A tiny ant lifts a big leaf above its head beside a tired beetle."
+  },
+  {
+   "n": "w-niandi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuối năm",
+   "use": "Từ 年底",
+   "p": "The last leaf of a blank wall calendar, snow outside the window."
+  },
+  {
+   "n": "w-quan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà có mặt",
+   "use": "Từ 全",
+   "p": "A big family of nine squeezes onto one sofa."
+  },
+  {
+   "n": "w-dazhe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giảm giá",
+   "use": "Từ 打折",
+   "p": "People crowd around a table of shirts with blank red tags."
+  },
+  {
+   "n": "w-zhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đáng tiền",
+   "use": "Từ 值",
+   "p": "A happy woman hugs a big shopping bag, only one coin on the counter."
+  },
+  {
+   "n": "w-guji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đoán xem mấy viên",
+   "use": "Từ 估计",
+   "p": "A girl guesses at a big jar full of candies, finger on her chin."
+  },
+  {
+   "n": "w-qi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từng khoá học",
+   "use": "Từ 期",
+   "p": "Three rows of students in three different shirt colours."
+  },
+  {
+   "n": "w-tingli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kiểm tra tai",
+   "use": "Từ 听力",
+   "p": "A doctor checks the ear of an old man with a small light."
+  },
+  {
+   "n": "w-fan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bực quá",
+   "use": "Từ 烦",
+   "p": "A woman holds her head with both hands, tangled scribble lines above."
+  },
+  {
+   "n": "w-tuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cởi áo",
+   "use": "Từ 脱",
+   "p": "A small child is stuck in a sweater, both arms up."
+  },
+  {
+   "n": "w-gua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Treo áo",
+   "use": "Từ 挂",
+   "p": "A row of wooden hooks with coats and one school cap."
+  },
+  {
+   "n": "w-piqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nổi cáu",
+   "use": "Từ 脾气",
+   "p": "A red-faced boy stamps his foot, steam at his ears, comic style."
+  },
+  {
+   "n": "w-shangxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Buồn",
+   "use": "Từ 伤心",
+   "p": "A girl wipes her tears by a rainy window, a cat leans on her."
+  },
+  {
+   "n": "w-piping",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phê bình",
+   "use": "Từ 批评",
+   "p": "A coach talks sternly to a boy who looks at his shoes."
+  },
+  {
+   "n": "w-daoqian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xin lỗi bà",
+   "use": "Từ 道歉",
+   "p": "A boy offers a flower to his grandmother with a lowered head."
+  },
+  {
+   "n": "w-laojia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quê nhà",
+   "use": "Từ 老家",
+   "p": "An old water town, a small boat under a stone bridge."
+  },
+  {
+   "n": "w-zi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ đó đến nay",
+   "use": "Từ 自",
+   "p": "A long footpath with a small starting flag far behind."
+  },
+  {
+   "n": "w-fumu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố mẹ",
+   "use": "Từ 父母",
+   "p": "A middle-aged couple wave from the door of their house."
+  },
+  {
+   "n": "w-fuzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố và con trai",
+   "use": "Từ 父子",
+   "p": "A father and his son in matching caps carry a ball."
+  },
+  {
+   "n": "w-muzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ và con trai",
+   "use": "Từ 母子",
+   "p": "A mother and a small boy walk hand in hand and laugh."
+  },
+  {
+   "n": "w-wulun",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nắng mưa gì cũng đi",
+   "use": "Từ 无论",
+   "p": "One cyclist shown twice, once in bright sun, once in snow."
+  },
+  {
+   "n": "w-tiaojian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điều kiện tốt",
+   "use": "Từ 条件",
+   "p": "A bright dormitory room with desk, bed and big window."
+  },
+  {
+   "n": "w-yunxu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Được phép vào",
+   "use": "Từ 允许",
+   "p": "A guard lifts a barrier and waves a car through."
+  },
+  {
+   "n": "w-lingwai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thêm một đôi đũa",
+   "use": "Từ 另外",
+   "p": "A hand lays one more pair of chopsticks on a full table."
+  },
+  {
+   "n": "w-weisheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dọn nhà",
+   "use": "Từ 卫生",
+   "p": "A family sweeps, mops and wipes the windows together."
+  },
+  {
+   "n": "w-muqin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ nấu cơm",
+   "use": "Từ 母亲",
+   "p": "A mother ladles soup in a warm kitchen."
+  },
+  {
+   "n": "w-dai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở nhà cả ngày",
+   "use": "Từ 待",
+   "p": "A man in pyjamas sits by the window with tea, slippers on."
+  },
+  {
+   "n": "w-jiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đóng cửa lại",
+   "use": "Từ 将",
+   "p": "A hand gently pushes a heavy door shut."
+  },
+  {
+   "n": "w-wen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngửi hoa",
+   "use": "Từ 闻",
+   "p": "A dog and a girl smell the same flower."
+  },
+  {
+   "n": "w-weidao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùi thơm bay",
+   "use": "Từ 味道",
+   "p": "Curly steam rises from three bowls and drifts to a happy face."
+  },
+  {
+   "n": "w-lengjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thật bình tĩnh",
+   "use": "Từ 冷静",
+   "p": "A woman drinks tea calmly while papers fly around her."
+  },
+  {
+   "n": "w-bizi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái mũi",
+   "use": "Từ 鼻子",
+   "p": "A clown's red nose on a smiling small boy."
+  },
+  {
+   "n": "w-fuqin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố dạy đi xe",
+   "use": "Từ 父亲",
+   "p": "A father runs beside a girl on her first bicycle."
+  },
+  {
+   "n": "w-cheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong thành",
+   "use": "Từ 城",
+   "p": "An old city wall gate with modern towers behind it."
+  },
+  {
+   "n": "w-xian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tươi roi rói",
+   "use": "Từ 鲜",
+   "p": "A fish leaps from a basket of vegetables wet with dew."
+  },
+  {
+   "n": "w-nuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ấm lòng",
+   "use": "Từ 暖",
+   "p": "A woman wrapped in a blanket holds a hot bowl, snow outside."
+  },
+  {
+   "n": "w-yonggan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dũng cảm",
+   "use": "Từ 勇敢",
+   "p": "A climber hangs from a high rock wall and looks up."
+  },
+  {
+   "n": "w-shangliang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn bạc",
+   "use": "Từ 商量",
+   "p": "A woman and a man lean over a blank plan at a desk."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thị trấn bên sông",
+   "use": "Nhìn hình nói câu",
+   "p": "White houses with black roofs along a canal, a wooden boat, morning light."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quá nhiều việc",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman grips her hair with closed eyes behind a pile of folders."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn kế hoạch",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman in a white blazer points at papers, a man in a chair listens."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tự treo áo",
+   "use": "Nhìn hình nói câu",
+   "p": "A small boy on a stool hangs his jacket on a hook."
+  }
+ ]
+}
