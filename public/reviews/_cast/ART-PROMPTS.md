@@ -1,6 +1,6 @@
-# Picture prompts: Nhân vật chung của sách HSK 1, 2, 3 và 4A
+# Picture prompts: Nhân vật chung của sách HSK 1, 2 và 3
 
-27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+29 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
@@ -221,4 +221,20 @@ Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2. Dùng cho: Ảnh đại
 
 ```text
 Head-and-shoulders portrait of Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers), friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-passer.webp` (600 × 600)
+
+Người giúp Trần Thiên Trung mua vé, HSK 4A bài 4. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of a passer-by (a Chinese woman of 28, long straight black hair, white blazer over a pale top, shoulder bag), kind smile, plain soft soft periwinkle background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-neighbor.webp` (600 × 600)
+
+Hàng xóm của Bạch Gia Nguyệt, HSK 4A bài 4. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers), cheerful, plain soft warm peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

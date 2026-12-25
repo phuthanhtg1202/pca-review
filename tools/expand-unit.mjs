@@ -11,6 +11,8 @@ const NEW = {
   uncleli: { zh: "李叔叔", vi: "Chú Lý", image: "../_cast/assets/img/face-uncleli.webp", voice: "zh-CN-YunjianNeural" },
   teacher: { zh: "老师", vi: "Cô giáo", image: "../_cast/assets/img/face-teacher.webp", voice: "zh-CN-XiaoyiNeural" },
   landlord: { zh: "房东", vi: "Chủ nhà", image: "../_cast/assets/img/face-landlord.webp", voice: "zh-CN-YunjianNeural" },
+  passer: { zh: "路人", vi: "Người qua đường", image: "../_cast/assets/img/face-passer.webp", voice: "zh-CN-XiaoyiNeural" },
+  neighbor: { zh: "邻居", vi: "Cô hàng xóm", image: "../_cast/assets/img/face-neighbor.webp", voice: "zh-CN-XiaoyiNeural" },
 };
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
 const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */

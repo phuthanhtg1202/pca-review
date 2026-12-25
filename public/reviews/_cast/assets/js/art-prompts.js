@@ -268,5 +268,25 @@ window.PCA_ART = [
 "vi": "Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2",
 "use": "Ảnh đại diện trong bài khóa HSK 3",
 "t": "Head-and-shoulders portrait of Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers), friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-passer",
+"s": [
+600,
+600
+],
+"vi": "Người giúp Trần Thiên Trung mua vé, HSK 4A bài 4",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of a passer-by (a Chinese woman of 28, long straight black hair, white blazer over a pale top, shoulder bag), kind smile, plain soft soft periwinkle background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-neighbor",
+"s": [
+600,
+600
+],
+"vi": "Hàng xóm của Bạch Gia Nguyệt, HSK 4A bài 4",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers), cheerful, plain soft warm peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
