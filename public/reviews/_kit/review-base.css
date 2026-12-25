@@ -151,3 +151,5 @@ dialog { border: 0; border-radius: 22px; padding: 0; width: min(820px, 100% - 24
 @media (min-width: 761px) { .arrows .is-wide { grid-template-columns: auto 30px 1fr; } .arrows .is-wide .why { grid-column: 1 / -1; } .arrows .is-wide .zh, .arrows .is-wide .py { font-size: 1.45rem; } .arrows .from, .arrows .to { display: flex; align-items: center; gap: 8px; } }
 @media (min-width: 761px) { .arrows .is-wide .to, .arrows .is-wide .from { flex-wrap: nowrap; } .arrows .is-wide .zh, .arrows .is-wide .py { font-size: 1.35rem; } }
 @media (max-width: 420px) { .topbar { gap: 6px; } .topbar .tb { padding-inline: 10px; } } /* long book names (HSK 4A) keep one row */
+/* long grammar pairs wrap instead of running under their sound button */
+@media (min-width: 761px) { .arrows .is-wide { grid-template-columns: fit-content(46%) 30px minmax(0, 1fr); } .arrows .is-wide .from .zh, .arrows .is-wide .to .zh { white-space: normal; min-width: 0; } .arrows .hear { flex: none; } }

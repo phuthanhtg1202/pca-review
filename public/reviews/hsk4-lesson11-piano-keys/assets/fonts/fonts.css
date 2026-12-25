@@ -1,0 +1,3 @@
+@import url("../../../_kit/fonts/andika.css"); @import url("../../../_kit/fonts/fraunces.css");
+/* LXGW WenKai GB (SIL OFL), only this unit's characters: tools/build-fonts.py */
+@font-face { font-family: "PCA Kai"; src: url("pca-kai.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }

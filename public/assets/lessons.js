@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -121,6 +121,19 @@ window.PCA_LIBRARY = [
     { n: 8, zh: "该放松时就放松", py: "gāi fàng sōng shí jiù fàng sōng", vi: "Lúc nên thư giãn thì thư giãn" },
     { n: 9, zh: "遇见你，刚刚好", py: "yù jiàn nǐ, gāng gāng hǎo", vi: "Gặp được em, thật đúng lúc" },
     { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc" },
+  ] },
+  { id: "hsk4b", book: "HSK 4B", bookZh: "新HSK教程 4下", lessons: [
+    { n: 11, zh: "活到老学到老", py: "huó dào lǎo xué dào lǎo", vi: "Còn sống là còn học", href: "reviews/hsk4-lesson11-piano-keys/", id: "hsk4-lesson11-piano-keys", total: 28, color: "#6d1f56",
+      about: "Dù … cũng, có … thì cũng vẫn, không phải … mà là, tức là. Cây đàn piano, mỗi phím một tuổi: chạm phím nào, người ở tuổi ấy kể mình đang học gì." },
+    { n: 12, zh: "幸福的家庭", py: "xìng fú de jiā tíng", vi: "Gia đình hạnh phúc" },
+    { n: 13, zh: "美好的日子", py: "měi hǎo de rì zi", vi: "Những ngày tươi đẹp" },
+    { n: 14, zh: "合适才买", py: "hé shì cái mǎi", vi: "Hợp thì mới mua" },
+    { n: 15, zh: "我去应聘了", py: "wǒ qù yìng pìn le", vi: "Tôi đi xin việc rồi" },
+    { n: 16, zh: "计划赶不上变化", py: "jì huà gǎn bú shàng biàn huà", vi: "Kế hoạch không theo kịp thay đổi" },
+    { n: 17, zh: "运动让我更健康", py: "yùn dòng ràng wǒ gèng jiàn kāng", vi: "Thể thao giúp tôi khoẻ hơn" },
+    { n: 18, zh: "科技改变生活", py: "kē jì gǎi biàn shēng huó", vi: "Công nghệ thay đổi cuộc sống" },
+    { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất tuyệt" },
+    { n: 20, zh: "看不完也读不完", py: "kàn bù wán yě dú bù wán", vi: "Xem không hết, đọc cũng không hết" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",
