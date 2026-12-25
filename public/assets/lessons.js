@@ -143,7 +143,7 @@ window.PCA_LIBRARY = [
     { n: 18, zh: "科技改变生活", py: "kē jì gǎi biàn shēng huó", vi: "Công nghệ thay đổi cuộc sống", href: "reviews/hsk4-lesson18-tech-printer/", id: "hsk4-lesson18-tech-printer", total: 28, color: "#10b9ad",
       about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, hình món đồ hiện dần từ dưới lên." },
     { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất giỏi", href: "reviews/hsk4-lesson19-opera-mask/", id: "hsk4-lesson19-opera-mask", total: 28, color: "#d81e5b",
-      about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người tô một mảng màu." },
+      about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người mở một mảnh mặt nạ." },
     { n: 20, zh: "看不完也读不完", py: "kàn bu wán yě dú bu wán", vi: "Xem không hết, đọc cũng không hết", href: "reviews/hsk4-lesson20-long-scroll/", id: "hsk4-lesson20-long-scroll", total: 28, color: "#efb73e",
       about: "难道, 谁说不是呢, 累就累点儿吧, 要是……就……否则. Trang là một bức tranh cuộn dài: đóng dấu một nơi, tranh cuộn tới đó và kể một câu." },
   ] },
