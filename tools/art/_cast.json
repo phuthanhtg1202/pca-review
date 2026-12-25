@@ -5,7 +5,7 @@
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
  "tips": [
-  "Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
+  "Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3, YCT 1 và YCT 3). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.",
   "Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài."
  ],
  "cast": {
@@ -38,7 +38,18 @@
   "LANDLORD": "Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers)",
   "PASSER": "a passer-by (a Chinese woman of 28, long straight black hair, white blazer over a pale top, shoulder bag)",
   "NEIGHBOR": "Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers)",
-  "NURSE": "a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap"
+  "NURSE": "a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap",
+  "YCTMINGMING": "Mingming, a lively Chinese boy about 8, tall for his age (short spiky black hair, freckled round cheeks, orange-and-white striped T-shirt, dark blue shorts, red sneakers)",
+  "YCTMAMA": "Yueyue's mother (a gentle Chinese woman about 35, wavy black hair to the shoulders, warm coral cardigan over a white blouse)",
+  "YCTBABA": "Yueyue's father (a cheerful Chinese man about 38, short black hair, round glasses, moss-green jumper)",
+  "YCTGRANDMA": "Yueyue's grandmother (a kind Chinese woman about 65, silver hair in a small bun, round face, plum-coloured jacket with cloth buttons)",
+  "YCTGRANDPA": "Yueyue's grandfather (a sprightly Chinese man about 68, short white hair, white eyebrows, sky-blue tracksuit)",
+  "YCTJIEJIE": "the big sister (a Chinese girl about 12, long black ponytail, turquoise hooded sweatshirt)",
+  "YCTGEGE": "the big brother (a Chinese boy about 13, short side-parted black hair, dark red hooded sweatshirt)",
+  "YCTDIDI": "the little brother (a Chinese boy about 5, bowl-cut black hair, chubby cheeks, yellow T-shirt with a green dinosaur)",
+  "YCTMEIMEI": "the little sister (a Chinese girl about 5, two tiny buns on top of her head, mint-green pyjamas with little stars)",
+  "YCTPANDA": "Panda, a round friendly giant panda cub standing on two legs, with a small red scarf",
+  "YCTMONKEY": "Monkey, a quick little brown monkey with a cream face and a yellow cap"
  },
  "art": [
   {
@@ -340,6 +351,116 @@
    "vi": "Y tá ở sảnh bệnh viện",
    "use": "Ảnh đại diện trong bài khóa HSK 4A",
    "p": "Head-and-shoulders portrait of {NURSE}, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-mingming",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Minh Minh (明明) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTMINGMING}, facing the viewer with a friendly smile, plain soft orange background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-mama",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mẹ (妈妈) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTMAMA}, facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-baba",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bố (爸爸) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTBABA}, facing the viewer with a friendly smile, plain soft green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-nainai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bà nội (奶奶) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTGRANDMA}, facing the viewer with a friendly smile, plain soft plum background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-yeye",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ông nội (爷爷) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTGRANDPA}, facing the viewer with a friendly smile, plain soft sky blue background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-jiejie",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chị gái (姐姐) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTJIEJIE}, facing the viewer with a friendly smile, plain soft turquoise background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-gege",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Anh trai (哥哥) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTGEGE}, facing the viewer with a friendly smile, plain soft red background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-didi",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Em trai (弟弟) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTDIDI}, facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-meimei",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Em gái (妹妹) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTMEIMEI}, facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-panda",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc (熊猫) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTPANDA}, facing the viewer with a friendly smile, plain soft bamboo green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-monkey",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Khỉ con (猴子) trong sách YCT 3",
+   "use": "Ảnh đại diện trong bài khóa YCT 3",
+   "p": "Head-and-shoulders portrait of {YCTMONKEY}, facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle."
   }
  ]
 }

@@ -298,5 +298,115 @@ window.PCA_ART = [
 "vi": "Y tá ở sảnh bệnh viện",
 "use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-mingming",
+"s": [
+600,
+600
+],
+"vi": "Minh Minh (明明) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Mingming, a lively Chinese boy about 8, tall for his age (short spiky black hair, freckled round cheeks, orange-and-white striped T-shirt, dark blue shorts, red sneakers), facing the viewer with a friendly smile, plain soft orange background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-mama",
+"s": [
+600,
+600
+],
+"vi": "Mẹ (妈妈) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Yueyue's mother (a gentle Chinese woman about 35, wavy black hair to the shoulders, warm coral cardigan over a white blouse), facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-baba",
+"s": [
+600,
+600
+],
+"vi": "Bố (爸爸) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Yueyue's father (a cheerful Chinese man about 38, short black hair, round glasses, moss-green jumper), facing the viewer with a friendly smile, plain soft green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-nainai",
+"s": [
+600,
+600
+],
+"vi": "Bà nội (奶奶) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Yueyue's grandmother (a kind Chinese woman about 65, silver hair in a small bun, round face, plum-coloured jacket with cloth buttons), facing the viewer with a friendly smile, plain soft plum background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-yeye",
+"s": [
+600,
+600
+],
+"vi": "Ông nội (爷爷) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Yueyue's grandfather (a sprightly Chinese man about 68, short white hair, white eyebrows, sky-blue tracksuit), facing the viewer with a friendly smile, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-jiejie",
+"s": [
+600,
+600
+],
+"vi": "Chị gái (姐姐) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of the big sister (a Chinese girl about 12, long black ponytail, turquoise hooded sweatshirt), facing the viewer with a friendly smile, plain soft turquoise background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-gege",
+"s": [
+600,
+600
+],
+"vi": "Anh trai (哥哥) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of the big brother (a Chinese boy about 13, short side-parted black hair, dark red hooded sweatshirt), facing the viewer with a friendly smile, plain soft red background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-didi",
+"s": [
+600,
+600
+],
+"vi": "Em trai (弟弟) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of the little brother (a Chinese boy about 5, bowl-cut black hair, chubby cheeks, yellow T-shirt with a green dinosaur), facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-meimei",
+"s": [
+600,
+600
+],
+"vi": "Em gái (妹妹) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of the little sister (a Chinese girl about 5, two tiny buns on top of her head, mint-green pyjamas with little stars), facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-panda",
+"s": [
+600,
+600
+],
+"vi": "Gấu trúc (熊猫) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Panda, a round friendly giant panda cub standing on two legs, with a small red scarf, facing the viewer with a friendly smile, plain soft bamboo green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-monkey",
+"s": [
+600,
+600
+],
+"vi": "Khỉ con (猴子) trong sách YCT 3",
+"use": "Ảnh đại diện trong bài khóa YCT 3",
+"t": "Head-and-shoulders portrait of Monkey, a quick little brown monkey with a cream face and a yellow cap, facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

@@ -3,8 +3,9 @@ import fs from "node:fs"; import path from "node:path"; import vm from "node:vm"
 export function load(dir) {
   const w = { addEventListener() {} }; w.window = w; const ctx = vm.createContext(Object.assign(w, { console, setTimeout }));
   for (const f of ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/pca-kit.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
+  for (const k of w.PCA_UNIT?.meta?.kit || []) { const p = path.join(dir, `../_kit/${k}.js`); vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: p }); }
   let show = null; w.PcaPresent = { start: (o) => { show = o; } }; const pr = path.join(dir, "assets/js/present.js"); if (fs.existsSync(pr)) vm.runInContext(fs.readFileSync(pr, "utf8"), ctx, { filename: pr });
-  if (w.PCA_UNIT) w.PCA_UNIT.show = show;
+  if (w.PCA_UNIT) Object.assign(w.PCA_UNIT, { show, parts: w.YCT });
   return { U: w.PCA_UNIT, K: w.PcaKit, AUDIO: w.PCA_AUDIO || {}, STROKES: w.PCA_STROKES || {} };
 }
 export function spoken(U, K) {
@@ -21,7 +22,7 @@ export function spoken(U, K) {
   U.walk.stops.forEach((s) => add(s.a)); U.cando.forEach((c) => add(c[1]));
   U.questions.forEach((q) => { add(q.say); if (q.mode === "order") add(q.a.join("")); else if (K.HAN.test(q.a)) add(q.a); });
   add(U.meta.hero);
-  const S = U.show || {}; (S.replies || []).forEach(([q, a]) => { add(q); add(a); }); Object.values(S.covers || {}).forEach((c) => add(c.say)); Object.values(S.warm || {}).flat().forEach((x) => add(x[1])); add(S.endSay || "同学们，再见！"); (U.extraSay || []).forEach(add1);
-  return [...out.entries()].map(([key, v]) => ({ key, ...v, voice: v.who ? U.cast[v.who].voice : "zh-CN-XiaoxiaoNeural" }));
+  const S = U.show || {}; (S.replies || []).forEach(([q, a]) => { add(q); add(a); }); Object.values(S.covers || {}).forEach((c) => add(c.say)); Object.values(S.warm || {}).flat().forEach((x) => add(x[1])); add(S.endSay || "同学们，再见！"); (U.extraSay || []).forEach(add1); if (U.parts) U.parts.spoken(U, add);
+  return [...out.entries()].map(([key, v]) => ({ key, ...v, voice: v.who ? U.cast[v.who]?.voice || U.parts.voices[v.who] : "zh-CN-XiaoxiaoNeural" }));
 }
 if (process.argv[2] === "spoken") { const { U, K } = load(process.argv[3]); console.log(JSON.stringify(spoken(U, K))); }

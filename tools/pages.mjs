@@ -4,6 +4,8 @@ import fs from "node:fs"; import path from "node:path"; import { load } from "./
 const dir = process.argv[2], CAST = path.basename(dir) === "_cast", { U } = CAST ? { U: { meta: { lesson: "nhân vật chung", theme: "#d23b41", hero: "", title: "", about: "" } } } : load(dir), M = U.meta, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const book = M.course || "HSK 1", back = book === "HSK 1" ? "" : `#${book.toLowerCase().replace(/\s+/g, "")}`, base = `${book}, ${M.lesson}`, art = JSON.parse(fs.readFileSync(path.join("tools/art", `${path.basename(dir)}.json`), "utf8"));
 const scripts = (l) => l.map((x) => `  <script src="${x}"></script>`).join("\n"), data = ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/hanzi-writer.min.js", "../_kit/pca-kit.js"];
+/* meta.kit: more shared files, each a .js and a .css in _kit; assets/js/game.js with assets/css/game.css: the lesson's own game. Both pages load them. */
+const kit = M.kit || [], game = fs.existsSync(path.join(dir, "assets/js/game.js")), more = [...kit.map((k) => `../_kit/${k}.js`), ...(game ? ["assets/js/game.js"] : [])], moreCss = [...kit.map((k) => `../_kit/${k}.css`), ...(game ? ["assets/css/game.css"] : [])];
 const top = (title, about, css) => `<!doctype html>
 <html lang="vi">
 <head>
@@ -16,7 +18,7 @@ const top = (title, about, css) => `<!doctype html>
 ${css.map((c) => `  <link rel="stylesheet" href="${c}">`).join("\n")}
 </head>
 `;
-if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn tập ${base}`, `Trang ôn tập ${base} (${M.title}) cho người Việt học tiếng Trung. ${M.about}`, ["../_kit/review-base.css", "assets/css/page.css"])}<body>
+if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn tập ${base}`, `Trang ôn tập ${base} (${M.title}) cho người Việt học tiếng Trung. ${M.about}`, ["../_kit/review-base.css", ...moreCss, "assets/css/page.css"])}<body>
   <!-- Content: assets/js/unit.js. This unit's own look: assets/js/page.js and assets/css/page.css. Everything shared: ../_kit/.
        Pictures in assets/img/ are blank placeholders until replaced; ART-PROMPTS.md has a prompt for each. Written by tools/pages.mjs. -->
   <a class="skip" href="#page">Đến bài học</a>
@@ -32,12 +34,12 @@ if (!CAST) fs.writeFileSync(path.join(dir, "index.html"), `${top(`${M.hero} Ôn 
   <main id="page" tabindex="-1"></main>
   <footer class="foot"><p>${base}: <span lang="zh-CN">${esc(M.title)}</span></p><p><a href="../../index.html${back}">Thư viện ôn tập PCA</a></p></footer>
   <dialog id="deck" aria-label="Ngữ pháp từng bước"></dialog>
-${scripts([...data, "assets/js/page.js", "../_kit/review-kit.js"])}
+${scripts([...data, ...more, "assets/js/page.js", "../_kit/review-kit.js"])}
 </body>
 </html>
 `);
 const css2 = fs.existsSync(path.join(dir, "assets/css/present.css")) ? ["assets/css/present.css"] : [];
-if (!CAST) fs.writeFileSync(path.join(dir, "present.html"), `${top(`${M.hero} Trình chiếu ${base}`, `Bản trình chiếu trên lớp cho ${base} (${M.title}): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.`, ["../_kit/present-base.css", ...css2])}<body>
+if (!CAST) fs.writeFileSync(path.join(dir, "present.html"), `${top(`${M.hero} Trình chiếu ${base}`, `Bản trình chiếu trên lớp cho ${base} (${M.title}): từ mới, bài khóa, cấu trúc, viết chữ và trò chơi, giáo viên điều khiển bằng phím mũi tên hoặc chạm.`, ["../_kit/present-base.css", ...moreCss, ...css2])}<body>
   <!-- The slideshow is ../_kit/present-kit.js with ../_kit/present-base.css; the running order is assets/js/present.js. Written by tools/pages.mjs. -->
   <section class="p-start" id="pvStart">
     <img class="p-bg" src="assets/img/hero.webp" alt="">
@@ -60,7 +62,7 @@ if (!CAST) fs.writeFileSync(path.join(dir, "present.html"), `${top(`${M.hero} Tr
     <button type="button" id="pvBarShow" data-act="bar" hidden>Hiện thanh dưới</button>
     <div class="p-map" id="pvMap" role="dialog" aria-label="Sơ đồ slide" hidden><div class="p-map-in"><div class="p-map-h"><h2>Sơ đồ slide</h2><button type="button" class="p-btn is-plain" data-act="mapx">Đóng</button></div><div id="pvMapBody"></div></div></div>
   </div>
-${scripts([...data, "../_kit/present-kit.js", "assets/js/present.js"])}
+${scripts([...data, "../_kit/present-kit.js", ...more, "assets/js/present.js"])}
 </body>
 </html>
 `);

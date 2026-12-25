@@ -1,9 +1,9 @@
 # Picture prompts: Nhân vật chung của sách HSK 1, 2, 3 và 4A
 
-30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
-- Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
+- Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3, YCT 1 và YCT 3). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
 - Các tệp này nằm trong thư mục reviews/_cast/assets/img/, không nằm trong thư mục của từng bài.
 - No text or Chinese characters in the pictures: image tools draw them wrongly, and the page shows the real ones.
 
@@ -245,4 +245,92 @@ Y tá ở sảnh bệnh viện. Dùng cho: Ảnh đại diện trong bài khóa 
 
 ```text
 Head-and-shoulders portrait of a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-mingming.webp` (600 × 600)
+
+Minh Minh (明明) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Mingming, a lively Chinese boy about 8, tall for his age (short spiky black hair, freckled round cheeks, orange-and-white striped T-shirt, dark blue shorts, red sneakers), facing the viewer with a friendly smile, plain soft orange background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-mama.webp` (600 × 600)
+
+Mẹ (妈妈) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Yueyue's mother (a gentle Chinese woman about 35, wavy black hair to the shoulders, warm coral cardigan over a white blouse), facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-baba.webp` (600 × 600)
+
+Bố (爸爸) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Yueyue's father (a cheerful Chinese man about 38, short black hair, round glasses, moss-green jumper), facing the viewer with a friendly smile, plain soft green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-nainai.webp` (600 × 600)
+
+Bà nội (奶奶) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Yueyue's grandmother (a kind Chinese woman about 65, silver hair in a small bun, round face, plum-coloured jacket with cloth buttons), facing the viewer with a friendly smile, plain soft plum background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-yeye.webp` (600 × 600)
+
+Ông nội (爷爷) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Yueyue's grandfather (a sprightly Chinese man about 68, short white hair, white eyebrows, sky-blue tracksuit), facing the viewer with a friendly smile, plain soft sky blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-jiejie.webp` (600 × 600)
+
+Chị gái (姐姐) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of the big sister (a Chinese girl about 12, long black ponytail, turquoise hooded sweatshirt), facing the viewer with a friendly smile, plain soft turquoise background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-gege.webp` (600 × 600)
+
+Anh trai (哥哥) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of the big brother (a Chinese boy about 13, short side-parted black hair, dark red hooded sweatshirt), facing the viewer with a friendly smile, plain soft red background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-didi.webp` (600 × 600)
+
+Em trai (弟弟) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of the little brother (a Chinese boy about 5, bowl-cut black hair, chubby cheeks, yellow T-shirt with a green dinosaur), facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-meimei.webp` (600 × 600)
+
+Em gái (妹妹) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of the little sister (a Chinese girl about 5, two tiny buns on top of her head, mint-green pyjamas with little stars), facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-panda.webp` (600 × 600)
+
+Gấu trúc (熊猫) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Panda, a round friendly giant panda cub standing on two legs, with a small red scarf, facing the viewer with a friendly smile, plain soft bamboo green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-monkey.webp` (600 × 600)
+
+Khỉ con (猴子) trong sách YCT 3. Dùng cho: Ảnh đại diện trong bài khóa YCT 3.
+
+```text
+Head-and-shoulders portrait of Monkey, a quick little brown monkey with a cream face and a yellow cap, facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

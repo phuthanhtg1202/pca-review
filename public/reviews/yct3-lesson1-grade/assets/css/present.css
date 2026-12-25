@@ -1,0 +1,6 @@
+/* YCT 3 Lesson 1 on the class screen: every part opens on a chalkboard in a wooden frame. */
+:root { --main: #1f5c4d; --main-d: #17473b; --deep: #12352d; --ink: #17241f; --pale: #eef6ee; --pale-d: #cfe3d4; --accent: #ffc93c; --soft: #4d6259; --wood: #d9a066; --coral: #ff6f59; --display: "Patrick Hand", "Comic Sans MS", cursive; }
+h2, .ask, .w-vi { font-size: calc(5.4 * var(--u)); }
+.s-cover > img { height: 100%; } .cv { inset: auto auto 7% 5%; width: 62vw; flex-direction: column; align-items: flex-start; gap: 1vh; padding: 3vh 3vw; background: var(--main); border: 2vh solid var(--wood); border-radius: 2vh; } .cv h2 { color: var(--accent); font-size: calc(6.4 * var(--u)); } .cv .vi { color: var(--pale-d); } .is-long .cv-zh { font-size: calc(10.5 * var(--u)); }
+.p-card { border: 12px solid var(--wood); } .bubs li.is-b .bub { background: var(--main); } .s-pass { background: var(--main); } .s-pass .ask { color: #fff; }
+.flower { height: 1.6em; } .st { fill: var(--pale-d); } .tip { fill: #f6dcb4; } .rub { fill: var(--coral); } .is-got .st { fill: var(--accent); }
