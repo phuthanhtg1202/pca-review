@@ -5,8 +5,8 @@
    课文 4  words by ear, a board, the reading, 为了……而……, blanks, pictures, big or small family, a phone call
    复习    a quick look, situations, can-do */
 PcaPresent.start({
-  coverArt: () => '<i class="rope" aria-hidden="true"></i>', me: "tongle", endImage: "assets/img/hero.webp", endSay: "老妈高兴比什么都强！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="t" d="M2 13q18 8 36 0" fill="none"/><path class="o" d="M13 4h6v32l-7-3zM21 4h6l1 29-7 3z"/></svg>',
+  coverArt: () => "", me: "tongle", endImage: "assets/img/hero.webp", endSay: "老妈高兴比什么都强！",
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "打七折！", title: "Mua áo len cho mẹ", say: "打七折！" }, 2: { zh: "对不起，奶奶！", title: "Tiểu Minh nổi cáu", say: "对不起，奶奶！" }, 3: { zh: "喂，妈妈！", title: "Dù bận mấy cũng gọi về nhà", say: "喂，妈妈！" }, 4: { zh: "真鲜啊！", title: "Bát canh gà của mẹ", say: "真鲜啊！" }, big: { zh: "幸福的家庭！", title: "Ôn cả bài", sub: "Ôn cả bài 12", say: "幸福的家庭！" } },
   plan: { 1: [["不怎么喜欢", "không thích lắm"], ["不能不来", "không thể không đến"], ["无论多忙，都……", "Dù bận đến đâu cũng …"], ["为了……而……", "Vì … mà …"]] },
   warm: { 1: [["assets/img/w-bizi.webp", "鼻子", "mũi"], ["assets/img/w-yonggan.webp", "勇敢", "dũng cảm"], ["assets/img/w-tuo.webp", "脱", "cởi"], ["assets/img/w-dazhe.webp", "打折", "giảm giá"], ["assets/img/w-maoyi.webp", "毛衣", "áo len"], ["assets/img/w-shangxin.webp", "伤心", "buồn"]] },

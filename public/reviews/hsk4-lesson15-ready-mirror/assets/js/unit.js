@@ -6,7 +6,7 @@
       id: "hsk4-lesson15-ready-mirror", course: "HSK 4B", lesson: "Bài 15",
       title: "我去应聘了", titlePy: "wǒ qù yìng pìn le", titleVi: "Tôi đi xin việc rồi",
       hero: "不论结果怎么样，肯定有帮助！", line: "Ngày mai phỏng vấn. Giúp Lý Văn chỉnh trang trước gương nhé.",
-      about: "再也不 / 再也没, 由, 把 + động từ lặp, A不如B. Trang là một tấm gương lớn: chạm từng việc, người trong gương gọn gàng dần cho buổi phỏng vấn. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "再也不 / 再也没, 由, 把 + động từ lặp, A不如B. Trang là một tấm gương lớn: chạm từng việc, gương hiện một cảnh chuẩn bị cho buổi phỏng vấn. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#2746d8", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: {"concept":"a big oval mirror in a cobalt room, the evening before a job interview","navigation":"an application tracker, passed steps are filled","signature":"six small jobs, each one changes the person in the mirror","fonts":["Epilogue","LXGW WenKai GB","Andika"],"palette":["#2746d8","#101a4d","#eaf0ff","#ff8a3d","#c9d4dc"]},
@@ -245,17 +245,6 @@
   const U = window.PCA_UNIT;
   U.lessSay = (t) => `${t[0]}不如${t[1]}${t[2]}。`;
   U.extraSay = [...U.jobs.map((r) => r[1]), ...U.never.flatMap((r) => [r[0].replace("……", ""), r[1], r[2]]), ...U.who.flatMap((r) => [r[0], r[1]]), ...U.less.map(U.lessSay), ...U.ask.map((r) => r[0]), "明天要面试了，怎么准备？", "准备好了，明天见！", "你在忙什么呢？", "有点儿紧张！", "我通过了！", "自己做一遍！", "新的开始！", "不论结果怎么样，肯定有帮助！"];
-  /* the person in the mirror, 300 × 460; a class d0…d5 on the svg switches the six jobs on */
-  const N = "#101a4d", G = `stroke="${N}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"`, SK = "#f2bd94";
-  U.candidate = () => `<svg class="cand" viewBox="0 0 300 460" aria-hidden="true">
-  <g class="b2"><path d="M112 300l-6 122h34l12-90 12 90h34l-8-122z" fill="#7b93c9" ${G}/><path d="M92 176q58-26 116 0l18 92-26 8 4 34H98l4-34-28-8z" fill="#ff8a3d" ${G}/><path d="M74 268l-6 40M226 268l8 40" stroke="${SK}" stroke-width="22" stroke-linecap="round"/><path d="M118 230q32 16 64 0" fill="none" ${G}/></g>
-  <g class="a2"><path d="M110 296l-4 126h36l10-96 10 96h36l-6-126z" fill="#22306f" ${G}/><path d="M90 178q60-26 120 0l24 128-26 6-10-44 4 56H98l4-56-10 44-26-6z" fill="#2c3f96" ${G}/><path d="M126 168l26 74 24-74z" fill="#fff" ${G}/><path d="M146 184h12l7 46-13 18-13-18z" fill="#e2382f" ${G}/><path d="M126 168l-14 30 40 48M176 168l14 30-38 48" fill="none" ${G}/></g>
-  <g class="b3" fill="#f5f5f5" ${G}><path d="M94 420h46v20H88q-4-14 6-20zM162 420h46q10 6 6 20h-52z"/></g>
-  <g class="a3" fill="#3a1f16" ${G}><path d="M96 418h44v22H78q2-14 18-22zM162 418h44q16 8 18 22h-62z"/><path d="M88 432l12-6M200 426l12 6" stroke="#fff" stroke-width="4"/></g>
-  <path d="M136 140h30v34q-14 14-30 0z" fill="${SK}" ${G}/><path d="M102 92q0 66 49 66t49-66q0-50-49-50t-49 50z" fill="${SK}" ${G}/>
-  <path class="b1" d="M96 104q-18-34-2-52-6-16 10-20 6-20 28-10 14-18 32-2 22-8 26 14 20 6 12 26 14 20-6 46-2-34-18-42-20 16-34 2-14 16-32 6-12 8-16 32z" fill="#2a1a14" ${G}/>
-  <path class="a1" d="M100 96q-10-66 52-68 62 2 50 68-6-30-16-36-34 8-60-8-20 12-26 44z" fill="#2a1a14" ${G}/>
-  <g fill="${N}"><circle cx="132" cy="102" r="5"/><circle cx="170" cy="102" r="5"/></g><path class="b5" d="M140 132q11-6 22 0" fill="none" ${G}/><path class="a5" d="M132 124q19 20 38 0z" fill="#fff" ${G}/>
-  <g class="a4"><path d="M196 262l60-10 10 74-60 10z" fill="#fff" ${G}/><path d="M210 282l36-6M213 298l36-6M216 314l22-4" stroke="#2746d8" stroke-width="5" stroke-linecap="round"/><path d="M190 306q12-12 24-4" fill="none" stroke="${SK}" stroke-width="18" stroke-linecap="round"/></g>
-  <g class="a5"><path d="M204 30h76q14 0 14 14v34q0 14-14 14h-44l-26 20 4-20h-10q-14 0-14-14V44q0-14 14-14z" fill="#fff" ${G}/><path d="M212 52h60M212 70h40" stroke="#ff8a3d" stroke-width="7" stroke-linecap="round"/></g></svg>`;
+  /* the picture in the mirror: 0 = before, 1 to 6 = the six jobs */
+  U.mirror = (n) => `<img src="assets/img/job-${n}.webp" alt="">`;
 })();

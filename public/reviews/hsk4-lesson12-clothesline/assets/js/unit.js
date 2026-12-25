@@ -254,13 +254,6 @@
   const U = window.PCA_UNIT;
   U.anySay = (t) => `无论${t[0]}，我${t[1]}。`;
   U.extraSay = [...U.line6.map((r) => r[1]), ...U.must.flatMap((r) => [r[0].replace("，……", "，"), r[1], r[2]]), ...U.nomatter.map(U.anySay), ...U.homes.map((r) => r[0]), "你喜欢大家庭还是小家庭？", "这是谁的衣服？", "打七折！", "对不起，奶奶！", "喂，妈妈！", "真鲜啊！", "幸福的家庭！", "老妈高兴比什么都强！"];
-  /* six garments, each 200 × 240, pegged at the top */
-  const N = "#17315c", G = `stroke="${N}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"`;
-  U.garment = (i) => `<svg class="gm" viewBox="0 0 200 240" aria-hidden="true">${[
-    `<path d="M62 22q38 26 76 0l50 40-22 62-24-10v108H58V114l-24 10-22-62z" fill="#e2382f" ${G}/><path d="M62 22q38 26 76 0" fill="none" ${G}/><path d="M58 206h84M60 90h80M60 112l13-14 14 14 13-14 13 14 14-14 13 14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`,
-    `<path d="M52 104q0-78 48-78t48 78z" fill="#7a8f4e" ${G}/><path d="M22 104h156q0 26-78 26t-78-26z" fill="#93aa62" ${G}/><path d="M54 92h92" stroke="#ffe38a" stroke-width="10"/>`,
-    `<path d="M56 22h88l12 200h-44L100 92 88 222H44z" fill="#3b67b5" ${G}/><path d="M55 44h90M100 44v48" fill="none" ${G}/>`,
-    `<path d="M66 22h68l6 56 46 128q-86 26-172 0L60 78z" fill="#ffe38a" ${G}/><path d="M60 78h80" fill="none" ${G}/><g fill="#e2382f"><circle cx="70" cy="130" r="9"/><circle cx="112" cy="112" r="9"/><circle cx="142" cy="154" r="9"/><circle cx="96" cy="172" r="9"/><circle cx="50" cy="184" r="9"/></g>`,
-    `<path d="M28 22h44v88l28 28q8 24-18 24-14 0-26-14l-28-32z" fill="#fff" ${G}/><path d="M112 22h44v88l28 28q8 24-18 24-14 0-26-14l-28-32z" fill="#fff" ${G}/><path d="M28 44h44M112 44h44M28 62h44M112 62h44" stroke="#44a06c" stroke-width="9"/>`,
-    `<path d="M64 22l36 20 36-20 46 34-14 92-24-4v84H56v-84l-24 4-14-92z" fill="#7d5a9c" ${G}/><path d="M100 42v186M64 22l22 58 14-38 14 38 22-58" fill="none" ${G}/><g fill="#ffe38a" ${G}><circle cx="116" cy="112" r="7"/><circle cx="116" cy="148" r="7"/><circle cx="116" cy="184" r="7"/></g>`][i]}<g fill="#dba765" ${G}><path d="M${[64, 88, 58, 68, 40, 66][i]} 6h12v28h-12z"/><path d="M${[124, 0, 130, 120, 124, 122][i] || 100} 6h12v28h-12z"/></g></svg>`;
+  /* six pictures on the line */
+  U.garment = (i) => `<img class="gm" src="assets/img/line-${i + 1}.webp" alt="">`;
 })();

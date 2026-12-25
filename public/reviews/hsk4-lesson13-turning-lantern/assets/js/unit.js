@@ -260,13 +260,6 @@
   const U = window.PCA_UNIT;
   U.growSay = (t) => `${t[0]}${t[1]}比${t[1]}${t[2]}。`;
   U.extraSay = [...U.sides.map((r) => r[1]), ...U.how.flatMap((r) => [r[0].replace("……", ""), r[1], r[2]]), ...U.grow.map(U.growSay), ...U.clock.flatMap((r) => [r[2], r[3]]), ...U.fest.map((r) => r[0]), "今天是什么节日？", "快看，老虎！", "中秋节快乐！", "爸、妈！", "新年快乐！", "祝大家节日快乐！", "地点变了，但爱没变。"];
-  /* shadow pictures on the lantern, each 200 × 240 */
-  const D = 'fill="#7a1c0e"', H = 'fill="#fff1cf"', LN = 'fill="none" stroke="#7a1c0e" stroke-width="7" stroke-linecap="round"', star = (x, y, r) => `<path d="M${x} ${y - r}l${r * .3} ${r * .62} ${r * .68} ${r * .1}-${r * .5} ${r * .48} ${r * .12} ${r * .68}-${r * .6}-${r * .32}-${r * .6} ${r * .32} ${r * .12}-${r * .68}-${r * .5}-${r * .48} ${r * .68}-${r * .1}z" ${D}/>`;
-  U.side = (i) => `<svg viewBox="0 0 200 240" aria-hidden="true">${[
-    `<path d="M30 130h140q-4 62-50 70v12H80v-12q-46-8-50-70z" ${D}/><path d="M42 122q4-34 30-34t30 34zM96 122q4-34 30-34t32 34zM70 96q6-30 30-30t30 30q-30 10-60 0z" ${D}/><path d="M58 112q8-14 16-12M114 112q8-14 16-12M88 84q8-10 16-8" fill="none" stroke="#fff1cf" stroke-width="4" stroke-linecap="round"/><path d="M76 52q-10-12 0-24M100 46q-10-12 0-24M124 52q-10-12 0-24" ${LN}/>`,
-    `<path d="M100 14v26" ${LN}/><path d="M72 40h56v12H72zM72 146h56v12H72z" ${D}/><ellipse cx="100" cy="99" rx="66" ry="48" ${D}/><path d="M78 56q-18 43 0 86M100 54v90M122 56q18 43 0 86" fill="none" stroke="#fff1cf" stroke-width="5"/><path d="M86 160v44M100 160v56M114 160v44" ${LN}/>`,
-    `<path d="M14 136q86 46 146 0 4-34 22-44-24-6-34 10-8 14-14 30-52 22-120 4z" ${D}/><path d="M152 96q-2-18-18-22M166 90q0-16 12-22" ${LN}/><circle cx="166" cy="104" r="4" ${H}/><path d="M46 132l-14 58M74 138l-10 58M102 138l-6 58" ${LN}/><g ${D}><circle cx="50" cy="96" r="12"/><circle cx="80" cy="98" r="12"/><circle cx="110" cy="96" r="12"/><path d="M38 112h24v24H38zM68 114h24v24H68zM98 112h24v24H98z"/></g><path d="M12 214q22-14 44 0t44 0 44 0 44 0" ${LN}/>`,
-    `<circle cx="60" cy="66" r="24" ${D}/><circle cx="140" cy="66" r="24" ${D}/><circle cx="100" cy="108" r="60" ${D}/><circle cx="60" cy="66" r="10" ${H}/><circle cx="140" cy="66" r="10" ${H}/><ellipse cx="100" cy="128" rx="28" ry="22" ${H}/><circle cx="78" cy="98" r="7" ${H}/><circle cx="122" cy="98" r="7" ${H}/><ellipse cx="100" cy="118" rx="11" ry="8" ${D}/><path d="M42 214q4-46 58-46t58 46z" ${D}/>`,
-    `<circle cx="106" cy="104" r="78" fill="#fff7dc"/><path d="M62 190q-6-46 28-54 2-18 18-24-14-40-2-52 14 10 12 50 6 0 10 2 6-40 22-46 8 18-8 56 12 14 2 26-10 8-18 6 22 20 12 46z" ${D}/><circle cx="130" cy="126" r="4" ${H}/><circle cx="60" cy="172" r="9" ${H}/><path d="M20 214h160" ${LN}/>`,
-    `${star(100, 70, 40)}${star(48, 116, 18)}${star(152, 116, 18)}<path d="M24 210l24-46 18 28 34-66 34 66 18-28 24 46z" ${D}/><path d="M60 38l-10-14M100 20v-8M140 38l10-14" ${LN}/>`][i]}</svg>`;
+  /* six pictures on the sides of the lantern */
+  U.side = (i) => `<img src="assets/img/side-${i + 1}.webp" alt="">`;
 })();

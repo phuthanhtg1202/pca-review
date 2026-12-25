@@ -1,12 +1,12 @@
-/* HSK 4B Lesson 19: a stage-high opera face. Six paint pots are six people who do well; each paints one part of the face */
+/* HSK 4B Lesson 19: a stage-high opera face. Six colours are six people who do well; each opens one part of the picture */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const MASK = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M20 3C9 3 5 10 5 18c0 11 7 19 15 19s15-8 15-19C35 10 31 3 20 3z"/><path class="t" d="M10 18q4-5 7 0M23 18q3-5 7 0M14 28q6 4 12 0" fill="none"/></svg>';
+  const MASK = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const stage = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".st-s", box), f = $(".st-f", box), on = [];
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${rich(z)}</button><p>${esc(v)}</p>`; };
-    bs.forEach((b, i) => { b.onclick = () => { if (!on.includes(i)) on.push(i); f.innerHTML = U.face(on, i); b.classList.add("is-got"); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const all = on.length === 6; box.classList.toggle("is-full", all); tell(U.stars[i][1], U.stars[i][2] + (all ? " Mặt nạ đã tô xong!" : "")); K.say(U.stars[i][1]); }; });
-    f.innerHTML = U.face([], null); tell("你想请谁来？", "Bạn muốn mời ai lên sân khấu? Chọn một hũ màu."); };
-  const face = `<div class="st-f"></div>`, say = `<div class="st-s" aria-live="polite"></div>`, pots = `<div class="st-p" role="group" aria-label="Sáu hũ màu">${U.stars.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false" style="--c:${U.paint[i][0]};--t:${U.paint[i][1]}">${zh(r[0])}</button>`).join("")}</div>`;
+    bs.forEach((b, i) => { b.onclick = () => { if (!on.includes(i)) on.push(i); f.innerHTML = U.face(on, i); b.classList.add("is-got"); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const all = on.length === 6; box.classList.toggle("is-full", all); tell(U.stars[i][1], U.stars[i][2] + (all ? " Mặt nạ hiện đủ rồi!" : "")); K.say(U.stars[i][1]); }; });
+    f.innerHTML = U.face([], null); tell("你想请谁来？", "Bạn muốn mời ai lên sân khấu? Mỗi ô màu mở một mảnh mặt nạ."); };
+  const face = `<div class="st-f"></div>`, say = `<div class="st-s" aria-live="polite"></div>`, pots = `<div class="st-p" role="group" aria-label="Sáu ô màu">${U.stars.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false" style="--c:${U.paint[i][0]};--t:${U.paint[i][1]}">${zh(r[0])}</button>`).join("")}</div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi qua một ngày ở nhà hát."] },

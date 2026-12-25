@@ -1,7 +1,7 @@
 /* HSK 4B Lesson 16: a split-flap board on a station wall. Tap a plan and its tiles flip into what really happened */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const FLAP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="5" y="3" width="30" height="34" rx="5"/><path class="t" d="M5 20h30" fill="none"/></svg>';
+  const FLAP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const tiles = (t, n) => zh(t) + "<i></i>".repeat(n - t.length);
   const board = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".fp-s", box);
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };

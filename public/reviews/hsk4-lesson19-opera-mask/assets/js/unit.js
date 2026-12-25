@@ -5,8 +5,8 @@
     meta: {
       id: "hsk4-lesson19-opera-mask", course: "HSK 4B", lesson: "Bài 19",
       title: "他们都很棒", titlePy: "tā men dōu hěn bàng", titleVi: "Họ đều rất giỏi",
-      hero: "他们都很棒！", line: "Chọn một hũ màu. Mỗi người tô một nét lên mặt nạ.",
-      about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người tô một mảng màu cho tới khi khuôn mặt hoàn thành. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      hero: "他们都很棒！", line: "Chọn một ô màu. Mỗi người mở một mảnh mặt nạ.",
+      about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người mở một mảnh cho tới khi khuôn mặt hiện đủ. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#d81e5b", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: {"concept":"a stage-high Beijing opera face on rouge red, unpainted when the curtain opens","navigation":"a playbill strip, the act on stage is painted gold","signature":"six paint pots, each one is a person who does well; tap it and one part of the face is painted","fonts":["Rokkitt","LXGW WenKai GB","Andika"],"palette":["#d81e5b","#1f0a2c","#ffc233","#00a295","#fffaf0"]},
@@ -242,7 +242,7 @@
       { id: "q28", l: 4, mode: "mc", q: "这本书有文字，也有很多___。", a: "图片", o: ["世纪","作家"] },
     ],
 
-    /* six people who do well: button, sentence, Vietnamese; each paints one part of the face */
+    /* six people who do well: button, sentence, Vietnamese; each opens one part of the face */
     stars: [["少年", "小雪不是忘词，就是忘记做动作。", "Tiểu Tuyết không quên lời thì cũng quên động tác."], ["歌手", "这位歌手的歌声美极了。", "Tiếng hát của ca sĩ này hay tuyệt."], ["观众", "观众能看懂一点儿是一点儿。", "Khán giả hiểu được chút nào hay chút ấy."], ["演员", "演员把这个动作练了几百遍。", "Diễn viên luyện động tác này mấy trăm lượt."], ["读者", "这位读者把书看了两天。", "Vị độc giả này đọc cuốn sách suốt hai ngày."], ["作家", "作家把文章全部整理出来了。", "Nhà văn đã sắp xếp lại toàn bộ bài viết."]],
     either: [["小雪忘词，或者忘记动作。", "小雪不是忘词，就是忘记动作。", "Tiểu Tuyết không quên lời thì cũng quên động tác."], ["他周末打球，或者看演出。", "他周末不是打球，就是看演出。", "Cuối tuần anh ấy không chơi bóng thì cũng đi xem diễn."], ["她在写文章，或者在整理图片。", "她不是在写文章，就是在整理图片。", "Cô ấy không viết bài thì cũng sắp xếp hình."]],
     bit: [["这部电影很难懂，……", "能懂一点儿是一点儿。", "能懂一点儿是很多。"], ["词典很厚，别着急，……", "学一页是一页。", "学一页是学习。"], ["今天可能写不完，……", "写一点儿是一点儿。", "写一点儿是写完。"]],
@@ -251,17 +251,8 @@
     dream: [["我想成为演员，去大剧院演出。", "Tôi muốn thành diễn viên, diễn ở nhà hát lớn."], ["我想成为歌手，演唱自己写的歌。", "Tôi muốn thành ca sĩ, hát bài mình viết."], ["我想成为作家，完成一部作品。", "Tôi muốn thành nhà văn, hoàn thành một tác phẩm."], ["我想成为运动员，获很多奖。", "Tôi muốn thành vận động viên, được nhiều giải."]],
   };
   const U = window.PCA_UNIT;
-  /* the opera face, 520 x 620, symmetric: m(x) draws a shape and its mirror image; six parts, painted one at a time */
-  const m = (s) => `${s}<g transform="matrix(-1 0 0 1 520 0)">${s}</g>`, k = "#1f0a2c", r = "#d81e5b", g = "#ffc233", j = "#00a295";
   U.paint = [["#d81e5b", "#fff"], ["#00a295", "#1f0a2c"], ["#ffc233", "#1f0a2c"], ["#1f0a2c", "#fff"], ["#f58fb0", "#1f0a2c"], ["#5b3fd1", "#fff"]];
-  U.parts = [
-    `<path d="M260 92c-46 30-74 74-62 118 8 30 34 44 62 70 28-26 54-40 62-70 12-44-16-88-62-118z" fill="${r}"/><path d="M260 128c-18 24-26 46-20 66 4 12 12 18 20 28 8-10 16-16 20-28 6-20-2-42-20-66z" fill="${g}"/>`,
-    m(`<path d="M92 340c10 74 42 132 92 168 14-34 8-66-14-88-20-20-52-34-78-80z" fill="${j}"/><path d="M118 404c20 14 40 26 46 46" fill="none" stroke="#fffaf0" stroke-width="9" stroke-linecap="round"/>`),
-    `<path d="M260 268c-22 30-20 84-34 118-6 18 12 30 34 30s40-12 34-30c-14-34-12-88-34-118z" fill="${g}"/>${m(`<path d="M226 396q-18 4-20 20 14 10 30 2z" fill="${k}"/>`)}`,
-    m(`<path d="M236 330c-26-58-86-66-146-42 6 48 44 74 88 70 26-2 46-12 58-28z" fill="${k}"/><path d="M122 312c24-16 58-14 78 14-24 18-60 14-78-14z" fill="#fffaf0"/><circle cx="164" cy="318" r="14" fill="${k}"/>`),
-    m(`<path d="M96 262c22-66 74-92 120-52 6 6 8 18 4 28-36-26-82-18-124 24z" fill="#f58fb0"/><path d="M102 246c26-58 72-70 110-36" fill="none" stroke="${k}" stroke-width="16" stroke-linecap="round"/>`),
-    `<path d="M260 440c-20-14-46-10-62 14 16 26 38 36 62 36s46-10 62-36c-16-24-42-28-62-14z" fill="${r}"/><path d="M204 456q56 18 112 0" fill="none" stroke="${k}" stroke-width="7" stroke-linecap="round"/><path d="M260 508c-12 14-16 30-10 48h20c6-18 2-34-10-48z" fill="#5b3fd1"/>${m(`<path d="M176 508c14 22 34 38 58 46-4-20-16-38-34-50z" fill="#5b3fd1"/>`)}`];
-  /* the face with the parts in list "on"; "now" is the one just painted; crown and collar are always there */
-  U.face = (on, now) => `<svg class="mask" viewBox="0 0 520 620" aria-hidden="true">${m(`<path d="M62 214c-34 6-52 32-48 70 4 40 26 66 58 70z" fill="#fffaf0" stroke="${k}" stroke-width="10"/><circle cx="34" cy="382" r="16" fill="${g}" stroke="${k}" stroke-width="7"/><path d="M34 398v62" stroke="${g}" stroke-width="12" stroke-linecap="round"/>`)}<path d="M260 44C132 44 66 128 66 262c0 180 84 322 194 322s194-142 194-322C454 128 388 44 260 44z" fill="#fffaf0" stroke="${k}" stroke-width="12"/>${on.map((i) => `<g class="part${i === now ? " is-now" : ""}">${U.parts[i]}</g>`).join("")}<path d="M56 236C44 96 134 18 260 18s216 78 204 218c-34-92-112-134-204-134S90 144 56 236z" fill="${k}"/>${m(`<circle cx="120" cy="124" r="20" fill="${j}"/><circle cx="182" cy="76" r="20" fill="${g}"/>`)}<circle cx="260" cy="58" r="26" fill="${r}" stroke="${g}" stroke-width="8"/></svg>`;
+  /* one picture of the painted face under six colour panels; list "on" is open, "now" is the panel that opens */
+  U.face = (on, now) => `<div class="mask"><img src="assets/img/mask.webp" alt="">${U.paint.map((c, i) => `<i class="${i === now ? "is-now" : on.includes(i) ? "is-off" : ""}" style="background:${c[0]}"></i>`).join("")}</div>`;
   U.extraSay = ["做最好的自己！", "能懂一点儿是一点儿！", "观众都在鼓掌！", "我想成为作家！", "他们都很棒！", "你想请谁来？", ...[U.either, U.times, U.long].flatMap((l) => l.flatMap((x) => x.slice(0, 2))), ...U.stars.map((x) => x[1]), ...U.dream.map((x) => x[0]), ...U.bit.map((x) => x[0].replace("，……", "，")), ...U.bit.map((x) => x[1])];
 })();

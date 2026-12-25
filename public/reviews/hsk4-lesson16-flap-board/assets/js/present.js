@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "学会接受变化，适应变化！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="5" y="3" width="30" height="34" rx="5"/><path class="t" d="M5 20h30" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "真可惜！", title: "Chuyến đi Nam Kinh phải hoãn", say: "真可惜！" }, 2: { zh: "怎么说变就变？", title: "Cuộc họp đổi giờ", say: "怎么说变就变？" }, 3: { zh: "做不做计划？", title: "Có cần lên kế hoạch không?", say: "做不做计划？" }, 4: { zh: "一切都变了！", title: "Đổi rồi, vẫn vui", say: "一切都变了！" }, big: { zh: "计划赶不上变化！", title: "Ôn cả bài", sub: "Ôn cả bài 16", say: "计划赶不上变化！" } },
   plan: { 1: [["把酒店取消了", "đã huỷ khách sạn"], ["做完了，并且很好", "làm xong, mà còn tốt"], ["说不定会下雨", "có khi trời mưa"], ["很累，却睡不着", "mệt mà lại không ngủ được"]] },
   warm: { 1: [["assets/img/w-shijianbiao.webp", "时间表", "thời gian biểu"], ["assets/img/w-guankan.webp", "观看", "xem"], ["assets/img/w-zengjia.webp", "增加", "tăng thêm"], ["assets/img/w-zaochen.webp", "早晨", "buổi sáng sớm"], ["assets/img/w-lvxing.webp", "旅行", "đi du lịch"], ["assets/img/w-shiwang.webp", "失望", "thất vọng"]] },

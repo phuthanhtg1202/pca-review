@@ -1,12 +1,12 @@
-/* HSK 4B Lesson 15: a big oval mirror the evening before an interview. Six small jobs, each one changes the person in it */
+/* HSK 4B Lesson 15: a big oval mirror the evening before an interview. Six small jobs, each one shows another picture in it */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const TIE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="t" d="M6 4l14 10L34 4" fill="none"/><path class="o" d="M15 12h10l5 16-10 11-10-11z"/></svg>';
-  const glass = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".mi-s", box), m = $(".mir", box), done = new Set();
+  const TIE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
+  const glass = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".mi-s", box), m = $(".gl", box), done = new Set();
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };
-    bs.forEach((b, i) => { b.onclick = () => { const all = done.size === 6; done.add(i); m.classList.add(`d${i}`); b.classList.add("is-got"); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const r = U.jobs[i]; tell(r[1], done.size === 6 && !all ? `${r[2]} Xong cả sáu việc, sẵn sàng rồi!` : r[2]); K.say(r[1]); }; });
+    bs.forEach((b, i) => { b.onclick = () => { const all = done.size === 6; done.add(i); m.innerHTML = U.mirror(i + 1); b.classList.add("is-got"); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const r = U.jobs[i]; tell(r[1], done.size === 6 && !all ? `${r[2]} Xong cả sáu việc, sẵn sàng rồi!` : r[2]); K.say(r[1]); }; });
     tell("明天要面试了，怎么准备？", "Mai phỏng vấn rồi, chuẩn bị thế nào? Chạm vào từng việc."); };
-  const mirror = `<div class="mir"><div class="gl">${U.candidate()}<i class="dust"></i></div></div>`;
+  const mirror = `<div class="mir"><div class="gl">${U.mirror(0)}</div></div>`;
   const jobs = `<div class="mi-j" role="group" aria-label="Sáu việc trước buổi phỏng vấn">${U.jobs.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false">${zh(r[0])}</button>`).join("")}</div>`, say = `<div class="mi-s" aria-live="polite"></div>`;
   return {
     names: {

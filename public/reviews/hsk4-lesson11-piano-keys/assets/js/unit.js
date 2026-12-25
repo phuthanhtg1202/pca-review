@@ -249,12 +249,6 @@
   const U = window.PCA_UNIT;
   U.notSay = (t) => `${t[0]}不是${t[1]}，而是${t[2]}。`;
   U.extraSay = [...U.ages.map((r) => r[1]), ...U.even.flatMap((r) => [r[0].replace("，……", "，"), r[1], r[2]]), ...U.notbut.map(U.notSay), ...U.effect.map((r) => r[0]), "网络给我们带来什么影响？", "你多大？多大都行！", "真丰富啊！", "线上还是线下？", "真棒！", "活到老学到老！", "重新当一回学生！"];
-  /* six people from a small boy to an old man, each 150 × 300, feet on the key */
-  U.person = (i) => { const P = [
-      { h: .62, hair: "#2a0a22", top: "#ffc93c", leg: "#3f6fd1" }, { h: .92, hair: "#2a0a22", top: "#3f6fd1", leg: "#2a0a22" }, { h: 1, hair: "#2a0a22", top: "#fff8ec", leg: "#8a4a2f" },
-      { h: 1, hair: "#4a3a44", top: "#2f9e83", leg: "#2a0a22" }, { h: .96, hair: "#b9aeb5", top: "#f7a58b", leg: "#54616b" }, { h: .88, hair: "#ffffff", top: "#ffc93c", leg: "#54616b" }][i];
-    const S = 'stroke="#2a0a22" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"', extra = [
-      '<path d="M42 150h-16v46h16z" fill="#e0452c" ' + S + '/>', '<path d="M40 62l35-16 35 16-35 16zM108 64v22" fill="#2a0a22" ' + S + '/>', '<path d="M96 168h44v28h-44zM88 200h60" fill="#cfe6f2" ' + S + '/>',
-      '<path d="M100 178h34v40h-34z" fill="#ffc93c" ' + S + '/>', '<path d="M62 92h11m8 0h11" ' + S + ' fill="none"/><circle cx="64" cy="92" r="9" fill="none" ' + S + '/><circle cx="88" cy="92" r="9" fill="none" ' + S + '/>', '<path d="M126 296V190a13 13 0 0 0-26 0" fill="none" stroke="#fff8ec" stroke-width="8" stroke-linecap="round"/><path d="M62 108q14 12 28 0l-5 16h-18z" fill="#fff" ' + S + '/>'][i];
-    return `<svg class="pp" viewBox="0 0 150 300" aria-hidden="true"><g transform="translate(75 298) scale(${P.h}) translate(-75 -298)"><path d="M54 296v-74h42v74H79v-46h-8v46z" fill="${P.leg}" ${S}/><path d="M40 224v-68q0-26 35-26t35 26v68z" fill="${P.top}" ${S}/><path d="M42 160l-14 50M108 160l14 50" fill="none" ${S}/><circle cx="75" cy="92" r="32" fill="#ffd9bf" ${S}/><path d="M42 92q-2-38 33-38t33 38q-12-6-16-20-22 14-50 20z" fill="${P.hair}" ${S}/><path d="M66 106q9 7 18 0" fill="none" ${S}/>${extra}</g></svg>`; };
+  /* six pictures, one for each age */
+  U.person = (i) => `<img class="pp" src="assets/img/age-${i + 1}.webp" alt="">`;
 })();

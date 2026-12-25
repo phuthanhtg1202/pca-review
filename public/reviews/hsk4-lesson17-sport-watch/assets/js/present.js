@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tongle", endImage: "assets/img/hero.webp", endSay: "坚持锻炼，身体越来越好！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><circle class="t" cx="20" cy="20" r="14" fill="none"/><path class="o" d="M20 28c-7-5-9-8-9-11 0-3 2-5 4-5 2 0 4 1 5 3 1-2 3-3 5-3 2 0 4 2 4 5 0 3-2 6-9 11z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "用不用我送你？", title: "Không cần đưa em về", say: "用不用我送你？" }, 2: { zh: "太浪费时间了！", title: "Ăn nhẹ rồi đi tập", say: "太浪费时间了！" }, 3: { zh: "进步真大！", title: "Một tháng ở phòng tập", say: "进步真大！" }, 4: { zh: "我们赢了！", title: "Môn bóng quốc dân", say: "我们赢了！" }, big: { zh: "运动让我更健康！", title: "Ôn cả bài", sub: "Ôn cả bài 17", say: "运动让我更健康！" } },
   plan: { 1: [["您走您的吧", "chị cứ đi đi ạ"], ["一来一回", "cả đi cả về"], ["表扬他有进步", "khen anh ấy tiến bộ"], ["连老人都打球", "ngay cả cụ già cũng chơi bóng"]] },
   warm: { 1: [["assets/img/w-suannai.webp", "酸奶", "sữa chua"], ["assets/img/w-binggan.webp", "饼干", "bánh quy"], ["assets/img/w-guozhi.webp", "果汁", "nước ép"], ["assets/img/w-jiaolian.webp", "教练", "huấn luyện viên"], ["assets/img/w-caochang.webp", "操场", "sân vận động"], ["assets/img/w-jianshenfang.webp", "健身房", "phòng tập"]] },

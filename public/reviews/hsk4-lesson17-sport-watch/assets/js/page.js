@@ -1,7 +1,7 @@
 /* HSK 4B Lesson 17: a giant sports watch. Each healthy act lights one part of the ring */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const RING = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><circle class="t" cx="20" cy="20" r="14" fill="none"/><path class="o" d="M20 28c-7-5-9-8-9-11 0-3 2-5 4-5 2 0 4 1 5 3 1-2 3-3 5-3 2 0 4 2 4 5 0 3-2 6-9 11z"/></svg>';
+  const RING = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const watch = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".sw-s", box), w = $(".sw-w", box), lit = [];
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };
     bs.forEach((b, i) => { b.onclick = () => { const full = lit.length === 6; if (!lit.includes(i)) lit.push(i); w.innerHTML = U.watch(lit, i); w.classList.toggle("is-full", lit.length === 6); b.classList.add("is-got"); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const r = U.ring[i]; tell(r[1], lit.length === 6 && !full ? `${r[2]} Vòng khép kín rồi!` : r[2]); K.say(r[1]); }; });

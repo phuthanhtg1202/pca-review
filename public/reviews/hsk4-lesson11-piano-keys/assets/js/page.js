@@ -1,7 +1,7 @@
 /* HSK 4B Lesson 11: a piano, every white key is an age. Press a key: that person steps into the light and speaks */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const NOTE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M14 6l21-4v7l-17 3.500v18.500a7 6 0 1 1-4-5.400z"/><path class="t" d="M31 9v15" fill="none"/><ellipse class="o" cx="27" cy="27" rx="7" ry="6"/></svg>';
+  const NOTE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const piano = (box) => { const ks = [...box.querySelectorAll("[data-k]")], s = $(".pn-s", box), tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };
     ks.forEach((b, i) => { b.onclick = () => { ks.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const r = U.ages[i]; tell(r[1], r[2]); K.say(r[1]); }; });
     tell("你多大？多大都行！", "Bạn bao nhiêu tuổi? Tuổi nào cũng được! Chạm vào một phím."); };

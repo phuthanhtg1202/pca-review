@@ -467,6 +467,76 @@
    "vi": "Tóc dài quá",
    "use": "Nhìn hình nói câu",
    "p": "A young man with hair over his eyes looks into a shop window."
+  },
+  {
+   "n": "job-0",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Trước khi chuẩn bị",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} the evening before an interview: messy hair, wrinkled orange T-shirt, worried look. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-1",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Lau gương",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} in an orange T-shirt wipes the mirror glass with a cloth, one clear shining patch. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-2",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Cắt tóc",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} touches freshly cut neat hair and looks pleased. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-3",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Thử đồ",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} tries on a navy suit jacket with a red tie and pulls the sleeve straight. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-4",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Lau giày",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} in a navy suit bends down and polishes a brown leather shoe. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-5",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Xem hồ sơ",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} in a navy suit reads a sheet of blank paper from a folder. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
+  },
+  {
+   "n": "job-6",
+   "s": [
+    1000,
+    1600
+   ],
+   "vi": "Tập tự giới thiệu",
+   "use": "Trang mở đầu, tấm gương",
+   "p": "{LIWEN} in a navy suit speaks to the mirror with an open hand and a confident smile. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind."
   }
  ]
 }

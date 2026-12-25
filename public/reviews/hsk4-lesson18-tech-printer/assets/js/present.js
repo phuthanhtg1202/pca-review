@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => '<i class="fil"></i>', me: "anni", endImage: "assets/img/hero.webp", endSay: "科技让生活更方便！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M20 3l15 8v18l-15 8-15-8V11z"/><path class="t" d="M5 17l15 8 15-8M5 23l15 8 15-8" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "你们猜！", title: "Quét mã là đi", say: "你们猜！" }, 2: { zh: "快来点赞！", title: "Bài tập quay phim ngắn", say: "快来点赞！" }, 3: { zh: "到底怎么用？", title: "Công nghệ đổi khác ra sao?", say: "到底怎么用？" }, 4: { zh: "方便多了！", title: "Dịch vụ đến tận nhà", say: "方便多了！" }, big: { zh: "科技改变生活！", title: "Ôn cả bài", sub: "Ôn cả bài 18", say: "科技改变生活！" } },
   plan: { 1: [["一大碗面条儿", "hẳn một tô mì to"], ["让我吃了", "bị tôi ăn mất rồi"], ["你到底去不去？", "rốt cuộc có đi không?"], ["很努力，然而……", "rất cố gắng, thế nhưng …"]] },
   warm: { 1: [["assets/img/w-chushi.webp", "厨师", "đầu bếp"], ["assets/img/w-tui.webp", "推", "đẩy"], ["assets/img/w-xiaochi.webp", "小吃", "món ăn vặt"], ["assets/img/w-pai.webp", "拍", "quay, chụp"], ["assets/img/w-qu.webp", "取", "lấy"], ["assets/img/w-erweima.webp", "二维码", "mã QR"]] },
