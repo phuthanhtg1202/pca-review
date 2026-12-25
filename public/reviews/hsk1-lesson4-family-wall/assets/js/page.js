@@ -2,7 +2,7 @@
 window.PCA_PAGE = ({ K, U, esc, rich, zh, py, store, btn, $, $$ }) => {
   const M = U.meta, F = U.family, on = () => store.get("family", ["爸爸", "妈妈"]), CN = " 一两三四五六七";
   const count = () => `我家有${CN[on().length + 1]}口人。`, parts = () => F.filter((f) => on().includes(f[0]));
-  const FRAME = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="cord" d="M24 3L12 13M24 3l12 10" fill="none" stroke-width="2"/><rect class="o" x="5" y="12" width="38" height="33" rx="3"/><rect class="i" x="10" y="17" width="28" height="23"/><path class="p" d="M24 37c-9-6-10-9-10-11.500a5 5 0 0 1 10-1.500 5 5 0 0 1 10 1.500C34 28 33 31 24 37z"/></svg>';
+  const FRAME = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const say = () => { const p = parts(), names = p.map((f) => f[0]); const t = p.length ? `我家有${CN[p.length + 1]}口人，${names.join("、")}和我。` : "我家有一口人。"; return `<button type="button" class="say-all">${zh(t)}</button><p class="vi">${p.length ? `Nhà tôi có ${p.length + 1} người: ${p.map((f) => f[1]).join(", ")} và tôi.` : "Nhà tôi có một người."}</p>`; };
   const play = () => K.say([[count()], ...parts().map((f) => [f[0]]), ...(parts().length ? [["和我"]] : [])], { each() {} });
   const lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);

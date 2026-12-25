@@ -6,7 +6,7 @@
    复习    a quick look, two teams, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "xiaoxue", endImage: "assets/img/hero.webp", teams: ["Đội Bút", "Đội Vở"],
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M5 8q18-4 36 0 3 17 0 34-18 3-36 0-3-17 0-34z"/><path class="p" d="M12 25l5-5 6 8L40 8l4 4-20 27z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "书包你看见了吗？", title: "Mai khai giảng rồi!", say: "书包你看见了吗？" }, 2: { zh: "是您还是我？", title: "Hỏi cái này hay cái kia", say: "是您还是我？" }, 3: { zh: "快要考试了！", title: "Chưa, sắp, hay rồi?", say: "快要考试了！" }, 4: { zh: "他们都笑了", title: "Nhật ký của Tiểu Tuyết", say: "他们都笑了" }, big: { zh: "准备好了！", title: "Sẵn sàng, ôn cả bài", sub: "Ôn cả bài 10", say: "准备好了！" } },
   plan: { 1: [["书包你看见了吗？", "Nêu thứ mình muốn hỏi lên trước"], ["是您还是我？", "Hỏi A hay B bằng 还是"], ["快要考试了！", "Báo việc sắp xảy ra"], ["他们都笑了", "Đọc nhật ký trước ngày khai giảng"]] },
   warm: { 1: [["assets/img/w-men.webp", "门", "cửa"], ["assets/img/w-xiao.webp", "笑", "cười"], ["assets/img/w-benzi.webp", "本子", "quyển vở"], ["assets/img/w-kaoshi.webp", "考试", "thi"]] },

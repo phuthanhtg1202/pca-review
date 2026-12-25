@@ -7,7 +7,7 @@
    复习     match, light up the house, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "xiaoxue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><rect class="o" x="7" y="5" width="34" height="38" rx="3"/><path class="p" d="M24 5v38M7 22h34" stroke-width="4"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "正在找呢", title: "Đang tìm quán ăn", say: "正在找呢" }, 2: { zh: "大学生", title: "Mình còn là sinh viên", say: "大学生" }, 3: { zh: "还在睡觉", title: "Em trai dậy chưa?", say: "还在睡觉" }, 4: { zh: "做什么呢？", title: "Bạn đang làm gì?", say: "做什么呢？" }, big: { zh: "你在做什么？", title: "Thắp đèn cho sáu nhà", sub: "Ôn cả bài 11", say: "你在做什么？" } },
   plan: { 1: [["正在找呢", "Hỏi khi nào, hỏi có hay không"], ["大学生", "Nói đang làm gì, học gì"], ["还在睡觉", "Kể ai muốn làm gì"], ["做什么呢？", "Hỏi bạn đang làm gì"]] },
   warm: { 1: [["assets/img/w-fandian.webp", "饭店", "nhà hàng"], ["assets/img/w-daxuesheng.webp", "大学生", "sinh viên"], ["assets/img/w-kaiche.webp", "开车", "lái xe"], ["assets/img/w-zhao.webp", "找", "tìm"], ["assets/img/w-wen.webp", "问", "hỏi"], ["assets/img/w-shuijiao.webp", "睡觉", "ngủ"]] },

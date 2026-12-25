@@ -7,7 +7,7 @@
    复习     match, the trip to Beijing, can-do, the end of the book */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 27l4-3 9 4 9-7L10 9l6-2 20 8 5-4q5-3 5 1-1 4-6 7L18 37l-6 1z"/><path class="p" d="M8 44h32" fill="none" stroke-width="4" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "都好吃！", title: "Các bạn thích món nào?", say: "都好吃！" }, 2: { zh: "想去北京", title: "Năm nay muốn đi đâu?", say: "想去北京" }, 3: { zh: "机场见！", title: "Hẹn gặp ở sân bay", say: "机场见！" }, 4: { zh: "来我家吧！", title: "Mời bạn đến nhà", say: "来我家吧！" }, big: { zh: "去北京！", title: "Chuyến đi sáu chặng", sub: "Ôn cả bài 15", say: "去北京！" } },
   plan: { 1: [["都好吃", "Nói món mình thích, nối hai ý"], ["想去北京", "Kể chuyến đi năm ngoái, năm nay"], ["机场见！", "Hỏi bay mấy tiếng, hẹn người đón"], ["来我家吧", "Rủ bạn đến nhà nấu ăn"]] },
   warm: { 1: [["assets/img/w-haowanr.webp", "好玩儿", "vui"], ["assets/img/w-beijing.webp", "北京", "Bắc Kinh"], ["assets/img/w-zaofan.webp", "早饭", "bữa sáng"], ["assets/img/w-zao.webp", "早", "sớm"], ["assets/img/w-feiji.webp", "飞机", "máy bay"], ["assets/img/w-nanpengyou.webp", "男朋友", "bạn trai"]] },

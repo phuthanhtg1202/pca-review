@@ -258,5 +258,15 @@ window.PCA_ART = [
 "vi": "Bà bày bàn cơm",
 "use": "Nhìn hình nói câu",
 "t": "A cheerful grandmother in an apron sets the last dish on a round table full of food. Hand-sculpted clay look: every figure and object modelled in matte terracotta-like clay with visible tool marks, painted in soft mineral colours, miniature stage sets, gentle side light, expressive original characters. Palette led by clay red #933a1f, Han blue #3a7fc1 and pale sky #e8f0f6, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens stay blank."
+},
+{
+"n": "d-bing",
+"s": [
+900,
+1200
+],
+"vi": "Một chiến binh đất nung",
+"use": "Xếp hàng động từ, trang mở đầu và trình chiếu",
+"t": "One terracotta warrior of Xi’an stands facing the viewer, seen from head to feet, calm face, dark earth wall behind, filling a tall picture. Hand-sculpted clay look: every figure and object modelled in matte terracotta-like clay with visible tool marks, painted in soft mineral colours, miniature stage sets, gentle side light, expressive original characters. Palette led by clay red #933a1f, Han blue #3a7fc1 and pale sky #e8f0f6, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens stay blank."
 }
 ];

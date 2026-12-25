@@ -238,5 +238,55 @@ window.PCA_ART = [
 "vi": "Vươn vai buổi sáng",
 "use": "Nhìn hình nói câu",
 "t": "A woman stretches in bed in morning light, an alarm clock with hands at seven and no digits in front. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-jiaozi",
+"s": [
+1000,
+1000
+],
+"vi": "Đĩa sủi cảo",
+"use": "Bàn xoay ở trang mở đầu và trình chiếu",
+"t": "A round plate of boiled dumplings with a small dish of vinegar on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-cha",
+"s": [
+1000,
+1000
+],
+"vi": "Ấm trà và chén trà",
+"use": "Bàn xoay ở trang mở đầu và trình chiếu",
+"t": "A teapot and a filled teacup on a small tray on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-mifan",
+"s": [
+1000,
+1000
+],
+"vi": "Bát cơm trắng",
+"use": "Bàn xoay ở trang mở đầu và trình chiếu",
+"t": "A bowl of steaming white rice on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-shuiguo",
+"s": [
+1000,
+1000
+],
+"vi": "Đĩa hoa quả",
+"use": "Bàn xoay ở trang mở đầu và trình chiếu",
+"t": "A round plate of cut watermelon, orange and grapes on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-baozi",
+"s": [
+1000,
+1000
+],
+"vi": "Lồng bánh bao",
+"use": "Bàn xoay ở trang mở đầu và trình chiếu",
+"t": "A round bamboo steamer with four white buns on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
 }
 ];

@@ -1,36 +1,313 @@
 {
- "unit": "hsk1-lesson13-cafe", "title": "HSK 1, Bài 13: 请给我一杯茶", "paper": "#c9e6d8", "ink": "#2d1216",
+ "unit": "hsk1-lesson13-cafe",
+ "title": "HSK 1, Bài 13: 请给我一杯茶",
+ "paper": "#c9e6d8",
+ "ink": "#2d1216",
  "style": "Appetising coloured pencil and gouache illustration in the manner of a hand-made café menu, soft morning window light, visible pencil grain, round friendly shapes, original character design. Palette led by burgundy #7d2230, mint #9fe0c3 and white with warm bread browns and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, signs, cups and screens stay blank.",
- "tips": ["Tạo gương mặt cô và anh phục vụ ở trang prompt nhân vật trước (reviews/_cast/).", "Ảnh cảnh bị bo tròn góc trên bên trái, nên để người và đồ vật chính ở giữa hoặc bên phải."],
+ "tips": [
+  "Tạo gương mặt cô và anh phục vụ ở trang prompt nhân vật trước (reviews/_cast/).",
+  "Ảnh cảnh bị bo tròn góc trên bên trái, nên để người và đồ vật chính ở giữa hoặc bên phải."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Bàn ăn sáng nhìn từ trên xuống", "use": "Phần ôn tập, slide kết", "p": "Breakfast table by a café window seen from slightly above: tea, milk, bread, fried eggs, a plate of jiaozi, hands of three friends reaching in."},
-  {"n": "scene-1", "s": [1920, 1080], "vi": "Hỏi cô giáo sau giờ học", "use": "Mở đầu và bài khóa 1", "p": "Empty classroom after class. {JIAYUE} with a notebook asks a question, {WANG} listens with a green book in her arm, a small shop is visible through the window."},
-  {"n": "scene-2", "s": [1920, 1080], "vi": "Gọi bữa sáng ở quán cà phê", "use": "Mở đầu và bài khóa 2", "p": "Morning café. {YIXUE} sits at a table and reads an unprinted menu, {WAITRESS} stands beside her with a notepad."},
-  {"n": "scene-3", "s": [1920, 1080], "vi": "Gọi sủi cảo ở nhà hàng", "use": "Mở đầu và bài khóa 3", "p": "Chinese restaurant. {LIUMING} raises both hands in surprise at a huge plate of jiaozi in the kitchen window, {WAITER} smiles and offers a half plate."},
-  {"n": "scene-4", "s": [1920, 1080], "vi": "Mở quán trong lớp", "use": "Mở đầu phần luyện tập", "p": "Students play café in class: one with a towel over the arm as waiter, two seated guests, paper cups and toy food."},
-  {"n": "w-keyi", "s": [1200, 900], "vi": "Gật đầu đồng ý", "use": "Từ 可以, ngữ pháp", "p": "A woman nods and shows an open hand towards a free chair, another person asks politely."},
-  {"n": "w-zai", "s": [1200, 900], "vi": "Rót thêm một lần nữa", "use": "Từ 再", "p": "A hand holds out a cup for a second pour of tea, the first empty cup next to it."},
-  {"n": "w-wenti", "s": [1200, 900], "vi": "Học viên nghĩ, dấu hỏi", "use": "Từ 问题, khởi động", "p": "A puzzled student with one big drawn question mark shape over the head."},
-  {"n": "w-mai", "s": [1200, 900], "vi": "Người bán đưa hàng", "use": "Từ 卖", "p": "A street vendor hands a bag of steamed buns over the counter to a customer."},
-  {"n": "w-dadianhua", "s": [1200, 900], "vi": "Đang gọi điện thoại", "use": "Từ 打电话", "p": "A man talks on a phone on a balcony, relaxed."},
-  {"n": "w-yixia", "s": [1200, 900], "vi": "Nếm thử một chút", "use": "Từ 一下", "p": "A cook tastes a tiny sip from a ladle, short quick movement."},
-  {"n": "w-fuwuyuan", "s": [1200, 900], "vi": "Nhân viên phục vụ bưng khay", "use": "Từ 服务员", "p": "{WAITRESS} carries a round tray with two cups."},
-  {"n": "w-nvshi", "s": [1200, 900], "vi": "Người phụ nữ lịch sự", "use": "Từ 女士", "p": "An elegant woman about 50 with a handbag is greeted at a hotel door."},
-  {"n": "w-qing", "s": [1200, 900], "vi": "Đưa tay mời", "use": "Từ 请, khởi động", "p": "A man in a suit makes an inviting gesture with one open hand."},
-  {"n": "w-zuo", "s": [1200, 900], "vi": "Ngồi xuống ghế", "use": "Từ 坐", "p": "A girl sits down on a wooden chair by a table."},
-  {"n": "w-gei", "s": [1200, 900], "vi": "Đưa hộp quà cho bạn", "use": "Từ 给, khởi động, ngữ pháp", "p": "Two hands give a small wrapped box to two other hands."},
-  {"n": "w-bei", "s": [1200, 900], "vi": "Cốc sữa đầy", "use": "Từ 杯, thay từ", "p": "One full glass of milk on a wooden table, seen from the side."},
-  {"n": "w-yao", "s": [1200, 900], "vi": "Chỉ vào chiếc bánh muốn mua", "use": "Từ 要", "p": "A child points at one cake in a glass display, eyes shining."},
-  {"n": "w-zaofan", "s": [1200, 900], "vi": "Bữa sáng", "use": "Từ 早饭", "p": "Chinese breakfast: soy milk, fried dough sticks, steamed buns, low morning sun."},
-  {"n": "w-zhege", "s": [1200, 900], "vi": "Ngón tay chỉ gần", "use": "Từ 这个", "p": "A finger touches one bread roll close by, others stand further back."},
-  {"n": "w-mianbao", "s": [1200, 900], "vi": "Bánh mì", "use": "Từ 面包, khởi động, thay từ", "p": "A sliced crusty loaf on a board."},
-  {"n": "w-jidan", "s": [1200, 900], "vi": "Trứng gà", "use": "Từ 鸡蛋, thay từ", "p": "Two brown eggs, one whole and one fried on a small plate."},
-  {"n": "w-xiansheng", "s": [1200, 900], "vi": "Người đàn ông lịch sự", "use": "Từ 先生", "p": "A man about 50 in a grey suit is greeted with a slight bow at a restaurant door."},
-  {"n": "w-yiban", "s": [1200, 900], "vi": "Quả cam cắt đôi", "use": "Từ 一半, khởi động, ngữ pháp", "p": "An orange cut into two equal halves on a plate."},
-  {"n": "w-cha", "s": [1200, 900], "vi": "Trà rót ra tách", "use": "Từ 茶, khởi động, thay từ", "p": "Tea is poured from a clay teapot into a small cup, tea leaves beside."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Giơ tay hỏi", "use": "Nhìn hình nói câu", "p": "A woman in a meeting raises her hand to ask something, colleagues around."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Hỏi chỗ ngồi ở căng tin", "use": "Nhìn hình nói câu", "p": "School canteen: a girl with a tray asks a boy whether the seat beside him is free."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Rót nước nóng vào cốc", "use": "Nhìn hình nói câu", "p": "A steel kettle pours steaming water into a white mug, dark background."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Đĩa sủi cảo", "use": "Nhìn hình nói câu", "p": "A plate of about twenty jiaozi with a dish of dark vinegar and chopsticks."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn ăn sáng nhìn từ trên xuống",
+   "use": "Phần ôn tập, slide kết",
+   "p": "Breakfast table by a café window seen from slightly above: tea, milk, bread, fried eggs, a plate of jiaozi, hands of three friends reaching in."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hỏi cô giáo sau giờ học",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "Empty classroom after class. {JIAYUE} with a notebook asks a question, {WANG} listens with a green book in her arm, a small shop is visible through the window."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gọi bữa sáng ở quán cà phê",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "Morning café. {YIXUE} sits at a table and reads an unprinted menu, {WAITRESS} stands beside her with a notepad."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gọi sủi cảo ở nhà hàng",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "Chinese restaurant. {LIUMING} raises both hands in surprise at a huge plate of jiaozi in the kitchen window, {WAITER} smiles and offers a half plate."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mở quán trong lớp",
+   "use": "Mở đầu phần luyện tập",
+   "p": "Students play café in class: one with a towel over the arm as waiter, two seated guests, paper cups and toy food."
+  },
+  {
+   "n": "w-keyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gật đầu đồng ý",
+   "use": "Từ 可以, ngữ pháp",
+   "p": "A woman nods and shows an open hand towards a free chair, another person asks politely."
+  },
+  {
+   "n": "w-zai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rót thêm một lần nữa",
+   "use": "Từ 再",
+   "p": "A hand holds out a cup for a second pour of tea, the first empty cup next to it."
+  },
+  {
+   "n": "w-wenti",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học viên nghĩ, dấu hỏi",
+   "use": "Từ 问题, khởi động",
+   "p": "A puzzled student with one big drawn question mark shape over the head."
+  },
+  {
+   "n": "w-mai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người bán đưa hàng",
+   "use": "Từ 卖",
+   "p": "A street vendor hands a bag of steamed buns over the counter to a customer."
+  },
+  {
+   "n": "w-dadianhua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đang gọi điện thoại",
+   "use": "Từ 打电话",
+   "p": "A man talks on a phone on a balcony, relaxed."
+  },
+  {
+   "n": "w-yixia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếm thử một chút",
+   "use": "Từ 一下",
+   "p": "A cook tastes a tiny sip from a ladle, short quick movement."
+  },
+  {
+   "n": "w-fuwuyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhân viên phục vụ bưng khay",
+   "use": "Từ 服务员",
+   "p": "{WAITRESS} carries a round tray with two cups."
+  },
+  {
+   "n": "w-nvshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người phụ nữ lịch sự",
+   "use": "Từ 女士",
+   "p": "An elegant woman about 50 with a handbag is greeted at a hotel door."
+  },
+  {
+   "n": "w-qing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đưa tay mời",
+   "use": "Từ 请, khởi động",
+   "p": "A man in a suit makes an inviting gesture with one open hand."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngồi xuống ghế",
+   "use": "Từ 坐",
+   "p": "A girl sits down on a wooden chair by a table."
+  },
+  {
+   "n": "w-gei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đưa hộp quà cho bạn",
+   "use": "Từ 给, khởi động, ngữ pháp",
+   "p": "Two hands give a small wrapped box to two other hands."
+  },
+  {
+   "n": "w-bei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cốc sữa đầy",
+   "use": "Từ 杯, thay từ",
+   "p": "One full glass of milk on a wooden table, seen from the side."
+  },
+  {
+   "n": "w-yao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ vào chiếc bánh muốn mua",
+   "use": "Từ 要",
+   "p": "A child points at one cake in a glass display, eyes shining."
+  },
+  {
+   "n": "w-zaofan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bữa sáng",
+   "use": "Từ 早饭",
+   "p": "Chinese breakfast: soy milk, fried dough sticks, steamed buns, low morning sun."
+  },
+  {
+   "n": "w-zhege",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngón tay chỉ gần",
+   "use": "Từ 这个",
+   "p": "A finger touches one bread roll close by, others stand further back."
+  },
+  {
+   "n": "w-mianbao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bánh mì",
+   "use": "Từ 面包, khởi động, thay từ",
+   "p": "A sliced crusty loaf on a board."
+  },
+  {
+   "n": "w-jidan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trứng gà",
+   "use": "Từ 鸡蛋, thay từ",
+   "p": "Two brown eggs, one whole and one fried on a small plate."
+  },
+  {
+   "n": "w-xiansheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người đàn ông lịch sự",
+   "use": "Từ 先生",
+   "p": "A man about 50 in a grey suit is greeted with a slight bow at a restaurant door."
+  },
+  {
+   "n": "w-yiban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả cam cắt đôi",
+   "use": "Từ 一半, khởi động, ngữ pháp",
+   "p": "An orange cut into two equal halves on a plate."
+  },
+  {
+   "n": "w-cha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trà rót ra tách",
+   "use": "Từ 茶, khởi động, thay từ",
+   "p": "Tea is poured from a clay teapot into a small cup, tea leaves beside."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giơ tay hỏi",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman in a meeting raises her hand to ask something, colleagues around."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hỏi chỗ ngồi ở căng tin",
+   "use": "Nhìn hình nói câu",
+   "p": "School canteen: a girl with a tray asks a boy whether the seat beside him is free."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rót nước nóng vào cốc",
+   "use": "Nhìn hình nói câu",
+   "p": "A steel kettle pours steaming water into a white mug, dark background."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Nhìn hình nói câu",
+   "p": "A plate of about twenty jiaozi with a dish of dark vinegar and chopsticks."
+  },
+  {
+   "n": "one-jiaozi",
+   "s": [
+    600,
+    400
+   ],
+   "vi": "Một cái sủi cảo",
+   "use": "Phần đếm sủi cảo theo cân",
+   "p": "A single boiled Chinese dumpling seen from above, plain pale background, the dumpling fills the picture."
+  }
  ]
 }

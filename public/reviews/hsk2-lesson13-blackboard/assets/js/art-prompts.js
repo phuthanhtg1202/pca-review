@@ -218,5 +218,15 @@ window.PCA_ART = [
 "vi": "Trang trí nhà đón năm mới",
 "use": "Nhìn hình nói câu",
 "t": "Grandparents, parents and a child hang red paper cuttings in a living room. Soft chalk-pastel drawing on dark green paper: powdery strokes, smudged edges, glowing warm colours on a deep green ground, expressive original characters. Palette led by board green #2f4f41, chalk yellow #ffe27a, pink and sky blue, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; blackboards, books, cards and banners show only squiggles or stay blank."
+},
+{
+"n": "d-liwu",
+"s": [
+1600,
+900
+],
+"vi": "Bốn món quà: hoa, vở, cốc cà phê, sách",
+"use": "Tặng quà: trang cắt theo từng món",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a bunch of pink and orange flowers; a notebook with a blank cover; a coffee cup; a thick closed book with a blank cover. One plain light background behind all of them. Soft chalk-pastel drawing on dark green paper: powdery strokes, smudged edges, glowing warm colours on a deep green ground, expressive original characters. Palette led by board green #2f4f41, chalk yellow #ffe27a, pink and sky blue, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; blackboards, books, cards and banners show only squiggles or stay blank."
 }
 ];

@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 2: 还是打车去北大吧
 
-26 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+28 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -213,4 +213,20 @@ Cô giáo trẻ trước lớp. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young smiling teacher in front of small children seen from behind. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-zou.webp` (1200 × 900)
+
+Hai bạn đi bộ. Dùng cho: Trang mở đầu và trình chiếu: 走过去.
+
+```text
+Two friends walk along a leafy city pavement towards a university gate far ahead. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-yu.webp` (1200 × 900)
+
+Mưa, ở lại trong nhà. Dùng cho: Trang mở đầu và trình chiếu: 今天有雨.
+
+```text
+A rainy city street seen from a hotel entrance, two friends stand dry inside with a closed umbrella and look out. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank.
 ```

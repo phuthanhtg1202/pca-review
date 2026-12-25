@@ -6,7 +6,7 @@
    复习    wheel, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "xiaoxue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M17 6q7 6 14 0l13 7-5 11-6-3v21H15V21l-6 3L4 13z"/><path class="p" d="M24 20l2.500 5 5.500.8-4 4 1 5.500-5-2.600-5 2.600 1-5.500-4-4 5.500-.8z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "来过吗？", title: "Mình đến đây bao giờ chưa?", say: "来过吗？" }, 2: { zh: "试试吧", title: "Vì chưa mặc nên phải thử", say: "试试吧" }, 3: { zh: "绿色的", title: "Chọn cái màu nào?", say: "绿色的" }, 4: { zh: "小雪的一天", title: "Nhật ký của Tiểu Tuyết", say: "小雪的一天" }, big: { zh: "你真好看！", title: "Mặc đồ mới, ôn cả bài", sub: "Ôn cả bài 4", say: "你真好看！" } },
   plan: { 1: [["来过吗？", "Kể việc từng làm bằng 过"], ["试试吧", "Nói lý do bằng 因为……所以……"], ["绿色的", "Gọi tắt một món bằng màu và 的"], ["小雪的一天", "Đọc một trang nhật ký"]] },
   warm: { 1: [["assets/img/w-kuzi.webp", "裤子", "quần"], ["assets/img/w-guoqu.webp", "过去", "đi qua đó"], ["assets/img/w-yanse.webp", "颜色", "màu sắc"], ["assets/img/w-shubao.webp", "书包", "cặp sách"]] },

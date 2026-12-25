@@ -6,7 +6,7 @@
    复习    a quick look, spin the wheel, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M9 12h30q6 0 6 6v20q0 6-6 6H9q-6 0-6-6V18q0-6 6-6z"/><path class="h" d="M16 12V8q0-4 4-4h8q4 0 4 4v4" fill="none" stroke-width="4"/><circle class="p" cx="24" cy="28" r="9"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "再去一次！", title: "Thi xong rồi!", say: "再去一次！" }, 2: { zh: "再吃一次！", title: "Kế hoạch đi Bắc Kinh", say: "再吃一次！" }, 3: { zh: "有一年了！", title: "Vé máy bay", say: "有一年了！" }, 4: { zh: "好像小鸟！", title: "Cùng bay về", say: "好像小鸟！" }, big: { zh: "你去过几次？", title: "Lên đường, ôn cả bài", sub: "Ôn cả bài 15", say: "你去过几次？" } },
   plan: { 1: [["再去一次！", "Nói đã đi đâu mấy lần"], ["再吃一次！", "Nói muốn làm lại một lần nữa"], ["有一年了！", "Nói đã bao lâu chưa làm gì"], ["好像小鸟！", "Đọc nhật ký trước chuyến bay"]] },
   warm: { 1: [["assets/img/w-lu.webp", "路", "con đường"], ["assets/img/w-niao.webp", "鸟", "con chim"], ["assets/img/w-jichang.webp", "机场", "sân bay"], ["assets/img/w-chumen.webp", "出门", "ra khỏi nhà"]] },

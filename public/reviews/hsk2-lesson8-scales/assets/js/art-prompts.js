@@ -228,5 +228,45 @@ window.PCA_ART = [
 "vi": "Nếm món ăn ở nhà",
 "use": "Nhìn hình nói câu",
 "t": "In a kitchen a woman tastes food from a plate a bearded man holds out, she looks delighted. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank."
+},
+{
+"n": "d-biao",
+"s": [
+1600,
+900
+],
+"vi": "Hai chiếc đồng hồ",
+"use": "So sánh hai bên: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a round gold wristwatch with a brown leather strap, no numbers on the dial; a square blue wristwatch with a steel strap, no numbers on the dial. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank."
+},
+{
+"n": "d-he",
+"s": [
+1600,
+900
+],
+"vi": "Trà sữa và trà xanh",
+"use": "So sánh hai bên: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a tall clear cup of milk tea with black pearls and a straw; a tall glass of clear green tea with leaves. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank."
+},
+{
+"n": "d-chi",
+"s": [
+1600,
+900
+],
+"vi": "Mì và sủi cảo",
+"use": "So sánh hai bên: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a bowl of noodle soup with chopsticks; a plate of boiled dumplings. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank."
+},
+{
+"n": "d-qiu",
+"s": [
+1600,
+900
+],
+"vi": "Đá bóng và bóng rổ",
+"use": "So sánh hai bên: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy kicks a football, whole body; a boy bounces a basketball, whole body. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank."
 }
 ];

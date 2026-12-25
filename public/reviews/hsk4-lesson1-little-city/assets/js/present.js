@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我们一起加油！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M4 17L20 5l16 12v19H4z"/><path class="l" d="M10 20h7v7h-7zM23 20h7v7h-7z"/><path class="t" d="M17 29h6v7h-6z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "欢迎来到中国！", title: "Làm thủ tục nhập học", say: "欢迎来到中国！" }, 2: { zh: "校园真大！", title: "Dạo quanh trường", say: "校园真大！" }, 3: { zh: "我们一起学习！", title: "Học và sống ở đại học", say: "我们一起学习！" }, 4: { zh: "将来做什么？", title: "Chọn ngành, chọn nghề", say: "将来做什么？" }, big: { zh: "我们一起加油！", title: "Ôn cả bài", sub: "Ôn cả bài 1", say: "我们一起加油！" } },
   plan: { 1: [["有任何问题都可以来", "Bất cứ …"], ["要是……，就……", "Nếu … thì …"], ["随着中国的发展", "Cùng với …"], ["一方面……，另一方面……", "Một mặt … mặt khác …"]] },
   warm: { 1: [["assets/img/w-zhengjian.webp", "证件", "giấy tờ"], ["assets/img/w-boshi.webp", "博士", "tiến sĩ"], ["assets/img/w-shitang.webp", "食堂", "nhà ăn"], ["assets/img/w-cailiao.webp", "材料", "hồ sơ"], ["assets/img/w-jiaoshi.webp", "教师", "giáo viên"], ["assets/img/w-jiayou.webp", "加油", "cố lên"]] },

@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 11: 我读大学呢
 
-33 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+38 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -269,4 +269,44 @@ A boy writes homework at a desk late in the evening, lamp light. Modern animated
 
 ```text
 A woman reads a book by the window, beside her a switched-off television. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
+```
+
+## `r-tv.webp` (1200 × 900)
+
+Bố xem ti vi. Dùng cho: Trang mở đầu và trình chiếu.
+
+```text
+A man sits on a sofa and watches television, a warm lamp beside him, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
+```
+
+## `r-sing.webp` (1200 × 900)
+
+Cô gái hát. Dùng cho: Trang mở đầu và trình chiếu.
+
+```text
+A young woman sings into a microphone with closed eyes in her living room, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
+```
+
+## `r-call.webp` (1200 × 900)
+
+Chàng trai gọi điện. Dùng cho: Trang mở đầu và trình chiếu.
+
+```text
+A young man walks up and down in his room and talks on the phone, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
+```
+
+## `r-eat.webp` (1200 × 900)
+
+Hai người ăn cơm. Dùng cho: Trang mở đầu và trình chiếu.
+
+```text
+A man and a woman eat dinner at a small table, bowls and dishes between them, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
+```
+
+## `r-play.webp` (1200 × 900)
+
+Em bé chơi xếp hình. Dùng cho: Trang mở đầu và trình chiếu.
+
+```text
+A small child builds a tower of coloured blocks on the floor, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank.
 ```

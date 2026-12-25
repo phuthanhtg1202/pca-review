@@ -6,6 +6,14 @@
      strokes  stroke order and writing practice (hanzi-writer, data in assets/js/strokes.js)
      store    saved progress; questions, prepare, judge
    Load order: unit.js, audio.js, strokes.js, ../_kit/hanzi-writer.min.js, ../_kit/pca-kit.js, then the design. */
+/* pictures: every illustration is a file in assets/img made from its prompt; nothing is drawn in code.
+   PCA_PIC(name, w, h, { cls, n, i, fit })   one picture in a w × h frame; n, i: the picture holds n equal panels side by side, show panel i
+   PCA_PICS([names], w, h, { cls, gap })     several pictures next to each other in one frame */
+window.PCA_SRC = (n) => (/\//.test(n) ? n : `assets/img/${n}.webp`);
+window.PCA_PIC = (name, w, h, { cls = "", n = 1, i = 0, fit = "slice", attr = "" } = {}) => `<svg class="pic ${cls}" viewBox="0 0 ${w} ${h}" aria-hidden="true" ${attr}><svg width="${w}" height="${h}" viewBox="${i * w} 0 ${w} ${h}"><image href="${PCA_SRC(name)}" width="${w * n}" height="${h}" preserveAspectRatio="xMidYMid ${fit}"/></svg></svg>`;
+/* one picture placed inside a bigger svg: x, y, w, h and corner radius r (a number, or "50%" for a disc) */
+window.PCA_AT = (name, x, y, w, h, r = 14, attr = "") => `<image href="${PCA_SRC(name)}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" style="clip-path:inset(0 round ${typeof r === "number" ? `${r}px` : r})" ${attr}/>`;
+window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = names.length, c = (w - gap * (k - 1)) / k; return `<svg class="pics ${cls}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${names.map((x, j) => `<svg x="${j * (c + gap)}" width="${c}" height="${h}" viewBox="0 0 ${c} ${h}"><image href="${PCA_SRC(x)}" width="${c}" height="${h}" preserveAspectRatio="xMidYMid slice"/></svg>`).join("")}</svg>`; };
 (() => {
   const U = window.PCA_UNIT || {}, META = U.meta || {};
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);

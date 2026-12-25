@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我学会了包饺子！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M3 28Q2 18 10 13q10-7 20 0 8 5 7 15-17 8-34 0z"/><path class="l" d="M12 13q3 4 2 9M20 10v11M28 13q-3 4-2 9" stroke-width="2.500" fill="none" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "怎样过节？", title: "Về nhà ăn Tết", say: "怎样过节？" }, 2: { zh: "过年好！", title: "Đến nhà chúc Tết", say: "过年好！" }, 3: { zh: "时间过得真快！", title: "Tấm ảnh ở sân bay", say: "时间过得真快！" }, 4: { zh: "一直坚持！", title: "Điều học được từ Lý Văn", say: "一直坚持！" }, big: { zh: "我学会了包饺子！", title: "Ôn cả bài", sub: "Ôn cả bài 18", say: "我学会了包饺子！" } },
   plan: { 1: [["七八天", "Khoảng bảy tám"], ["刚才 / 刚刚", "Lúc nãy, vừa mới"], ["只要……，就……", "Chỉ cần … là …"], ["从那天起", "Kể từ …"]] },
   warm: { 1: [["assets/img/hero.webp", "包饺子", "gói sủi cảo"], ["assets/img/w-chunjie.webp", "春节", "Tết Nguyên đán"], ["assets/img/w-jieri.webp", "节日", "ngày lễ"], ["assets/img/w-guojie.webp", "过节", "ăn mừng ngày lễ"], ["assets/img/w-shou.webp", "收礼物", "nhận quà"], ["assets/img/w-lianhuan.webp", "联欢", "liên hoan"]] },

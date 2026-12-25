@@ -6,7 +6,7 @@
    复习    match, wheel, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "xiaoxue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="p" d="M24 2q11 13 0 21q-11-8 0-21z"/><path class="o" d="M17 24h14v22H17z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "大大的蛋糕", title: "Mua quà gì đây?", say: "大大的蛋糕" }, 2: { zh: "生日快乐！", title: "Mở quà nào", say: "生日快乐！" }, 3: { zh: "长长的面条儿", title: "Bữa tiệc của Tiểu Tuyết", say: "长长的面条儿" }, 4: { zh: "快乐的一天", title: "Nhật ký của mẹ", say: "快乐的一天" }, big: { zh: "过生日真好啊！", title: "Thổi nến, ôn cả bài", sub: "Ôn cả bài 6", say: "过生日真好啊！" } },
   plan: { 1: [["大大的蛋糕", "Nói đôi tính từ cho hấp dẫn"], ["生日快乐！", "Chúc mừng, tặng quà, kể 什么的"], ["高高兴兴地玩", "Làm việc gì một cách thế nào"], ["快乐的一天", "Đọc nhật ký ngày sinh nhật"]] },
   warm: { 1: [["assets/img/w-yu.webp", "鱼", "cá"], ["assets/img/w-huabi.webp", "画笔", "bút vẽ"], ["assets/img/w-chuang.webp", "床", "giường"], ["assets/img/w-kuaile.webp", "快乐", "vui vẻ"]] },

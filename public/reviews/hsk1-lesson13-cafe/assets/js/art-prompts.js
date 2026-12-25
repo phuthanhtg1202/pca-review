@@ -288,5 +288,15 @@ window.PCA_ART = [
 "vi": "Đĩa sủi cảo",
 "use": "Nhìn hình nói câu",
 "t": "A plate of about twenty jiaozi with a dish of dark vinegar and chopsticks. Appetising coloured pencil and gouache illustration in the manner of a hand-made café menu, soft morning window light, visible pencil grain, round friendly shapes, original character design. Palette led by burgundy #7d2230, mint #9fe0c3 and white with warm bread browns and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, signs, cups and screens stay blank."
+},
+{
+"n": "one-jiaozi",
+"s": [
+600,
+400
+],
+"vi": "Một cái sủi cảo",
+"use": "Phần đếm sủi cảo theo cân",
+"t": "A single boiled Chinese dumpling seen from above, plain pale background, the dumpling fills the picture. Appetising coloured pencil and gouache illustration in the manner of a hand-made café menu, soft morning window light, visible pencil grain, round friendly shapes, original character design. Palette led by burgundy #7d2230, mint #9fe0c3 and white with warm bread browns and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, signs, cups and screens stay blank."
 }
 ];

@@ -7,7 +7,7 @@
    复习     match, a week of weather, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tongle", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 25C5 1 43 1 45 25q-5-5-10.500 0-5-5-10.500 0-5-5-10.500 0Q8 20 3 25z"/><path class="p" d="M24 22v17c0 6-9 6-9 0" fill="none" stroke-width="4" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "下雨了", title: "Bên đó trời thế nào?", say: "下雨了" }, 2: { zh: "太冷了！", title: "Hôm qua tuyết rơi", say: "太冷了！" }, 3: { zh: "我病了", title: "Đi khám bác sĩ", say: "我病了" }, 4: { zh: "你觉得怎么样？", title: "Bác sĩ và bệnh nhân", say: "你觉得怎么样？" }, big: { zh: "天气很好！", title: "Một tuần đủ kiểu trời", sub: "Ôn cả bài 12", say: "天气很好！" } },
   plan: { 1: [["下雨了", "Hỏi và tả thời tiết"], ["太冷了", "Than lạnh quá, nóng quá"], ["我病了", "Nói mình ốm, nghe bác sĩ dặn"], ["怎么样？", "Đóng vai bác sĩ và bệnh nhân"]] },
   warm: { 1: [["assets/img/w-shui.webp", "水", "nước"], ["assets/img/w-kanbing.webp", "看病", "khám bệnh"], ["assets/img/w-leng.webp", "冷", "lạnh"], ["assets/img/w-xue.webp", "雪", "tuyết"], ["assets/img/w-shengbing.webp", "生病", "bị ốm"], ["assets/img/w-xiayu.webp", "下雨", "trời mưa"]] },

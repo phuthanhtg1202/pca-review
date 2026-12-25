@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 12: one tree stands behind the page. Turn the season, start the wind, the rain or the snow */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const LEAF = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M6 34Q2 8 34 5 38 36 10 33z"/><path class="l" d="M4 37Q16 24 28 12"/></svg>';
+  const LEAF = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const year = (box, s0) => { let s = s0, k = -1; const draw = (m, say) => { $(".yr-c", box).innerHTML = U.tree(s, k); box.dataset.season = s; box.classList.toggle("is-dark", k === 1 || k === 2);
       box.querySelectorAll("[data-season-pick]").forEach((b, i) => b.setAttribute("aria-pressed", i === s)); box.querySelectorAll("[data-sky]").forEach((b, i) => b.setAttribute("aria-pressed", i === k));
       $(".yr-s", box).innerHTML = `<button type="button" data-say="${m[1]}">${zh(m[1])}</button><p>${esc(m[2])}</p>`; if (say) K.say(m[1]); };

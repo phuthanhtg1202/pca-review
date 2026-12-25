@@ -7,7 +7,7 @@
    复习     match, the train ride, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tian", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M10 6h28q6 0 6 6v20q0 6-6 6H10q-6 0-6-6V12q0-6 6-6z"/><path class="p" d="M10 13h11v11H10zM27 13h11v11H27z"/><path class="l" d="M12 38l-6 7M36 38l6 7" fill="none" stroke-width="4" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "在火车上", title: "Trên tàu bạn làm gì?", say: "在火车上" }, 2: { zh: "我们都会写了", title: "Cô hỏi cả lớp", say: "我们都会写了" }, 3: { zh: "他们都忙了", title: "Các con sắp đi học", say: "他们都忙了" }, 4: { zh: "你做什么了？", title: "Kể cuối tuần của bạn", say: "你做什么了？" }, big: { zh: "火车开了！", title: "Chuyến tàu sáu ga", sub: "Ôn cả bài 14", say: "火车开了！" } },
   plan: { 1: [["看了", "Kể việc đã làm trên tàu"], ["都会写", "Nói cả lớp đều biết viết"], ["上学后", "Chuyện các con đi học"], ["做什么了？", "Kể thứ Bảy của bạn"]] },
   warm: { 1: [["assets/img/w-kanjian.webp", "看见", "nhìn thấy"], ["assets/img/w-hanzi.webp", "汉字", "chữ Hán"], ["assets/img/w-ting.webp", "听", "nghe"], ["assets/img/w-shuohua.webp", "说话", "nói chuyện"], ["assets/img/w-xiaoxuesheng.webp", "小学生", "học sinh tiểu học"], ["assets/img/w-huoche.webp", "火车", "tàu hỏa"]] },

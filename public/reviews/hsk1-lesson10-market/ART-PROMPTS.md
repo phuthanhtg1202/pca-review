@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 10: 这儿的苹果真便宜！
 
-32 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+33 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Bài này có thêm người bán hàng.
@@ -261,4 +261,12 @@ Chiếc áo hồng có thẻ giá. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A folded pink shirt with a blank price tag on pink ground. Bold flat screen-print illustration, thick simple shapes, slight grain and misprinted edges like a printed fruit poster, original character design. Palette led by olive #55610f, pink #ff9dbb, tomato red #d8342f and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price tags, signs, notes and coins stay blank.
+```
+
+## `d-book.webp` (1200 × 900)
+
+Quyển sách trên quầy. Dùng cho: Trang mở đầu và trình chiếu, phần trả tiền.
+
+```text
+One thick closed teal book stands upright on a market counter, blank cover, seen from the front. Bold flat screen-print illustration, thick simple shapes, slight grain and misprinted edges like a printed fruit poster, original character design. Palette led by olive #55610f, pink #ff9dbb, tomato red #d8342f and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price tags, signs, notes and coins stay blank.
 ```

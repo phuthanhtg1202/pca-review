@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 1: the arrivals hall. Each clue makes the crowd step back until one traveller is left. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SIGN = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="l" d="M14 2v12M34 2v12" stroke-width="3"/><rect class="o" x="3" y="12" width="42" height="28" rx="6"/><path class="p" d="M12 24h14v-6l11 8-11 8v-6H12z"/></svg>';
+  const SIGN = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const hall = (box) => { let t = -1, h = -1;
     const draw = (say) => { const s = U.who(t, h);
       $(".hl-c", box).innerHTML = U.crowd(t, h, "button");

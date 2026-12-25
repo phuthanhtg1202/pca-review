@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 2: a blue-and-white table. The chopsticks bring whatever you tap. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const FLOWER = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 16h42q0 26-21 28Q3 42 3 16z"/><path class="p" d="M24 38q-13-9 0-20 13 11 0 20z"/><path class="l" d="M10 10L44 2M12 14L46 8" stroke-width="3.500"/></svg>';
+  const FLOWER = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const table = (box) => { let at = 0; const draw = (say) => { const w = U.want(at), b = U.both(at);
       $(".tb-w", box).innerHTML = `<button type="button" data-say="${w.zh}">${zh(w.zh)}</button><p>${esc(w.vi)}</p><button type="button" class="is-2" data-say="${b.zh}">${zh(b.zh)}</button><p>${esc(b.vi)}</p>`;
       $(".tb-b", box).innerHTML = U.bowl(at); $(".tb-b", box).classList.toggle("is-new", !!say);

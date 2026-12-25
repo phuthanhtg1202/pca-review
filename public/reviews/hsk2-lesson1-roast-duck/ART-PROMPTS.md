@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 1: 她请我们吃了北京烤鸭
 
-24 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+29 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -197,4 +197,44 @@ Vươn vai buổi sáng. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A woman stretches in bed in morning light, an alarm clock with hands at seven and no digits in front. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-jiaozi.webp` (1000 × 1000)
+
+Đĩa sủi cảo. Dùng cho: Bàn xoay ở trang mở đầu và trình chiếu.
+
+```text
+A round plate of boiled dumplings with a small dish of vinegar on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-cha.webp` (1000 × 1000)
+
+Ấm trà và chén trà. Dùng cho: Bàn xoay ở trang mở đầu và trình chiếu.
+
+```text
+A teapot and a filled teacup on a small tray on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-mifan.webp` (1000 × 1000)
+
+Bát cơm trắng. Dùng cho: Bàn xoay ở trang mở đầu và trình chiếu.
+
+```text
+A bowl of steaming white rice on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-shuiguo.webp` (1000 × 1000)
+
+Đĩa hoa quả. Dùng cho: Bàn xoay ở trang mở đầu và trình chiếu.
+
+```text
+A round plate of cut watermelon, orange and grapes on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-baozi.webp` (1000 × 1000)
+
+Lồng bánh bao. Dùng cho: Bàn xoay ở trang mở đầu và trình chiếu.
+
+```text
+A round bamboo steamer with four white buns on a dark wooden table, seen from straight above, the dish fills the picture. Rich painterly illustration with thick visible gouache strokes, warm restaurant light against cool jade shadows, glossy food, expressive lively faces, original character design. Palette led by jade green #0d5f52, roast amber #ffbf47 and lacquer brown #8a4417, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
 ```

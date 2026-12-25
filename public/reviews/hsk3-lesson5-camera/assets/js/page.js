@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 5: point the camera, take the photo, read what has just come along. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PIC = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M5 5h38v38H5z"/><path class="p" d="M9 9h30v24H9z"/><path class="l" d="M9 33l10-14 8 9 5-5 7 10z"/><circle class="c" cx="31" cy="16" r="4"/></svg>';
+  const PIC = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const cam = (box) => { let at = 2; const draw = (say) => { const s = U.spots[at];
       if (!$(".vf", box)) $(".ca-v", box).innerHTML = U.hill(at); $(".vf", box).style.transform = `translate(${s[3]}px,${s[4]}px)`;
       $(".ca-p", box).innerHTML = `<div class="pp${say ? " is-new" : ""}">${U.shot(at)}<button type="button" data-say="${s[1]}">${zh(s[1])}</button><p>${esc(s[2])}</p></div>`;

@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 9: the net stands in the middle of the word. 得 = over the net, 不 = into the net */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const BALL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><circle class="o" cx="20" cy="20" r="18"/><path class="l" d="M6 9q12 11 0 22M34 9q-12 11 0 22"/></svg>';
+  const BALL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const net = (box) => { let i = 0, ok = 1; $(".nt-c", box).insertAdjacentHTML("afterbegin", U.court());
     $(".nt-o", box).innerHTML = U.shots.map((s, n) => `<button type="button" data-shot="${n}">${zh(s[0] + s[1])}</button>`).join("");
     const ball = $(".ball", box), draw = (say) => { const m = U.shot(i, ok), s = U.shots[i]; $(".nt-s", box).innerHTML = `<button type="button" data-say="${m[0]}">${zh(m[0])}</button><p>${esc(m[1])}</p>`;

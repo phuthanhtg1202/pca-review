@@ -6,7 +6,7 @@
    复习    match, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "yixue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="l" d="M14 2v12M34 2v12" stroke-width="3"/><rect class="o" x="3" y="12" width="42" height="28" rx="6"/><path class="p" d="M12 24h14v-6l11 8-11 8v-6H12z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "看起来很像！", title: "Ai trong ảnh thế này?", say: "看起来很像！" }, 2: { zh: "别着急！", title: "Vali đâu mất rồi?", say: "别着急！" }, 3: { zh: "是那个人！", title: "Người nào là Lý Văn?", say: "是那个人！" }, 4: { zh: "到北京了！", title: "Đêm đầu ở Bắc Kinh", say: "到北京了！" }, big: { zh: "接到你们了！", title: "Ôn cả bài", sub: "Ôn cả bài 1", say: "接到你们了！" } },
   plan: { 1: [["看起来很像！", "Nói ai đó trông thế nào"], ["在哪儿看到过", "Nói hình như thấy ở đâu rồi"], ["短头发的人", "Tả một người trong đám đông"], ["到北京了！", "Đọc nhật ký ngày đầu tiên"]] },
   warm: { 1: [["assets/img/w-zhaopian.webp", "照片", "tấm ảnh"], ["assets/img/w-xiangzi.webp", "箱子", "vali"], ["assets/img/w-toufa.webp", "头发", "tóc"], ["assets/img/w-shengao.webp", "身高", "chiều cao"], ["assets/img/w-huzhao.webp", "护照", "hộ chiếu"], ["assets/img/w-jie.webp", "接人", "đón người"]] },

@@ -218,5 +218,85 @@ window.PCA_ART = [
 "vi": "Ngồi lại rạp phim",
 "use": "Nhìn hình nói câu",
 "t": "A small girl sits alone in an empty cinema, the projector light behind her. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-chi",
+"s": [
+1600,
+900
+],
+"vi": "Sủi cảo, mì, cá",
+"use": "Bục nhất nhì ba: trang cắt ba phần",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a plate of dumplings; a bowl of noodles; a plate with one whole cooked fish. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-he",
+"s": [
+1600,
+900
+],
+"vi": "Trà sữa, trà, cà phê",
+"use": "Bục nhất nhì ba: trang cắt ba phần",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a cup of milk tea with pearls; a teacup beside a small teapot; a white cup of coffee. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-cheng",
+"s": [
+1600,
+900
+],
+"vi": "Bắc Kinh, Thượng Hải, Tây An",
+"use": "Bục nhất nhì ba: trang cắt ba phần",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: the round Temple of Heaven of Beijing; the Oriental Pearl Tower of Shanghai; the Giant Wild Goose Pagoda of Xi’an. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-yundong",
+"s": [
+1600,
+900
+],
+"vi": "Bóng rổ, bóng đá, bơi",
+"use": "Bục nhất nhì ba: trang cắt ba phần",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy with a basketball; a boy kicks a football; a girl in a swimming cap swims, blue water under her only. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-men",
+"s": [
+1600,
+900
+],
+"vi": "Cửa mở, cửa đóng",
+"use": "Trong phòng: trang cắt đôi, trái là có, phải là không",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a wooden door in a wall stands wide open; the same door is closed. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-xue",
+"s": [
+1600,
+900
+],
+"vi": "Ngoài cửa sổ: có tuyết, không có tuyết",
+"use": "Trong phòng: trang cắt đôi, trái là có, phải là không",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a window with snow falling outside; the same window with a clear blue sky outside. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-zuo",
+"s": [
+1600,
+900
+],
+"vi": "Đang ngồi, đang đứng",
+"use": "Trong phòng: trang cắt đôi, trái là có, phải là không",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a young woman sits on a chair; the same young woman stands beside the chair. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
+},
+{
+"n": "d-shouji",
+"s": [
+1600,
+900
+],
+"vi": "Cầm điện thoại, không cầm",
+"use": "Trong phòng: trang cắt đôi, trái là có, phải là không",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a young woman holds a phone and looks at it, chest up; the same young woman with empty open hands, chest up. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank."
 }
 ];

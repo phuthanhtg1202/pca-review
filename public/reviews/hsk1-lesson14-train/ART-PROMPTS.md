@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 14: 我看了一个电影
 
-35 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -285,4 +285,52 @@ Lớp ồn ào, cô nhắc. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A noisy class of students talking and waving, the teacher in front raises her hand for silence. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-film.webp` (1200 × 900)
+
+Xem phim trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 看电影.
+
+```text
+A man with earphones watches a film on a tablet, light on his face, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-nap.webp` (1200 × 900)
+
+Ngủ trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 睡觉.
+
+```text
+A girl sleeps with her head against the glass, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-book.webp` (1200 × 900)
+
+Đọc sách trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 看书.
+
+```text
+A young man reads a thick book, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-write.webp` (1200 × 900)
+
+Viết chữ trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 写汉字.
+
+```text
+A girl writes in a squared notebook on the little table, blank squares, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-eat.webp` (1200 × 900)
+
+Ăn táo trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 吃苹果.
+
+```text
+A red-haired boy bites into a red apple, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
+```
+
+## `p-talk.webp` (1200 × 900)
+
+Nói chuyện trên tàu. Dùng cho: Trang mở đầu và trình chiếu: 说话.
+
+```text
+A woman talks and waves her hands, her friend beside her listens, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank.
 ```

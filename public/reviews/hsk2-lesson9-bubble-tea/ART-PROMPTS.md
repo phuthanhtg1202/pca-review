@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 9: 我去买杯奶茶
 
-22 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -181,4 +181,44 @@ Hai bé đo chiều cao. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A short child on the left and a taller child on the right stand against a height chart without numbers. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
+```
+
+## `d-naicha.webp` (1000 × 1000)
+
+Tiệm trà sữa. Dùng cho: Hình tròn trên con đường trân châu: 奶茶店.
+
+```text
+A small bubble tea shop with an open counter, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
+```
+
+## `d-chaoshi.webp` (1000 × 1000)
+
+Siêu thị. Dùng cho: Hình tròn trên con đường trân châu: 超市.
+
+```text
+A supermarket with shopping carts at the entrance, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
+```
+
+## `d-kafei.webp` (1000 × 1000)
+
+Quán cà phê. Dùng cho: Hình tròn trên con đường trân châu: 咖啡店.
+
+```text
+A cosy coffee shop with two tables outside, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
+```
+
+## `d-xuexiao.webp` (1000 × 1000)
+
+Trường học. Dùng cho: Hình tròn trên con đường trân châu: 学校.
+
+```text
+A school building with a gate and a flagpole, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
+```
+
+## `d-shangchang.webp` (1000 × 1000)
+
+Trung tâm thương mại. Dùng cho: Hình tròn trên con đường trân châu: 商场.
+
+```text
+A tall glass shopping mall, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank.
 ```

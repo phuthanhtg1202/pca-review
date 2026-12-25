@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "<i></i><i></i>", me: "liuming", endImage: "assets/img/hero.webp", endSay: "搬家了！",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M4 16h32v28H4z"/><path class="l" d="M4 16l8-10h32l-8 10z"/><path class="d" d="M36 16l8-10v28l-8 10z"/><path class="p" d="M16 16h8v11h-8z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "环境挺好的！", title: "Tìm nhà mới", say: "环境挺好的！" }, 2: { zh: "忙坏了！", title: "Nhà mới chưa xong", say: "忙坏了！" }, 3: { zh: "几分钟就到！", title: "Đi làm thẻ", say: "几分钟就到！" }, 4: { zh: "什么时候搬家？", title: "Tuần này hay tháng sau?", say: "什么时候搬家？" }, big: { zh: "搬家了！", title: "Ôn cả bài", sub: "Ôn cả bài 3", say: "搬家了！" } },
   plan: { 1: [["环境挺好的", "Khen một nơi khá tốt"], ["忙坏了", "Nói bận, mệt muốn chết"], ["几分钟就到", "Nói sớm với 就, muộn với 才"], ["什么时候搬家？", "Nghe hai kế hoạch khác nhau"]] },
   warm: { 1: [["assets/img/w-weishengjian.webp", "卫生间", "nhà vệ sinh"], ["assets/img/w-kongtiao.webp", "空调", "điều hòa"], ["assets/img/w-bingxiang.webp", "冰箱", "tủ lạnh"], ["assets/img/w-xiyiji.webp", "洗衣机", "máy giặt"], ["assets/img/w-deng.webp", "灯", "đèn"], ["assets/img/w-huayuan.webp", "花园", "vườn hoa"]] },

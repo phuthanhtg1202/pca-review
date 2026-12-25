@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => `<div class="cr">${PCA_UNIT.river(150)}</div>`, me: "yixue", endImage: "assets/img/hero.webp", endSay: "在我看来，你学得很好！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M4 24C3 12 12 6 22 6s15 8 14 17-8 13-17 12S5 33 4 24z"/><path class="l" d="M11 20q4-7 11-8" stroke-width="3.500" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "小区真不错！", title: "Khu nhà Trời Xanh", say: "小区真不错！" }, 2: { zh: "我是半个南京人！", title: "Kể về Nam Kinh", say: "我是半个南京人！" }, 3: { zh: "这是什么河？", title: "Con sông mang tên màu sắc", say: "这是什么河？" }, 4: { zh: "我最喜欢的地方", title: "Con sông hồi nhỏ", say: "我最喜欢的地方" }, big: { zh: "你学得很好！", title: "Ôn cả bài", sub: "Ôn cả bài 15", say: "在我看来，你学得很好！" } },
   plan: { 1: [["根据他们的需要", "Dựa theo điều gì"], ["一点儿一点儿讲", "Làm từng chút một"], ["在我看来，……", "Theo tôi thấy"], ["不一会儿就忘了", "Chẳng mấy chốc"]] },
   warm: { 1: [["assets/img/w-he.webp", "河", "sông"], ["assets/img/w-laoren.webp", "老人", "người già"], ["assets/img/w-caodi.webp", "草地", "bãi cỏ"], ["assets/img/w-lan.webp", "蓝天", "trời xanh"], ["assets/img/w-malu.webp", "马路", "đường phố"], ["assets/img/w-youxi.webp", "游戏", "trò chơi"]] },

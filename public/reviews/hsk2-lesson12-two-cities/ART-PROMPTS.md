@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 12: 这里比北京冷多了
 
-20 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+25 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -165,4 +165,44 @@ Hát trên sân khấu. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A woman sings with one arm raised on a small stage with red curtains, the audience in silhouette. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
+```
+
+## `d-haerbin.webp` (1200 × 900)
+
+Cáp Nhĩ Tân, tuyết rơi. Dùng cho: Hai thành phố ở trang mở đầu và trình chiếu.
+
+```text
+Harbin in winter: the green-domed Saint Sophia Cathedral under falling snow, people in thick coats. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
+```
+
+## `d-beijing.webp` (1200 × 900)
+
+Bắc Kinh, nắng lạnh. Dùng cho: Hai thành phố ở trang mở đầu và trình chiếu.
+
+```text
+Beijing on a clear cold winter day: the Temple of Heaven, bare trees, blue sky. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
+```
+
+## `d-xian.webp` (1200 × 900)
+
+Tây An, trời âm u. Dùng cho: Hai thành phố ở trang mở đầu và trình chiếu.
+
+```text
+Xi’an under a grey overcast sky: the Giant Wild Goose Pagoda and people with jackets. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
+```
+
+## `d-shanghai.webp` (1200 × 900)
+
+Thượng Hải, mưa. Dùng cho: Hai thành phố ở trang mở đầu và trình chiếu.
+
+```text
+Shanghai in the rain: the Bund and the Oriental Pearl Tower, wet pavement, umbrellas. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
+```
+
+## `d-henei.webp` (1200 × 900)
+
+Hà Nội, nắng to. Dùng cho: Hai thành phố ở trang mở đầu và trình chiếu.
+
+```text
+Hanoi in strong sunshine: Hoan Kiem Lake with the Turtle Tower, people in T-shirts and a cone hat. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank.
 ```

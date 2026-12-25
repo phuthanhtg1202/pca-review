@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 8: 虽然你忘了，但是我记得
 
-23 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -189,4 +189,36 @@ Nếm món ăn ở nhà. Dùng cho: Nhìn hình nói câu.
 
 ```text
 In a kitchen a woman tastes food from a plate a bearded man holds out, she looks delighted. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank.
+```
+
+## `d-biao.webp` (1600 × 900)
+
+Hai chiếc đồng hồ. Dùng cho: So sánh hai bên: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a round gold wristwatch with a brown leather strap, no numbers on the dial; a square blue wristwatch with a steel strap, no numbers on the dial. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank.
+```
+
+## `d-he.webp` (1600 × 900)
+
+Trà sữa và trà xanh. Dùng cho: So sánh hai bên: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a tall clear cup of milk tea with black pearls and a straw; a tall glass of clear green tea with leaves. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank.
+```
+
+## `d-chi.webp` (1600 × 900)
+
+Mì và sủi cảo. Dùng cho: So sánh hai bên: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a bowl of noodle soup with chopsticks; a plate of boiled dumplings. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank.
+```
+
+## `d-qiu.webp` (1600 × 900)
+
+Đá bóng và bóng rổ. Dùng cho: So sánh hai bên: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy kicks a football, whole body; a boy bounces a basketball, whole body. One plain light background behind all of them. Elegant mid-century travel-poster illustration: flat screen-print shapes with slight misregistration, evening glow, brass details, expressive original characters. Palette led by olive #565c10, rose #ffc2d1, linden #eaecc0 and brass gold, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; watch faces have hands and dots only, posters and menus stay blank.
 ```

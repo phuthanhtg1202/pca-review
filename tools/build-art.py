@@ -15,7 +15,12 @@ for a in A["art"]:
     if a.get("cut"): d.rounded_rectangle([6, 6, w - 6, h - 6], 60, fill=PAPER)
     big = ImageFont.truetype(FONT, int(min(w, h) * .062)); small = ImageFont.truetype(FONT, int(min(w, h) * .042))
     y = h * (.26 if a["n"] == "hero" else .34 if a["n"].startswith("scene") else .5)
-    if a["n"].startswith("face"):
+    if a.get("row"):                                                   # several things in one row: a label in each part
+        for i, t2 in enumerate(a["row"]):
+            c = w / len(a["row"]); i and d.line([(c * i, 0), (c * i, h)], fill=INK, width=3)
+            d.text((c * (i + .5), h * .5), t2, font=small, fill=INK, anchor="mm")
+        d.text((w / 2, h * .08), a["n"] + ".webp", font=big, fill=INK, anchor="mm")
+    elif a["n"].startswith("face"):
         [d.text((w / 2, h * (.4 + .2 * i)), t2, font=ImageFont.truetype(FONT, int(w * (.13 if len(t2) < 7 else .11))), fill=INK, anchor="mm") for i, t2 in enumerate(a["n"].split("-"))]
     else:
         lines = [a["vi"]] if d.textlength(a["vi"], small) < w * .86 else None

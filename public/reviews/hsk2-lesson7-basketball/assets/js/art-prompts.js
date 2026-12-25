@@ -238,5 +238,25 @@ window.PCA_ART = [
 "vi": "Chỉ đường trên đồi",
 "use": "Nhìn hình nói câu",
 "t": "A woman on a green hill points far ahead, seen from behind. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank."
+},
+{
+"n": "d-lanqiu",
+"s": [
+1200,
+900
+],
+"vi": "Ném bóng rổ",
+"use": "Trang mở đầu và trình chiếu: 打篮球",
+"t": "A teenage boy in an orange vest jumps and throws a basketball at the hoop on an outdoor court, the ball in the air. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank."
+},
+{
+"n": "d-kan",
+"s": [
+1600,
+900
+],
+"vi": "Ba người xem: hay quá, tạm được, không hay",
+"use": "Người xem phản ứng: 很好, 还可以, 不太好",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl cheers with both arms up, big smile, chest up; a boy tilts one flat hand from side to side, half smile, chest up; a boy hides his eyes behind one hand, chest up. One plain light background behind all of them. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank."
 }
 ];

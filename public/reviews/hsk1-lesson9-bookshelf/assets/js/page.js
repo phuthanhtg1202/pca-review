@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 9: a bookshelf. The lesson lies open as a book, the parts are spines; pulling a book out says which one it is. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), COLOR = ["#0f6e66", "#c43d2b", "#2b4c9b", "#7a2d6d", "#1f6b3a", "#9a5b00", "#2a1609", "#0b6482"], TALL = [86, 97, 80, 92, 100, 84, 95, 88]; let out = 1;
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M9 6h26a4 4 0 0 1 4 4v32H13a4 4 0 0 1-4-4z"/><path class="p" d="M13 35h26M18 16h13" fill="none" stroke-width="3.500" stroke-linecap="round"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const spines = (n, on, attr) => U.nth.slice(0, n).map((x, i) => `<button type="button" ${attr}="${i}" class="${i === on ? "is-out" : ""}" style="--c:${COLOR[i]};--t:${TALL[i]}%" aria-label="Quyển thứ ${i + 1}"><b lang="zh-CN">第${x}本</b></button>`).join("");
   return {
     names: {

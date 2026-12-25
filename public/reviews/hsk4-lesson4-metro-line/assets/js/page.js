@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 4: a metro line past six small acts of help. Tap a station: the train rides along the line to it */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const HEART = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M20 36C6 26 2 19 2 13A9 9 0 0 1 20 9a9 9 0 0 1 18 4c0 6-4 13-18 23z"/><path class="t" d="M12 20l6 6 11-12" fill="none"/></svg>';
+  const HEART = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const metro = (box) => { const f = $(".ml-m", box), bs = [...f.querySelectorAll("[data-st]")], line = f.querySelector(".l1"), tr = f.querySelector(".tr"), len = line.getTotalLength();
     const pos = U.dots.map(([x, y]) => { let best = 0, d = 1e9; for (let s = 0; s <= len; s += 6) { const p = line.getPointAtLength(s), q = Math.hypot(p.x - x, p.y - y); if (q < d) { d = q; best = s; } } return best; });
     let at = 20, run = 0; const put = (s) => { const a = line.getPointAtLength(Math.max(0, s - 2)), b = line.getPointAtLength(Math.min(len, s + 2)); tr.setAttribute("transform", `translate(${(a.x + b.x) / 2} ${(a.y + b.y) / 2}) rotate(${Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI})`); };

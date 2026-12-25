@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "yixue", endImage: "assets/img/hero.webp", endSay: "周末去看大熊猫吧！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M13 3h14v34H13z"/><path class="l" d="M10 13h20M10 26h20" stroke-width="3"/><path class="t" d="M27 12q3-9 11-9 0 9-11 9z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "小猫真可爱！", title: "Chú mèo ở tiệm", say: "小猫真可爱！" }, 2: { zh: "为什么呢？", title: "Mười vạn câu hỏi vì sao", say: "为什么呢？" }, 3: { zh: "熊猫真舒服啊！", title: "Một ngày của gấu trúc", say: "熊猫真舒服啊！" }, 4: { zh: "动物园关门了", title: "Một ngày ở vườn thú", say: "动物园关门了" }, big: { zh: "去看大熊猫吧！", title: "Ôn cả bài", sub: "Ôn cả bài 16", say: "周末去看大熊猫吧！" } },
   plan: { 1: [["一会儿……一会儿……", "Lúc thì … lúc thì …"], ["关于大熊猫", "Nói về một đề tài"], ["一般来说", "Thường thì"], ["早关门一个小时", "Sớm hơn, muộn hơn bao nhiêu"]] },
   kinds: {

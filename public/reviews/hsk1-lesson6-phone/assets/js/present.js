@@ -7,7 +7,7 @@
    复习     match, messages, can-do */
 PcaPresent.start({
   coverArt: ({ L, big }) => `<span class="app" lang="zh-CN">${big ? "信" : L.icon}</span>`, me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M6 22C6 12 14 6 24 6s18 6 18 15-8 15-18 15c-2 0-5 0-7-1l-9 6 2-9c-3-3-4-6-4-10z"/><path class="p" d="M15 21l6 6 12-12" fill="none" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "手机号", title: "Lý Văn xin số của Gia Nguyệt", say: "手机号" }, 2: { zh: "去哪儿？", title: "Mai đi đâu, mua gì?", say: "你去哪儿？" }, 3: { zh: "吃什么？", title: "Cả nhà bàn chuyện ăn tối", say: "你想吃什么？" }, 4: { zh: "想吃什么？", title: "Thứ Hai, thứ Ba, thứ Bảy ăn gì?", say: "你想吃什么？" }, big: { zh: "好的！", title: "Sáu tin nhắn đang chờ cả lớp", sub: "Ôn cả bài 6", say: "好的。" } },
   plan: { 1: [["手机号", "Đọc và hỏi số điện thoại"], ["超市", "Muốn đi đâu, để làm gì"], ["吃晚饭", "Ăn gì, đi bằng gì"], ["说一说", "Lên kế hoạch cùng bạn"]] },
   warm: { 1: [["assets/img/w-chaoshi.webp", "超市", "siêu thị"], ["assets/img/w-shouji.webp", "手机", "điện thoại"], ["assets/img/w-niunai.webp", "牛奶", "sữa"], ["assets/img/w-mifan.webp", "米饭", "cơm"], ["assets/img/w-chuzuche.webp", "出租车", "taxi"], ["assets/img/w-wanfan.webp", "晚饭", "bữa tối"]] },

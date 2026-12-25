@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "yixue", endImage: "assets/img/hero.webp", endSay: "请慢用！",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 16h42q0 26-21 28Q3 42 3 16z"/><path class="p" d="M24 38q-13-9 0-20 13 11 0 20z"/><path class="l" d="M10 10L44 2M12 14L46 8" stroke-width="3.500"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "又饿又渴！", title: "Gọi món", say: "又饿又渴！" }, 2: { zh: "哪个都好吃！", title: "Món nào cũng ngon", say: "哪个都好吃！" }, 3: { zh: "想吃什么就点什么！", title: "Gọi món trên điện thoại", say: "想吃什么就点什么！" }, 4: { zh: "妈妈做的饭！", title: "Cơm mẹ nấu", say: "妈妈做的饭！" }, big: { zh: "请慢用！", title: "Ôn cả bài", sub: "Ôn cả bài 2", say: "请慢用！" } },
   plan: { 1: [["又饿又渴！", "Nói hai điều cùng lúc"], ["哪个都好吃！", "Nói cái nào cũng vậy"], ["想吃什么就点什么", "Mời bạn chọn thoải mái"], ["妈妈做的饭", "Đọc nhật ký về bữa cơm nhà"]] },
   warm: { 1: [["assets/img/w-caidan.webp", "菜单", "thực đơn"], ["assets/img/w-yinliao.webp", "饮料", "đồ uống"], ["assets/img/w-dangao.webp", "蛋糕", "bánh ngọt"], ["assets/img/w-jii.webp", "鸡肉", "thịt gà"], ["assets/img/w-kuaizi.webp", "筷子", "đũa"], ["assets/img/w-wan.webp", "碗", "cái bát"]] },

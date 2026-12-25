@@ -7,7 +7,7 @@
    复习     match, put the books back, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tongle", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M9 6h26a4 4 0 0 1 4 4v32H13a4 4 0 0 1-4-4z"/><path class="p" d="M13 35h26M18 16h13" fill="none" stroke-width="3.500" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "学校前边", title: "Trước trường có gì?", say: "学校前边" }, 2: { zh: "谁的书？", title: "Quyển sách bỏ quên trên ghế", say: "谁的书？" }, 3: { zh: "星期六", title: "Thứ Bảy bạn làm gì?", say: "星期六" }, 4: { zh: "你做什么？", title: "Cuối tuần của mình", say: "你做什么？" }, big: { zh: "六本书", title: "Xếp sáu quyển sách về giá", sub: "Ôn cả bài 9", say: "六本书" } },
   plan: { 1: [["前边", "Nói ở đâu có gì"], ["第二本", "Hỏi của ai, nói thứ mấy"], ["星期六", "Kể cuối tuần làm gì, với ai"], ["说一说", "Hỏi cuối tuần của bạn"]] },
   warm: { 1: [["assets/img/w-wan.webp", "玩", "chơi"], ["assets/img/w-xuexi.webp", "学习", "học"], ["assets/img/w-gou.webp", "小狗", "chó con"], ["assets/img/w-dianshi.webp", "电视", "ti vi"], ["assets/img/w-shu.webp", "书", "sách"], ["assets/img/w-yizi.webp", "椅子", "cái ghế"]] },

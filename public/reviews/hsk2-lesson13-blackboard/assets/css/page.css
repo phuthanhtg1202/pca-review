@@ -26,3 +26,5 @@ h1, h2, h3, h4 { font-weight: 700; }
   .pe { grid-template-columns: 1fr; gap: 14px; } .pe-2 { justify-content: center; } .pe-l { font-size: 1.900rem; }
   .l-head { padding: 16px 12px 20px; } .l-t { margin-bottom: 12px; } .l-t h2 { font-size: 2.100rem; } .l-t p { font-size: 1rem; } .l-head img { height: 32vh; border-width: 9px; }
 }
+.bd-p .pn { margin-bottom: 12px; } .bd-p .gf { bottom: 20px; box-shadow: 0 0 0 5px #fff; } .bd-g button { margin-top: -26px; align-items: center; }
+.bd-p b { position: static; order: -1; }

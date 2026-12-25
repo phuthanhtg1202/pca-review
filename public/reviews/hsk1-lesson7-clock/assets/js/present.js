@@ -7,7 +7,7 @@
    复习     match, six moments of a day, can-do */
 PcaPresent.start({
   coverArt: ({ L, big }) => `<span class="c-clock">${PCA_UNIT.clock(...(big ? [20, 0] : L.clock))}</span>`, me: "liuming", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="21"/><path class="p" d="M14 25l7 7 13-14" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "现在几点？", title: "Hẹn giờ gặp Annie", say: "现在几点？" }, 2: { zh: "看电影吧！", title: "Chiều nay đi xem phim không?", say: "看电影吧！" }, 3: { zh: "六点半下班", title: "Tối nay mấy giờ về?", say: "六点半下班" }, 4: { zh: "我的一天", title: "Một ngày của mình", say: "我的一天" }, big: { zh: "晚上见！", title: "Sáu lúc trong một ngày", sub: "Ôn cả bài 7", say: "晚上见！" } },
   plan: { 1: [["几点？", "Xem giờ và hẹn gặp"], ["看电影", "Rủ đi xem phim, nói mình bận"], ["下班", "Mấy giờ tan làm, mấy phút nữa đi"], ["我的一天", "Kể một ngày của mình"]] },
   replies: [["你几点下课？", "我四点下课。"]],

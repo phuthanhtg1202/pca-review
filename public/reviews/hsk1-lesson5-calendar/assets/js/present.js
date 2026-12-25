@@ -6,7 +6,7 @@
    复习    a quick quiz, the week, can-do */
 PcaPresent.start({
   coverArt: ({ L, big }) => `<span class="week" lang="zh-CN">${[..."一二三四五六日"].map((c, i) => `<i class="${i === (big ? 6 : +L.id - 1) ? "on" : ""}">${c}</i>`).join("")}</span>`, me: "tongle", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><rect class="o" x="5" y="8" width="38" height="36" rx="5"/><path class="t" d="M5 18V13a5 5 0 0 1 5-5h28a5 5 0 0 1 5 5v5z"/><path class="p" d="M29 21c-8-2-14 2-14 9s6 10 11 9 9-5 8-11-6-9-13-7"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { title: "Hôm nay ngày mấy, thứ mấy?", say: "今天几号？" }, 2: { zh: "你会吗？", title: "Ai biết nấu ăn giơ tay!", say: "你会做饭吗？" }, 3: { zh: "真好看！", title: "Khen máy tính mới của đồng nghiệp", say: "真好看！" }, 4: { title: "Ai biết làm nhiều thứ nhất?", say: "你们会做饭吗？" }, big: { zh: "星期天", title: "Cuối tuần rồi, ôn lại nào", sub: "Ôn cả bài 5", say: "星期天" } },
   plan: { 1: [["几号", "Ngày, tháng, thứ"], ["做饭", "Nói mình biết làm gì với 会"], ["新电脑", "Khen và nói mình thích"], ["会不会", "Luyện tập và trò chơi nhóm"]] },
   warm: { 1: [["assets/img/w-hao.webp", "五月", "tháng Năm"], ["assets/img/w-xiuxi.webp", "休息", "nghỉ ngơi"], ["assets/img/w-jiaozi.webp", "饺子", "sủi cảo"], ["assets/img/w-diannao.webp", "电脑", "máy tính"], ["assets/img/w-zuofan.webp", "做饭", "nấu ăn"], ["assets/img/w-xingqi.webp", "星期一", "thứ Hai"]] },

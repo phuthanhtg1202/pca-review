@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "下次再聚餐！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M8 12c-6 14 8 27 28 24-8-3-12-10-13-20-1-6-13-10-15-4z"/><path class="c" d="M7 13c2 3 4 0 6 2 2-3 5-2 7 0 1-5-3-8-6-8 0-2-2-5-5-5 1 2 1 4 1 5-2 1-3 3-3 6z" fill="#3f8f3a"/><path class="t" d="M13 22l4 5 7-7" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "多吃点儿！", title: "Nếm thử cá nấu ớt", say: "多吃点儿！" }, 2: { zh: "不怕辣！", title: "Đổi chỗ là đổi nghĩa", say: "不怕辣！" }, 3: { zh: "各付各的！", title: "Bữa trưa cuối tuần", say: "各付各的！" }, 4: { zh: "请坐！", title: "Ngồi ở đâu?", say: "请坐！" }, big: { zh: "下次再聚餐！", title: "Ôn cả bài", sub: "Ôn cả bài 5", say: "下次再聚餐！" } },
   plan: { 1: [["至少两个月", "Ít nhất …"], ["够辣，不够甜", "Đủ …, chưa đủ …"], ["各付各的", "Ai … phần nấy"], ["等老人坐下再坐", "Đợi … rồi mới …"]] },
   warm: { 1: [["assets/img/w-la.webp", "辣", "cay"], ["assets/img/w-suan.webp", "酸", "chua"], ["assets/img/w-xian.webp", "咸", "mặn"], ["assets/img/w-lajiao.webp", "辣椒", "ớt"], ["assets/img/w-tang.webp", "汤", "canh, súp"], ["assets/img/w-zhongcan.webp", "中餐", "món Trung Quốc"]] },

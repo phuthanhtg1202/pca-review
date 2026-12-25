@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 7: 他篮球打得很好
 
-24 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+26 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -197,4 +197,20 @@ Chỉ đường trên đồi. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A woman on a green hill points far ahead, seen from behind. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank.
+```
+
+## `d-lanqiu.webp` (1200 × 900)
+
+Ném bóng rổ. Dùng cho: Trang mở đầu và trình chiếu: 打篮球.
+
+```text
+A teenage boy in an orange vest jumps and throws a basketball at the hoop on an outdoor court, the ball in the air. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank.
+```
+
+## `d-kan.webp` (1600 × 900)
+
+Ba người xem: hay quá, tạm được, không hay. Dùng cho: Người xem phản ứng: 很好, 还可以, 不太好.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl cheers with both arms up, big smile, chest up; a boy tilts one flat hand from side to side, half smile, chest up; a boy hides his eyes behind one hand, chest up. One plain light background behind all of them. Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank.
 ```

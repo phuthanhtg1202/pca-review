@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 13: a café. One paper menu, one tray: choose a drink and a dish, the order is spoken. The parts are menu boards on a rail. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), at = { drink: 0, food: 0 };
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M7 17h28v12c0 9-6 13-14 13S7 38 7 29z"/><path class="p" d="M35 20c10-1 10 13-1 13M15 12q-4-4 0-8M25 12q-4-4 0-8" fill="none" stroke-width="4" stroke-linecap="round"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const col = (g, name) => `<div class="mn-c"><h3>${zh(g === "drink" ? "喝" : "吃")} ${name}</h3>${U.menu[g].map(([w], i) => `<button type="button" data-g="${g}" data-i="${i}" aria-pressed="${at[g] === i}">${U.icon(w)}${zh(w)}<span>${esc(U.menu[g][i][2].replace(/^(một|hai|nửa) (tách|cốc|cái|quả|cân) /, ""))}</span></button>`).join("")}</div>`;
   return {
     names: {
@@ -23,7 +23,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
     },
     wire: {
       count(sec) { const T = [["一斤饺子四十个。", "Một cân sủi cảo là bốn mươi cái.", 40, "一斤"], ["四十个太多了，我要一半吧。", "Bốn mươi cái nhiều quá, tôi lấy một nửa thôi.", 20, "一半"], ["半斤饺子二十个。", "Nửa cân sủi cảo là hai mươi cái.", 20, "半斤"]]; let n = 0;
-        const one = '<svg viewBox="-44 -30 88 50" aria-hidden="true"><path d="M-40 6C-36-34 36-34 40 6 22 18-22 18-40 6z" fill="#fff6e4" stroke="#2d1216" stroke-width="3"/><path d="M-22-12q4 8 2 14M-4-18q4 10 2 16M14-16q4 10 2 14" fill="none" stroke="#c9ad7c" stroke-width="4" stroke-linecap="round"/></svg>';
+        const one = PCA_PIC("one-jiaozi", 88, 60);
         const draw = () => { const t = T[n]; $(".ct-p", sec).innerHTML = Array.from({ length: 40 }, (_, i) => `<i class="${i < t[2] ? "" : "is-off"}">${one}</i>`).join(""); $(".ct-t", sec).innerHTML = `<button type="button" class="ct-s" data-say="${t[0]}">${zh(t[0])}</button><p>${esc(t[1])}</p><div class="ct-b">${T.map((x, i) => `<button type="button" class="btn" data-n="${i}" aria-pressed="${i === n}">${zh(x[3])}</button>`).join("")}</div>`; };
         sec.addEventListener("click", (e) => { const b = e.target.closest("[data-n]"); if (b) { n = +b.dataset.n; draw(); K.say(T[n][0]); $(`[data-n="${n}"]`, sec).focus(); } }); draw(); },
     },

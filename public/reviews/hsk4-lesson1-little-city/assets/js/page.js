@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 1: the campus is a little city. Tap a building: its windows light up and 要是 …… 就 …… says when to go there */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const HOUSE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M4 17L20 5l16 12v19H4z"/><path class="l" d="M10 20h7v7h-7zM23 20h7v7h-7z"/><path class="t" d="M17 29h6v7h-6z"/></svg>';
+  const HOUSE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const town = (box) => { const f = $(".lc-c", box), bs = [...f.querySelectorAll("[data-go-b]")];
     const tell = (z, v) => { $(".lc-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const go = (i) => { f.querySelectorAll(".bl").forEach((g) => g.classList.toggle("is-lit", +g.dataset.b === i)); bs.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); const r = U.campus[i]; tell(r[1], r[2]); K.say(r[1]); };

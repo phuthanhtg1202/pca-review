@@ -218,5 +218,55 @@ window.PCA_ART = [
 "vi": "Hai bé đo chiều cao",
 "use": "Nhìn hình nói câu",
 "t": "A short child on the left and a taller child on the right stand against a height chart without numbers. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
+},
+{
+"n": "d-naicha",
+"s": [
+1000,
+1000
+],
+"vi": "Tiệm trà sữa",
+"use": "Hình tròn trên con đường trân châu: 奶茶店",
+"t": "A small bubble tea shop with an open counter, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
+},
+{
+"n": "d-chaoshi",
+"s": [
+1000,
+1000
+],
+"vi": "Siêu thị",
+"use": "Hình tròn trên con đường trân châu: 超市",
+"t": "A supermarket with shopping carts at the entrance, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
+},
+{
+"n": "d-kafei",
+"s": [
+1000,
+1000
+],
+"vi": "Quán cà phê",
+"use": "Hình tròn trên con đường trân châu: 咖啡店",
+"t": "A cosy coffee shop with two tables outside, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
+},
+{
+"n": "d-xuexiao",
+"s": [
+1000,
+1000
+],
+"vi": "Trường học",
+"use": "Hình tròn trên con đường trân châu: 学校",
+"t": "A school building with a gate and a flagpole, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
+},
+{
+"n": "d-shangchang",
+"s": [
+1000,
+1000
+],
+"vi": "Trung tâm thương mại",
+"use": "Hình tròn trên con đường trân châu: 商场",
+"t": "A tall glass shopping mall, seen from the street, the building fills the picture, blank signs. Glossy soft 3D toy-town render: rounded clay-like figures, smooth plastic and ceramic surfaces, big soft window light, tilt-shift depth, expressive original characters. Palette led by brown sugar #6b3517, milk tea #f2cf9f and straw blue #8fe0f3, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shop signs and cups stay blank."
 }
 ];

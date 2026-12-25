@@ -328,5 +328,55 @@ window.PCA_ART = [
 "vi": "Đọc sách, ti vi tắt",
 "use": "Nhìn hình nói câu",
 "t": "A woman reads a book by the window, beside her a switched-off television. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
+},
+{
+"n": "r-tv",
+"s": [
+1200,
+900
+],
+"vi": "Bố xem ti vi",
+"use": "Trang mở đầu và trình chiếu",
+"t": "A man sits on a sofa and watches television, a warm lamp beside him, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
+},
+{
+"n": "r-sing",
+"s": [
+1200,
+900
+],
+"vi": "Cô gái hát",
+"use": "Trang mở đầu và trình chiếu",
+"t": "A young woman sings into a microphone with closed eyes in her living room, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
+},
+{
+"n": "r-call",
+"s": [
+1200,
+900
+],
+"vi": "Chàng trai gọi điện",
+"use": "Trang mở đầu và trình chiếu",
+"t": "A young man walks up and down in his room and talks on the phone, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
+},
+{
+"n": "r-eat",
+"s": [
+1200,
+900
+],
+"vi": "Hai người ăn cơm",
+"use": "Trang mở đầu và trình chiếu",
+"t": "A man and a woman eat dinner at a small table, bowls and dishes between them, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
+},
+{
+"n": "r-play",
+"s": [
+1200,
+900
+],
+"vi": "Em bé chơi xếp hình",
+"use": "Trang mở đầu và trình chiếu",
+"t": "A small child builds a tower of coloured blocks on the floor, seen from outside through a lit window at night. Modern animated-film look, soft 3D characters with expressive faces, cinematic evening light with warm yellow lamps against blue shadows, original character design. Palette led by cerulean #0d5a8a, night blue #06243a and lamp yellow #ffe14d with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and book pages stay blank."
 }
 ];

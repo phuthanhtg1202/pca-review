@@ -23,3 +23,4 @@ h1, h2, h3, h4 { font-weight: 800; letter-spacing: 0; }
   .cb-b { grid-column: 1; grid-template-columns: 1fr; gap: 8px; padding: 12px 12px 14px; } .cb-s { grid-template-columns: repeat(4, 1fr); } .cb-l { grid-template-columns: repeat(3, 1fr); order: 1; } .cb-b button { padding-inline: 2px; font-size: 1.150rem; } .cb-z { order: 2; } .cb-b .cb-z button { font-size: 1.600rem; }
   .l-head { grid-template-columns: 1fr; min-height: 0; } .l-head img { height: 34vh; grid-row: 1; } .l-t { padding: 20px 18px 24px; } .l-t::before { display: none; } .l-t h2 { font-size: 2.600rem; }
 }
+.ct { position: relative; } .ct .pic { width: 100%; height: auto; } .ct .ct-k { position: absolute; right: 3%; bottom: 4%; width: 27%; box-shadow: 0 0 0 6px #fff; } .ct { max-height: none; } .cb-f { align-self: center; padding-right: max(24px, calc(50vw - 680px)); } .cb-in { padding: 16px; } .cb-in .cb-f { align-self: center; }

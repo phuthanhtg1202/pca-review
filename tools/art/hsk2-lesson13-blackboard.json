@@ -1,29 +1,249 @@
 {
- "unit": "hsk2-lesson13-blackboard", "title": "HSK 2, Bài 13: 我们爱上中文课", "paper": "#d5e3d6", "ink": "#1b3026",
+ "unit": "hsk2-lesson13-blackboard",
+ "title": "HSK 2, Bài 13: 我们爱上中文课",
+ "paper": "#d5e3d6",
+ "ink": "#1b3026",
  "style": "Soft chalk-pastel drawing on dark green paper: powdery strokes, smudged edges, glowing warm colours on a deep green ground, expressive original characters. Palette led by board green #2f4f41, chalk yellow #ffe27a, pink and sky blue, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; blackboards, books, cards and banners show only squiggles or stay blank.",
- "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Trên lớp ảnh cảnh hiện rất ngang (gần 2,5:1), nên để người ở giữa theo chiều dọc."],
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Trên lớp ảnh cảnh hiện rất ngang (gần 2,5:1), nên để người ở giữa theo chiều dọc."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Cả lớp chúc năm mới", "use": "Phần ôn tập, slide kết", "p": "{WANG} holds a big bouquet in front of a blackboard with chalk flowers, {JIAYUE}, {ANNI} and {TIAN} cheer around her."},
-  {"n": "scene-1", "s": [1920, 1080], "vi": "Bàn chuyện mua quà", "use": "Mở đầu và bài khóa 1", "p": "In a classroom {JIAYUE} and {TIAN} whisper excitedly over a desk, a thought bubble shows a bouquet of flowers. Main action in the middle band."},
-  {"n": "scene-2", "s": [1920, 1080], "vi": "Cô giáo sửa chính tả", "use": "Mở đầu và bài khóa 2", "p": "{WANG} points at a blackboard with a drawn box shape, {JIAYUE} raises her hand, {ANNI} writes in a notebook. Main action in the middle band."},
-  {"n": "scene-3", "s": [1920, 1080], "vi": "Quyển vở gấu trúc", "use": "Mở đầu và bài khóa 3", "p": "{ANNI} holds out a notebook with a fluffy panda on the cover, {JIAYUE} covers her mouth in delight. Main action in the middle band."},
-  {"n": "scene-4", "s": [1920, 1080], "vi": "Viết nhật ký cuối năm", "use": "Mở đầu và bài khóa 4", "p": "{JIAYUE} writes in the panda notebook at night, fireworks outside the window, a small vase of flowers. Main action in the middle band."},
-  {"n": "w-xinnian", "s": [1200, 900], "vi": "Cả nhà đón năm mới", "use": "Từ 新年, khởi động", "p": "A big family in red clothes with lanterns and blank red paper banners waves happily."},
-  {"n": "w-jiao", "s": [1200, 900], "vi": "Mẹ dạy con đọc", "use": "Từ 教", "p": "A woman helps a small boy read a picture book at a table."},
-  {"n": "w-hua", "s": [1200, 900], "vi": "Bó hoa", "use": "Từ 花, khởi động, ngữ pháp", "p": "Two hands hold a bunch of orange and pink flowers."},
-  {"n": "w-xiwang", "s": [1200, 900], "vi": "Chắp tay mong ước", "use": "Từ 希望, khởi động", "p": "A girl with folded hands and closed eyes makes a wish under a shooting star."},
-  {"n": "w-shangmian", "s": [1200, 900], "vi": "Sách trên bàn", "use": "Từ 上面", "p": "A stack of books on top of a desk with an apple on top."},
-  {"n": "w-xishoujian", "s": [1200, 900], "vi": "Cửa nhà vệ sinh", "use": "Từ 洗手间, khởi động", "p": "A washroom door with simple figure symbols, a sink and a mirror visible beside it."},
-  {"n": "w-limian", "s": [1200, 900], "vi": "Trong cặp có gì?", "use": "Từ 里面", "p": "A child looks into an open school bag, a kitten looks out from inside."},
-  {"n": "w-bi", "s": [1200, 900], "vi": "Một nét bút lông", "use": "Từ 笔, ngữ pháp", "p": "A brush has just painted one single bold black stroke across white paper."},
-  {"n": "w-keneng", "s": [1200, 900], "vi": "Có lẽ là thế", "use": "Từ 可能", "p": "A boy scratches his chin and thinks, two thought bubbles show a sun and a rain cloud."},
-  {"n": "w-shangwang", "s": [1200, 900], "vi": "Mua đồ trên mạng", "use": "Từ 上网, ngữ pháp", "p": "A girl on a sofa with a laptop, small parcels and a shopping cart shape float out of the screen."},
-  {"n": "w-nayang", "s": [1200, 900], "vi": "Đừng cầm như thế", "use": "Từ 那样", "p": "A teacher smiles and shakes her head at a boy who holds a brush in his fist, she shows the right way."},
-  {"n": "w-gaosu", "s": [1200, 900], "vi": "Thì thầm vào tai", "use": "Từ 告诉", "p": "A girl whispers in her friend's ear, the friend's eyes go wide."},
-  {"n": "w-ban", "s": [1200, 900], "vi": "Cả lớp chụp ảnh", "use": "Từ 班", "p": "Twelve pupils and a teacher pose for a class photo in three rows."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Thầy viết bảng", "use": "Nhìn hình nói câu", "p": "A teacher draws one very large bold character-like shape on a blackboard, only broad strokes."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Hai anh em với máy bay gỗ", "use": "Nhìn hình nói câu", "p": "A tall boy and his smaller brother with a wooden toy plane on a sunny meadow."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Vợ chồng bơi thi", "use": "Nhìn hình nói câu", "p": "A woman and a man swim side by side in a pool, she is half a head in front."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Trang trí nhà đón năm mới", "use": "Nhìn hình nói câu", "p": "Grandparents, parents and a child hang red paper cuttings in a living room."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả lớp chúc năm mới",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{WANG} holds a big bouquet in front of a blackboard with chalk flowers, {JIAYUE}, {ANNI} and {TIAN} cheer around her."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn chuyện mua quà",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "In a classroom {JIAYUE} and {TIAN} whisper excitedly over a desk, a thought bubble shows a bouquet of flowers. Main action in the middle band."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cô giáo sửa chính tả",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{WANG} points at a blackboard with a drawn box shape, {JIAYUE} raises her hand, {ANNI} writes in a notebook. Main action in the middle band."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Quyển vở gấu trúc",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{ANNI} holds out a notebook with a fluffy panda on the cover, {JIAYUE} covers her mouth in delight. Main action in the middle band."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Viết nhật ký cuối năm",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{JIAYUE} writes in the panda notebook at night, fireworks outside the window, a small vase of flowers. Main action in the middle band."
+  },
+  {
+   "n": "w-xinnian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà đón năm mới",
+   "use": "Từ 新年, khởi động",
+   "p": "A big family in red clothes with lanterns and blank red paper banners waves happily."
+  },
+  {
+   "n": "w-jiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ dạy con đọc",
+   "use": "Từ 教",
+   "p": "A woman helps a small boy read a picture book at a table."
+  },
+  {
+   "n": "w-hua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bó hoa",
+   "use": "Từ 花, khởi động, ngữ pháp",
+   "p": "Two hands hold a bunch of orange and pink flowers."
+  },
+  {
+   "n": "w-xiwang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chắp tay mong ước",
+   "use": "Từ 希望, khởi động",
+   "p": "A girl with folded hands and closed eyes makes a wish under a shooting star."
+  },
+  {
+   "n": "w-shangmian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sách trên bàn",
+   "use": "Từ 上面",
+   "p": "A stack of books on top of a desk with an apple on top."
+  },
+  {
+   "n": "w-xishoujian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa nhà vệ sinh",
+   "use": "Từ 洗手间, khởi động",
+   "p": "A washroom door with simple figure symbols, a sink and a mirror visible beside it."
+  },
+  {
+   "n": "w-limian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong cặp có gì?",
+   "use": "Từ 里面",
+   "p": "A child looks into an open school bag, a kitten looks out from inside."
+  },
+  {
+   "n": "w-bi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một nét bút lông",
+   "use": "Từ 笔, ngữ pháp",
+   "p": "A brush has just painted one single bold black stroke across white paper."
+  },
+  {
+   "n": "w-keneng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có lẽ là thế",
+   "use": "Từ 可能",
+   "p": "A boy scratches his chin and thinks, two thought bubbles show a sun and a rain cloud."
+  },
+  {
+   "n": "w-shangwang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mua đồ trên mạng",
+   "use": "Từ 上网, ngữ pháp",
+   "p": "A girl on a sofa with a laptop, small parcels and a shopping cart shape float out of the screen."
+  },
+  {
+   "n": "w-nayang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đừng cầm như thế",
+   "use": "Từ 那样",
+   "p": "A teacher smiles and shakes her head at a boy who holds a brush in his fist, she shows the right way."
+  },
+  {
+   "n": "w-gaosu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thì thầm vào tai",
+   "use": "Từ 告诉",
+   "p": "A girl whispers in her friend's ear, the friend's eyes go wide."
+  },
+  {
+   "n": "w-ban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả lớp chụp ảnh",
+   "use": "Từ 班",
+   "p": "Twelve pupils and a teacher pose for a class photo in three rows."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thầy viết bảng",
+   "use": "Nhìn hình nói câu",
+   "p": "A teacher draws one very large bold character-like shape on a blackboard, only broad strokes."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai anh em với máy bay gỗ",
+   "use": "Nhìn hình nói câu",
+   "p": "A tall boy and his smaller brother with a wooden toy plane on a sunny meadow."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vợ chồng bơi thi",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman and a man swim side by side in a pool, she is half a head in front."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang trí nhà đón năm mới",
+   "use": "Nhìn hình nói câu",
+   "p": "Grandparents, parents and a child hang red paper cuttings in a living room."
+  },
+  {
+   "n": "d-liwu",
+   "s": [
+    1600,
+    900
+   ],
+   "vi": "Bốn món quà: hoa, vở, cốc cà phê, sách",
+   "use": "Tặng quà: trang cắt theo từng món",
+   "p": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a bunch of pink and orange flowers; a notebook with a blank cover; a coffee cup; a thick closed book with a blank cover. One plain light background behind all of them.",
+   "row": [
+    "hoa",
+    "vở",
+    "cốc",
+    "sách"
+   ]
+  }
  ]
 }

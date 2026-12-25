@@ -2,7 +2,7 @@
 window.PCA_PAGE = ({ K, U, esc, rich, zh, py, store, btn, $, $$ }) => {
   const M = U.meta, C = U.countries, cur = () => C.find((c) => c[0] === store.get("country")) || C[0];
   const RING = (n) => `<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38" stroke-dasharray="${n ? "3 4" : "none"}"/></svg>`;
-  const STAMP = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="20"/><circle class="i" cx="24" cy="24" r="15"/><path class="p" d="M10 27l13-4 6-10 3 1-3 8 8-2 1 3-9 4-1 7-3 1-3-7-11 2z"/></svg>';
+  const STAMP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const data = () => { const [z, v, code] = cur(); return `<p class="pp-say">${zh(`我是${z}人。`)}<button type="button" class="hear" data-say="我是${z}人。" aria-label="Nghe câu này">▶</button></p><p class="pp-vi">Tôi là người ${esc(v)}.</p><p class="mrz" aria-hidden="true">P&lt;${code}HSK&lt;&lt;ONE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>003${code}2026&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;03</p>`; };
   return {
     names: {

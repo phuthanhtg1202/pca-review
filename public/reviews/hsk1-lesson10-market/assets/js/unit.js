@@ -211,8 +211,8 @@
     money: [["100", 1000, "一百块"], ["20", 200, "二十块"], ["10", 100, "十块"], ["5", 50, "五块"], ["1", 10, "一块"], ["5", 5, "五毛"], ["1", 1, "一毛"]],
   };
   const U = window.PCA_UNIT; U.extraSay = U.goods.flatMap((g) => [g[1], g[4]]).concat(U.money.map((m) => m[2]));
-  const P = { apple: '<path d="M60 44C38 26 12 40 14 70c2 28 22 44 46 36 24 8 44-8 46-36 2-30-24-44-46-26z" fill="#d8342f"/><path d="M60 46c0-14 4-24 14-30" fill="none" stroke="#5b3a1e" stroke-width="6" stroke-linecap="round"/><path d="M68 28c6-14 20-16 28-12-4 14-16 18-28 12z" fill="#6f8f1c"/><path d="M28 60c2-8 8-12 14-13" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>', cup: '<path d="M22 34h64v52c0 12-8 20-20 20H42c-12 0-20-8-20-20z" fill="#2c6fb0"/><path d="M86 46h8c18 0 18 34 0 34h-8" fill="none" stroke="#2c6fb0" stroke-width="10"/><path d="M22 58h64v14H22z" fill="#ff9dbb"/>', shirt: '<path d="M42 18L10 36l10 26 14-6v50h52V56l14 6 10-26-32-18c-6 12-30 12-36 0z" fill="#e2638c"/><path d="M42 18c6 12 30 12 36 0" fill="none" stroke="#23290a" stroke-width="5"/><circle cx="60" cy="72" r="13" fill="#fff"/>', book: '<path d="M22 16h66a8 8 0 0 1 8 8v80H32a10 10 0 0 1-10-10z" fill="#0f6e66"/><path d="M34 88h62v16H34a8 8 0 0 1 0-16z" fill="#fff"/><path d="M40 36h40M40 50h26" stroke="#fff" stroke-width="7" stroke-linecap="round"/>', fruit: '<circle cx="38" cy="56" r="24" fill="#f08a24"/><circle cx="80" cy="54" r="24" fill="#d8342f"/><circle cx="60" cy="42" r="22" fill="#f4c22b"/><path d="M8 62h104l-12 44H20z" fill="#a9683a"/><path d="M14 78h92M18 92h84" stroke="#7d4a25" stroke-width="5"/>' };
-  U.drawing = (k) => `<svg viewBox="0 0 120 112" aria-hidden="true">${P[k]}</svg>`;
+  const P = { apple: "w-pingguo", cup: "w-beizi", shirt: "look-4", book: "d-book", fruit: "w-shuiguo" };
+  U.drawing = (k) => PCA_PIC(P[k], 120, 112);
   U.cash = (i) => { const [n, v] = U.money[i]; return `<span class="cash c${v}">${v > 5 ? `<b>${n}</b> 元` : `<b>${n}</b> 角`}</span>`; };
   U.pay = (sum) => { const out = []; U.money.forEach((m, i) => { while (sum >= m[1]) { out.push(i); sum -= m[1]; } }); return out; };
 })();

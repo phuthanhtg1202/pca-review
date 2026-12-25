@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 3: moving day. Send the truck to a day: early is 就, late is 才. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const BOX = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M4 16h32v28H4z"/><path class="l" d="M4 16l8-10h32l-8 10z"/><path class="d" d="M36 16l8-10v28l-8 10z"/><path class="p" d="M16 16h8v11h-8z"/></svg>';
+  const BOX = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const road = (box) => { let at = 2; const draw = (say) => { const w = U.when(at);
       $(".mv-s", box).innerHTML = `<button type="button" data-say="${w.zh}">${w.w ? w.p.map((x) => (x === w.w ? `<em>${zh(x)}</em>` : zh(x))).join("") : zh(w.zh)}</button><p>${esc(w.vi)}</p>`;
       $(".mv-t", box).style.setProperty("--i", at); $(".mv-t", box).innerHTML = U.truck(at); $(".mv-t", box).classList.toggle("is-go", !!say);

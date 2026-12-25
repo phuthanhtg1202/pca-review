@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 6: a window seat. Turn speed, passengers and weather up or down: 越来越 … */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const WIN = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M8 6h32q6 0 6 6v24q0 6-6 6H8q-6 0-6-6V12q0-6 6-6z"/><path class="p" d="M6 32q18-10 36 0v2q0 4-4 4H10q-4 0-4-4z"/><circle class="c" cx="32" cy="17" r="5"/></svg>';
+  const WIN = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const ride = (box) => { const a = [1, 1, 2]; let last = [0, 1]; const draw = (say) => { const w = U.grow(...last);
       $(".rd-s", box).innerHTML = `<button type="button" data-say="${w[0]}">${zh(w[0])}</button><p>${esc(w[1])}</p>`;
       $(".rd-v", box).innerHTML = U.cabin(a); $(".rd-v", box).classList.toggle("is-run", !!say);

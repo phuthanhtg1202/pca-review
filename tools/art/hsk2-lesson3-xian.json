@@ -1,33 +1,283 @@
 {
- "unit": "hsk2-lesson3-xian", "title": "HSK 2, Bài 3: 我想去西安旅游", "paper": "#c9dbe8", "ink": "#2a120a",
+ "unit": "hsk2-lesson3-xian",
+ "title": "HSK 2, Bài 3: 我想去西安旅游",
+ "paper": "#c9dbe8",
+ "ink": "#2a120a",
  "style": "Hand-sculpted clay look: every figure and object modelled in matte terracotta-like clay with visible tool marks, painted in soft mineral colours, miniature stage sets, gentle side light, expressive original characters. Palette led by clay red #933a1f, Han blue #3a7fc1 and pale sky #e8f0f6, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens stay blank.",
- "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Tên bài nằm trên góc trái dưới của ảnh cảnh, nên để người ở giữa hoặc bên phải."],
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Tên bài nằm trên góc trái dưới của ảnh cảnh, nên để người ở giữa hoặc bên phải."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Cả nhà thăm đội quân đất nung", "use": "Phần ôn tập, slide kết", "p": "{YIXUE}, {LIUMING}, {XIAOXUE} and {XIAOMING} look down with wonder at long rows of terracotta warriors in a huge excavation hall."},
-  {"n": "scene-1", "s": [1600, 1080], "vi": "Lưu Minh về nhà muộn", "use": "Mở đầu và bài khóa 1", "p": "Evening, {LIUMING} comes in at the front door with a briefcase, tired; {YIXUE} meets him, a set dinner table behind. People right of centre."},
-  {"n": "scene-2", "s": [1600, 1080], "vi": "Bàn chuyện đi chơi", "use": "Mở đầu và bài khóa 2", "p": "Living room. {LIUMING} with an open travel book and {YIXUE} on the sofa, a blank map between them. People right of centre."},
-  {"n": "scene-3", "s": [1600, 1080], "vi": "Đĩa táo và chuyến đi Tây An", "use": "Mở đầu và bài khóa 3", "p": "{YIXUE} shows {LIUMING} her phone with excitement, a plate of wet shiny apples on the table, a small city-wall bell tower appears in a thought cloud. Right of centre."},
-  {"n": "scene-4", "s": [1600, 1080], "vi": "Nhất Tuyết gọi điện cho bạn", "use": "Mở đầu và bài khóa 4", "p": "{YIXUE} by a window on the phone, caring look; outside {LIUMING} gets back into his car. Right of centre."},
-  {"n": "w-huilai", "s": [1200, 900], "vi": "Bố về, con chạy ra", "use": "Từ 回来", "p": "A father opens the front door, two children run towards him."},
-  {"n": "w-zheme", "s": [1200, 900], "vi": "Con cá to thế này", "use": "Từ 这么", "p": "A boy stretches his arms wide to show how big a fish was, a friend is amazed."},
-  {"n": "w-wan", "s": [1200, 900], "vi": "Vừa làm xong bài", "use": "Từ 完, ngữ pháp", "p": "A student puts down the pen beside a finished stack of paper, arms up in relief."},
-  {"n": "w-yiqi", "s": [1200, 900], "vi": "Cùng nhau đạp xe", "use": "Từ 一起", "p": "Two friends ride a tandem bicycle together, laughing."},
-  {"n": "w-chuqu", "s": [1200, 900], "vi": "Chạy ra sân chơi", "use": "Từ 出去", "p": "Seen from inside a house, children run out through the open door into sunshine."},
-  {"n": "w-xiang", "s": [1200, 900], "vi": "Chống cằm nghĩ", "use": "Ngữ pháp bài 2", "p": "A woman rests her chin on her hand, a beach, a mountain and a city wall float in thought clouds."},
-  {"n": "w-xi", "s": [1200, 900], "vi": "Rửa xe đầy bọt", "use": "Từ 洗, khởi động", "p": "A person washes a foamy car with a hose, water splashes."},
-  {"n": "w-ziji", "s": [1200, 900], "vi": "Em bé tự mặc áo", "use": "Từ 自己", "p": "A toddler puts on a jacket alone in front of a mirror, proud."},
-  {"n": "w-na", "s": [1200, 900], "vi": "Tay cầm cốc cà phê", "use": "Từ 拿, khởi động", "p": "A hand holds a plain takeaway coffee cup."},
-  {"n": "w-shou", "s": [1200, 900], "vi": "Hai bàn tay", "use": "Từ 手", "p": "Two open hands, palms up, close view."},
-  {"n": "w-weishenme", "s": [1200, 900], "vi": "Em bé hỏi tại sao", "use": "Từ 为什么", "p": "A curious child tugs her father's sleeve and points at the moon in daylight."},
-  {"n": "w-bucuo", "s": [1200, 900], "vi": "Giơ ngón cái", "use": "Từ 不错, khởi động", "p": "A man in a white shirt gives a thumbs-up with a satisfied smile."},
-  {"n": "w-kan", "s": [1200, 900], "vi": "Lướt xem ảnh du lịch", "use": "Ngữ pháp bài 3", "p": "Close view of a tablet with small travel photos of walls and towers, a finger scrolls, no writing."},
-  {"n": "w-song", "s": [1200, 900], "vi": "Đưa con đến trường", "use": "Từ 送", "p": "A father waves goodbye to a child with a schoolbag at a school gate."},
-  {"n": "w-huiqu", "s": [1200, 900], "vi": "Vẫy tay chào ra về", "use": "Từ 回去", "p": "A guest walks away down a path towards a far house and waves back, seen from the doorway."},
-  {"n": "w-mei", "s": [1200, 900], "vi": "Bảy buổi sáng giống nhau", "use": "Từ 每", "p": "Seven small panels in a row show the same boy brushing his teeth, sun rising in each."},
-  {"n": "w-lei", "s": [1200, 900], "vi": "Mệt bên máy tính", "use": "Từ 累, khởi động", "p": "A woman at a laptop late at night holds her forehead, eyes closed."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Rửa táo dưới vòi nước", "use": "Nhìn hình nói câu", "p": "Two hands wash a red apple under a running tap, fruit bowl behind."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Nằm dài trên ghế", "use": "Nhìn hình nói câu", "p": "A man in office clothes lies on a dark sofa in the evening, shoes still on."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Đọc sách bên cốc cà phê", "use": "Nhìn hình nói câu", "p": "A woman holds a thick open book, halfway through, a cup of coffee beside; pages show only soft grey lines."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Bà bày bàn cơm", "use": "Nhìn hình nói câu", "p": "A cheerful grandmother in an apron sets the last dish on a round table full of food."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà thăm đội quân đất nung",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{YIXUE}, {LIUMING}, {XIAOXUE} and {XIAOMING} look down with wonder at long rows of terracotta warriors in a huge excavation hall."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Lưu Minh về nhà muộn",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "Evening, {LIUMING} comes in at the front door with a briefcase, tired; {YIXUE} meets him, a set dinner table behind. People right of centre."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Bàn chuyện đi chơi",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "Living room. {LIUMING} with an open travel book and {YIXUE} on the sofa, a blank map between them. People right of centre."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Đĩa táo và chuyến đi Tây An",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{YIXUE} shows {LIUMING} her phone with excitement, a plate of wet shiny apples on the table, a small city-wall bell tower appears in a thought cloud. Right of centre."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Nhất Tuyết gọi điện cho bạn",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{YIXUE} by a window on the phone, caring look; outside {LIUMING} gets back into his car. Right of centre."
+  },
+  {
+   "n": "w-huilai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố về, con chạy ra",
+   "use": "Từ 回来",
+   "p": "A father opens the front door, two children run towards him."
+  },
+  {
+   "n": "w-zheme",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con cá to thế này",
+   "use": "Từ 这么",
+   "p": "A boy stretches his arms wide to show how big a fish was, a friend is amazed."
+  },
+  {
+   "n": "w-wan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa làm xong bài",
+   "use": "Từ 完, ngữ pháp",
+   "p": "A student puts down the pen beside a finished stack of paper, arms up in relief."
+  },
+  {
+   "n": "w-yiqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cùng nhau đạp xe",
+   "use": "Từ 一起",
+   "p": "Two friends ride a tandem bicycle together, laughing."
+  },
+  {
+   "n": "w-chuqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy ra sân chơi",
+   "use": "Từ 出去",
+   "p": "Seen from inside a house, children run out through the open door into sunshine."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chống cằm nghĩ",
+   "use": "Ngữ pháp bài 2",
+   "p": "A woman rests her chin on her hand, a beach, a mountain and a city wall float in thought clouds."
+  },
+  {
+   "n": "w-xi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rửa xe đầy bọt",
+   "use": "Từ 洗, khởi động",
+   "p": "A person washes a foamy car with a hose, water splashes."
+  },
+  {
+   "n": "w-ziji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em bé tự mặc áo",
+   "use": "Từ 自己",
+   "p": "A toddler puts on a jacket alone in front of a mirror, proud."
+  },
+  {
+   "n": "w-na",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tay cầm cốc cà phê",
+   "use": "Từ 拿, khởi động",
+   "p": "A hand holds a plain takeaway coffee cup."
+  },
+  {
+   "n": "w-shou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bàn tay",
+   "use": "Từ 手",
+   "p": "Two open hands, palms up, close view."
+  },
+  {
+   "n": "w-weishenme",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em bé hỏi tại sao",
+   "use": "Từ 为什么",
+   "p": "A curious child tugs her father's sleeve and points at the moon in daylight."
+  },
+  {
+   "n": "w-bucuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giơ ngón cái",
+   "use": "Từ 不错, khởi động",
+   "p": "A man in a white shirt gives a thumbs-up with a satisfied smile."
+  },
+  {
+   "n": "w-kan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lướt xem ảnh du lịch",
+   "use": "Ngữ pháp bài 3",
+   "p": "Close view of a tablet with small travel photos of walls and towers, a finger scrolls, no writing."
+  },
+  {
+   "n": "w-song",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đưa con đến trường",
+   "use": "Từ 送",
+   "p": "A father waves goodbye to a child with a schoolbag at a school gate."
+  },
+  {
+   "n": "w-huiqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vẫy tay chào ra về",
+   "use": "Từ 回去",
+   "p": "A guest walks away down a path towards a far house and waves back, seen from the doorway."
+  },
+  {
+   "n": "w-mei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bảy buổi sáng giống nhau",
+   "use": "Từ 每",
+   "p": "Seven small panels in a row show the same boy brushing his teeth, sun rising in each."
+  },
+  {
+   "n": "w-lei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mệt bên máy tính",
+   "use": "Từ 累, khởi động",
+   "p": "A woman at a laptop late at night holds her forehead, eyes closed."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rửa táo dưới vòi nước",
+   "use": "Nhìn hình nói câu",
+   "p": "Two hands wash a red apple under a running tap, fruit bowl behind."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nằm dài trên ghế",
+   "use": "Nhìn hình nói câu",
+   "p": "A man in office clothes lies on a dark sofa in the evening, shoes still on."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đọc sách bên cốc cà phê",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman holds a thick open book, halfway through, a cup of coffee beside; pages show only soft grey lines."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà bày bàn cơm",
+   "use": "Nhìn hình nói câu",
+   "p": "A cheerful grandmother in an apron sets the last dish on a round table full of food."
+  },
+  {
+   "n": "d-bing",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Một chiến binh đất nung",
+   "use": "Xếp hàng động từ, trang mở đầu và trình chiếu",
+   "p": "One terracotta warrior of Xi’an stands facing the viewer, seen from head to feet, calm face, dark earth wall behind, filling a tall picture."
+  }
  ]
 }

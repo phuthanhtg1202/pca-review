@@ -7,7 +7,7 @@
    复习     match, breakfast at the café, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "liuming", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M7 17h28v12c0 9-6 13-14 13S7 38 7 29z"/><path class="p" d="M35 20c10-1 10 13-1 13M15 12q-4-4 0-8M25 12q-4-4 0-8" fill="none" stroke-width="4" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "我可以问吗？", title: "Em hỏi thêm được không?", say: "我可以问吗？" }, 2: { zh: "请给我…", title: "Bữa sáng ở quán", say: "请给我" }, 3: { zh: "太多了！", title: "Lấy một nửa thôi", say: "太多了！" }, 4: { zh: "请坐！", title: "Quán của lớp mình", say: "请坐！" }, big: { zh: "吃早饭", title: "Vào quán ăn sáng", sub: "Ôn cả bài 13", say: "吃早饭" } },
   plan: { 1: [["可以吗？", "Xin phép và hỏi thêm"], ["请给我", "Gọi đồ uống, gọi bữa sáng"], ["太多了", "Gọi món, bớt một nửa"], ["请坐", "Mở quán trong lớp, ba người một nhóm"]] },
   warm: { 1: [["assets/img/w-gei.webp", "给", "đưa cho"], ["assets/img/w-mianbao.webp", "面包", "bánh mì"], ["assets/img/w-wenti.webp", "问题", "câu hỏi"], ["assets/img/w-cha.webp", "茶", "trà"], ["assets/img/w-yiban.webp", "一半", "một nửa"], ["assets/img/w-qing.webp", "请", "xin mời"]] },

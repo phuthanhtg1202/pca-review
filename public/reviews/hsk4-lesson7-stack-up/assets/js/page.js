@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 7: a building site. Tap a block: the crane sets it on the tower and the worker stands higher */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const HAT = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M3 28C3 12 11 6 20 6s17 6 17 22z"/><path class="o" d="M1 29h38v5H1z"/><path class="t" d="M12 21l6 5 10-11" fill="none"/></svg>';
+  const HAT = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const site = (box) => { const bs = [...box.querySelectorAll("[data-k]")], bl = [...box.querySelectorAll(".bk")];
     const go = (i, quiet) => { const n = i + 1; bl.forEach((g, k) => g.classList.toggle("is-in", k <= i)); bs.forEach((b, k) => { b.setAttribute("aria-pressed", k === i); b.classList.toggle("is-in", k <= i); });
       $(".man", box).style.transform = `translateY(${-n * 74}px)`; $(".hook", box).style.transform = `translateY(${Math.max(0, 386 - n * 74)}px)`;

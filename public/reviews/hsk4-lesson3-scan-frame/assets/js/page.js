@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 3: a table of everyday things. Tap one: the scan frame glides there, a line sweeps, the phone reads a sentence */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PHONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="10" y="2" width="20" height="36" rx="4"/><rect class="l" x="13" y="6" width="14" height="25"/><path class="t" d="M16 18l3 4 6-8" fill="none"/></svg>';
+  const PHONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const table = (box) => { const f = $(".sf-t", box), bs = [...f.querySelectorAll("[data-thing]")], q = $(".qr", f);
     const tell = (z, v) => { $(".sf-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const put = (b) => { q.style.cssText = `left:${b.offsetLeft}px;top:${b.offsetTop}px;width:${b.offsetWidth}px;height:${b.offsetHeight}px`; };

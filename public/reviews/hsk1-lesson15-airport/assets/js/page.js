@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 15: one travel ticket. Choose where, how and when; the ticket says the sentence. The parts are luggage tags. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, T = U.trip, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), at = { to: 0, by: 0, at: 0 };
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 27l4-3 9 4 9-7L10 9l6-2 20 8 5-4q5-3 5 1-1 4-6 7L18 37l-6 1z"/><path class="p" d="M8 44h32" fill="none" stroke-width="4" stroke-linecap="round"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const row = (g, q, v) => `<div class="tk-r"><p>${zh(q)} <span>${v}</span></p><div>${T[g].map(([w, m], i) => `<button type="button" data-g="${g}" data-i="${i}" aria-pressed="${at[g] === i}" title="${esc(m)}">${zh(w)}</button>`).join("")}</div></div>`;
   return {
     names: {
@@ -22,7 +22,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
       both: () => `<section class="field on-main" data-part="both"><div class="wrap"><div class="h3"><h3><span lang="zh-CN">你爱吃什么？</span> Chọn hai món</h3></div><div class="bo"></div><div class="bo-t" aria-live="polite"></div></div></section>`,
     },
     wire: {
-      both(sec) { let two = [0, 2]; const draw = () => { $(".bo", sec).innerHTML = U.dishes.map(([w, m], i) => `<button type="button" data-f="${i}" aria-pressed="${two.includes(i)}">${U.food[i]}${zh(w)}<span>${esc(m)}</span></button>`).join(""); const s = two.length === 2 ? U.both(...two) : ""; $(".bo-t", sec).innerHTML = s ? `<button type="button" data-say="${s}">${zh(s)}</button><p>Tôi thích ăn ${esc(U.dishes[two[0]][1])}, cũng thích ăn ${esc(U.dishes[two[1]][1])}.</p>` : "<p>Chọn thêm một món nữa.</p>"; };
+      both(sec) { let two = [0, 2]; const draw = () => { $(".bo", sec).innerHTML = U.dishes.map(([w, m], i) => `<button type="button" data-f="${i}" aria-pressed="${two.includes(i)}">${U.food(i)}${zh(w)}<span>${esc(m)}</span></button>`).join(""); const s = two.length === 2 ? U.both(...two) : ""; $(".bo-t", sec).innerHTML = s ? `<button type="button" data-say="${s}">${zh(s)}</button><p>Tôi thích ăn ${esc(U.dishes[two[0]][1])}, cũng thích ăn ${esc(U.dishes[two[1]][1])}.</p>` : "<p>Chọn thêm một món nữa.</p>"; };
         sec.addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (!b) return; const i = +b.dataset.f; two = two.includes(i) ? two.filter((x) => x !== i) : [...two, i].slice(-2); draw(); if (two.length === 2) K.say(U.both(...two)); $(`[data-f="${i}"]`, sec).focus(); }); draw(); },
     },
   };

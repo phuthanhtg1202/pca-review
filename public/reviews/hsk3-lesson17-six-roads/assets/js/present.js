@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tian", endImage: "assets/img/hero.webp", endSay: "我要多向你学习！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="t" d="M17 4h6v34h-6z"/><path class="o" d="M3 8h25l9 9-9 9H3z"/><path class="l" d="M10 17h15" stroke-width="4" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "别再向前走了！", title: "Sợ gặp cô Lý", say: "别再向前走了！" }, 2: { zh: "怎么总看见你？", title: "Mặt trời mọc đằng Tây", say: "怎么总看见你？" }, 3: { zh: "去哪个国家？", title: "Đi du học ở đâu?", say: "去哪个国家？" }, 4: { zh: "以后想做什么？", title: "Sau này muốn làm gì?", say: "以后想做什么？" }, big: { zh: "我要多向你学习！", title: "Ôn cả bài", sub: "Ôn cả bài 17", say: "我要多向你学习！" } },
   plan: { 1: [["向认真的人学习", "Hướng về ai, học ai"], ["你不是喜欢玩电脑吗？", "Chẳng phải … sao?"], ["更没想好去哪儿", "Càng … hơn"], ["只有……，才……", "Chỉ có … mới …"]] },
   warm: { 1: [["assets/img/w-shengqi.webp", "生气", "tức giận"], ["assets/img/w-haipa.webp", "害怕", "sợ"], ["assets/img/w-tongyi.webp", "同意", "đồng ý"], ["assets/img/w-nanti.webp", "难题", "câu hỏi khó"], ["assets/img/w-rongyi.webp", "容易", "dễ"], ["assets/img/w-fangxiang.webp", "方向", "phương hướng"]] },

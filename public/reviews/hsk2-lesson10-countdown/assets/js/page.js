@@ -1,7 +1,7 @@
-/* HSK 2 Lesson 10: an open notebook. Move time from not yet to about to to done, the doodle follows. */
+/* HSK 2 Lesson 10: an open notebook. Move time from not yet to about to to done, the picture follows. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const TICK = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M5 8q18-4 36 0 3 17 0 34-18 3-36 0-3-17 0-34z"/><path class="p" d="M12 25l5-5 6 8L40 8l4 4-20 27z"/></svg>';
+  const TICK = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const WHEN = ["Chưa đâu", "Sắp rồi", "Xong rồi"];
   const page = (box) => { let e = 0, t = 1; const draw = () => { const x = U.events[e][2][t]; $(".nb-d", box).innerHTML = U.doodle(e, t); $(".nb-e", box).innerHTML = U.events.map((v, i) => `<button type="button" data-event="${i}" aria-pressed="${i === e}">${zh(v[0])}</button>`).join(""); $(".nb-w", box).innerHTML = WHEN.map((v, i) => `<button type="button" data-when="${i}" aria-pressed="${i === t}">${v}</button>`).join(""); $(".nb-l", box).innerHTML = `<button type="button" data-say="${x[0]}">${zh(x[0])}</button><p>${esc(x[1])}</p>`; };
     box.addEventListener("click", (ev) => { const a = ev.target.closest("[data-event]"), b = ev.target.closest("[data-when]"); if (!a && !b) return; if (a) { e = +a.dataset.event; t = 0; } else t = +b.dataset.when; draw(); $(a ? `[data-event="${e}"]` : `[data-when="${t}"]`, box).focus(); K.say(U.events[e][2][t][0]); }); draw(); };

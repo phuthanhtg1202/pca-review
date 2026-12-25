@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 2: one long road across the page. Tap a reason; the better way to travel drives in and says the sentence. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const TAXI = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M4 34V25q0-4 4-5l5-1 6-8q1-2 4-2h9q3 0 5 2l6 8q3 1 3 5v10z"/><path class="p" d="M17 19l4-6h4v6zM28 13h4l5 6h-9zM8 24h34v4H8z"/><circle cx="14" cy="35" r="5" fill="#0b2140"/><circle cx="36" cy="35" r="5" fill="#0b2140"/></svg>';
+  const TAXI = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const numbers = (n) => `<p class="nm-n">${n[0]}<sup>+</sup></p><button type="button" data-say="${n[1]}">${zh(n[1])}</button><p>${esc(n[2])}</p>`;
   return {
     names: {
@@ -14,8 +14,8 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
       <div class="rl-q"><div class="rl-b" role="group" aria-label="Chọn lý do">${U.ways.map((w, i) => `<button type="button" data-way="${i}">${zh(w[0])}<small>${esc(w[1])}</small></button>`).join("")}</div><div class="rl-s" aria-live="polite"></div></div><div class="rl-r"></div></div>`,
     start(root) {
       const R = $(".rl-r", root), draw = (i) => { const w = U.ways[i]; $(".rl-s", root).innerHTML = `<button type="button" data-say="${w[2]}">${zh(w[2])}</button><p>${esc(w[3])}</p>`; $$("[data-way]", root).forEach((b, k) => b.setAttribute("aria-pressed", k === i)); };
-      const go = (i, move) => { draw(i); R.innerHTML = U.road(U.ways[i][4], move ? -200 : 690); if (move) { const c = $(".rd-c", R); c.getBoundingClientRect(); c.style.transform = "translateX(690px)"; } };
-      root.addEventListener("click", (e) => { const b = e.target.closest("[data-way]"); if (b) { const w = U.ways[b.dataset.way]; go(+b.dataset.way, true); K.say([[w[0]], [w[2]]]); } }); go(0);
+      const go = (i) => { draw(i); R.innerHTML = U.road(U.ways[i][4]); };
+      root.addEventListener("click", (e) => { const b = e.target.closest("[data-way]"); if (b) { const w = U.ways[b.dataset.way]; go(+b.dataset.way); K.say([[w[0]], [w[2]]]); } }); go(0);
     },
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
     head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,

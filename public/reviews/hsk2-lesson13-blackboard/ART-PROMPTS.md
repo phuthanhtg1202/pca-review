@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 13: 我们爱上中文课
 
-22 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+23 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -181,4 +181,12 @@ Trang trí nhà đón năm mới. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Grandparents, parents and a child hang red paper cuttings in a living room. Soft chalk-pastel drawing on dark green paper: powdery strokes, smudged edges, glowing warm colours on a deep green ground, expressive original characters. Palette led by board green #2f4f41, chalk yellow #ffe27a, pink and sky blue, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; blackboards, books, cards and banners show only squiggles or stay blank.
+```
+
+## `d-liwu.webp` (1600 × 900)
+
+Bốn món quà: hoa, vở, cốc cà phê, sách. Dùng cho: Tặng quà: trang cắt theo từng món.
+
+```text
+One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a bunch of pink and orange flowers; a notebook with a blank cover; a coffee cup; a thick closed book with a blank cover. One plain light background behind all of them. Soft chalk-pastel drawing on dark green paper: powdery strokes, smudged edges, glowing warm colours on a deep green ground, expressive original characters. Palette led by board green #2f4f41, chalk yellow #ffe27a, pink and sky blue, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; blackboards, books, cards and banners show only squiggles or stay blank.
 ```

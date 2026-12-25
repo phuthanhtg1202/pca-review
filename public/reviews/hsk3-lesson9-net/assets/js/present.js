@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "liwen", endImage: "assets/img/hero.webp", endSay: "打不好没关系！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><circle class="o" cx="20" cy="20" r="18"/><path class="l" d="M6 9q12 11 0 22M34 9q-12 11 0 22"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "一起练球吧！", title: "Trả thẻ cho bạn", say: "一起练球吧！" }, 2: { zh: "打不好没关系！", title: "Rủ bạn đánh cầu lông", say: "打不好没关系！" }, 3: { zh: "越看越着急！", title: "Xem bóng đá", say: "越看越着急！" }, 4: { zh: "我最爱看奥运会！", title: "Kể về Olympic", say: "我最爱看奥运会！" }, big: { zh: "我们得分了！", title: "Ôn cả bài", sub: "Ôn cả bài 9", say: "我们得分了！" } },
   plan: { 1: [["为了运动会", "Để … thì …"], ["接得住，接不住", "Làm được hay không được"], ["越看越着急", "Càng … càng …"], ["奥运会", "Nghe kể về Thế vận hội"]] },
   warm: { 1: [["assets/img/w-qiuchang.webp", "球场", "sân bóng"], ["assets/img/w-wangqiu.webp", "网球", "quần vợt"], ["assets/img/w-defen.webp", "得分", "ghi điểm"], ["assets/img/w-yundonghui.webp", "运动会", "hội thao"], ["assets/img/w-bisai.webp", "比赛", "trận đấu"], ["assets/img/w-yundongyuan.webp", "运动员", "vận động viên"]] },

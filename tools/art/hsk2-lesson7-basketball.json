@@ -1,31 +1,278 @@
 {
- "unit": "hsk2-lesson7-basketball", "title": "HSK 2, Bài 7: 他篮球打得很好", "paper": "#c7d6ff", "ink": "#0a1f56",
+ "unit": "hsk2-lesson7-basketball",
+ "title": "HSK 2, Bài 7: 他篮球打得很好",
+ "paper": "#c7d6ff",
+ "ink": "#0a1f56",
  "style": "Dynamic sports-anime style cel shading: sharp ink outlines, strong perspective, two-tone shadows, floodlit colour, motion streaks, expressive original characters. Palette led by court blue #1746b8, ball orange #ff9142 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts and boards stay blank.",
- "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Áo bóng rổ để trơn, không số, không chữ."],
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Áo bóng rổ để trơn, không số, không chữ."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Thiên Trung úp rổ", "use": "Phần ôn tập, slide kết", "p": "{TIAN} in a plain white jersey leaps for a layup at an outdoor court at sunset, {ANNI} and classmates cheer behind."},
-  {"n": "scene-1", "s": [1920, 1080], "vi": "Vừa tan học đã chạy", "use": "Mở đầu và bài khóa 1", "p": "Classroom at the end of class: {TIAN} dashes to the door with a basketball under one arm, {ANNI} calls after him, surprised. Subject on the right two thirds."},
-  {"n": "scene-2", "s": [1920, 1080], "vi": "Vừa đi vừa nói chuyện", "use": "Mở đầu và bài khóa 2", "p": "{TIAN} and {ANNI} walk on campus, he spins a basketball on one finger, students play football on a field behind them."},
-  {"n": "scene-3", "s": [1920, 1080], "vi": "Nói chuyện chạy và bơi", "use": "Mở đầu và bài khóa 3", "p": "{ANNI} laughs and shakes her head beside a running track, {TIAN} jogs on the spot, a swimming pool shines behind a fence."},
-  {"n": "scene-4", "s": [1920, 1080], "vi": "Tập với bố từ bé", "use": "Mở đầu và bài khóa 4", "p": "A memory scene: a small boy who looks like a young {TIAN} runs in a park at sunrise beside his father, both in sportswear."},
-  {"n": "w-cong", "s": [1200, 900], "vi": "Bước ra từ nhà ga", "use": "Từ 从", "p": "A traveller with a suitcase walks out of a railway station gate towards us."},
-  {"n": "w-wang", "s": [1200, 900], "vi": "Chỉ về phía trước", "use": "Từ 往", "p": "A girl points straight ahead down a path, a boy looks that way."},
-  {"n": "w-pao", "s": [1200, 900], "vi": "Chạy ra khỏi lớp", "use": "Từ 跑, ngữ pháp", "p": "A boy with a school bag sprints out of a school door, legs in full stride."},
-  {"n": "w-da", "s": [1200, 900], "vi": "Vung vợt bóng bàn", "use": "Từ 打", "p": "A girl swings a table tennis bat, the ball flies off it."},
-  {"n": "w-lanqiu", "s": [1200, 900], "vi": "Quả bóng rổ", "use": "Từ 篮球, khởi động", "p": "A basketball on the floor of an outdoor court, a hoop blurred behind."},
-  {"n": "w-yundong", "s": [1200, 900], "vi": "Cả nhóm tập thể thao", "use": "Từ 运动", "p": "Four people exercise in a park: stretching, skipping rope, jogging, cycling."},
-  {"n": "w-ti", "s": [1200, 900], "vi": "Chân sút bóng", "use": "Từ 踢, ngữ pháp", "p": "Close-up of a football boot striking a ball, grass flies up."},
-  {"n": "w-zuqiu", "s": [1200, 900], "vi": "Quả bóng đá trên cỏ", "use": "Từ 足球, khởi động", "p": "A black and white football on a white line on grass."},
-  {"n": "w-qiu", "s": [1200, 900], "vi": "Nhiều loại bóng", "use": "Từ 球", "p": "A tennis ball, a volleyball, a table tennis ball and a rugby ball in a net bag."},
-  {"n": "w-de", "s": [1200, 900], "vi": "Hát hay, giơ ngón cái", "use": "Từ 得", "p": "A boy sings into a microphone, three listeners hold up big thumbs."},
-  {"n": "w-paobu", "s": [1200, 900], "vi": "Chạy bộ trên đường", "use": "Từ 跑步, khởi động", "p": "A man jogs along a road in the morning, side view."},
-  {"n": "w-youyong", "s": [1200, 900], "vi": "Bơi trong hồ", "use": "Từ 游泳, khởi động, ngữ pháp", "p": "A swimmer in cap and goggles does the front crawl in a lane."},
-  {"n": "w-you", "s": [1200, 900], "vi": "Cá bơi thành đàn", "use": "Từ 游", "p": "A school of small fish darts through clear water."},
-  {"n": "w-aihao", "s": [1200, 900], "vi": "Góc sở thích", "use": "Từ 爱好", "p": "A bedroom corner with a guitar, a camera, paints, a football and a stack of books."},
-  {"n": "w-kaishi", "s": [1200, 900], "vi": "Vạch xuất phát", "use": "Từ 开始", "p": "Runners crouch at the starting line, a starter raises a flag."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Khoe tranh hoa", "use": "Nhìn hình nói câu", "p": "A smiling woman painter holds up her canvas of red poppies in a studio."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Bé gái với phao bơi", "use": "Nhìn hình nói câu", "p": "A little girl in goggles floats in a pool with a ring."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Các cụ đàn hát", "use": "Nhìn hình nói câu", "p": "Four elderly Chinese friends sing and play the pipa in a garden."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Chỉ đường trên đồi", "use": "Nhìn hình nói câu", "p": "A woman on a green hill points far ahead, seen from behind."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Thiên Trung úp rổ",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TIAN} in a plain white jersey leaps for a layup at an outdoor court at sunset, {ANNI} and classmates cheer behind."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Vừa tan học đã chạy",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "Classroom at the end of class: {TIAN} dashes to the door with a basketball under one arm, {ANNI} calls after him, surprised. Subject on the right two thirds."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Vừa đi vừa nói chuyện",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{TIAN} and {ANNI} walk on campus, he spins a basketball on one finger, students play football on a field behind them."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nói chuyện chạy và bơi",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{ANNI} laughs and shakes her head beside a running track, {TIAN} jogs on the spot, a swimming pool shines behind a fence."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tập với bố từ bé",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A memory scene: a small boy who looks like a young {TIAN} runs in a park at sunrise beside his father, both in sportswear."
+  },
+  {
+   "n": "w-cong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bước ra từ nhà ga",
+   "use": "Từ 从",
+   "p": "A traveller with a suitcase walks out of a railway station gate towards us."
+  },
+  {
+   "n": "w-wang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ về phía trước",
+   "use": "Từ 往",
+   "p": "A girl points straight ahead down a path, a boy looks that way."
+  },
+  {
+   "n": "w-pao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy ra khỏi lớp",
+   "use": "Từ 跑, ngữ pháp",
+   "p": "A boy with a school bag sprints out of a school door, legs in full stride."
+  },
+  {
+   "n": "w-da",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vung vợt bóng bàn",
+   "use": "Từ 打",
+   "p": "A girl swings a table tennis bat, the ball flies off it."
+  },
+  {
+   "n": "w-lanqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả bóng rổ",
+   "use": "Từ 篮球, khởi động",
+   "p": "A basketball on the floor of an outdoor court, a hoop blurred behind."
+  },
+  {
+   "n": "w-yundong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhóm tập thể thao",
+   "use": "Từ 运动",
+   "p": "Four people exercise in a park: stretching, skipping rope, jogging, cycling."
+  },
+  {
+   "n": "w-ti",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chân sút bóng",
+   "use": "Từ 踢, ngữ pháp",
+   "p": "Close-up of a football boot striking a ball, grass flies up."
+  },
+  {
+   "n": "w-zuqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả bóng đá trên cỏ",
+   "use": "Từ 足球, khởi động",
+   "p": "A black and white football on a white line on grass."
+  },
+  {
+   "n": "w-qiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều loại bóng",
+   "use": "Từ 球",
+   "p": "A tennis ball, a volleyball, a table tennis ball and a rugby ball in a net bag."
+  },
+  {
+   "n": "w-de",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hát hay, giơ ngón cái",
+   "use": "Từ 得",
+   "p": "A boy sings into a microphone, three listeners hold up big thumbs."
+  },
+  {
+   "n": "w-paobu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy bộ trên đường",
+   "use": "Từ 跑步, khởi động",
+   "p": "A man jogs along a road in the morning, side view."
+  },
+  {
+   "n": "w-youyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bơi trong hồ",
+   "use": "Từ 游泳, khởi động, ngữ pháp",
+   "p": "A swimmer in cap and goggles does the front crawl in a lane."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cá bơi thành đàn",
+   "use": "Từ 游",
+   "p": "A school of small fish darts through clear water."
+  },
+  {
+   "n": "w-aihao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Góc sở thích",
+   "use": "Từ 爱好",
+   "p": "A bedroom corner with a guitar, a camera, paints, a football and a stack of books."
+  },
+  {
+   "n": "w-kaishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vạch xuất phát",
+   "use": "Từ 开始",
+   "p": "Runners crouch at the starting line, a starter raises a flag."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoe tranh hoa",
+   "use": "Nhìn hình nói câu",
+   "p": "A smiling woman painter holds up her canvas of red poppies in a studio."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bé gái với phao bơi",
+   "use": "Nhìn hình nói câu",
+   "p": "A little girl in goggles floats in a pool with a ring."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các cụ đàn hát",
+   "use": "Nhìn hình nói câu",
+   "p": "Four elderly Chinese friends sing and play the pipa in a garden."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ đường trên đồi",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman on a green hill points far ahead, seen from behind."
+  },
+  {
+   "n": "d-lanqiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ném bóng rổ",
+   "use": "Trang mở đầu và trình chiếu: 打篮球",
+   "p": "A teenage boy in an orange vest jumps and throws a basketball at the hoop on an outdoor court, the ball in the air."
+  },
+  {
+   "n": "d-kan",
+   "s": [
+    1600,
+    900
+   ],
+   "vi": "Ba người xem: hay quá, tạm được, không hay",
+   "use": "Người xem phản ứng: 很好, 还可以, 不太好",
+   "p": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl cheers with both arms up, big smile, chest up; a boy tilts one flat hand from side to side, half smile, chest up; a boy hides his eyes behind one hand, chest up. One plain light background behind all of them.",
+   "row": [
+    "rất hay",
+    "tạm được",
+    "không hay"
+   ]
+  }
  ]
 }

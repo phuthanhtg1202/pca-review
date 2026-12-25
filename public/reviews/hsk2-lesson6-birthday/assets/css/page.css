@@ -23,3 +23,4 @@ h1, h2, h3, h4 { font-weight: 700; }
   .bd-b { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr 118px; gap: 8px; } .bd-s { grid-template-columns: repeat(3, 1fr); order: -2; margin-top: 14px; } .bd-k { grid-template-columns: 1fr 1fr; order: -1; gap: 6px; } .bd-s, .bd-k { align-self: start; } .bd-b button { padding: 2px 2px 6px; font-size: 1.300rem; min-height: 56px; border-radius: 18px 18px 18px 5px; } .ck { height: 200px; min-height: 0; } .bd-b .bd-l { grid-column: 1; } .bd-b .bd-l button { font-size: 1.450rem; } .field .bd-b { padding: 14px 12px 0; } .field .ck { height: 260px; }
   .l-head img { height: 40vh; }
 }
+.ck { width: auto; max-width: 100%; margin-inline: auto; } .bd-c { display: grid; align-items: end; } .ck.is-1 { scale: .5; transform-origin: 50% 100%; } .ck { transform-origin: 50% 100%; margin-bottom: 10px; }

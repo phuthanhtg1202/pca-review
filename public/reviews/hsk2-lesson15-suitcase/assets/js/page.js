@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 15: a big suitcase. Tap a city to stick one more label on it. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const TAG = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M9 12h30q6 0 6 6v20q0 6-6 6H9q-6 0-6-6V18q0-6 6-6z"/><path class="h" d="M16 12V8q0-4 4-4h8q4 0 4 4v4" fill="none" stroke-width="4"/><circle class="p" cx="24" cy="28" r="9"/></svg>';
+  const TAG = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const bag = (box) => { const n = [2, 1, 0, 1]; let at = 0; const draw = () => { const s = U.been(at, n[at]);
       $(".sc-l", box).innerHTML = `<button type="button" data-say="${s[0]}">${zh(s[0])}</button><p>${esc(s[1])}</p>`;
       $(".sc-b", box).innerHTML = U.cities.map((c, i) => `<button type="button" data-city="${i}" aria-label="${esc(c[1])}, ${n[i]} lần"${i === at ? ' class="is-on"' : ""}><span class="lbs">${[0, 1, 2].map((k) => (k < n[i] ? U.label(i) : '<i class="no"></i>')).join("")}</span><b>${zh(c[0])}</b></button>`).join(""); };

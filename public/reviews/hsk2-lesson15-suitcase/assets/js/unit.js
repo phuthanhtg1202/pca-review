@@ -215,12 +215,6 @@
   U.been = (c, n) => (n ? [`我去过${N[n]}${U.cities[c][0]}。`, `Mình đã đi ${U.cities[c][1]} ${V[n]}.`] : [`我没去过${U.cities[c][0]}。`, `Mình chưa đi ${U.cities[c][1]} bao giờ.`]);
   U.act = (a, n) => { const [v, o, vi, pre] = U.acts[a]; const p = pre ? [v, o, N[n]] : [v, N[n], o]; return { parts: p, at: pre ? 2 : 1, zh: `我${p.join("")}。`, vi: `Mình đã ${vi} ${V[n]}.` }; };
   U.extraSay = [...U.cities.flatMap((_, c) => [0, 1, 2, 3].map((n) => U.been(c, n)[0])), ...U.acts.flatMap((_, a) => [1, 2, 3].map((n) => U.act(a, n).zh)), "再去一次！", "再吃一次！", "有一年了！", "好像小鸟！", "你去过几次？"];
-  const K = "#2a2338";
-  /* each city has its own label shape and landmark */
-  U.label = (c) => `<svg class="lb" viewBox="-80 -80 160 160" aria-hidden="true">${[
-    `<circle r="76" fill="#fff"/><circle r="69" fill="#ff6f59"/><path d="M-69 0A69 69 0 0 0 69 0z" fill="#ffd84d"/><path d="M-50 28h100v10H-50zM-42 16h84v12h-84z" fill="#fff"/><path d="M-26-6h52v22h-52z" fill="${K}"/><path d="M-10-2h20v18h-20z" fill="#fff"/><path d="M-40-6Q-14-12-12-24h24q2 12 26 18z" fill="#2d6fd2"/><path d="M-28-24q18-5 20-15h16q2 10 20 15z" fill="#2d6fd2"/><path d="M-18-39q14-6 18-19 4 13 18 19z" fill="#2d6fd2"/><circle cy="-60" r="5" fill="#ffd84d"/>`,
-    `<path d="M0-78L68-39V39L0 78-68 39V-39z" fill="#fff"/><path d="M0-69L60-34.500V34.500L0 69-60 34.500V-34.500z" fill="#5b4bd6"/><path d="M-60 26L0 60.500 60 26v8.500L0 69-60 34.500z" fill="#8ee3c8"/><path d="M-3-62h6v24h-6z" fill="#fff"/><circle cy="-32" r="9" fill="#ff9fc2"/><path d="M-4-24h8V30h-8z" fill="#fff"/><circle cy="14" r="18" fill="#ff9fc2"/><path d="M-8 28L-22 50M8 28L22 50M0 30v22" stroke="#fff" stroke-width="6"/><path d="M-46 26V2h15v36zM46 26V-8H32v46z" fill="#ffd84d"/>`,
-    `<path d="M-68-72H68V72H-68z" fill="#fff"/><path d="M-60-64H60V64H-60z" fill="#ffd84d"/><path d="M-60 40H60v24H-60z" fill="#d9572f"/><path d="M-30 14h60v28h-60zM-24-8h48v18h-48zM-18-28h36v16h-36z" fill="#a5482c"/><path d="M-40 14h80l-8-7h-64zM-33-8h66l-7-7h-52zM-26-28h52L0-50z" fill="${K}"/><path d="M-7 24h14v18H-7z" fill="#ffd84d"/><circle cx="40" cy="-44" r="11" fill="#d9572f"/>`,
-    `<path d="M-72-56Q0-86 72-56V56Q0 86-72 56z" fill="#fff"/><path d="M-64-50Q0-76 64-50V50Q0 76-64 50z" fill="#ff9fc2"/><path d="M-6-58h12L10-8h-20zM-14-4h28l8 26h-44zM-26 27h52l14 34H20Q14 40 0 40t-20 21h-20z" fill="${K}"/><path d="M36-40q10-10 18 0 8 12-18 26-26-14-18-26 8-10 18 0z" transform="translate(12 6) scale(.62)" fill="#fff"/>`,
-  ][c]}</svg>`;
+  /* one round sticker for each city */
+  U.label = (c) => PCA_PIC(["d-beijing", "d-shanghai", "d-xian", "d-faguo"][c], 160, 160, { cls: "lb" });
 })();

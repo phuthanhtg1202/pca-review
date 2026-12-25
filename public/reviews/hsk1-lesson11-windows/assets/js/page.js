@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 11: an apartment house at night. Tapping a window switches the light on and says what the person is doing; the parts are windows too. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id); let on = 0; const lit = new Set([0]);
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><rect class="o" x="7" y="5" width="34" height="38" rx="3"/><path class="p" d="M24 5v38M7 22h34" stroke-width="4"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const win = (i, cls, attr) => `<button type="button" ${attr}="${i}" class="wn ${cls}" aria-label="Ô cửa ${i + 1}">${U.room(U.rooms[i][0])}</button>`;
   return {
     names: {

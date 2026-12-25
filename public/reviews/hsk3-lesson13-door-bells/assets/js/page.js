@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 13: a red street wall with six front doors. Knock: the door opens on somebody doing two things at once */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const BELL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="7" y="2" width="26" height="36" rx="13"/><circle class="l" cx="20" cy="20" r="8"/><circle class="t" cx="20" cy="20" r="4"/></svg>';
+  const BELL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const street = (box) => { const doors = [...box.querySelectorAll("[data-door]")], tell = (z, v) => { $(".st-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const open = (i, say) => { doors.forEach((d, n) => d.setAttribute("aria-pressed", n === i)); tell(U.both(U.doors[i]), U.doors[i][3]); if (say) K.say(U.both(U.doors[i])); };
     box.addEventListener("click", (e) => { const d = e.target.closest("[data-door]"); if (d) open(+d.dataset.door, true); }); tell("有人在家吗？", "Có ai ở nhà không?"); };

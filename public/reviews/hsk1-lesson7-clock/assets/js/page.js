@@ -3,7 +3,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), CLOCKS = { review: [20, 0], games: [21, 0], bank: [22, 0] }, at = (p) => (lesson(p) || {}).clock || CLOCKS[p.id];
   const hm = ([h, m]) => `${h}:${String(m).padStart(2, "0")}`; let T = 8 * 60 + 40;
   const SKY = { "早上": ["#ffd9a8", "sáng sớm"], "上午": ["#bfe3f7", "buổi sáng"], "中午": ["#8fd0f5", "buổi trưa"], "下午": ["#ffcf6b", "buổi chiều"], "晚上": ["#1b1f4a", "buổi tối"] };
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="20"/><path class="p" d="M15 25l6 6 12-13" fill="none" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   return {
     names: {
       review: { time: "复习", zh: "晚上好", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi đi qua sáu lúc trong một ngày."] },

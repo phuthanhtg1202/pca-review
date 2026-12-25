@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 10: a messy study corner. Pick a thing, touch a place, say 把 */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PEN = '<svg class="flower" viewBox="0 0 60 34" aria-hidden="true"><path class="o" d="M2 9h40v16H2z"/><path class="l" d="M42 9l16 8-16 8z"/><path class="t" d="M52 14l6 3-6 3z"/></svg>';
+  const PEN = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const room = (box, start) => { let t = 0; const at = [...start]; $(".td-c", box).insertAdjacentHTML("afterbegin", U.room(at));
     const mark = () => { box.querySelectorAll("[data-pick]").forEach((b, i) => b.setAttribute("aria-pressed", i === t)); box.querySelectorAll(".th").forEach((g, i) => g.classList.toggle("is-on", i === t)); };
     const tell = (m) => { $(".td-s", box).innerHTML = `<button type="button" data-say="${m[0]}">${zh(m[0])}</button><p>${esc(m[1])}</p>`; };

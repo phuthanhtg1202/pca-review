@@ -1,12 +1,12 @@
 /* HSK 2 Lesson 5: a house cut open. Choose where you stand, call your friend; 来 or 去 depends on you. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const DOOR = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M24 3l21 18h-5v24H8V21H3z"/><path class="p" d="M18 45V27h12v18z"/><circle cx="27" cy="36" r="1.800" fill="#17330f"/></svg>';
-  const house = (box) => { let s = 1, c = 2;
-    const text = () => { const C = U.spots[s][1]; $(".hc-s", box).innerHTML = U.spots.map((x, i) => `<button type="button" data-spot="${i}" aria-pressed="${i === s}">${esc(x[0])}</button>`).join(""); $(".hc-w", box).innerHTML = C.map((x, i) => `<button type="button" data-call="${i}" aria-pressed="${i === c}">${zh(x[0])}</button>`).join(""); $(".hc-l", box).innerHTML = c < 0 ? "<p>Giờ gọi bạn đi!</p>" : `<button type="button" data-say="${U.call(C[c][0])}">${zh(U.call(C[c][0]))}</button><p>${esc(C[c][1])}</p>`; };
-    const draw = () => { $(".hc-h", box).innerHTML = U.house(s, U.spots[s][1][Math.max(c, 0)][c < 0 ? 2 : 3]); text(); };
-    box.addEventListener("click", (e) => { const a = e.target.closest("[data-spot]"), b = e.target.closest("[data-call]"); if (a) { s = +a.dataset.spot; c = -1; draw(); $(`button[data-spot="${s}"]`, box).focus(); } if (b) { c = +b.dataset.call; const x = U.spots[s][1][c]; text(); U.go(box, x[2], x[3]); K.say(U.call(x[0])); $(`[data-call="${c}"]`, box).focus(); } }); draw(); };
-  const ctl = '<p class="hc-q">Mình đứng ở đâu?</p><div class="hc-s" role="group" aria-label="Chỗ mình đứng"></div><p class="hc-q">Gọi bạn áo xanh:</p><div class="hc-w" role="group" aria-label="Lời gọi"></div><div class="hc-l" aria-live="polite"></div>';
+  const DOOR = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
+  const house = (box) => { let s = 1, c = 0;
+    const text = () => { const C = U.spots[s][1]; $(".hc-s", box).innerHTML = U.spots.map((x, i) => `<button type="button" data-spot="${i}" aria-pressed="${i === s}">${esc(x[0])}</button>`).join(""); $(".hc-w", box).innerHTML = C.map((x, i) => `<button type="button" data-call="${i}" aria-pressed="${i === c}">${zh(x[0])}</button>`).join(""); $(".hc-l", box).innerHTML = `<button type="button" data-say="${U.call(C[c][0])}">${zh(U.call(C[c][0]))}</button><p>${esc(C[c][1])}</p>`; };
+    const draw = () => { $(".hc-h", box).innerHTML = U.house(s, c); text(); };
+    box.addEventListener("click", (e) => { const a = e.target.closest("[data-spot]"), b = e.target.closest("[data-call]"); if (a) { s = +a.dataset.spot; c = 0; draw(); K.say(U.call(U.spots[s][1][0][0])); $(`button[data-spot="${s}"]`, box).focus(); } if (b) { c = +b.dataset.call; const x = U.spots[s][1][c]; draw(); K.say(U.call(x[0])); $(`[data-call="${c}"]`, box).focus(); } }); draw(); };
+  const ctl = '<p class="hc-q">Mình đứng ở đâu?</p><div class="hc-s" role="group" aria-label="Chỗ mình đứng"></div><p class="hc-q">Gọi bạn:</p><div class="hc-w" role="group" aria-label="Lời gọi"></div><div class="hc-l" aria-live="polite"></div>';
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi đi làm khách một buổi."] },

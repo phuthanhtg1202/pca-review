@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 4: a tent hotel on the grassland. What is out there tonight? */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SHEEP = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M20 40v-16q-7-1-7-7 0-7 9-6 6-7 14-3 9 0 8 8 5 8-5 10v14h-5V28h-5v12z"/><path class="p" d="M8 14q-6 0-6 5 0 6 7 6 6-1 6-6-1-5-7-5z"/></svg>';
+  const SHEEP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const night = (box) => { let s = [1, 0, 0, 1]; const draw = (say) => { const w = U.see(s);
       $(".gl-s", box).innerHTML = `<button type="button" data-say="${w[0]}">${zh(w[0])}</button><p>${esc(w[1])}</p>`;
       const v = $(".gl-v", box); if (!v.firstChild) v.innerHTML = U.view(s); else v.querySelectorAll(".m, .a").forEach((g) => { const i = g.matches(".m") ? 3 : [...v.querySelectorAll(".a")].indexOf(g); g.classList.toggle("is-away", !s[i]); });

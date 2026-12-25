@@ -213,15 +213,6 @@
   const U = window.PCA_UNIT;
   U.buy = (i, c) => `我想买这${U.items[i][1]}${U.colors[c][0]}的${U.items[i][0]}。`; U.buyVi = (i, c) => `Con muốn mua ${U.items[i][2]} màu ${U.colors[c][1]} này.`; U.short = (c) => `我想买${U.colors[c][0]}的。`;
   U.extraSay = [...U.items.flatMap((_, i) => U.colors.map((__, c) => U.buy(i, c))), ...U.colors.map((_, c) => U.short(c)), ...U.why.map((w) => w[0] + w[2]), ...U.why.map((w) => w[0])];
-  /* Xiaoxue in the mirror: st = [trousers, top, bag] as colour numbers */
-  U.doll = (st) => { const [p, t, b] = st.map((c) => U.colors[c][2]), L = "#3a0716"; return `<svg class="doll" viewBox="0 0 380 660" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><ellipse cx="190" cy="640" rx="120" ry="12" fill="#3a0716" opacity=".18"/>
-    <g data-item="2" class="d-b"><path d="M96 232q-34 10-34 60v92q0 26 26 26h40V226z" fill="${b}" stroke="${L}" stroke-width="5" stroke-linejoin="round"/><path d="M66 330h44v50H66z" fill="${b}" stroke="${L}" stroke-width="4"/></g>
-    <path d="M258 96q44 20 34 96-6 34-24 46-4-60-24-90z" fill="#2a1714"/><path d="M170 160h40v50h-40z" fill="#f0c39c"/>
-    <path d="M112 372l-8 40q8 16 20 4l10-40zM268 372l8 40q-8 16-20 4l-10-40z" fill="#f0c39c"/>
-    <path d="M142 612l-4 22h-24q-14 0-10-12l20-14zM238 612l4 22h24q14 0 10-12l-20-14z" fill="#fff" stroke="${L}" stroke-width="5" stroke-linejoin="round"/>
-    <g data-item="0" class="d-p"><path d="M132 382h116l14 230h-52l-20-160-20 160h-52z" fill="${p}" stroke="${L}" stroke-width="5" stroke-linejoin="round"/><path d="M190 402v46M150 396q-2 18-16 20M230 396q2 18 16 20" stroke="${st[0] === 3 ? "#8d8596" : L}" stroke-width="3.500" fill="none"/></g>
-    <g data-item="1" class="d-t"><path d="M152 204l38 18 38-18q34 6 42 38l14 134-36 6-8-74v84H140v-84l-8 74-36-6 14-134q8-32 42-38z" fill="${t}" stroke="${L}" stroke-width="5" stroke-linejoin="round"/><path d="M152 204q38 44 76 0" fill="none" stroke="${st[1] === 3 ? "#8d8596" : L}" stroke-width="4"/><path d="M190 300l8 16 18 3-13 12 3 18-16-8-16 8 3-18-13-12 18-3z" fill="${st[1] === 1 ? "#ffc9d2" : "#fff"}"/></g>
-    <path d="M124 218q-8 80 2 128M256 218q8 80-2 128" stroke="${b}" stroke-width="13" fill="none"/><path d="M118 218q-8 80 2 128M131 218q-8 80 2 128M249 218q8 80-2 128M262 218q8 80-2 128" stroke="${L}" stroke-width="3" fill="none"/>
-    <path d="M128 108q0-70 62-70t62 70q0 72-62 76-62-4-62-76z" fill="#f7d2b0"/><path d="M120 120q-14-96 70-98 84 2 72 98-10-44-40-54-50 30-92 18-6 14-10 36z" fill="#2a1714"/><path d="M254 74q24-6 24 14t-24 14z" fill="#cf1f36"/>
-    <ellipse cx="165" cy="118" rx="6" ry="8.500" fill="#2a1714"/><ellipse cx="215" cy="118" rx="6" ry="8.500" fill="#2a1714"/><path d="M152 101q12-7 23-1M205 100q12-6 23 1" stroke="#2a1714" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M172 146q18 18 36 0-18 5-36 0z" fill="#a8103a"/><circle cx="150" cy="138" r="9" fill="#f3a693" opacity=".7"/><circle cx="230" cy="138" r="9" fill="#f3a693" opacity=".7"/></svg>`; };
+  /* what hangs in the mirror: st = [trousers, top, bag] as colour numbers; each picture holds the four colours in a row */
+  U.doll = (st) => `<div class="doll">${["d-kuzi", "d-yifu", "d-shubao"].map((n, i) => `<div data-item="${i}">${PCA_PIC(n, 300, 340, { n: 4, i: st[i] })}</div>`).join("")}</div>`;
 })();

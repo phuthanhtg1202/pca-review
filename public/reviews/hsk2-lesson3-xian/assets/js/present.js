@@ -6,7 +6,7 @@
    复习    hidden pictures, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "yixue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M8 24Q6 6 24 6q3-7 9-4 4 3 0 8 9 5 7 16-2 18-16 20Q10 44 8 24z"/><path class="p" d="M12 24q2-9 12-9t12 9q-1 14-12 17-11-3-12-17z"/><path d="M17 25h4M27 25h4M20 34q4-3 8 0" stroke="#2a120a" stroke-width="2.500" fill="none" stroke-linecap="round"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "菜都做好了", title: "Xong hay chưa?", say: "菜都做好了" }, 2: { zh: "再想一想", title: "Nghĩ thêm xem đi đâu", say: "再想一想" }, 3: { zh: "去西安", title: "Đi Tây An thì sao?", say: "去西安" }, 4: { zh: "他每天都很累", title: "Ngày nào cũng mệt", say: "他每天都很累" }, big: { zh: "一起去西安！", title: "Cả lớp cùng đi Tây An", sub: "Ôn cả bài 3", say: "一起去西安！" } },
   plan: { 1: [["菜都做好了", "Nói kết quả: 做完, 做好, 来晚"], ["再想一想", "Lặp động từ cho câu nhẹ hơn"], ["去西安", "Kể đã xem qua: 看了看"], ["每天都很累", "Nghe một cuộc điện thoại kể chuyện"]] },
   warm: { 1: [["assets/img/w-xi.webp", "洗", "rửa, giặt"], ["assets/img/w-lei.webp", "累", "mệt"], ["assets/img/w-na.webp", "拿", "cầm, lấy"], ["assets/img/w-bucuo.webp", "不错", "khá tốt"]] },

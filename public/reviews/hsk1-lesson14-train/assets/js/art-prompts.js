@@ -348,5 +348,65 @@ window.PCA_ART = [
 "vi": "Lớp ồn ào, cô nhắc",
 "use": "Nhìn hình nói câu",
 "t": "A noisy class of students talking and waving, the teacher in front raises her hand for silence. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-film",
+"s": [
+1200,
+900
+],
+"vi": "Xem phim trên tàu",
+"use": "Trang mở đầu và trình chiếu: 看电影",
+"t": "A man with earphones watches a film on a tablet, light on his face, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-nap",
+"s": [
+1200,
+900
+],
+"vi": "Ngủ trên tàu",
+"use": "Trang mở đầu và trình chiếu: 睡觉",
+"t": "A girl sleeps with her head against the glass, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-book",
+"s": [
+1200,
+900
+],
+"vi": "Đọc sách trên tàu",
+"use": "Trang mở đầu và trình chiếu: 看书",
+"t": "A young man reads a thick book, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-write",
+"s": [
+1200,
+900
+],
+"vi": "Viết chữ trên tàu",
+"use": "Trang mở đầu và trình chiếu: 写汉字",
+"t": "A girl writes in a squared notebook on the little table, blank squares, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-eat",
+"s": [
+1200,
+900
+],
+"vi": "Ăn táo trên tàu",
+"use": "Trang mở đầu và trình chiếu: 吃苹果",
+"t": "A red-haired boy bites into a red apple, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
+},
+{
+"n": "p-talk",
+"s": [
+1200,
+900
+],
+"vi": "Nói chuyện trên tàu",
+"use": "Trang mở đầu và trình chiếu: 说话",
+"t": "A woman talks and waves her hands, her friend beside her listens, in a seat by the window of a modern train, seen from the front, chest up. Clean travel-poster illustration with flat shapes, crisp edges and a light printed grain, wide spring landscapes, strong daylight, original character design. Palette led by bright blue #2a56d6, fresh green #c9ec6a and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, signs, tickets and screens stay blank."
 }
 ];

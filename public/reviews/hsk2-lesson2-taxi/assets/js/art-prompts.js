@@ -258,5 +258,25 @@ window.PCA_ART = [
 "vi": "Cô giáo trẻ trước lớp",
 "use": "Nhìn hình nói câu",
 "t": "A young smiling teacher in front of small children seen from behind. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-zou",
+"s": [
+1200,
+900
+],
+"vi": "Hai bạn đi bộ",
+"use": "Trang mở đầu và trình chiếu: 走过去",
+"t": "Two friends walk along a leafy city pavement towards a university gate far ahead. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-yu",
+"s": [
+1200,
+900
+],
+"vi": "Mưa, ở lại trong nhà",
+"use": "Trang mở đầu và trình chiếu: 今天有雨",
+"t": "A rainy city street seen from a hotel entrance, two friends stand dry inside with a closed umbrella and look out. Modern Chinese travel-poster illustration: flat layered shapes with fine screen-print grain, strong diagonal compositions, long clean shadows, expressive original characters. Palette led by taxi yellow #ffd21f, navy #123a6b and brick red #e2482d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, tickets and screens stay blank."
 }
 ];

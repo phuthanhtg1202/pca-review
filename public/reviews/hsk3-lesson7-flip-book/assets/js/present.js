@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => '<i class="rings" aria-hidden="true"></i>', me: "liuming", endImage: "assets/img/hero.webp", endSay: "甜极了！",
-  badge: '<svg class="flower" viewBox="0 0 48 40" aria-hidden="true"><path class="o" d="M2 8a22 22 0 0044 0z"/><path class="l" d="M6 8a18 18 0 0036 0z"/><path class="p" d="M9 8a15 15 0 0030 0z"/><path class="c" d="M17 12h3v5h-3zM28 12h3v5h-3zM23 16h3v5h-3z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "走着去吧！", title: "Mua xe đạp mới", say: "走着去吧！" }, 2: { zh: "哪个更好看？", title: "Váy hay quần soóc?", say: "哪个更好看？" }, 3: { zh: "甜极了！", title: "Mua dưa hấu", say: "甜极了！" }, 4: { zh: "又便宜又方便！", title: "Chọn tivi mới", say: "又便宜又方便！" }, big: { zh: "买二送一！", title: "Ôn cả bài", sub: "Ôn cả bài 7", say: "买二送一！" } },
   plan: { 1: [["走着去", "Vừa ở dáng này vừa làm việc kia"], ["不比短裤贵多少", "Chẳng hơn bao nhiêu"], ["甜极了", "Khen hết mức"], ["不但……而且……", "Không những … mà còn …"]] },
   kinds: {

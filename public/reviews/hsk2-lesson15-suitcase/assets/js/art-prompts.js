@@ -198,5 +198,45 @@ window.PCA_ART = [
 "vi": "Đá bóng",
 "use": "Nhìn hình nói câu",
 "t": "Boys in white shirts chase a football on a green pitch. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes."
+},
+{
+"n": "d-beijing",
+"s": [
+1000,
+1000
+],
+"vi": "Nhãn Bắc Kinh",
+"use": "Nhãn dán tròn trên vali",
+"t": "The Great Wall near Beijing winding over green hills. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes."
+},
+{
+"n": "d-shanghai",
+"s": [
+1000,
+1000
+],
+"vi": "Nhãn Thượng Hải",
+"use": "Nhãn dán tròn trên vali",
+"t": "The Oriental Pearl Tower of Shanghai at dusk. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes."
+},
+{
+"n": "d-xian",
+"s": [
+1000,
+1000
+],
+"vi": "Nhãn Tây An",
+"use": "Nhãn dán tròn trên vali",
+"t": "A terracotta warrior of Xi’an, chest up. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes."
+},
+{
+"n": "d-faguo",
+"s": [
+1000,
+1000
+],
+"vi": "Nhãn nước Pháp",
+"use": "Nhãn dán tròn trên vali",
+"t": "The Eiffel Tower in Paris with a blue sky. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes."
 }
 ];

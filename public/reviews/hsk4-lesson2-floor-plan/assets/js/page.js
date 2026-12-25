@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 2: a flat to let, seen from above. Tap a room: its furniture takes colour and the room says what it has */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SOFA = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M5 22v-7a6 6 0 0 1 6-6h18a6 6 0 0 1 6 6v7z"/><path class="l" d="M2 19a5 5 0 0 1 9 3v4h18v-4a5 5 0 0 1 9 3v9H2z"/><path class="t" d="M6 34h5v4H6zM29 34h5v4h-5z"/></svg>';
+  const SOFA = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const plan = (box) => { const f = $(".fp-m", box), bs = [...f.querySelectorAll("[data-room]")];
     const tell = (z, v) => { $(".fp-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const go = (i) => { f.querySelector(`.r${i}`).classList.add("is-on"); bs.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); const r = U.rooms[i]; tell(r[1], r[2]); K.say(r[1]); };

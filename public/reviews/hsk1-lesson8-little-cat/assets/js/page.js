@@ -1,10 +1,10 @@
 /* HSK 1 Lesson 8: the cat's house. Tap a place in the picture and the cat goes there; the parts are rooms and the cat sits in the open one. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, KEYS = Object.keys(U.SPOTS); let at = "xiazi";
-  const mini = (cls = "") => `<svg class="kitty ${cls}" viewBox="-60 -132 124 134" aria-hidden="true">${U.cat(0, 0)}</svg>`;
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M24 24c-7 0-13 7-13 12s5 6 13 6 13-1 13-6-6-12-13-12z"/><ellipse class="o" cx="9" cy="21" rx="4.500" ry="6"/><ellipse class="o" cx="39" cy="21" rx="4.500" ry="6"/><ellipse class="o" cx="18" cy="11" rx="4.500" ry="6.500"/><ellipse class="o" cx="30" cy="11" rx="4.500" ry="6.500"/></svg>';
+  const mini = (cls = "") => PCA_PIC("w-mao", 120, 120, { cls: `kitty ${cls}` });
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   /* a scene whose places can be tapped */
-  const live = (box, on) => { const go = (e) => { const g = e.target.closest("[data-spot]"); if (!g || (e.type === "keydown" && !/Enter| /.test(e.key))) return; e.preventDefault(); on(g.dataset.spot, e.type === "keydown"); }; box.addEventListener("click", go); box.addEventListener("keydown", go); };
+  const live = (box, on) => { const go = (e) => { const g = e.target.closest("[data-spot]"); if (!g || e.type === "keydown") return; e.preventDefault(); on(g.dataset.spot, e.type === "keydown"); }; box.addEventListener("click", go); box.addEventListener("keydown", go); };
   return {
     names: {
       review: { time: "复习", zh: "去玩", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi dẫn mèo đi qua sáu nơi."] },
@@ -13,9 +13,9 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
     },
     badge: BADGE, walk: { zh: "小猫去哪儿？", vi: "Mèo đi qua sáu nơi" },
     landing: () => `<div class="hs"><div class="hs-top"><div><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p></div><div class="row"><a class="${btn.a}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div>
-      <div class="hs-pic"></div><div class="hs-say"><button type="button" aria-live="polite"></button><p>Chạm vào một chỗ trong tranh, mèo sẽ tới đó.</p></div></div>`,
-    start(root) { const pic = $(".hs-pic", root), b = $(".hs-say button", root), draw = () => { const s = U.SPOTS[at]; pic.innerHTML = U.scene(at, { hot: true }); b.innerHTML = `${zh(`小猫在${s[0]}。`)}<span>Con mèo ở ${s[1]}.</span>`; b.dataset.say = `小猫在${s[0]}。`; if (pic.scrollWidth > pic.clientWidth) pic.scrollLeft = s[2] / 1200 * pic.scrollWidth - pic.clientWidth / 2; };
-      live(pic, (k, key) => { at = k; draw(); K.say(b.dataset.say); if (key) $(`[data-spot="${k}"]`, pic).focus(); }); draw(); requestAnimationFrame(draw); },
+      <div class="hs-pic"></div><div class="hs-say"><button type="button" aria-live="polite"></button><p>Chọn một chỗ, mèo sẽ tới đó.</p></div></div>`,
+    start(root) { const pic = $(".hs-pic", root), b = $(".hs-say button", root), draw = () => { const s = U.SPOTS[at]; pic.innerHTML = U.scene(at, { hot: true }); b.innerHTML = `${zh(`小猫在${s[0]}。`)}<span>Con mèo ở ${s[1]}.</span>`; b.dataset.say = `小猫在${s[0]}。`; };
+      live(pic, (k, key) => { at = k; draw(); K.say(b.dataset.say); $(`[data-spot="${k}"]`, pic).focus(); }); draw(); requestAnimationFrame(draw); },
     nav: (p) => `${mini()}<b lang="zh-CN">${p.zh}</b><span>${esc((U.lessons.find((l) => `lesson-${l.id}` === p.id) || {}).app || p.vi)}</span>`,
     head: ({ img, title, text }) => `<header class="l-head"><div class="l-sign">${mini("peek")}<div><h2>${esc(title)}</h2><p>${rich(text)}</p></div></div><img src="${img}" alt=""></header>`,
     order: { 1: ["talk", "words", "grammar", "seek", "strokes", "practice"], 2: ["talk", "words", "grammar", "strokes", "practice"], 3: ["words", "talk", "grammar", "strokes", "practice"], 4: ["look", "fill", "pair", "strokes", "practice"] },

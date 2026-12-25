@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 11: plug a clue into the big screen, the screen lights up and says 看来 */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PLUG = '<svg class="flower" viewBox="0 0 44 44" aria-hidden="true"><path class="l" d="M22 30v12" /><path class="o" d="M10 14h24v8q0 11-12 11T10 22z"/><path class="t" d="M14 3h5v11h-5zM25 3h5v11h-5z"/></svg>';
+  const PLUG = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const desk = (box) => { const svg = $(".pg-w", box), scr = $(".pg-s", box), list = [...box.querySelectorAll("[data-clue]")]; let now = -1;
     const cable = () => { const b = $(".pg-b", box).getBoundingClientRect(), s = scr.getBoundingClientRect(); svg.setAttribute("viewBox", `0 0 ${b.width} ${b.height}`);
       svg.innerHTML = list.map((k, i) => { const r = k.getBoundingClientRect(), wide = s.left > r.right - 4, on = i === now; const x = wide ? r.right - b.left - 2 : r.left - b.left + r.width / 2, y = wide ? r.top - b.top + r.height / 2 : r.top - b.top + 4;

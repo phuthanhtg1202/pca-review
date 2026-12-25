@@ -31,3 +31,4 @@ h1, h2, h3, h4 { font-weight: 400; line-height: 1.250; }
   .rm-in { grid-template-columns: 1fr; } .rm-w { grid-template-columns: 1fr 1fr; gap: 8px; } .rm-w button { padding: 2px 10px 8px; font-size: 1.300rem; }
   .l-head img { height: 36vh; clip-path: none; } .l-t { position: static; width: auto; display: block; } .l-t h2, .l-t p { height: auto; padding: 10px 16px; } .l-t h2 { font-size: 1.900rem; }
 }
+.rm { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .rm .pic { width: 100%; }

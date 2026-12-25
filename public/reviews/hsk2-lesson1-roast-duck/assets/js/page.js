@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 1: a round table seen from above. Tap a dish and the lazy Susan turns until it stands in front of you. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const DISH = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="21"/><path class="p" d="M12 26c0-10 8-13 15-12 9 1 12 8 9 14-4 8-24 8-24-2z"/></svg>';
+  const DISH = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi đi hết một ngày ở Bắc Kinh."] },
@@ -16,7 +16,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
       let at = 0; const W = $(".hl-ls", root), B = $(".hl-b", root), N = U.table.length, i = () => ((at % N) + N) % N;
       W.innerHTML = U.susan(0);
       const draw = () => { const s = U.treat(i()); $(".hl-s", root).innerHTML = `<button type="button" data-say="${s}">${zh(s)}</button><p>${esc(U.treatVi(i()))}</p>`; B.innerHTML = U.table.map(([, w, v], k) => `<button type="button" data-dish="${k}" aria-pressed="${k === i()}" title="${esc(v)}">${zh(w)}</button>`).join(""); };
-      const turn = (k) => { let d = ((k - i()) % N + N) % N; if (d > N / 2) d -= N; at += d; $(".ls-w", W).style.transform = `rotate(${-60 * at}deg)`; $$(".ls-d", W).forEach((g, j) => { g.style.transform = `rotate(${60 * at}deg)`; const r = g.querySelector("circle[r='120']"); if (r) r.remove(); if (j === k) g.insertAdjacentHTML("afterbegin", '<circle r="120" fill="#ffbf47"/>'); }); draw(); K.say(U.treat(k)); };
+      const turn = (k) => { let d = ((k - i()) % N + N) % N; if (d > N / 2) d -= N; at += d; $(".ls-w", W).style.transform = `rotate(${-60 * at}deg)`; $$(".ls-d", W).forEach((g, j) => { g.style.transform = `rotate(${60 * at}deg)`; g.classList.toggle("is-on", j === k); }); draw(); K.say(U.treat(k)); };
       W.addEventListener("click", (e) => { const g = e.target.closest("[data-d]"); if (g) turn(+g.dataset.d); });
       B.addEventListener("click", (e) => { const b = e.target.closest("[data-dish]"); if (b) { turn(+b.dataset.dish); $(`[data-dish="${b.dataset.dish}"]`, B).focus(); } }); draw();
     },

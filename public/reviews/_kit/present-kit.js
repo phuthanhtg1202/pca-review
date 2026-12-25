@@ -129,7 +129,7 @@
       cando() { const C = U.cando; add("Mình làm được", C.length + 1, (f) => `<article class="s-can"><h2>Mình đã làm được gì?</h2><ol>${C.map(([t, z], i) => `<li class="${i < f ? "is-got" : ""}${i === f - 1 ? " is-new" : ""}">${o.badge || FL}<span>${rich(t)}</span>${i < f ? `<b>${rich(z)}</b>` : ""}</li>`).join("")}</ol></article>`, (f) => (f ? C[f - 1][1] : "")); },
       end() { add("Hết bài", 1, () => `<article class="duo s-end">${pic(o.endImage || "assets/img/xiaoyu.webp", o.endImage ? "" : "is-cut")}<div class="txt"><p class="w-zh">${rich(o.endSay || "同学们，再见！")}</p><p class="w-vi">${esc(o.end)}</p><div class="row"><a class="p-btn" href="index.html#games">Chơi trò chơi</a><a class="p-btn is-plain" href="index.html">Về trang ôn tập</a></div></div></article>`, () => o.endSay || "同学们，再见！"); },
     };
-    const FL = `<svg class="flower" viewBox="0 0 48 48" aria-hidden="true">${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="24" cy="12.5" rx="8.5" ry="10" transform="rotate(${a} 24 24)"/>`).join("")}<circle cx="24" cy="24" r="6.5"/></svg>`;
+    const FL = `<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>`;
     const used = new Set(), score = [0, 0];
     CH.forEach((c) => { ch = c; (o.flow[c.id] || []).forEach((x) => { const [k, a, r] = x.split(":"); span = r ? r.split("-").map(Number) : null; const fn = (o.kinds || {})[k] || KIND[k]; if (!fn) throw new Error(`present: no slide kind "${k}"`); fn(a, { add, tap, choose, ch, K }); }); });
     const firstOf = CH.map((c) => S.findIndex((s) => s.ch === c));

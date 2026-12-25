@@ -318,5 +318,15 @@ window.PCA_ART = [
 "vi": "Chiếc áo hồng có thẻ giá",
 "use": "Nhìn hình nói câu",
 "t": "A folded pink shirt with a blank price tag on pink ground. Bold flat screen-print illustration, thick simple shapes, slight grain and misprinted edges like a printed fruit poster, original character design. Palette led by olive #55610f, pink #ff9dbb, tomato red #d8342f and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price tags, signs, notes and coins stay blank."
+},
+{
+"n": "d-book",
+"s": [
+1200,
+900
+],
+"vi": "Quyển sách trên quầy",
+"use": "Trang mở đầu và trình chiếu, phần trả tiền",
+"t": "One thick closed teal book stands upright on a market counter, blank cover, seen from the front. Bold flat screen-print illustration, thick simple shapes, slight grain and misprinted edges like a printed fruit poster, original character design. Palette led by olive #55610f, pink #ff9dbb, tomato red #d8342f and white with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price tags, signs, notes and coins stay blank."
 }
 ];

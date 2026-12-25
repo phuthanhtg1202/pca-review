@@ -6,8 +6,8 @@
    练习     describe the pictures, blanks, ask where things are
    复习     match, the cat's walk, can-do */
 PcaPresent.start({
-  coverArt: () => `<span class="c-cat"><svg viewBox="-60 -132 124 134">${PCA_UNIT.cat(0, 0)}</svg></span>`, me: "hu", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M24 24c-7 0-13 7-13 12s5 6 13 6 13-1 13-6-6-12-13-12z"/><ellipse class="o" cx="9" cy="21" rx="4.500" ry="6"/><ellipse class="o" cx="39" cy="21" rx="4.500" ry="6"/><ellipse class="o" cx="18" cy="11" rx="4.500" ry="6.500"/><ellipse class="o" cx="30" cy="11" rx="4.500" ry="6.500"/></svg>',
+  coverArt: () => `<span class="c-cat">${PCA_PIC("w-mao", 120, 120)}</span>`, me: "hu", endImage: "assets/img/hero.webp",
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "小猫", title: "Con mèo trốn ở đâu?", say: "小猫在哪儿？" }, 2: { zh: "书店前见！", title: "Mình gặp nhau ở đâu?", say: "书店前见！" }, 3: { zh: "在医院", title: "Nhà có hai bác sĩ", say: "在医院" }, 4: { zh: "在哪儿？", title: "Đồ của bạn ở đâu?", say: "在哪儿？" }, big: { zh: "小猫，再见！", title: "Dẫn mèo đi sáu nơi", sub: "Ôn cả bài 8", say: "小猫，再见！" } },
   plan: { 1: [["小猫", "Nói đồ vật ở trên, dưới, trong, ngoài"], ["书店", "Hẹn gặp ở đâu, có đến được không"], ["医院", "Ai làm việc ở đâu"], ["在哪儿？", "Hỏi đồ của nhau ở đâu"]] },
   warm: { 1: [["assets/img/w-shudian.webp", "书店", "hiệu sách"], ["assets/img/w-fangjian.webp", "房间", "căn phòng"], ["assets/img/w-xuexiao.webp", "学校", "trường học"], ["assets/img/w-mao.webp", "小猫", "con mèo nhỏ"], ["assets/img/w-yisheng.webp", "医生", "bác sĩ"], ["assets/img/w-zhuozi.webp", "桌子", "cái bàn"]] },

@@ -1,35 +1,333 @@
 {
- "unit": "hsk1-lesson15-airport", "title": "HSK 1, Bài 15: 大兴机场见！", "paper": "#f0d3e4", "ink": "#33082a",
+ "unit": "hsk1-lesson15-airport",
+ "title": "HSK 1, Bài 15: 大兴机场见！",
+ "paper": "#f0d3e4",
+ "ink": "#33082a",
  "style": "Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.",
- "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.", "Ảnh cảnh nằm ở phần trái tấm vé và bị cắt gần vuông, nên để người ở giữa ảnh."],
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "Ảnh cảnh nằm ở phần trái tấm vé và bị cắt gần vuông, nên để người ở giữa ảnh."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Cả nhóm trước Thiên Đàn", "use": "Phần ôn tập, slide kết", "p": "{JIAYUE}, {ANNI}, {TIAN} and {LIWEN} with small suitcases wave happily in front of the Temple of Heaven in Beijing, bright morning."},
-  {"n": "scene-1", "s": [1600, 1080], "vi": "Bữa cơm ở nhà Lý Văn", "use": "Mở đầu và bài khóa 1", "p": "Round dinner table full of Chinese dishes. {LIWEN} in an apron offers food, {JIAYUE} points at two dishes, {TIAN} holds chopsticks and smiles. People in the centre."},
-  {"n": "scene-2", "s": [1600, 1080], "vi": "Nói chuyện đi chơi bên bàn ăn", "use": "Mở đầu và bài khóa 2", "p": "Same dinner table later, tea cups. {ANNI} shows a travel photo on her phone (blank screen), {JIAYUE} and {LIWEN} lean in. People in the centre."},
-  {"n": "scene-3", "s": [1600, 1080], "vi": "Bàn chuyến bay ngoài lớp học", "use": "Mở đầu và bài khóa 3", "p": "School corridor. {WANG} talks with {JIAYUE} and {ANNI}, who hold passports, a plane crosses the sky behind the window. People in the centre."},
-  {"n": "scene-4", "s": [1600, 1080], "vi": "Lớp mình cùng nấu ăn", "use": "Mở đầu phần luyện tập", "p": "Adult students wrap jiaozi together in a home kitchen, flour on hands, laughing. People in the centre."},
-  {"n": "w-ai", "s": [1200, 900], "vi": "Ôm bát mì, mắt sáng", "use": "Từ 爱, ngữ pháp", "p": "A young man hugs a big bowl of noodles with a loving look, small heart shape above."},
-  {"n": "w-nage", "s": [1200, 900], "vi": "Phân vân giữa ba món", "use": "Từ 哪个", "p": "A girl looks at three different dishes, chopsticks in the air, not sure which one."},
-  {"n": "w-qunian", "s": [1200, 900], "vi": "Album ảnh năm ngoái", "use": "Từ 去年, thay từ", "p": "An open photo album with pictures of the Great Wall and lanterns, a hand turns back one page."},
-  {"n": "w-nanpengyou", "s": [1200, 900], "vi": "Đôi bạn trong công viên mùa thu", "use": "Từ 男朋友, khởi động", "p": "A couple about 25 sits on autumn grass among yellow leaves, both laugh."},
-  {"n": "w-ji", "s": [1200, 900], "vi": "Vài quả táo", "use": "Từ 几", "p": "Four or five apples lie loosely on a cloth, some more in a basket."},
-  {"n": "w-nian", "s": [1200, 900], "vi": "Bốn mùa của một cái cây", "use": "Từ 年", "p": "One tree drawn in four quarters: spring blossom, summer green, autumn gold, winter snow."},
-  {"n": "w-haowanr", "s": [1200, 900], "vi": "Cầu trượt ở sân chơi", "use": "Từ 好玩儿, khởi động", "p": "Children and a father play on a red slide in a playground, big laughs."},
-  {"n": "w-xian", "s": [1200, 900], "vi": "Tháp Đại Nhạn, Tây An", "use": "Từ 西安, thay từ", "p": "The Giant Wild Goose Pagoda in Xi'an at sunset with city lights."},
-  {"n": "w-beijing", "s": [1200, 900], "vi": "Thiên Đàn, Bắc Kinh", "use": "Từ 北京, khởi động, thay từ, ngữ pháp", "p": "The Hall of Prayer at the Temple of Heaven in Beijing, blue triple roof, clear sky."},
-  {"n": "w-feiji", "s": [1200, 900], "vi": "Máy bay trên trời", "use": "Từ 飞机, khởi động, ngữ pháp", "p": "A white passenger plane without markings climbs through a blue sky."},
-  {"n": "w-xiaoshi", "s": [1200, 900], "vi": "Đồng hồ cát", "use": "Từ 小时 và 要", "p": "A large hourglass, half run through, beside a sleeping traveller."},
-  {"n": "w-jiaren", "s": [1200, 900], "vi": "Ba thế hệ một nhà", "use": "Từ 家人", "p": "Three generations of a Chinese family on a sofa, grandparents in the middle."},
-  {"n": "w-shijian", "s": [1200, 900], "vi": "Nhìn đồng hồ đeo tay", "use": "Từ 时间", "p": "A person looks at a wristwatch without digits, calm street behind."},
-  {"n": "w-jichang", "s": [1200, 900], "vi": "Sân bay Đại Hưng nhìn từ trên", "use": "Từ 机场", "p": "Bird's-eye view of a star-shaped golden airport terminal with planes at its arms."},
-  {"n": "w-jie", "s": [1200, 900], "vi": "Đón bạn ở cửa ra", "use": "Từ 接", "p": "At an airport arrival gate a woman opens her arms to a friend with a suitcase."},
-  {"n": "w-zhu", "s": [1200, 900], "vi": "Chìa khóa và ngôi nhà", "use": "Từ 住", "p": "A guest with a suitcase receives a key at the door of a small brick courtyard house."},
-  {"n": "w-zao", "s": [1200, 900], "vi": "Mặt trời mọc trên cánh đồng", "use": "Từ 早, khởi động", "p": "Sunrise over green fields, long low light, one rooster on a fence."},
-  {"n": "w-na", "s": [1200, 900], "vi": "Bắt tay chốt hẹn", "use": "Từ 那", "p": "Two friends agree on a plan with a high five, a small map between them."},
-  {"n": "w-zaofan", "s": [1200, 900], "vi": "Bữa sáng", "use": "Khởi động", "p": "Breakfast on a table: a glass of milk, bread, eggs, apple, sunlight."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Lồng hấp bánh bao", "use": "Nhìn hình nói câu", "p": "A bamboo steamer with three white steamed buns, steam rising."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Vạn Lý Trường Thành", "use": "Nhìn hình nói câu", "p": "The Great Wall near Beijing over blue mountain ridges at dawn."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Vẫy tay ở sân bay", "use": "Nhìn hình nói câu", "p": "A woman about 35 with short black hair and a black T-shirt waves in a glass airport hall."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Cô Vương mỉm cười", "use": "Nhìn hình nói câu", "p": "Portrait of {WANG} in a white top, long black hair, gentle smile, grey background."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhóm trước Thiên Đàn",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE}, {ANNI}, {TIAN} and {LIWEN} with small suitcases wave happily in front of the Temple of Heaven in Beijing, bright morning."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Bữa cơm ở nhà Lý Văn",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "Round dinner table full of Chinese dishes. {LIWEN} in an apron offers food, {JIAYUE} points at two dishes, {TIAN} holds chopsticks and smiles. People in the centre."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Nói chuyện đi chơi bên bàn ăn",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "Same dinner table later, tea cups. {ANNI} shows a travel photo on her phone (blank screen), {JIAYUE} and {LIWEN} lean in. People in the centre."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Bàn chuyến bay ngoài lớp học",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "School corridor. {WANG} talks with {JIAYUE} and {ANNI}, who hold passports, a plane crosses the sky behind the window. People in the centre."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1080
+   ],
+   "vi": "Lớp mình cùng nấu ăn",
+   "use": "Mở đầu phần luyện tập",
+   "p": "Adult students wrap jiaozi together in a home kitchen, flour on hands, laughing. People in the centre."
+  },
+  {
+   "n": "w-ai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ôm bát mì, mắt sáng",
+   "use": "Từ 爱, ngữ pháp",
+   "p": "A young man hugs a big bowl of noodles with a loving look, small heart shape above."
+  },
+  {
+   "n": "w-nage",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phân vân giữa ba món",
+   "use": "Từ 哪个",
+   "p": "A girl looks at three different dishes, chopsticks in the air, not sure which one."
+  },
+  {
+   "n": "w-qunian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Album ảnh năm ngoái",
+   "use": "Từ 去年, thay từ",
+   "p": "An open photo album with pictures of the Great Wall and lanterns, a hand turns back one page."
+  },
+  {
+   "n": "w-nanpengyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đôi bạn trong công viên mùa thu",
+   "use": "Từ 男朋友, khởi động",
+   "p": "A couple about 25 sits on autumn grass among yellow leaves, both laugh."
+  },
+  {
+   "n": "w-ji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vài quả táo",
+   "use": "Từ 几",
+   "p": "Four or five apples lie loosely on a cloth, some more in a basket."
+  },
+  {
+   "n": "w-nian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn mùa của một cái cây",
+   "use": "Từ 年",
+   "p": "One tree drawn in four quarters: spring blossom, summer green, autumn gold, winter snow."
+  },
+  {
+   "n": "w-haowanr",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cầu trượt ở sân chơi",
+   "use": "Từ 好玩儿, khởi động",
+   "p": "Children and a father play on a red slide in a playground, big laughs."
+  },
+  {
+   "n": "w-xian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tháp Đại Nhạn, Tây An",
+   "use": "Từ 西安, thay từ",
+   "p": "The Giant Wild Goose Pagoda in Xi'an at sunset with city lights."
+  },
+  {
+   "n": "w-beijing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thiên Đàn, Bắc Kinh",
+   "use": "Từ 北京, khởi động, thay từ, ngữ pháp",
+   "p": "The Hall of Prayer at the Temple of Heaven in Beijing, blue triple roof, clear sky."
+  },
+  {
+   "n": "w-feiji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy bay trên trời",
+   "use": "Từ 飞机, khởi động, ngữ pháp",
+   "p": "A white passenger plane without markings climbs through a blue sky."
+  },
+  {
+   "n": "w-xiaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồng hồ cát",
+   "use": "Từ 小时 và 要",
+   "p": "A large hourglass, half run through, beside a sleeping traveller."
+  },
+  {
+   "n": "w-jiaren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba thế hệ một nhà",
+   "use": "Từ 家人",
+   "p": "Three generations of a Chinese family on a sofa, grandparents in the middle."
+  },
+  {
+   "n": "w-shijian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn đồng hồ đeo tay",
+   "use": "Từ 时间",
+   "p": "A person looks at a wristwatch without digits, calm street behind."
+  },
+  {
+   "n": "w-jichang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sân bay Đại Hưng nhìn từ trên",
+   "use": "Từ 机场",
+   "p": "Bird's-eye view of a star-shaped golden airport terminal with planes at its arms."
+  },
+  {
+   "n": "w-jie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đón bạn ở cửa ra",
+   "use": "Từ 接",
+   "p": "At an airport arrival gate a woman opens her arms to a friend with a suitcase."
+  },
+  {
+   "n": "w-zhu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chìa khóa và ngôi nhà",
+   "use": "Từ 住",
+   "p": "A guest with a suitcase receives a key at the door of a small brick courtyard house."
+  },
+  {
+   "n": "w-zao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mặt trời mọc trên cánh đồng",
+   "use": "Từ 早, khởi động",
+   "p": "Sunrise over green fields, long low light, one rooster on a fence."
+  },
+  {
+   "n": "w-na",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bắt tay chốt hẹn",
+   "use": "Từ 那",
+   "p": "Two friends agree on a plan with a high five, a small map between them."
+  },
+  {
+   "n": "w-zaofan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bữa sáng",
+   "use": "Khởi động",
+   "p": "Breakfast on a table: a glass of milk, bread, eggs, apple, sunlight."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lồng hấp bánh bao",
+   "use": "Nhìn hình nói câu",
+   "p": "A bamboo steamer with three white steamed buns, steam rising."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vạn Lý Trường Thành",
+   "use": "Nhìn hình nói câu",
+   "p": "The Great Wall near Beijing over blue mountain ridges at dawn."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vẫy tay ở sân bay",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman about 35 with short black hair and a black T-shirt waves in a glass airport hall."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô Vương mỉm cười",
+   "use": "Nhìn hình nói câu",
+   "p": "Portrait of {WANG} in a white top, long black hair, gentle smile, grey background."
+  },
+  {
+   "n": "d-gaotie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tàu cao tốc",
+   "use": "Trang mở đầu và trình chiếu: 坐火车",
+   "p": "A white high-speed train rushes past green fields, seen from the side in front."
+  },
+  {
+   "n": "d-jiaozi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Phần chọn món",
+   "p": "A plate of boiled dumplings on a table, a small dish of vinegar beside it."
+  },
+  {
+   "n": "d-mifan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bát cơm",
+   "use": "Phần chọn món",
+   "p": "A bowl of white rice with chopsticks laid across it."
+  },
+  {
+   "n": "d-mianbao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bánh mì",
+   "use": "Phần chọn món",
+   "p": "A loaf of fresh bread with two slices cut off on a wooden board."
+  }
  ]
 }

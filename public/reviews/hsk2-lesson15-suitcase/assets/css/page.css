@@ -26,3 +26,4 @@ h1, h2, h3, h4 { font-weight: 700; }
   .ac-t { font-size: 1.900rem; } .ac-t > span { padding: 0 12px 6px; } .ac-w button { padding-inline: 12px; font-size: 1.150rem; }
   .l-head { padding: 12px; } .tk { display: block; height: auto; padding: 10px; background: #fff; } .tk img { height: 30vh; clip-path: none; border-radius: 6px; } .l-t { border-left: 0; border-top: 4px dashed #8ee3c8; margin: 12px 0 0; padding: 12px 6px 6px; gap: 4px; } .l-t h2 { font-size: 2.100rem; } .l-t p { font-size: 1rem; }
 }
+.lb { border-radius: 50%; border: 5px solid #fff; box-sizing: border-box; }

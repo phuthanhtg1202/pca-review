@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 7: a mix-and-match flip book. Top strip = the action, bottom strip = the pose: 站着吃西瓜 */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SLICE = '<svg class="flower" viewBox="0 0 48 40" aria-hidden="true"><path class="o" d="M2 8a22 22 0 0044 0z"/><path class="l" d="M6 8a18 18 0 0036 0z"/><path class="p" d="M9 8a15 15 0 0030 0z"/><path class="c" d="M17 12h3v5h-3zM28 12h3v5h-3zM23 16h3v5h-3z"/></svg>';
+  const SLICE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const book = (box) => { let a = 0, w = 0; const st = (top) => $(top ? ".flp-t" : ".flp-l", box);
     const opts = (top) => (top ? U.acts : U.ways).map((x, i) => `<button type="button" data-${top ? "act" : "way"}="${i}" aria-pressed="${i === (top ? a : w)}">${zh(x[0])}</button>`).join("");
     const text = (say) => { const m = U.mix(a, w); $(".flp-s", box).innerHTML = `<button type="button" data-say="${m[0]}">${zh(m[0])}</button><p>${esc(m[1])}</p>`; if (say) K.say(m[0]); };

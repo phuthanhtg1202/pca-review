@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 14: a library shelf. Tap a thing: it is gone, and a stamped loan card says who took it */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const CARD = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="4" y="2" width="32" height="36" rx="3"/><path class="l" d="M9 10h22M9 17h22" stroke-width="3"/><circle class="t" cx="25" cy="28" r="7"/></svg>';
+  const CARD = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const shelf = (box) => { const all = [...box.querySelectorAll("[data-gone]")], tell = (z, v) => { $(".gs-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-gone]"); if (!b) return; const g = U.gone[+b.dataset.gone], back = b.getAttribute("aria-pressed") === "true" && b.classList.contains("is-now");
       all.forEach((x) => x.classList.remove("is-now")); if (back) { b.setAttribute("aria-pressed", "false"); tell(`${g[0]}呢？`, "Trả lại rồi. Chạm lần nữa xem ai lấy."); return; }

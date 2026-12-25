@@ -268,5 +268,35 @@ window.PCA_ART = [
 "vi": "Lấy táo trong tủ lạnh",
 "use": "Nhìn hình nói câu",
 "t": "A young woman takes a red apple out of an open fridge full of fruit. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank."
+},
+{
+"n": "d-chuqu",
+"s": [
+1200,
+900
+],
+"vi": "Ở trong nhà, bảo bạn ra ngoài",
+"use": "Trang mở đầu và trình chiếu: 你出去吧",
+"t": "Seen from inside a living room: a boy points to the open front door, his friend walks out through it into the bright yard, seen from behind. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank."
+},
+{
+"n": "d-chulai",
+"s": [
+1200,
+900
+],
+"vi": "Ở ngoài sân, gọi bạn ra",
+"use": "Trang mở đầu và trình chiếu: 你出来吧",
+"t": "Seen from the yard: a girl stands outside in the sun and waves, her friend comes out of the front door towards her. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank."
+},
+{
+"n": "d-jinqu",
+"s": [
+1200,
+900
+],
+"vi": "Ở ngoài sân, bảo bạn vào",
+"use": "Trang mở đầu và trình chiếu: 你进去吧",
+"t": "Seen from the yard: a girl stands outside and points to the open front door, her friend walks into the house, seen from behind. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank."
 }
 ];

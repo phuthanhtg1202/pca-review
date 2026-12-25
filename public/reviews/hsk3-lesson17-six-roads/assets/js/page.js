@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 17: six roads meet. Choose one: the big white arrow swings round to it */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const POST = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="t" d="M17 4h6v34h-6z"/><path class="o" d="M3 8h25l9 9-9 9H3z"/><path class="l" d="M10 17h15" stroke-width="4" stroke-linecap="round"/></svg>';
+  const POST = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const roads = (box) => { const f = $(".sx-f", box), bs = [...f.querySelectorAll("[data-road]")], aw = $(".sx-w", f), svg = $(".sx-l", f); let on = -1, angs = [];
     const draw = () => { const r = f.getBoundingClientRect(), a = aw.getBoundingClientRect(); if (!r.width) return; const px = aw.offsetLeft, py = aw.offsetTop; svg.setAttribute("viewBox", `0 0 ${r.width} ${r.height}`); const w = Math.min(76, r.width * .1);
       angs = bs.map((b) => { const x = b.offsetLeft + b.offsetWidth / 2, y = b.offsetTop + b.offsetHeight * .42; return [x, y, Math.atan2(x - px, py - y) * 180 / Math.PI]; });

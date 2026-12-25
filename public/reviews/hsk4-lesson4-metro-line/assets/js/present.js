@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tian", endImage: "assets/img/hero.webp", endSay: "很高兴能帮到你！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M20 36C6 26 2 19 2 13A9 9 0 0 1 20 9a9 9 0 0 1 18 4c0 6-4 13-18 23z"/><path class="t" d="M12 20l6 6 11-12" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "需要帮忙吗？", title: "Gặp người tốt bụng", say: "需要帮忙吗？" }, 2: { zh: "我帮您提！", title: "Giúp cô hàng xóm", say: "我帮您提！" }, 3: { zh: "骑车去吧！", title: "Đi gần thì đi bằng gì?", say: "骑车去吧！" }, 4: { zh: "来得及！", title: "Chu đáo ở ga tàu", say: "来得及！" }, big: { zh: "很高兴能帮到你！", title: "Ôn cả bài", sub: "Ôn cả bài 4", say: "很高兴能帮到你！" } },
   plan: { 1: [["买不了票", "Không … được"], ["……，再说……", "…, vả lại …"], ["既方便，又便宜", "Vừa … vừa …"], ["来得及，来不及", "Kịp, không kịp"]] },
   warm: { 1: [["assets/img/w-daizi.webp", "袋子", "cái túi"], ["assets/img/w-ganxie.webp", "感谢", "cảm ơn"], ["assets/img/w-zaocan.webp", "早餐", "bữa sáng"], ["assets/img/w-chengke.webp", "乘客", "hành khách"], ["assets/img/w-xianhua.webp", "鲜花", "hoa tươi"], ["assets/img/w-diandongche.webp", "电动车", "xe điện"]] },
