@@ -139,7 +139,8 @@ window.PCA_LIBRARY = [
       about: "你走你的吧, 一A一B, 表扬 / 批评 + người + việc, 连……都……，……更……. Trang là một chiếc đồng hồ thể thao khổng lồ: chạm vào từng việc để khép kín vòng tròn." },
     { n: 18, zh: "科技改变生活", py: "kē jì gǎi biàn shēng huó", vi: "Công nghệ thay đổi cuộc sống", href: "reviews/hsk4-lesson18-tech-printer/", id: "hsk4-lesson18-tech-printer", total: 28, color: "#10b9ad",
       about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, đầu in chạy và món đồ hiện dần từ dưới lên." },
-    { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất tuyệt" },
+    { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất tuyệt", href: "reviews/hsk4-lesson19-opera-mask/", id: "hsk4-lesson19-opera-mask", total: 28, color: "#d81e5b",
+      about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người tô một mảng màu." },
     { n: 20, zh: "看不完也读不完", py: "kàn bù wán yě dú bù wán", vi: "Xem không hết, đọc cũng không hết" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
