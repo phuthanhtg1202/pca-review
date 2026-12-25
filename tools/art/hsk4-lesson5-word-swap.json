@@ -1,0 +1,482 @@
+{
+ "unit": "hsk4-lesson5-word-swap",
+ "title": "HSK 4A, Bài 5: “不怕辣”和“怕不辣”",
+ "paper": "#d6f0b2",
+ "ink": "#3c0b10",
+ "style": "Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà ăn cay",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE}, {LIWEN}, {LIUMING} and {YIXUE} around a table with a big bowl of fish under red chillies, {JIAYUE} fans the mouth and laughs."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mời cơm ở nhà",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} sets a big bowl of fish in red oil on the table, {JIAYUE} looks at it with wide eyes, {LIUMING} and {LIWEN} smile."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Vừa ăn vừa cười",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIWEN} moves three red paper cards on the table, {JIAYUE} laughs with a finger up, {YIXUE} and {LIUMING} watch."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bốn người bốn món",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{JIAYUE}, {TIAN}, {LIWEN} and {ANNI} at a restaurant table, each with a different dish in front: chicken with chillies, a golden fried fish, lamb stew, noodles in red broth."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bàn tiệc nhiều thế hệ",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A round banquet table, an old couple is led to the seats that face the door, young people stand behind their chairs and wait."
+  },
+  {
+   "n": "w-la",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cay quá!",
+   "use": "Từ 辣",
+   "p": "A man with a red face drinks a tall glass of milk next to a bowl of noodles."
+  },
+  {
+   "n": "w-zhishao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ít nhất tám tiếng",
+   "use": "Từ 至少, ngữ pháp",
+   "p": "A boy sleeps deeply, eight little moons hang in an arc over the bed."
+  },
+  {
+   "n": "w-zhuanmen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuẩn bị riêng cho bạn",
+   "use": "Từ 专门",
+   "p": "A girl holds out a small cake with one candle toward the viewer."
+  },
+  {
+   "n": "w-shu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chín rồi",
+   "use": "Từ 熟",
+   "p": "A whole white fish steams on a plate with ginger, a chopstick pokes it."
+  },
+  {
+   "n": "w-zhongcan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Món Trung Quốc",
+   "use": "Từ 中餐",
+   "p": "A round table full of small Chinese dishes and rice bowls from above."
+  },
+  {
+   "n": "w-zhu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Luộc sủi cảo",
+   "use": "Từ 煮",
+   "p": "Dumplings float in a big pot of bubbling water."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hết dầu rồi",
+   "use": "Từ 油",
+   "p": "A nearly empty oil bottle held upside down over a pan."
+  },
+  {
+   "n": "w-dao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba món",
+   "use": "Từ 道",
+   "p": "Three covered dishes in a row on a tray."
+  },
+  {
+   "n": "w-dao2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rót nước",
+   "use": "Từ 倒",
+   "p": "Water flows from a jug into a clear glass, close up."
+  },
+  {
+   "n": "w-lajiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ớt",
+   "use": "Từ 辣椒",
+   "p": "A pile of shiny red chillies with green stems."
+  },
+  {
+   "n": "w-gou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đủ rồi",
+   "use": "Từ 够, ngữ pháp",
+   "p": "Four dishes on a table, a host shows an open palm: enough."
+  },
+  {
+   "n": "w-gan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không dám",
+   "use": "Từ 敢",
+   "p": "A boy peeks at a red pepper from behind a chair."
+  },
+  {
+   "n": "w-shunxu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Theo thứ tự",
+   "use": "Từ 顺序",
+   "p": "Children line up from the smallest to the tallest."
+  },
+  {
+   "n": "w-dadao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đạt đến",
+   "use": "Từ 达到",
+   "p": "A climber touches the fourth of six flags on a steep wall."
+  },
+  {
+   "n": "w-duzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đau bụng",
+   "use": "Từ 肚子",
+   "p": "A girl bends forward and holds her belly."
+  },
+  {
+   "n": "w-xiangtong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giống nhau",
+   "use": "Từ 相同",
+   "p": "Two friends hold the same guitar and wear the same hat."
+  },
+  {
+   "n": "w-bugou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không đủ",
+   "use": "Từ 不够",
+   "p": "A tailor holds a piece of cloth that is far too short for a tall man."
+  },
+  {
+   "n": "w-ge",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mỗi người một sở thích",
+   "use": "Từ 各, ngữ pháp",
+   "p": "Three people in one room: one paints, one plays drums, one reads."
+  },
+  {
+   "n": "w-fu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trả tiền",
+   "use": "Từ 付",
+   "p": "A woman hands blank banknotes to a cashier, a friend tries to stop her."
+  },
+  {
+   "n": "w-jucan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ăn tụ tập",
+   "use": "Từ 聚餐",
+   "p": "A long outdoor table of friends clinks glasses at sunset."
+  },
+  {
+   "n": "w-suan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chua quá",
+   "use": "Từ 酸",
+   "p": "A girl bites a green apple and squeezes one eye shut."
+  },
+  {
+   "n": "w-ju",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà tụ họp",
+   "use": "Từ 聚",
+   "p": "Three generations sit close together on a sofa under red lanterns."
+  },
+  {
+   "n": "w-wucan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bữa trưa",
+   "use": "Từ 午餐",
+   "p": "A lunch box with rice, egg and vegetables on an office desk at noon."
+  },
+  {
+   "n": "w-xian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hơi mặn",
+   "use": "Từ 咸",
+   "p": "A cook drops too much salt from a jar into a soup pot, shocked."
+  },
+  {
+   "n": "w-liang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nguội rồi",
+   "use": "Từ 凉",
+   "p": "A plate of food without steam, an empty chair pushed back."
+  },
+  {
+   "n": "w-tang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Canh",
+   "use": "Từ 汤",
+   "p": "A clay pot of white soup with mushrooms and a ladle."
+  },
+  {
+   "n": "w-deng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi mưa tạnh",
+   "use": "Từ 等, ngữ pháp",
+   "p": "Two friends stand under a roof and watch the last drops of rain."
+  },
+  {
+   "n": "w-zunzhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tôn trọng",
+   "use": "Từ 尊重",
+   "p": "A young man offers a cup of tea to an old man with both hands."
+  },
+  {
+   "n": "w-zuowei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỗ này có ai chưa?",
+   "use": "Từ 座位",
+   "p": "A man points at an empty chair in a full café."
+  },
+  {
+   "n": "w-zhengshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang trọng",
+   "use": "Từ 正式",
+   "p": "A man in a dark suit and tie checks his cuffs."
+  },
+  {
+   "n": "w-suiyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngồi thoải mái",
+   "use": "Từ 随意",
+   "p": "Friends sit on the floor, a sofa arm and cushions with snacks."
+  },
+  {
+   "n": "w-putong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bình thường",
+   "use": "Từ 普通",
+   "p": "A plain grey skirt hangs on a hanger, nothing special."
+  },
+  {
+   "n": "w-zhongshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Coi trọng sức khoẻ",
+   "use": "Từ 重视",
+   "p": "A man eats salad next to his running shoes and a water bottle."
+  },
+  {
+   "n": "w-anpai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sắp xếp",
+   "use": "Từ 安排",
+   "p": "A woman sticks coloured blank notes in rows on a wall."
+  },
+  {
+   "n": "w-anzhao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xếp hàng",
+   "use": "Từ 按照",
+   "p": "People stand in a neat queue between two ropes."
+  },
+  {
+   "n": "w-nianling",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tuổi tác",
+   "use": "Từ 年龄",
+   "p": "The same man as a baby, a boy, an adult and an old man in one row."
+  },
+  {
+   "n": "w-miandui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đối diện biển",
+   "use": "Từ 面对",
+   "p": "An open window with white curtains right above the sea."
+  },
+  {
+   "n": "w-zhuren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chủ nhà mời trà",
+   "use": "Từ 主人",
+   "p": "A host in an apron pours tea for two guests on a sofa."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn đầy món",
+   "use": "Nhìn hình nói câu",
+   "p": "A table covered with many hot dishes in bowls of all sizes, seen from above."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cá trong dầu ớt",
+   "use": "Nhìn hình nói câu",
+   "p": "Chopsticks lift a piece of fish out of red chilli oil with green onion."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nồi canh nóng",
+   "use": "Nhìn hình nói câu",
+   "p": "A dark clay pot of steaming soup on a wooden board, snow outside the window."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mời ông bà ngồi",
+   "use": "Nhìn hình nói câu",
+   "p": "A young man pulls out a chair for an old woman at a round table opposite the door."
+  }
+ ]
+}
