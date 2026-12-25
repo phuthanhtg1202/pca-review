@@ -31,6 +31,7 @@ for u in R.iterdir():
     for x in ("index.html","present.html"):
         q=u/x; q.write_text(q.read_text().replace('  <script src="assets/js/audio.js"></script>\n  <script src="assets/js/strokes.js"></script>\n','').replace('<script src="assets/js/unit.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/unit.js">'))
 k=R/"_kit/pca-kit.js"; s=k.read_text(); old="`assets/img/${n}.webp`"; assert old in s; k.write_text(s.replace(old,"PCA_PIX[n]",1))
+k=R/"_kit/yct-kit.js"; k.write_text(k.read_text().replace('"assets/img/hero.webp"','PCA_PIX["hero"]'))
 used="".join(p.read_text() for p in O.rglob("fonts.css"))
 for c in (R/"_kit/fonts").glob("*.css"):
     if c.name not in used:
