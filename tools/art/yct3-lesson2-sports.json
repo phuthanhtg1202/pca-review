@@ -1,0 +1,356 @@
+{
+ "unit": "yct3-lesson2-sports",
+ "title": "YCT 3, Bài 2: 你喜欢什么运动？",
+ "paper": "#fbd9cd",
+ "ink": "#4a160e",
+ "style": "Bright children's picture-book illustration of a school sports day, rounded simple shapes with soft gouache textures and clean friendly outlines, energetic and cheerful, original character design. Palette led by running-track red #d2412f, field green #2e8b57, medal gold #ffc93c and warm peach #fff0ea, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Trang mở đầu của bài này không dùng ảnh nền mà là sân cỏ vẽ bằng màu; hero.webp dùng cho màn hình trình chiếu và thư viện.",
+  "Gấu trúc và mèo con trong truyện là nhân vật riêng của bài: giữ cùng một con gấu trúc và một chú mèo con màu cam trắng ở story-1 đến story-6, scene-4 và w-gaoxing.",
+  "Các ảnh w-youyong, w-lanqiu, w-zuqiu, x-paobu, x-pingpang, x-tiaosheng dùng cho cả bánh xe thể thao và thẻ đoán: mỗi ảnh chỉ một môn, thật dễ nhận ra.",
+  "Ảnh test-… và test2-… thay cho ảnh chụp trong bài kiểm tra của sách: giữ đúng việc trong từng hình vì đáp án dựa vào đó."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngày hội thể thao: Mary, David, Minh Minh, Tinh Tinh trên sân cỏ cạnh đường chạy đỏ",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A school sports day seen from a low angle: {YCTMARY} in goggles holds a swim cap, {YCTDAVID} spins a basketball on one finger, {YCTMING} runs with a football at his feet and {XINGXING} cheers with both arms up, on a bright green field beside a red running track with white lanes, colourful bunting and a few balloons. Faces in the centre and upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary và David đứng giữa bể bơi và sân bóng rổ",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMARY} and {YCTDAVID} talk happily on a red track between a blue swimming pool where a child swims and a green basketball court with a hoop, two small children jog past. In the centre and right; the left third is only pool water and sky."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ở cổng trường, Minh Minh cao lớn hỏi Tinh Tinh đang ôm quả bóng đá",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "At a school gate with a low yellow building and green trees, tall {YCTMING}, a head taller than the others, with a school bag on his back, talks to {XINGXING}, who holds a black-and-white football under his arm; two schoolgirls walk in the background. In the centre and right; the left third is only wall and trees."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Giờ nghỉ trên sân: các bạn ngồi thành vòng, một bạn đứng giữa làm động tác bơi",
+   "use": "Mở đầu phần 3 (nối từ, đoán môn)",
+   "p": "On the grass of a sports field children sit in a circle and laugh; in the middle {YUEYUE} pretends to swim with big arm strokes while {XINGXING} raises a hand to guess; a stack of picture cards lies on the grass. In the centre and right; the left third is only grass."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Khán đài cổ vũ: các bạn vẫy cờ, gấu trúc và mèo con đứng cạnh rổ bóng",
+   "use": "Mở đầu phần 4 (vè và truyện)",
+   "p": "Children on a small stand clap and wave little flags without any writing; down on the court a friendly big panda holds a basketball next to a small orange-and-white kitten, a basketball hoop behind them. In the centre and right; the left third is only sky and bunting."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Về đích: các bạn ngồi nghỉ bên đường chạy, làm bài trên tấm bìa kẹp giấy",
+   "use": "Mở đầu phần 5 (bài kiểm tra)",
+   "p": "After the race {YCTMARY}, {YCTDAVID} and {YUEYUE} sit on a bench beside the red track with water bottles and clipboards, pencils in hand, a finish ribbon lying on the ground. In the centre and right; the left third is only track and grass."
+  },
+  {
+   "n": "w-yundong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nhiều bạn nhỏ tập các môn thể thao khác nhau",
+   "use": "Thẻ từ 运动",
+   "p": "A sunny playground where several children do different sports at once: one jumps, one throws a ball, one stretches, one runs. Simple and clear."
+  },
+  {
+   "n": "w-youyong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đeo kính bơi đang bơi",
+   "use": "Thẻ từ 游泳, bánh xe thể thao, thẻ đoán",
+   "p": "{YCTMARY} in a swimming cap and goggles swims happily in a clear blue pool, splashing water."
+  },
+  {
+   "n": "w-lanqiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nhảy lên ném bóng rổ",
+   "use": "Thẻ từ 打篮球, bánh xe thể thao, thẻ đoán",
+   "p": "{YCTDAVID} jumps and throws an orange basketball towards a hoop on an outdoor court."
+  },
+  {
+   "n": "w-tai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn đập tay mừng rỡ",
+   "use": "Thẻ từ 太 (太好了)",
+   "p": "{YUEYUE} and {XINGXING} jump and give each other a high five, very happy, little stars of joy around them."
+  },
+  {
+   "n": "w-zuqiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đá quả bóng đá",
+   "use": "Thẻ từ 踢足球, bánh xe thể thao, thẻ đoán",
+   "p": "{YCTMING} kicks a black-and-white football on green grass, a small goal behind him."
+  },
+  {
+   "n": "w-mei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bảy bạn nhỏ, bạn nào cũng cầm một quả bóng",
+   "use": "Thẻ từ 每 (每个人)",
+   "p": "A row of seven smiling children, each one holding a different ball: football, basketball, beach ball, tennis ball. Everyone has one."
+  },
+  {
+   "n": "w-yiqi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn khoác vai nhau cùng chạy",
+   "use": "Thẻ từ 一起, ngữ pháp 一起",
+   "p": "{YUEYUE}, {XINGXING} and {YCTDAVID} run side by side with their arms round each other's shoulders, laughing together."
+  },
+  {
+   "n": "w-huanying",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn vỗ tay chào đón một bạn mới",
+   "use": "Thẻ từ 欢迎",
+   "p": "Children clap and smile as a shy new boy steps into the classroom; {YCTTEACHER} has a hand on his shoulder."
+  },
+  {
+   "n": "w-shenti",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ khoe cơ tay, khỏe mạnh",
+   "use": "Thẻ từ 身体 (bài vè)",
+   "p": "{XINGXING} flexes both arms proudly like a little strongman after exercise, healthy and cheerful, a skipping rope at his feet."
+  },
+  {
+   "n": "w-gaoxing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con ngồi trên vai gấu trúc, cả hai cười tươi",
+   "use": "Thẻ từ 高兴 (truyện)",
+   "p": "A small orange-and-white kitten sits on the shoulders of a big friendly panda; both laugh with joy."
+  },
+  {
+   "n": "x-paobu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạy bộ trên đường chạy",
+   "use": "Bánh xe thể thao và thẻ đoán: 跑步 (môn thêm)",
+   "p": "{YUEYUE} runs along a red running track with white lanes, ponytails flying."
+  },
+  {
+   "n": "x-pingpang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn chơi bóng bàn",
+   "use": "Bánh xe thể thao và thẻ đoán: 打乒乓球 (môn thêm)",
+   "p": "{YCTDAVID} and {YCTMING} play table tennis at a green table with a net, a small white ball in the air."
+  },
+  {
+   "n": "x-tiaosheng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nhảy dây",
+   "use": "Bánh xe thể thao và thẻ đoán: 跳绳 (môn thêm)",
+   "p": "{YCTMARY} jumps a skipping rope in a sunny playground, the rope making a circle over her head."
+  },
+  {
+   "n": "song-ball",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn góc: đập bóng rổ, đá bóng, bơi, hai bạn học bài",
+   "use": "Bài vè 篮球篮球，打打打",
+   "p": "One cheerful picture in four corners: top left two boys bounce a basketball under a hoop, top right two boys race for a football, bottom left two children swim in a lane with buoys, bottom right {YCTMARY} and {YCTDAVID} read books at a table."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mặt gấu trúc và mặt mèo con cạnh nhau",
+   "use": "Truyện tranh 1",
+   "p": "Two big friendly faces side by side: a smiling panda and a smiling orange-and-white kitten, on a soft green background. Simple picture-book style."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc cao lớn nắm tay mèo con bé nhỏ đi trên cỏ",
+   "use": "Truyện tranh 2",
+   "p": "A tall panda walks on the grass holding the paw of a small kitten who only reaches its knee; bamboo and bushes behind them."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc ôm quả bóng rổ rủ mèo con đi chơi",
+   "use": "Truyện tranh 3",
+   "p": "The panda holds an orange basketball and smiles at the kitten, who looks up excitedly; a basketball court far behind them."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc nhảy lên úp rổ, mèo con đứng dưới ngước nhìn",
+   "use": "Truyện tranh 4",
+   "p": "The panda jumps high and puts the basketball into the hoop; the small kitten stands below looking up at the very high hoop, a little worried."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc cõng mèo con trên vai, ôm bóng",
+   "use": "Truyện tranh 5",
+   "p": "The kind panda carries the kitten on its back and holds the basketball, both walking back to the hoop, smiling."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mèo con ngồi trên vai gấu trúc ném bóng vào rổ",
+   "use": "Truyện tranh 6",
+   "p": "The kitten sits on the panda's shoulders and throws the basketball into the hoop; both cheer, a few sparkles of joy."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo bắt tay chào bạn nhỏ đeo cặp",
+   "use": "Bài kiểm tra, nghe: A",
+   "p": "A kind woman teacher in a suit shakes hands with a schoolboy carrying a school bag, welcoming him."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố và con trai đeo băng đầu trong bể bơi",
+   "use": "Bài kiểm tra, nghe: B",
+   "p": "A father and his young son, both with swimming headbands, smile at the edge of a swimming pool, in the water."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai mặc áo thể thao dẫn bóng rổ",
+   "use": "Bài kiểm tra, nghe: C",
+   "p": "A boy in a sports vest dribbles an orange basketball, running forward. Plain light background."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đá bóng đá",
+   "use": "Bài kiểm tra, nghe: D",
+   "p": "A boy in a T-shirt and shorts kicks a black-and-white football. Plain light background."
+  },
+  {
+   "n": "test2-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái hé cửa mời vào",
+   "use": "Bài kiểm tra, đọc: A",
+   "p": "A smiling girl opens a front door and looks out, inviting someone in."
+  },
+  {
+   "n": "test2-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai áo cam ôm quả bóng rổ",
+   "use": "Bài kiểm tra, đọc: B",
+   "p": "A boy in an orange sports vest holds a basketball under his arm and smiles. Plain light background."
+  },
+  {
+   "n": "test2-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái đeo kính bơi trong bể",
+   "use": "Bài kiểm tra, đọc: C",
+   "p": "Two girls in swimming goggles smile in a blue swimming pool, resting on the edge."
+  },
+  {
+   "n": "test2-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai tập thể dục trên thảm",
+   "use": "Bài kiểm tra, đọc: D",
+   "p": "A boy does a sit-up exercise on an orange gym mat, cheerful. Plain light background."
+  }
+ ]
+}
