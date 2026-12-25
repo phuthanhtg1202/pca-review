@@ -65,10 +65,11 @@
         ${g.ex.length ? `<ul class="ex">${g.ex.map(([a, b]) => `<li>${hear(a)}<div>${rich(a)}${vi(b)}</div></li>`).join("")}</ul>` : ""}
         ${g.build ? `<button class="btn btn-m" type="button" data-deck="${x.id}:${k}">Ghép câu từng bước</button>` : ""}</div>${g.image ? `<img class="step-pic" src="${g.image}" alt="">` : ""}</li>`).join("")}</ol></div></section>`);
 
-  const strokes = (x) => (!x.strokes.length ? "" : `<section class="field on-main" data-pea="strokes"><div class="wrap">${h3("写字", "Viết chữ")}
+  const inked = (x) => x.strokes.filter((c) => K.STROKES[c]); /* characters without stroke data are left out */
+  const strokes = (x) => (!inked(x).length ? "" : `<section class="field on-main" data-pea="strokes"><div class="wrap">${h3("写字", "Viết chữ")}
       <p class="lead">Chạm vào một chữ để xem thứ tự nét, rồi tự viết bằng ngón tay hoặc chuột.</p>
       <div class="write"><div class="write-pad"><div class="grid" id="pad-${x.id}"></div><div class="row"><button class="btn btn-a" type="button" data-pad="show">Xem lại nét</button><button class="btn btn-line" type="button" data-pad="quiz">Tự viết</button></div><p class="pad-note" aria-live="polite"></p></div>
-      <div class="write-list" role="group" aria-label="Chọn chữ">${x.strokes.map((c, i) => `<button type="button" class="grid" data-char="${c}" aria-pressed="${!i}">${zh(c)}</button>`).join("")}</div></div></div></section>`);
+      <div class="write-list" role="group" aria-label="Chọn chữ">${inked(x).map((c, i) => `<button type="button" class="grid" data-char="${c}" aria-pressed="${!i}">${zh(c)}</button>`).join("")}</div></div></div></section>`);
 
   function sounds(x) {
     const tones = !x.tones ? "" : `<section class="field on-pale" data-pea="tones"><div class="wrap">${h3("声调", "Bốn thanh của âm ma")}
@@ -259,7 +260,7 @@
     sync();
   }
   function wireStrokes(x, root) {
-    const pad = $(`#pad-${x.id}`, root), sec = pad.closest("section"), note = $(".pad-note", sec); let W = null, ch = x.strokes[0];
+    const pad = $(`#pad-${x.id}`, root), sec = pad.closest("section"), note = $(".pad-note", sec); let W = null, ch = inked(x)[0];
     const load = (c, anim) => { ch = c; pad.innerHTML = ""; note.textContent = ""; W = K.writer(pad, c, Math.min(300, pad.clientWidth || 280)); if (W && anim) W.animateCharacter(); };
     sec.addEventListener("click", (e) => { const c = e.target.closest("[data-char]"), p = e.target.closest("[data-pad]");
       if (c) { $$("[data-char]", sec).forEach((b) => b.setAttribute("aria-pressed", b === c)); load(c.dataset.char, true); K.say(c.dataset.char); }
@@ -275,7 +276,7 @@
     page.innerHTML = render(at); $("#nav").innerHTML = nav(at);
     $$("[data-talk]", page).forEach(wireTalk); $$("[data-words]", page).forEach(wireWords); $$("[data-fill]", page).forEach(wireFill);
     const x = at.startsWith("lesson-") && K.lesson(at.slice(7));
-    if (x) { if (x.strokes.length) wireStrokes(x, page); Object.entries(P.wire || {}).forEach(([k, f]) => $$(`[data-part="${k}"]`, page).forEach((el) => f(el, x))); const pool = () => K.shuffle(K.questions.filter((q) => q.l === x.id)).slice(0, 4); quiz($("[data-quiz]", page), pool(), { pool, onDone: () => store.tick("done", x.id) }); }
+    if (x) { if (inked(x).length) wireStrokes(x, page); Object.entries(P.wire || {}).forEach(([k, f]) => $$(`[data-part="${k}"]`, page).forEach((el) => f(el, x))); const pool = () => K.shuffle(K.questions.filter((q) => q.l === x.id)).slice(0, 4); quiz($("[data-quiz]", page), pool(), { pool, onDone: () => store.tick("done", x.id) }); }
     if (at === "review") walk($(".walk-box", page));
     if (at === "bank") bank(page);
     const cur = $('#nav [aria-current]'); if (cur) $("#nav").scrollLeft = cur.offsetLeft - 16;
