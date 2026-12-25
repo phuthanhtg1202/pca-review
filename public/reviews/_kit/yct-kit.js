@@ -23,8 +23,9 @@ window.PcaYct = (() => {
 
   /* ---------- sheets: the book's test and every exercise of the same shape ----------
      { zh, vi, note, bank: [[letter, picture | null, word | null, vi]], items: [{ kind, lines: [[who, zh]], image, pics, opts, a, vi, why, read }] }
-     kind tf: true or false (read: the words are shown)   abc: three pictures or three answers   pick: a letter of the bank (listen: heard, not shown) */
-  const wordOf = (S, t) => ((S.bank || []).find((b) => b[0] === t.a) || [])[2];
+     kind tf: true or false (read: the words are shown)   abc: three pictures or three answers   pick: a letter of the bank (listen: heard, not shown)
+     a line with ___ is a blank: it is filled with the chosen bank word, or with the right one of an abc item's three answers (opts) */
+  const wordOf = (S, t) => (t.kind === "abc" && t.opts ? t.opts["ABC".indexOf(t.a)] : ((S.bank || []).find((b) => b[0] === t.a) || [])[2]); /* a blank ___ fills from the bank, or from the three answers of an abc item */
   const put = (S, t) => (x) => (x.includes("___") ? x.replace("___", wordOf(S, t)) : x);
   const heard = (t) => (t.kind === "pick" ? t.listen : !t.read);
   const gapped = (x, a) => rich(x.replace("___", a ? `⟦${a}⟧` : "⟦⟧")).replace(/⟦(.*?)⟧/, (_, y) => `<span class="yt-gap${a ? " is-in" : ""}">${y}</span>`);
