@@ -206,7 +206,7 @@ window.PCA_LIBRARY = [
       about: "Hỏi bạn thích môn thể thao nào, nói thích thêm môn nữa với 还, rủ chơi cùng với 我和你们一起……，好吗？, nói ngày nào cũng với 每天都, chào đón với 欢迎. Trang làm theo ngày hội thể thao: bánh xe các môn, làm lời rủ bạn, đoán môn qua động tác, bài vè bóng rổ, bóng đá và truyện gấu trúc với mèo con." },
     { n: 3, zh: "我在画画儿呢。", py: "wǒ zài huà huàr ne", vi: "Tớ đang vẽ tranh.", href: "reviews/yct3-lesson3-drawing/", id: "yct3-lesson3-drawing", total: 24, color: "#7a3fb5",
       about: "Hỏi và nói ai đang làm gì với 在…呢, xin xem, xin thử với 让我…，好吗, kể ông bà đang hát, múa, chạy bộ. Trang làm theo một xưởng vẽ nhí: sáu giá vẽ phủ khăn để đoán tranh, máy ghép câu vẽ ông bà, trò thám tử tìm ai ăn mất bánh và truyện 爷爷和奶奶." },
-    { n: 4, zh: "喂，您好！", py: "wēi, nín hǎo", vi: "A lô, xin chào!", href: "reviews/yct3-lesson4-phone/", id: "yct3-lesson4-phone", total: 24, color: "#c2410c",
+    { n: 4, zh: "喂，您好！", py: "wèi, nín hǎo", vi: "A lô, xin chào!", href: "reviews/yct3-lesson4-phone/", id: "yct3-lesson4-phone", total: 24, color: "#c2410c",
       about: "Nhấc máy chào 喂，您好, nói mình tìm ai với 我找, hỏi ai đó có ở đó không với 在吗 và kể người đó đã 回家了. Trang làm theo chiếc điện thoại đồ chơi: sáu nút gọi cho sáu người, trò lật ô tìm chín hình, bài vè 两个小娃娃 đổi lời và bốn cuộc gọi đóng vai." },
     { n: 5, zh: "再吃几个。", py: "zài chī jǐ ge", vi: "Ăn thêm mấy cái nữa đi.", href: "reviews/yct3-lesson5-eat-more/", id: "yct3-lesson5-eat-more", total: 24, color: "#1f7a46",
       about: "Nói mình đói hay no với 饿, 饱, nói món thích nhất với 最爱吃, đưa đồ với 给你 và mời ăn thêm với 再吃几个. Trang làm theo đoàn tàu bánh chẻo trong bếp của bà: sáu toa món ăn cho cái bụng đói, bảng bingo, khảo sát món ăn cả lớp, cờ món ăn và bài vè 我饿了." },
