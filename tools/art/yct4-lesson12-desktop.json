@@ -1,0 +1,344 @@
+{
+ "unit": "yct4-lesson12-desktop",
+ "title": "YCT 4, Bài 12: 复习",
+ "paper": "#cfeae6",
+ "ink": "#1f2630",
+ "style": "Bright children's picture-book illustration with crisp clean shapes, bright and tidy like icons, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by graphite #3d4654, desktop turquoise #5cc3b8, folder yellow #ffcf4a, lantern red #e23b2e, white, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Các hình f-… là tấm hình để cất vào thư mục: một vật hoặc một người, nền trơn, không chữ.",
+  "award: khổ dọc."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai bạn trước chiếc máy tính cũ, hình bay lung tung",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{XINGXING} and {YUEYUE} in front of an old chunky computer, many picture cards fly around. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh bật máy tính, thẻ hình rơi khắp phòng",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{XINGXING} switches on an old computer, picture cards fall all over the room. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn vỗ tay cạnh tủ gỗ nhiều ngăn",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMING}, {YCTMARY} and {YCTDAVID} clap their hands next to a wooden cabinet with many small drawers. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Phố đêm treo lồng đèn đỏ, hai bạn giơ đèn",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A night street with rows of red lanterns, {YUEYUE} and {XINGXING} hold up two lanterns. The bottom quarter is only paving stones."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Máy in chạy ra giấy khen, cả nhóm reo vui",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "An old printer prints a certificate without letters, {YUEYUE}, {XINGXING}, {YCTMING} and {YCTMARY} cheer. The bottom quarter is only floor."
+  },
+  {
+   "n": "f-cinema",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy bạn ngồi xem phim",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Five people seen from behind watch a film on a bright screen."
+  },
+  {
+   "n": "f-phone",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc điện thoại",
+   "use": "Hình trong trò chơi của bài",
+   "p": "One silver mobile phone with an empty screen."
+  },
+  {
+   "n": "f-read",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngồi bàn đọc sách",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A blond girl in a green sweater reads a book at a desk."
+  },
+  {
+   "n": "f-trousers",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc quần xanh",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Light blue trousers."
+  },
+  {
+   "n": "f-computer",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Màn hình máy tính",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A computer monitor with a dark screen."
+  },
+  {
+   "n": "f-juice",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ly nước ép có ống hút",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A glass of juice with ice and a straw."
+  },
+  {
+   "n": "f-classroom",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Lớp học có bảng xanh",
+   "use": "Hình trong trò chơi của bài",
+   "p": "An empty classroom with a green board and a round clock without numbers."
+  },
+  {
+   "n": "f-dress",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc váy đỏ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A red summer dress on a hanger."
+  },
+  {
+   "n": "f-ill",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nằm giường, mệt",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A boy in pyjamas lies in bed under a blanket and looks ill."
+  },
+  {
+   "n": "f-plane",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy bay",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A white and blue plane."
+  },
+  {
+   "n": "f-puzzled",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ôm đầu trước cuốn sách, dấu hỏi",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A boy holds his head in front of an open book, a question mark in a bubble."
+  },
+  {
+   "n": "f-cold",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái xì mũi",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A girl in a red sweater blows her nose with a tissue."
+  },
+  {
+   "n": "f-bath",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú gấu bông trong bồn tắm đầy bọt",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A smiling cartoon bear with a purple shower cap in a bathtub full of foam, holds a brush."
+  },
+  {
+   "n": "f-bus",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt cam",
+   "use": "Hình trong trò chơi của bài",
+   "p": "An orange city bus."
+  },
+  {
+   "n": "f-stop",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trạm xe buýt",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A bus stop with a roof and a bench, nobody there."
+  },
+  {
+   "n": "f-pill",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay cầm viên thuốc và ly nước",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A hand holds one pill, a glass of water next to it."
+  },
+  {
+   "n": "f-umbrella",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc ô vàng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "An open yellow umbrella."
+  },
+  {
+   "n": "f-online",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai tay gõ máy tính xách tay",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Two hands type on a laptop."
+  },
+  {
+   "n": "f-road",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường uốn cong qua đồng cỏ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A curved road through green fields."
+  },
+  {
+   "n": "f-headache",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú ôm trán đau đầu",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A man in a striped shirt holds his forehead in pain."
+  },
+  {
+   "n": "f-cup",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc cốc trắng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "One white cup with a handle."
+  },
+  {
+   "n": "w-count",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một áo, một quần, ba dấu tích",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A shirt, a pair of trousers and three tick marks in a row."
+  },
+  {
+   "n": "w-time",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ và đồng hồ cát",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A clock without numbers next to an hourglass."
+  },
+  {
+   "n": "ask-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh trên xe buýt, sau cửa kính là hươu cao cổ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XINGXING} on a bus, a giraffe looks in at the window."
+  },
+  {
+   "n": "ask-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Minh Minh hỏi thăm Mary đang ôm đầu",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YCTMING} looks worried, {YCTMARY} with a scarf holds her head."
+  },
+  {
+   "n": "ask-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "David chạy vội đeo cặp",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YCTDAVID} with a flying schoolbag runs past {XINGXING}."
+  },
+  {
+   "n": "ask-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nguyệt Nguyệt chỉ chiếc váy đỏ trên giá",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YUEYUE} points at a red dress on a clothes rail, {YCTMARY} stands beside her."
+  },
+  {
+   "n": "award",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cả nhóm nhảy lên mừng dưới lồng đèn, khổ dọc",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Upright picture: {YUEYUE}, {XINGXING}, {YCTMING}, {YCTMARY} and {YCTDAVID} jump for joy under red lanterns and confetti."
+  }
+ ]
+}

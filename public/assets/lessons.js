@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1, YCT 2). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1, YCT 2, YCT 4). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -198,5 +198,31 @@ window.PCA_LIBRARY = [
       about: "Đọc giờ có số lẻ như 三点零五, nói làm việc gì bao lâu với 分钟, 小时, 年, kể điều đã thay đổi sau một năm. Trang làm theo sân bay: đồng hồ quay kim, trò nói to nói thầm, thời gian biểu Chủ nhật và chú mèo trước, sau một năm." },
     { n: 12, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 2", href: "reviews/yct2-lesson12-review/", id: "yct2-lesson12-review", total: 24, color: "#b3261e",
       about: "Ôn cả sách qua lễ hội cuối khóa: bảng bingo chín hình của sách, điền năm từ 真, 了, 比, 不, 没有, hỏi đáp theo tranh, bài đọc chú mèo Tiểu Hoàng tìm tranh sai, vòng ôn 11 bài đã học và giấy khen in được." },
+  ] },
+  { id: "yct4", book: "YCT 4", bookZh: "YCT标准教程 4", lessons: [
+    { n: 1, zh: "我们有一百零八个学生。", py: "wǒ men yǒu yì bǎi líng bā gè xué sheng", vi: "Trường tớ có 108 học sinh.", href: "reviews/yct4-lesson1-scoreboard/", id: "yct4-lesson1-scoreboard", total: 24, color: "#b23a1e",
+      about: "Đọc số đến hàng nghìn với 百, 千, 零, nói hơn một chút với 多, chê ít với 太少了, kể món đồ muốn mua: 手机, 电脑. Trang làm theo sân vận động của trường: bảng điểm lật số, trò đoán giá, thẻ giá tự làm, bài vè trăm và nghìn, cùng phần khởi động của sách." },
+    { n: 2, zh: "你学汉语多长时间了？", py: "nǐ xué Hàn yǔ duō cháng shí jiān le", vi: "Bạn học tiếng Trung bao lâu rồi?", href: "reviews/yct4-lesson2-comic/", id: "yct4-lesson2-comic", total: 24, color: "#b81d66",
+      about: "Hỏi làm việc gì bao lâu rồi với 多长时间了, nói nửa với 半, hỏi 难不难, đổi giờ ra phút: 一个半小时是90分钟. Trang làm theo một cuốn truyện tranh: người máy đổi giờ, bài hát đi học, bảng tự kể việc học và cuộc thi làm toán của 孙悟空 với siêu nhân." },
+    { n: 3, zh: "早上八点半就开门。", py: "zǎo shang bā diǎn bàn jiù kāi mén", vi: "Tám rưỡi sáng đã mở cửa rồi.", href: "reviews/yct4-lesson3-shutters/", id: "yct4-lesson3-shutters", total: 24, color: "#b92f45",
+      about: "Hỏi cửa hàng mấy giờ 开门, 关门, nói sớm thế với 就, nói hết rồi với 卖完了. Trang làm theo một con phố: bốn cửa hàng có cửa cuốn mở đóng theo giờ, trò tìm từ trái nghĩa, đóng vai đi mua hàng và truyện chú khỉ 门怎么关不上呢." },
+    { n: 4, zh: "我感冒了。", py: "wǒ gǎn mào le", vi: "Tớ bị cảm rồi.", href: "reviews/yct4-lesson4-drawers/", id: "yct4-lesson4-drawers", total: 24, color: "#8a4a24",
+      about: "Nói mình 感冒, 生病, chỗ nào 疼, chỗ nào 不舒服, xin nghỉ học và khuyên 吃一点儿药, 多喝水, 在家休息. Trang làm theo tủ thuốc nhiều ngăn kéo của bác sĩ Gà: trò mở ngăn theo lời bệnh nhân, bài hát tập chạy và truyện con cáo giả ốm." },
+    { n: 5, zh: "把门关上。", py: "bǎ mén guān shang", vi: "Đóng cửa lại đi.", href: "reviews/yct4-lesson5-dollhouse/", id: "yct4-lesson5-dollhouse", total: 23, color: "#6b3fa0",
+      about: "Nhờ làm việc nhà với 把: 把门关上, kể chuyện 小猫把鱼吃了, mời 请进, nói đang làm gì với 在. Trang làm theo ngôi nhà búp bê: sáu căn phòng đổi hình khi làm đúng việc, bảng hỏi cả nhà 最爱吃什么, bài vè bữa cơm và lời kể về thú cưng." },
+    { n: 6, zh: "你去过我们的新教室吗？", py: "nǐ qù guo wǒ men de xīn jiào shì ma", vi: "Bạn đã tới lớp học mới của bọn tớ chưa?", href: "reviews/yct4-lesson6-school-map/", id: "yct4-lesson6-school-map", total: 24, color: "#2461a8",
+      about: "Kể việc mình từng làm với 过: 去过, 吃过, chỉ chỗ với 前边, 后边, 左边, 右边. Trang làm theo tấm bản đồ trường mới: trò tìm kho báu theo lời chỉ, vẽ sơ đồ lớp học, bài đố mặt trời và cái bóng, truyện 鞋下边的画儿." },
+    { n: 7, zh: "你们每天怎么去学校？", py: "nǐ men měi tiān zěn me qù xué xiào", vi: "Hằng ngày các bạn đi học bằng gì?", href: "reviews/yct4-lesson7-busline/", id: "yct4-lesson7-busline", total: 23, color: "#2f7a3a",
+      about: "Hỏi đi bằng gì với 怎么去, nói 坐公共汽车, 开车, hỏi đường với 走这条路，对吗, nói 远, 近, 就在旁边. Trang làm theo tấm thảm đường phố đồ chơi: lái xe buýt qua sáu trạm, tô màu xe, đoán tên xe và tìm quy luật tranh." },
+    { n: 8, zh: "要下雨了。", py: "yào xià yǔ le", vi: "Sắp mưa rồi.", href: "reviews/yct4-lesson8-umbrellas/", id: "yct4-lesson8-umbrellas", total: 24, color: "#1c6b80",
+      about: "Nói sắp xảy ra chuyện gì với 要……了, dặn đừng với 别, chê 太慢了, giục 快一点儿. Trang làm theo khung cửa sổ ngày mưa: giá ô nhiều màu, bài vè con vật báo mưa, ghép câu 要……了，你……了吗 và truyện 乌龟的表." },
+    { n: 9, zh: "你是什么时候去的？", py: "nǐ shì shén me shí hou qù de", vi: "Bạn đi lúc nào vậy?", href: "reviews/yct4-lesson9-portholes/", id: "yct4-lesson9-portholes", total: 24, color: "#bf4a14",
+      about: "Hỏi và kể chuyến đi đã xong với 是……的: đi lúc nào, đi bằng gì, nói 第一次, 有一点儿累. Trang làm theo chiếc máy bay: bốn ô cửa giấu bốn chuyến đi, ba chiếc kẹp hồ sơ để ghép câu, bài vè 坐飞机 và truyện gấu trúc con nhớ nhà." },
+    { n: 10, zh: "爸爸为什么不休息？", py: "bà ba wèi shén me bù xiū xi", vi: "Sao bố không nghỉ?", href: "reviews/yct4-lesson10-cinema/", id: "yct4-lesson10-cinema", total: 24, color: "#2b2a5c",
+      about: "Hỏi vì sao với 为什么, trả lời bằng 因为……所以……, kể xem phim ở đâu với 是在……的. Trang làm theo rạp chiếu phim đèn neon: cuộn phim sáu cảnh chờ lý do, nối câu hỏi với câu trả lời và truyện cười 每个人都很忙." },
+    { n: 11, zh: "它长得很快。", py: "tā zhǎng de hěn kuài", vi: "Nó lớn nhanh lắm.", href: "reviews/yct4-lesson11-panda/", id: "yct4-lesson11-panda", total: 24, color: "#55650f",
+      about: "Khen lớn nhanh với 长得很快, hỏi mặc chiếc nào với 哪件, đếm quần váy với 条, gọi tên đen trắng. Trang làm theo nhà trẻ gấu trúc: kéo thời gian xem gấu lớn, phân biệt hai cách đọc chữ 长 và truyện những chiếc váy của mặt trăng." },
+    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 4", href: "reviews/yct4-lesson12-desktop/", id: "yct4-lesson12-desktop", total: 24, color: "#3d4654",
+      about: "Ôn cả sách trên một chiếc máy tính cũ: cất 21 hình vào bốn thư mục, nghe tiếng vỗ tay đoán từ bị giấu, thắp mười cặp lồng đèn trái nghĩa, nhìn lại 11 bài đã học và in giấy khen." },
   ] },
 ];
