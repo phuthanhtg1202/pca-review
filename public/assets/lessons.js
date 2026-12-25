@@ -141,7 +141,8 @@ window.PCA_LIBRARY = [
       about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, đầu in chạy và món đồ hiện dần từ dưới lên." },
     { n: 19, zh: "他们都很棒", py: "tā men dōu hěn bàng", vi: "Họ đều rất tuyệt", href: "reviews/hsk4-lesson19-opera-mask/", id: "hsk4-lesson19-opera-mask", total: 28, color: "#d81e5b",
       about: "不是……就是, 看一页是一页, 把……了一遍, 把……了两天. Trang là một khuôn mặt kinh kịch khổng lồ: sáu người giỏi, mỗi người tô một mảng màu." },
-    { n: 20, zh: "看不完也读不完", py: "kàn bù wán yě dú bù wán", vi: "Xem không hết, đọc cũng không hết" },
+    { n: 20, zh: "看不完也读不完", py: "kàn bù wán yě dú bù wán", vi: "Xem không hết, đọc cũng không hết", href: "reviews/hsk4-lesson20-long-scroll/", id: "hsk4-lesson20-long-scroll", total: 28, color: "#efb73e",
+      about: "难道, 谁说不是呢, 累就累点儿吧, 要是……就……否则. Trang là một bức tranh cuộn dài: đóng dấu một nơi, tranh cuộn tới đó và người lữ hành bước theo." },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",
