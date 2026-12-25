@@ -1,0 +1,395 @@
+{
+ "unit": "yct4-lesson10-busy",
+ "title": "YCT 4, Bài 10: 爸爸为什么不休息？",
+ "paper": "#fbeef3",
+ "ink": "#3a0c25",
+ "style": "Bright children's picture-book illustration around a cosy little cinema on a busy evening, rounded simple shapes with soft gouache textures and clean friendly outlines, warm and cheerful. Palette led by plum velvet #7a1f4f and deep #3a0c25, soft pink #fbeef3, popcorn yellow #ffc93c and a teal accent #2a9d8f, with natural skin tones. Original character design. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Chú bán hàng chỉ có trong bài này: tả giống nhau trong scene-4 và story-1 đến story-5. Tạo story-1 trước, rồi đưa làm ảnh tham chiếu cho các ảnh còn lại.",
+  "why-1 đến why-6 là sáu khung của cuộn phim (trò chơi 因为……所以……): vẽ cùng khung 4:3, nhân vật to, ít chi tiết, nhìn nhỏ vẫn rõ.",
+  "s-diannao, s-yingyuan, s-shouji, s-dianshi là bốn màn hình: giữ cùng một cảnh phim hoạt hình trên cả bốn màn hình."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nguyệt Nguyệt hỏi mẹ vì sao bố không nghỉ, bố xách cặp ra cổng",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "Evening at the gate of a Chinese courtyard house with a red door: {YCTBABA} in a blue jacket waves goodbye and carries a briefcase towards the gate, {YUEYUE} tugs {YCTMAMA}'s sleeve and looks up with a puzzled face, a warm lamp over the door. Faces in the upper half, the right third calm (courtyard wall) for the title."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bố xách cặp ra cổng, mẹ và Nguyệt Nguyệt vẫy tay",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "At a courtyard gate in the evening, {YCTBABA} with a briefcase waves from the open gate; {YCTMAMA} waves from the house door and {YUEYUE} stands beside her, one hand raised as if asking a question. The bottom quarter is only paving stones."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David và Minh Minh đứng trước tấm áp phích phim",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTDAVID} and {YCTMING} stand in front of a big blank film poster on a cinema wall; the poster shows two giant cartoon hands, one making a scissors sign and one an open flat hand, on an orange background. {YCTDAVID} points at the poster and scratches his head. No letters on the poster. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Rạp chiếu phim tối, cuộn phim và máy chiếu",
+   "use": "Mở đầu phần 3 (nối câu và cuộn phim)",
+   "p": "Inside a small cosy cinema with plum velvet seats, the lights are dimmed, an old film projector on a shelf at the back throws a cone of warm light towards a blank screen, a film reel and a box of popcorn on the front seat. Nobody in the picture. The bottom quarter is only seat backs."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chú bán hàng đeo tai nghe gọi điện",
+   "use": "Mở đầu và truyện phần 4",
+   "p": "A cheerful salesman (a Chinese man about 30, neat side-parted black hair, light-blue shirt, red striped tie, a small headset with microphone) sits at an office desk and dials a phone, smiling; through a round window bubble we see {YCTDIDI} at home picking up a phone. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài trong sảnh rạp phim",
+   "use": "Mở đầu phần 5 (bài kiểm tra)",
+   "p": "{YCTMING} sits on a bench in a cinema lobby with a box of popcorn beside him and writes on a blank worksheet on his knees; a ticket counter and blank posters behind. The bottom quarter is only floor."
+  },
+  {
+   "n": "w-weishenme",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé gãi đầu cạnh một dấu hỏi to",
+   "use": "Thẻ từ 为什么",
+   "p": "A boy scratches his head and leans on a giant question mark."
+  },
+  {
+   "n": "w-mang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé bận rộn, tay cầm nhiều đồ",
+   "use": "Thẻ từ 忙",
+   "p": "A very busy boy juggling a brush, a broom, a cup and a book at the same time, with sweat drops."
+  },
+  {
+   "n": "w-shiqing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một danh sách việc dài và nhiều đồ",
+   "use": "Thẻ từ 事情",
+   "p": "A long to-do board with many blank sticky notes, a pile of folders and a ringing phone on a desk."
+  },
+  {
+   "n": "w-yinwei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trời mưa, bạn nhỏ mở ô",
+   "use": "Thẻ từ 因为 và cấu trúc 因为……所以……",
+   "p": "Rain falls from a grey cloud on the left; on the right a girl opens a yellow umbrella. A big curved arrow goes from the cloud to the umbrella."
+  },
+  {
+   "n": "w-suoyi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ngáp nên đi ngủ",
+   "use": "Thẻ từ 所以",
+   "p": "A sleepy boy yawns on the left; on the right the same boy sleeps happily in bed. A big arrow between the two pictures."
+  },
+  {
+   "n": "w-dianying",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cuộn phim và máy chiếu",
+   "use": "Thẻ từ 电影 và cấu trúc 是……的",
+   "p": "An old film projector with two big film reels and a strip of film curling out."
+  },
+  {
+   "n": "w-yisi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé nhìn một tấm biển lạ và nghĩ",
+   "use": "Thẻ từ 意思",
+   "p": "A boy looks at a sign with a strange blank symbol on it, a big thought bubble with a question mark above his head."
+  },
+  {
+   "n": "w-dong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chợt hiểu, bóng đèn sáng trên đầu",
+   "use": "Thẻ từ 懂 và cấu trúc 没看懂",
+   "p": "A girl reading a book suddenly smiles with a glowing light bulb above her head."
+  },
+  {
+   "n": "w-biede",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một quả táo đỏ giữa nhiều quả táo xanh",
+   "use": "Thẻ từ 别的",
+   "p": "A row of green apples and one different red apple standing apart."
+  },
+  {
+   "n": "w-jingcha",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú cảnh sát thân thiện",
+   "use": "Thẻ từ 警察",
+   "p": "A friendly Chinese police officer in a dark-blue uniform and cap waves and smiles."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà, bố bận nhất với điện thoại và giấy tờ",
+   "use": "Thẻ hỏi đáp 1: nhà bạn ai bận nhất?",
+   "p": "A family living room: {YCTMAMA} reads to {YCTDIDI} on the sofa, while {YCTBABA} at the table talks on the phone, types on a laptop and holds papers, very busy."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn ôm bỏng ngô xem phim gấu trúc trong rạp",
+   "use": "Thẻ hỏi đáp 2: bạn xem phim gì?",
+   "p": "{YUEYUE} and {YCTMING} sit in cinema seats with popcorn, the big screen shows a cartoon panda; their faces are lit by the screen."
+  },
+  {
+   "n": "why-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ đưa ô cho bạn nhỏ, mây đen kéo tới",
+   "use": "Cuộn phim, khung 1",
+   "p": "{YCTMAMA} hands a yellow umbrella to {YUEYUE} at the door; dark clouds outside the window."
+  },
+  {
+   "n": "why-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh kem sinh nhật cho em trai",
+   "use": "Cuộn phim, khung 2",
+   "p": "{YCTDIDI} in a paper party hat looks at a birthday cake with candles, {YUEYUE} and {YCTMING} clap."
+  },
+  {
+   "n": "why-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Dãy phòng học mới tinh, hai bạn nhìn từ xa",
+   "use": "Cuộn phim, khung 3",
+   "p": "Two children look from a distance at a row of brand-new classrooms with shiny windows and flower beds in front."
+  },
+  {
+   "n": "why-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai xem phim mà nhăn mặt không hiểu",
+   "use": "Cuộn phim, khung 4",
+   "p": "{YCTDAVID} watches a laptop screen with a confused face and a question mark above his head."
+  },
+  {
+   "n": "why-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố vẫn làm việc trên bàn lúc tối muộn",
+   "use": "Cuộn phim, khung 5",
+   "p": "{YCTBABA} still working at an office desk with a pile of papers, the window behind shows the evening sky and the moon."
+  },
+  {
+   "n": "why-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Kệ cốc đẹp trống trơn, chỉ còn tấm biển",
+   "use": "Cuộn phim, khung 6",
+   "p": "A shop shelf that is empty except for one blank sign, a happy shopper walks away carrying a beautiful flowered cup."
+  },
+  {
+   "n": "s-diannao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xem phim trên máy tính",
+   "use": "Màn hình 1: 电脑上",
+   "p": "A laptop on a desk showing a colourful cartoon film scene."
+  },
+  {
+   "n": "s-yingyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xem phim trong rạp",
+   "use": "Màn hình 2: 电影院里",
+   "p": "Rows of plum cinema seats seen from behind facing a big glowing screen."
+  },
+  {
+   "n": "s-shouji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xem phim trên điện thoại",
+   "use": "Màn hình 3: 手机上",
+   "p": "A child's hands hold a mobile phone showing a cartoon film scene."
+  },
+  {
+   "n": "s-dianshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xem phim trên tivi ở nhà",
+   "use": "Màn hình 4: 电视上",
+   "p": "A television in a cosy living room showing a cartoon film, a sofa in front."
+  },
+  {
+   "n": "game-why",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn hỏi đáp, một bạn giả vờ hắt hơi",
+   "use": "Trò chơi tìm lý do",
+   "p": "{YUEYUE} asks with her palms up, {YCTMING} answers with a big pretend sneeze and a tissue, classmates laugh in the background."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú bán hàng chào, cậu bé nghe máy",
+   "use": "Truyện tranh 1",
+   "p": "The salesman (a Chinese man about 30, neat side-parted black hair, light-blue shirt, red striped tie, a small headset with microphone) smiles and says hello into his headset; in a round bubble {YCTDIDI} holds a phone to his ear and smiles."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú giơ ngón tay xin gặp mẹ, cậu bé lắc đầu",
+   "use": "Truyện tranh 2",
+   "p": "The salesman (a Chinese man about 30, neat side-parted black hair, light-blue shirt, red striped tie, a small headset with microphone) raises one finger politely; in a round bubble {YCTDIDI} on the phone shakes his head."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú hỏi vì sao, cậu bé thì thầm",
+   "use": "Truyện tranh 3",
+   "p": "The salesman (a Chinese man about 30, neat side-parted black hair, light-blue shirt, red striped tie, a small headset with microphone) holds his headset and looks curious; in a round bubble {YCTDIDI} covers the phone with his hand and whispers."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú ngạc nhiên vì nhà có cảnh sát",
+   "use": "Truyện tranh 4",
+   "p": "The salesman (a Chinese man about 30, neat side-parted black hair, light-blue shirt, red striped tie, a small headset with microphone) looks surprised, a hand on his chest; in a round bubble {YCTDIDI} whispers on the phone with a sly smile."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cậu bé trốn dưới gầm giường gọi điện",
+   "use": "Truyện tranh 5",
+   "p": "Seen from the side: {YCTDIDI} lies on his tummy under a bed with a yellow blanket and whispers into a phone, smiling; behind the room door we see the legs of grown-ups searching. Nothing scary."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức",
+   "use": "Bài kiểm tra, hình A",
+   "p": "A classic silver alarm clock with two bells on a wooden table."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt",
+   "use": "Bài kiểm tra, hình B",
+   "p": "A blue city bus at a bus stop."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái múa ba lê",
+   "use": "Bài kiểm tra, hình C",
+   "p": "Two girls in white tutus dance ballet on a small stage with red curtains."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Rạp chiếu phim",
+   "use": "Bài kiểm tra, hình D",
+   "p": "A cinema hall with red seats and a big bright blank screen."
+  }
+ ]
+}
