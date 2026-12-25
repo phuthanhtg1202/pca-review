@@ -1,0 +1,288 @@
+{
+ "unit": "yct4-lesson8-umbrellas",
+ "title": "YCT 4, Bài 8: 要下雨了。",
+ "paper": "#c7dde2",
+ "ink": "#12303b",
+ "style": "Bright children's picture-book illustration on a rainy day with wet streets and warm windows, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by petrol blue #1c6b80, coral #ff9d86, raincoat yellow #f6c945, soft grey blue #c9dfe4, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Trời mưa nhưng vui, không u ám.",
+  "story-3, story-4: đồng hồ treo tường chỉ 11 giờ; story-2: đồng hồ của rùa chỉ 10 giờ. Mặt đồng hồ không có số."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phố nhỏ ngày mưa, Minh Minh và Nguyệt Nguyệt cầm ô nhiều màu",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A small street in the rain, {YCTMING} and {YUEYUE} hold colourful umbrellas and jump over puddles. Faces in the upper half, the bottom half is only wet street."
+  },
+  {
+   "n": "face-tuzi",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt thỏ",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Portrait of {RABBIT}, head and shoulders, plain light background."
+  },
+  {
+   "n": "face-wugui",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt rùa",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Portrait of {TORTOISE}, head and shoulders, plain light background."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ đứng bên cửa sổ, Minh Minh đứng ở cửa cầm ô",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMAMA} leans out of the window and calls, {YCTMING} stands at the front door with a purple umbrella, dark clouds in the sky. The bottom quarter is only steps."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Rùa lái xe mui trần, thỏ đi bộ bên cạnh",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{TORTOISE} drives an open light blue car, {RABBIT} walks beside it with a briefcase and is faster. The bottom quarter is only road."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hồ nước trước cơn mưa: én, kiến, cá",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A pond before the rain: swallows fly low, ants carry eggs along a branch, fish jump. The bottom quarter is only water."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Thỏ đứng trước rạp phim ngoắc rùa",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "In front of a cinema with a pink curtain {RABBIT} waves with both arms, {TORTOISE} comes slowly. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh làm bài bên cửa sổ mưa",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} writes on a blank worksheet next to a window with rain drops, a warm lamp on the desk. The bottom quarter is only desk."
+  },
+  {
+   "n": "w-yusan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc ô bảy màu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One open umbrella with seven coloured panels."
+  },
+  {
+   "n": "w-na",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai cầm ô",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy with a school bag holds a closed purple umbrella in his hand."
+  },
+  {
+   "n": "w-lan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bông hoa xanh dương",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two big blue roses."
+  },
+  {
+   "n": "w-huai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc ô gãy bị gió lật",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A purple umbrella turned inside out by the wind, a boy under it gets wet."
+  },
+  {
+   "n": "w-man",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ốc sên bò",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A snail creeps along a long road."
+  },
+  {
+   "n": "w-chidao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạy tới lớp, cửa lớp đã đóng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl runs along a school corridor, the classroom door is already closed, a wall clock without numbers above."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Én bay thấp, kiến dọn nhà, cá nhảy",
+   "use": "Bài hát",
+   "p": "Swallows fly low over a lake, a row of ants on the green shore, three fish jump, dark clouds above."
+  },
+  {
+   "n": "match-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố đưa con tới cổng trường đã khép",
+   "use": "Bài nối câu trong sách",
+   "p": "A father brings his small son to a school gate that is almost closed."
+  },
+  {
+   "n": "match-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái áo khoác đỏ gọi điện, ngoài trời có tuyết",
+   "use": "Bài nối câu trong sách",
+   "p": "A young woman in a red jacket phones by the window, first snowflakes outside; in a thought bubble a boy with a phone."
+  },
+  {
+   "n": "match-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn đứng trên đường chạy",
+   "use": "Bài nối câu trong sách",
+   "p": "Three children in sports clothes stretch on a running track."
+  },
+  {
+   "n": "match-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ lái xe, con ngồi bên",
+   "use": "Bài nối câu trong sách",
+   "p": "A mother with a seat belt at the steering wheel of a red car, her son in a child seat behind."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thỏ giục rùa trước rạp phim",
+   "use": "Truyện ngắn, hình 1",
+   "p": "{RABBIT} points at a cinema entrance with a pink curtain, {TORTOISE} walks slowly behind."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rùa giơ tay xem đồng hồ",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{TORTOISE} looks calmly at a big purple wrist watch, the hands show ten o'clock, no numbers on the dial."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thỏ chỉ đồng hồ treo tường",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{RABBIT} points at a yellow wall clock that shows eleven o'clock, no numbers on the dial."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rùa ôm đầu, thỏ thò đầu qua rèm",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{TORTOISE} seen from behind holds its head, {RABBIT} looks out between the curtains and laughs, the yellow wall clock shows eleven."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bút chì xanh đen",
+   "use": "Bài kiểm tra trong sách",
+   "p": "One dark green pencil."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa mì trứng nhiều rau",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A plate of noodles with vegetables and an egg."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba ghế văn phòng đứng, một ghế đổ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Three black office chairs in a row, a fourth broken one lies on the floor."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ô đỏ và ô đen",
+   "use": "Bài kiểm tra trong sách",
+   "p": "One red and one black open umbrella side by side."
+  }
+ ],
+ "cast": {
+  "RABBIT": "a tall white rabbit with long ears, light blue shirt, dark tie, grey trousers",
+  "TORTOISE": "a sleepy green tortoise with a yellow cap and grey trousers"
+ }
+}

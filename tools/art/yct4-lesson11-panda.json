@@ -1,0 +1,360 @@
+{
+ "unit": "yct4-lesson11-panda",
+ "title": "YCT 4, Bài 11: 它长得很快。",
+ "paper": "#e3e8c6",
+ "ink": "#1f2122",
+ "style": "Bright children's picture-book illustration in a bright bamboo garden, lots of white space, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by bamboo green #55650f, ink black #1f2122, white, moon yellow #ffd34d, soft pink #f3b4c2, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "grow-1 đến grow-4 hiện trong khung bầu dục, đặt gấu ở giữa.",
+  "sky-…: chỉ có trời hoặc đất, không có nhân vật.",
+  "Hai màu lúc mới sinh: gấu trúc hồng, ngựa vằn sọc nâu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gấu trúc Bàng Bàng ngồi giữa rừng trúc",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{PANGPANG} sits in a bamboo grove and eats bamboo. Face in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt cầm mặt nạ gấu trúc, chị cầm áo",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YUEYUE} stands on a mat in a bedroom, white dress and black trousers, holds a panda mask, {YCTJIEJIE} holds a yellow jacket. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô giáo chỉ ảnh gấu con, sau lưng là Bàng Bàng",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTTEACHER} shows a photo of a tiny pink panda baby, {PANGPANG} sits behind her. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Em gái tóc dài cầm khung ảnh lúc nhỏ",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A girl with long black hair and a pink dress holds two photo frames, one shows her as a toddler with short hair. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mặt trăng mở tủ váy trên mây",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{MOON} opens a wardrobe full of colourful dresses on a cloud, {SUN} looks on. The bottom quarter is only cloud."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh làm bài cạnh gấu trúc ăn trúc",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} writes on a blank worksheet, {PANGPANG} chews bamboo next to him. The bottom quarter is only grass."
+  },
+  {
+   "n": "grow-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc mới sinh màu hồng, bé xíu",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A tiny pink newborn panda on a soft white towel, next to a pencil for size."
+  },
+  {
+   "n": "grow-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu ba tháng đen trắng nằm bò",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A three month old black and white panda cub lies on a blanket."
+  },
+  {
+   "n": "grow-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu sáu tháng tập đi",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A six month old panda cub walks on short legs through grass."
+  },
+  {
+   "n": "grow-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàng Bàng một tuổi to hơn hai bạn nhỏ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{PANGPANG} sits next to {XINGXING} and {YUEYUE} and is bigger than both."
+  },
+  {
+   "n": "sky-red",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ráng đỏ chân trời",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A red evening sky above the horizon."
+  },
+  {
+   "n": "sky-white",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mây trắng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Big white clouds."
+  },
+  {
+   "n": "sky-blue",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trời xanh trong",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A clear blue sky over hills."
+  },
+  {
+   "n": "sky-green",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng cỏ xanh",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A wide green meadow."
+  },
+  {
+   "n": "w-qunzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc váy trắng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A white summer dress on a hanger, light yellow background."
+  },
+  {
+   "n": "w-kuzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc quần đen",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A pair of black trousers, light background."
+  },
+  {
+   "n": "w-bai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tuýp màu trắng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A paint tube with white paint on yellow paper."
+  },
+  {
+   "n": "w-hei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tuýp màu đen",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A paint tube with a black blot."
+  },
+  {
+   "n": "w-jian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba chiếc áo treo trên giá",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Three shirts on a clothes rail, a hand points at one."
+  },
+  {
+   "n": "w-keai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thỏ con nháy mắt",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A round smiling white bunny winks and shows two fingers."
+  },
+  {
+   "n": "w-zhangda",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mầm cây lớn dần thành cây nhỏ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Four steps from a seedling to a small tree in a row."
+  },
+  {
+   "n": "w-chusheng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gà con chui khỏi vỏ trứng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A chick just comes out of its egg."
+  },
+  {
+   "n": "born-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc mẹ và gấu con màu hồng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A panda mother holds a tiny pink newborn cub."
+  },
+  {
+   "n": "born-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ngựa vằn mẹ và ngựa vằn con sọc nâu",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A zebra mother and her foal with brown and white stripes."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em gái tóc dài đo chiều cao bên tường",
+   "use": "Bài hát",
+   "p": "A girl with long black hair in a pink dress measures her height at the wall and smiles."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng khoe váy đỏ với mặt trời",
+   "use": "Truyện ngắn, hình 1",
+   "p": "{MOON} holds a red dress and talks to {SUN}."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng cầm váy trắng giữa mây",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{MOON} holds a white dress that looks like a cloud, {SUN} smiles."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng cầm váy xanh dương",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{MOON} sits in the sky with a blue dress, {SUN} smiles."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng cầm váy xanh lá trên đồng cỏ",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{MOON} holds a green dress with small dots over a meadow, {SUN} smiles."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trăng mặc váy vàng, sao lấp lánh",
+   "use": "Truyện ngắn, hình 5",
+   "p": "{MOON} wears a long shining yellow dress, small stars, {SUN} waves."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Áo khoác thể thao trắng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A white sports jacket on a hanger."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Áo kẻ sọc đỏ đen",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A small red and dark blue striped shirt with a collar."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quần bò xanh",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Small blue jeans."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Váy đỏ tay dài",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A dark red dress with long sleeves."
+  }
+ ],
+ "cast": {
+  "PANGPANG": "a chubby one year old panda with pink cheeks",
+  "MOON": "a yellow crescent moon with a kind face and a striped purple night cap",
+  "SUN": "a round orange sun with a friendly face and golden rays"
+ }
+}

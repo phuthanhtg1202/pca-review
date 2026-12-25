@@ -1,0 +1,15 @@
+/* YCT 4 Lesson 4, games of this unit: the cabinet whose drawers answer "where does it hurt", and what to do with a cold */
+(() => {
+  PcaYct.badge = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><rect class="o" x="5" y="10" width="38" height="28" rx="5"/><path class="r" d="M12 17h24v6H12z"/><circle class="c" cx="24" cy="31" r="4"/></svg>';
+  PcaYct.widget("cabinet", { zh: "哪儿不舒服？", vi: "Tủ thuốc của bác sĩ Gà", cls: "on-pale", note: "Gọi bệnh nhân vào, nghe xem đau ở đâu rồi mở đúng ngăn kéo.",
+    mount(el, { K, U, rich, zh, vi, src, shuffle, $, $$ }) { const P = U.pains; let q = shuffle(P.map((_, i) => i)), at = -1, ok = new Set();
+      el.innerHTML = `<div class="cb"><div class="cb-top"><button type="button" class="btn btn-a" data-next>Gọi bệnh nhân</button><p aria-live="polite">Tám bệnh nhân đang ngồi chờ.</p></div><ul class="cb-d">${P.map(([z, v, , , p], i) => `<li><button type="button" data-dr="${i}"><span class="cb-in"><img src="${src(p)}" alt=""></span><span class="cb-f"><b>${zh(z)}</b><small>${v}</small><i></i></span></button></li>`).join("")}</ul></div>`;
+      const B = $$("[data-dr]", el), msg = (t) => { $(".cb-top p", el).innerHTML = t; }, btn = $("[data-next]", el), close = () => B.forEach((b) => b.classList.remove("is-open"));
+      el.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return;
+        if (b === btn) { close(); if (at < 0) { if (ok.size === P.length) { ok = new Set(); q = shuffle(P.map((_, i) => i)); B.forEach((x) => x.classList.remove("is-ok")); } at = q.find((i) => !ok.has(i)); btn.textContent = "Nghe lại"; msg("Nghe kỹ nhé. Đau ở đâu?"); } K.say(P[at][2]); return; }
+        const i = +b.dataset.dr; close(); b.classList.add("is-open"); if (at < 0) { K.say(P[i][0]); return; }
+        if (i === at) { ok.add(i); b.classList.add("is-ok"); at = -1; btn.textContent = ok.size === P.length ? "Khám lại từ đầu" : "Bệnh nhân tiếp theo"; msg(`${rich(P[i][2])} ${P[i][3]} ${ok.size === P.length ? "Khám xong cả tám bạn!" : "Đúng ngăn rồi!"}`); K.say(P[i][2]); } else { K.say(P[i][0]); msg(`Đây là ngăn ${rich(P[i][0])}, ${P[i][1]}. Bệnh nhân đau chỗ khác.`); } }); } });
+  PcaYct.widget("cold", { zh: "感冒了怎么办？", vi: "Bị cảm thì làm gì?", cls: "on-main", note: "Bấm những việc nên làm khi bị cảm. Có năm việc.",
+    mount(el, { K, U, rich, zh, $, $$ }) { let n = 0; el.innerHTML = `<div class="cd"><ul>${U.colds.map(([z, v], i) => `<li><button type="button" data-cd="${i}">${zh(z)}<small>${v}</small></button></li>`).join("")}</ul><p aria-live="polite">Hỏi thêm bạn bên cạnh: khi bị cảm bạn hay làm gì?</p></div>`;
+      el.addEventListener("click", (e) => { const b = e.target.closest("[data-cd]"); if (!b || b.disabled) return; const [z, v, good] = U.colds[+b.dataset.cd]; K.say(z); b.disabled = true; b.classList.add(good ? "is-ok" : "is-no"); if (good) n++; $(".cd p", el).innerHTML = good ? (n === 5 ? "Đủ năm việc rồi. Mau khỏe nhé!" : `Đúng rồi, ${v}.`) : `Bị cảm mà ${v} thì lâu khỏi lắm!`; }); } });
+})();

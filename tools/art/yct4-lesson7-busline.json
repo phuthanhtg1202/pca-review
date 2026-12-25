@@ -1,0 +1,338 @@
+{
+ "unit": "yct4-lesson7-busline",
+ "title": "YCT 4, Bài 7: 你们每天怎么去学校？",
+ "paper": "#d8ecc8",
+ "ink": "#22301f",
+ "style": "Bright children's picture-book illustration like a cheerful toy town seen from a little above, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by grass green #2f7a3a, bus yellow #ffd23c, road grey #2d3338, signal red #d8412f, light green #eef7e6, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Các hình w-bus, w-zoo, w-station, w-kai, w-lu, w-dui dùng lại trong trò tìm quy luật, nên vẽ thật dễ phân biệt.",
+  "Biển số xe và biển trạm để trống."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xe buýt vàng chạy qua thị trấn đồ chơi, các bạn vẫy tay",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A yellow toy bus drives through a small toy town, {YCTMING}, {YCTMARY} and {YCTDAVID} wave from the windows. Faces in the middle."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh và Mary ở trạm xe, xe con vàng chạy qua",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMING} and {YCTMARY} talk at a bus stop, {BUS} comes from behind, {GEGE} drives by in a small yellow car. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary, Nguyệt Nguyệt cầm bản đồ hỏi đường David ở trạm",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMARY} points at the road, {YUEYUE} holds a map, {YCTDAVID} stands by a red bus shelter and points beside him. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh cầm vô lăng đồ chơi, các bạn ngồi ghế sau",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING} with a toy steering wheel sits in front of two rows of chairs, {YUEYUE} and other children sit behind and sing. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Đoàn tàu gỗ chở các tấm hình, toa cuối trống",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A wooden toy train, each wagon carries a picture card, the last wagon is empty, {YUEYUE} looks at it. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Xe buýt vào bến lúc hoàng hôn",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{BUS} arrives at the last stop in evening light, {XINGXING} writes on a blank worksheet by the window. The bottom quarter is only road."
+  },
+  {
+   "n": "stop-school",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trường học",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small school with a red roof."
+  },
+  {
+   "n": "stop-shop",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa hàng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small shop with a striped awning."
+  },
+  {
+   "n": "stop-food",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quán ăn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small Chinese restaurant with red lanterns."
+  },
+  {
+   "n": "stop-hospital",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bệnh viện",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small white hospital with a red cross."
+  },
+  {
+   "n": "stop-zoo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Sở thú",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A zoo gate with a lion and a giraffe looking over it."
+  },
+  {
+   "n": "w-bus",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{BUS} from the front and side."
+  },
+  {
+   "n": "w-kai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai tay cầm vô lăng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two hands on a steering wheel, seen from the driver's seat."
+  },
+  {
+   "n": "w-yuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường dài tới ngọn núi xa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A long road to a tiny house far away under the mountains."
+  },
+  {
+   "n": "w-jin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai ngôi nhà sát nhau",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two houses right next to each other, a cat steps from one to the other."
+  },
+  {
+   "n": "w-zoo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cổng sở thú",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A round zoo gate between trees, a smiling lion in front."
+  },
+  {
+   "n": "w-lu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường uốn lượn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A winding grey road through a green field."
+  },
+  {
+   "n": "w-tiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba dải dài: con đường, con sông, chiếc khăn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A long road, a long river and a long scarf side by side."
+  },
+  {
+   "n": "w-dui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Dấu tích đỏ to",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One big red tick mark."
+  },
+  {
+   "n": "w-station",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trạm xe buýt",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A bus stop with a glass shelter and a bench, nobody there."
+  },
+  {
+   "n": "w-pangbian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo ngồi cạnh chó",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A cat sits right beside a dog."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn gái cầm bản đồ hỏi đường",
+   "use": "Hình đóng vai 1",
+   "p": "A girl with a map asks a boy at a street corner, a small giraffe sign in the distance."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn trai chỉ cửa hàng bên cạnh trường",
+   "use": "Hình đóng vai 2",
+   "p": "A boy points at a shop right next to a school."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ lái xe buýt chở thầy cô và các bạn",
+   "use": "Bài hát",
+   "p": "A child drives a big bus full of laughing children and a teacher to the zoo."
+  },
+  {
+   "n": "bus-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt thành phố trắng tím",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{BUS}, side view."
+  },
+  {
+   "n": "bus-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe khách lớn màu hồng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A big pink travel coach with dark windows."
+  },
+  {
+   "n": "bus-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe đưa đón học sinh màu vàng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A yellow school bus with a long bonnet."
+  },
+  {
+   "n": "bus-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt hai tầng màu đỏ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A red double-decker bus."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt vàng vào trạm",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A yellow and grey bus stops at a bus stop in a city."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc nằm nhìn",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A giant panda looks at the viewer."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo và một bạn gái bên bảng xanh",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A teacher stands with one girl at a green board."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường giữa rừng thông",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An empty road through a pine forest."
+  }
+ ],
+ "cast": {
+  "BUS": "a friendly city bus, white and blue-violet, big windows",
+  "GEGE": "the big brother (a blond teenager with sunglasses)"
+ }
+}

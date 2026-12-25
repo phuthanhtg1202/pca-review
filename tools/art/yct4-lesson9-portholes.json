@@ -1,0 +1,268 @@
+{
+ "unit": "yct4-lesson9-portholes",
+ "title": "YCT 4, Bài 9: 你是什么时候去的？",
+ "paper": "#f8dcbd",
+ "ink": "#3a1c12",
+ "style": "Bright children's picture-book illustration in golden evening light like a holiday photo, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by sunset orange #bf4a14, warm yellow #ffd27a, sky blue #9ad8f2, cream #fff3e4, dark brown #3a1c12, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Hình trip-… hiện trong ô cửa bầu dục, đặt phần chính ở giữa.",
+  "Bản đồ không ghi chữ."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Máy bay trắng bay trên biển mây lúc hoàng hôn",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A friendly white and blue plane flies over golden clouds at sunset, {YCTDAVID} waves from a round window. The plane is on the right half, the left half is only sky."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary và David trước bản đồ thế giới lớn",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMARY} and {YCTDAVID} stand in front of a big world map without letters, {YCTMARY} points at China. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David dí mũi vào ô cửa máy bay, bố mẹ ngồi cạnh",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTDAVID} presses his nose on a round plane window, his parents smile beside him, the Great Wall and the sea far below. The bottom quarter is only seat."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn dang tay làm máy bay trên bãi cỏ",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING}, {YUEYUE} and {YCTMING} run over a meadow with arms spread like planes. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc mẹ và gấu con nhìn trăng ở sở thú",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{PANDAMUM} and {CUB} sit side by side at night and look at the moon. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt làm bài trên bàn gập máy bay",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} writes on a blank worksheet on the folding table of a plane seat. The bottom quarter is only table."
+  },
+  {
+   "n": "trip-beijing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vạn Lý Trường Thành",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The Great Wall on green mountains."
+  },
+  {
+   "n": "trip-zoo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hươu cao cổ ở sở thú",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A giraffe looks over a zoo fence."
+  },
+  {
+   "n": "trip-school",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trường mới mái đỏ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A new school with a red roof and flowers."
+  },
+  {
+   "n": "trip-hospital",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bệnh viện trắng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small white hospital with a red cross."
+  },
+  {
+   "n": "w-shihou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ và cuốn lịch trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A clock without numbers next to a calendar with empty boxes."
+  },
+  {
+   "n": "w-qunian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai xem ảnh cũ lúc nhỏ hơn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy looks at a photo of himself, one year younger and a head smaller."
+  },
+  {
+   "n": "w-feiji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy bay trên trời",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big plane in the blue sky."
+  },
+  {
+   "n": "w-ci",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái tập xe đạp lần đầu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl rides a bicycle for the very first time, her father runs behind with open hands."
+  },
+  {
+   "n": "w-jici",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nhảy dây, ba dấu tích trên bảng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy jumps rope, a board next to him shows three tick marks."
+  },
+  {
+   "n": "w-lei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú nhân viên day trán trước máy tính",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A tired man in front of a laptop rubs his forehead."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trường Thành, sông vàng, đồng cỏ dưới cánh máy bay",
+   "use": "Bài hát",
+   "p": "Under a plane wing: the Great Wall, a yellow river, green grassland, a Peking opera mask as a cloud."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu con nghĩ tới anh đi máy bay",
+   "use": "Truyện ngắn, hình 1",
+   "p": "{CUB} and {PANDAMUM}; in a thought bubble an older panda with a green backpack holds a blank ticket."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu con ngước nhìn mẹ",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{CUB} looks up at {PANDAMUM} and asks, she smiles."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu con tưởng tượng bay qua Trường Thành",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{CUB} rides on a small plane over the Great Wall, a wide square and high mountains, {PANDAMUM} in a round bubble."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu con mơ thấy trúc",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{CUB} dreams of eating bamboo in a green forest, {PANDAMUM} hugs it."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn nhỏ cười khoác vai",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Three Asian children laugh with arms round each other's shoulders."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nằm dụi mắt trên gối",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl in a red sweater lies between cushions and rubs her eyes."
+  },
+  {
+   "n": "test-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ hộp thuốc",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A round pill box shaped like a clock, a hand points at one part."
+  },
+  {
+   "n": "test-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy bay trắng trên trời xanh",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A long white plane from the side in a clear sky."
+  }
+ ],
+ "cast": {
+  "CUB": "a small round panda cub with pink cheeks",
+  "PANDAMUM": "a big gentle panda mother with pink cheeks"
+ }
+}

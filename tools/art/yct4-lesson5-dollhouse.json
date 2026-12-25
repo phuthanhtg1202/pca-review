@@ -1,0 +1,308 @@
+{
+ "unit": "yct4-lesson5-dollhouse",
+ "title": "YCT 4, Bài 5: 把门关上。",
+ "paper": "#eadcf7",
+ "ink": "#2b1747",
+ "style": "Bright children's picture-book illustration like the inside of a cosy doll's house, seen straight from the front, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by violet #6b3fa0, roof pink #d9698a, light pink #ffb7cb, sky #7ccbd6, cream #f8f1ff, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Mỗi căn phòng có hai hình, số 1 trước khi làm, số 2 sau khi làm. Hai hình phải vẽ cùng một góc, chỉ đổi một thứ.",
+  "Chó con lông vàng, mèo con lông vằn vàng."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nguyệt Nguyệt mở cửa nhà, chó con và mèo con chạy ra",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YUEYUE} opens the front door of a pink and violet house, {DOG} and {CAT} beside her feet. Faces in the middle."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ mở cửa phòng tắm, Nguyệt Nguyệt tắm cho chó con, nước tràn",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMAMA} looks in at the bathroom door, {YUEYUE} washes {DOG} in a tub full of foam, water runs over the floor. The bottom quarter is only wet floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bố xòe tay trong bếp, Nguyệt Nguyệt ngồi bàn ăn, mèo con no bụng",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTBABA} in a green apron opens his hands in surprise, {YUEYUE} sits at the table with rice and an empty fish plate, {CAT} smiles on a stool with a round belly. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt cầm giấy bút đi hỏi mèo con",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{YUEYUE} with a notepad and pencil interviews {CAT}, the family smiles behind. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả nhà quanh bàn tròn, mèo con với tay lên đĩa cá",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A big Chinese family at a round table; {CAT} reaches up for a fish on a plate. The bottom quarter is only tablecloth."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh làm bài ở bàn bếp, sau lưng nồi canh bốc khói",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} writes on a blank worksheet at the kitchen table, a steaming pot behind. The bottom quarter is only table."
+  },
+  {
+   "n": "r-door-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng khách, cửa đang mở",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small hall with a violet front door wide open."
+  },
+  {
+   "n": "r-door-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng khách, cửa đã đóng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same small hall, the violet front door closed."
+  },
+  {
+   "n": "r-dog-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng tắm, chó con lấm bùn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A bathroom, {DOG} covered in mud next to the tub."
+  },
+  {
+   "n": "r-dog-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng tắm, chó con sạch bong quấn khăn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same bathroom, {DOG} clean and fluffy in a towel."
+  },
+  {
+   "n": "r-juice-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn bếp có cốc nước ép đầy",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A kitchen counter with a tall full glass of orange juice."
+  },
+  {
+   "n": "r-juice-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn bếp có cốc rỗng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same kitchen counter, the glass is empty."
+  },
+  {
+   "n": "r-bread-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng ăn, đĩa bánh mì đầy",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A dining table with a plate full of bread rolls."
+  },
+  {
+   "n": "r-bread-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phòng ăn, đĩa chỉ còn vụn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same dining table, only crumbs on the plate."
+  },
+  {
+   "n": "r-cat-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con đứng ngoài cửa sổ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A bedroom, {CAT} sits outside the window and looks in."
+  },
+  {
+   "n": "r-cat-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con ngồi trên giường",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same bedroom, {CAT} sits happily on the bed."
+  },
+  {
+   "n": "r-fish-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa cá trên bàn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small table with one cooked fish on a plate."
+  },
+  {
+   "n": "r-fish-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa chỉ còn xương cá",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same small table, only the fish bone on the plate."
+  },
+  {
+   "n": "w-jin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai bước vào nhà",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy in blue walks in at an open door, a woman holds it for him."
+  },
+  {
+   "n": "w-ta",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó con ngồi một mình",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{DOG} sits alone and tilts its head."
+  },
+  {
+   "n": "w-xizao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái tắm vòi sen",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl washes her hair with a shower, only head and shoulders, foam everywhere."
+  },
+  {
+   "n": "w-yu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con cá bạc",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A silver fish."
+  },
+  {
+   "n": "w-cai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa món xào nhiều màu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A plate of stir fried vegetables with shrimps."
+  },
+  {
+   "n": "w-guozhi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cốc nước ép",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A glass of red juice and a glass of yellow juice with straws."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gia đình tám người ăn cơm",
+   "use": "Bài hát",
+   "p": "Grandparents, parents, two brothers and two sisters eat at a round table, everybody has a favourite dish."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ nấu ăn, con nhìn",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A mother puts food into a pan, a small child looks up."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cốc nước ép",
+   "use": "Bài kiểm tra trong sách",
+   "p": "One red and one yellow glass of juice."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chống tay trước đĩa đầy",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy leans his cheeks on his hands in front of a full plate and does not want to eat."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người đội mũ áo mưa cầm ô trong suốt",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A laughing child in a blue hood under a transparent umbrella in the rain."
+  }
+ ],
+ "cast": {
+  "DOG": "a golden puppy with floppy ears",
+  "CAT": "a chubby yellow striped kitten"
+ }
+}

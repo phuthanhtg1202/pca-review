@@ -26,7 +26,7 @@ window.PcaYct = (() => {
      see: a picture and three sentences, no words of its own (abc); the right sentence is read out afterwards. A third line of a talk is the question about it.
      kind tf: true or false (read: the words are shown)   abc: three pictures or three answers   pick: a letter of the bank (listen: heard, not shown) */
   for (const x of U.lessons || []) for (const S of [x.match, x.test]) for (const t of (S && S.items) || []) if (t.see) { t.read = true; t.lines = [["", t.opts["ABC".indexOf(t.a)]]]; }
-  const wordOf = (S, t) => ((S.bank || []).find((b) => b[0] === t.a) || [])[2];
+  const wordOf = (S, t) => (t.opts ? t.opts["ABC".indexOf(t.a)] : ((S.bank || []).find((b) => b[0] === t.a) || [])[2]);
   const put = (S, t) => (x) => (x.includes("___") ? x.replace("___", wordOf(S, t)) : x);
   const heard = (t) => (t.kind === "pick" ? t.listen : !t.read);
   const gapped = (x, a) => rich(x.replace("___", a ? `⟦${a}⟧` : "⟦⟧")).replace(/⟦(.*?)⟧/, (_, y) => `<span class="yt-gap${a ? " is-in" : ""}">${y}</span>`);

@@ -1,0 +1,269 @@
+{
+ "unit": "yct4-lesson6-school-map",
+ "title": "YCT 4, Bài 6: 你去过我们的新教室吗？",
+ "paper": "#d5e6f6",
+ "ink": "#102a4c",
+ "style": "Bright children's picture-book illustration in clear morning light, like a friendly guide to a new school, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by blue #2461a8, sunny yellow #ffd45e, brick orange #e0633a, white and light blue #e9f3fc, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ba ảnh sun-1, sun-2, sun-3 vẽ cùng một cảnh: Tiểu Minh đứng quay mặt về phía người xem. Chỉ đổi chỗ cái bóng, không vẽ mặt trời.",
+  "Truyện đôi giày: hai bạn luôn mặc áo thun và quần đùi, thi mặc thêm áo khoác, quần dài và giày."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trường mới nhiều tòa nhà mái đỏ, Mary và David chạy tới",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A new school with red roofs, a small dome and flower beds; {YCTMARY} and {YCTDAVID} run towards it and point. Faces in the lower half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary và David đứng trước tòa nhà mới",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMARY} folds her hands and listens, {YCTDAVID} spreads his arms, a big yellow school with a red roof behind them. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn bên cửa sổ lớn nhìn xuống sân trường",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTDAVID} and {YCTMARY} seen from behind at a big round window, school buildings, trees and flowers far below. The bottom quarter is only window sill."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tiểu Minh cầm ba tấm ảnh, gãi đầu",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XIAOMING} sits on a rock with three photographs in his hands and scratches his head. The bottom quarter is only sand."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn ngồi giữa đống quần áo và giày",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{CURLY} and {DAWEI} sit between jackets, long trousers and shoes and laugh. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh tô màu tấm bản đồ lớn trên sàn",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} lies on the floor and colours a big squared map. The bottom quarter is only paper."
+  },
+  {
+   "n": "w-jiaoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Lớp học mới sáng sủa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A bright new classroom with empty desks and a green board."
+  },
+  {
+   "n": "w-zou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đi bộ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy walks quickly with a school bag."
+  },
+  {
+   "n": "w-guo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cuốn sổ dán ảnh du lịch",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An open album with photos of the Great Wall, a beach and a mountain, a stamp next to each."
+  },
+  {
+   "n": "w-qian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vịt mẹ đi trước đàn vịt",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A mother duck walks in front of four ducklings, the mother has a yellow ribbon."
+  },
+  {
+   "n": "w-hou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé trốn sau gốc cây",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy hides behind a tree, one eye and one hand can be seen."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái giơ tay trái",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl seen from behind stretches out her left arm to the left."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái giơ tay phải",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "The same girl seen from behind stretches out her right arm to the right."
+  },
+  {
+   "n": "sun-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tiểu Minh, bóng ngả sang trái của tấm ảnh",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XIAOMING} stands facing the viewer on a sandy path between trees, his long shadow falls to the left side of the picture. No sun in the picture."
+  },
+  {
+   "n": "sun-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tiểu Minh, bóng ngắn ở sau lưng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same place, {XIAOMING} faces the viewer, his short shadow falls straight behind him. No sun in the picture."
+  },
+  {
+   "n": "sun-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tiểu Minh, bóng ngả sang phải của tấm ảnh",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same place, {XIAOMING} faces the viewer, his long shadow falls to the right side of the picture. No sun in the picture."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn đứng bên hai đống áo khoác, quần dài và giày",
+   "use": "Truyện ngắn, hình 1",
+   "p": "{DAWEI} and {CURLY} stand next to two piles of clothes, ready to start."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn vội vàng mặc đồ",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{CURLY} pulls long trousers over his left leg, {DAWEI} puts his right arm into a striped sweater."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn tóc xoăn cầm hai chiếc giày đỏ, gãi đầu",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{CURLY}, now in a blue sweater and white trousers, holds two red shoes and scratches his head, {DAWEI} already puts on a blue shoe."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "David đi giày xong, bạn kia ôm đầu",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{DAWEI} stands proudly in his blue shoes, {CURLY} squats next to his red shoes and holds his head."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "David khoe đế giày có hình vẽ",
+   "use": "Truyện ngắn, hình 5",
+   "p": "{DAWEI} shows the yellow sole of his shoe with a drawing of half a smiling face, {CURLY} points at it; in a thought bubble the two soles together make one smiling face."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó con lông vàng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A happy golden puppy."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đàn cá chép trong hồ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Red and white carp in a dark green pond."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn học sinh viết bài",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Three pupils write at one table."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ngồi bàn đầu cười",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy in a white shirt smiles at the first desk, other pupils behind him."
+  }
+ ],
+ "cast": {
+  "XIAOMING": "Xiaoming (a boy about 9, short black hair, sunglasses, red jacket, light blue jeans, brown boots)",
+  "CURLY": "a boy about 8 with curly ginger hair, white T-shirt and blue shorts",
+  "DAWEI": "a boy about 8 with straight brown hair, white T-shirt and red shorts"
+ }
+}

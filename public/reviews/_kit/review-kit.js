@@ -183,7 +183,7 @@
     if (id === "row") { const pool = () => K.shuffle(K.questions.filter((q) => q.mode === "order")).slice(0, 8); quiz(host, pool(), { pool }); return; }
     if (id === "tone") {
       const base = (U.toneGame || [...new Set(L.flatMap((x) => [...x.strokes, ...x.words.map((w) => w.zh)]).filter((c) => c.length === 1))]).filter((c) => K.clip(c) && K.toneOf(K.read(c)[0][1]) < 5); let n = 0, ok = 0, miss = [], open = false, list = [];
-      const fresh = () => { list = []; while (list.length < 8) list.push(...K.shuffle(base)); list = list.slice(0, 8); n = ok = 0; miss = []; open = false; };
+      const fresh = () => { list = []; while (base.length && list.length < 8) list.push(...K.shuffle(base)); list = list.slice(0, 8); n = ok = 0; miss = []; open = false; };
       const draw = () => {
         if (n >= list.length) { host.innerHTML = `<div class="result"><p class="result-n">${ok}/${list.length}</p><p>${ok > 6 ? "Tai rất thính!" : "Bấm Nghe chậm để nghe rõ đường giọng, rồi chơi tiếp nhé."}</p>${again}</div>`; return; }
         const c = list[n], t = K.toneOf(K.read(c)[0][1]);
