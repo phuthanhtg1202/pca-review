@@ -1,0 +1,492 @@
+{
+ "unit": "hsk4-lesson18-tech-printer",
+ "title": "HSK 4B, Bài 18: 科技改变生活",
+ "paper": "#d4f5f1",
+ "ink": "#06282f",
+ "style": "Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phố công nghệ",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A lively street where people ride share bikes, scan codes, wear smart glasses and a robot cooks at a stall."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ở quán cà phê",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{ANNI} arrives at a campus café, a share bike outside the window, {JIAYUE} and {TIAN} wave from a table."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xem phim ngắn",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{ANNI}, {JIAYUE} and {TIAN} laugh together at a tablet in the café."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Kính AI",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TIAN} tries on smart glasses, {ANNI} films with a phone, a 3D printer hums on the desk."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chăm mèo tận nhà",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A service worker in a turquoise apron feeds a grey cat in a tidy flat."
+  },
+  {
+   "n": "w-cai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đoán xem",
+   "use": "Từ 猜",
+   "p": "A girl hides something behind her back, a friend guesses with one finger up."
+  },
+  {
+   "n": "w-gongxiangdanche",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe đạp chung",
+   "use": "Từ 共享单车",
+   "p": "A row of coral share bikes by a pavement under trees."
+  },
+  {
+   "n": "w-chukou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lối ra",
+   "use": "Từ 出口",
+   "p": "People step up from a metro exit into bright sunlight."
+  },
+  {
+   "n": "w-tui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đẩy xe",
+   "use": "Từ 推",
+   "p": "An old man pushes a shopping cart across a car park."
+  },
+  {
+   "n": "w-dui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chĩa vào",
+   "use": "Từ 对",
+   "p": "A boy points a torch at a wall and makes a shadow bird."
+  },
+  {
+   "n": "w-erweima",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mã QR",
+   "use": "Từ 二维码",
+   "p": "A phone held over a simple square dot pattern on a café table."
+  },
+  {
+   "n": "w-zhuce",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đăng ký",
+   "use": "Từ 注册",
+   "p": "A finger taps a big round button on a tablet with an empty form."
+  },
+  {
+   "n": "w-feiyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chi phí",
+   "use": "Từ 费用",
+   "p": "Coins and notes lie beside a tiny suitcase and a calculator."
+  },
+  {
+   "n": "w-shuoming",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem hướng dẫn",
+   "use": "Từ 说明",
+   "p": "A man on the floor studies a picture leaflet beside chair parts."
+  },
+  {
+   "n": "w-banshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi lo việc",
+   "use": "Từ 办事",
+   "p": "A woman hands papers over a bank counter."
+  },
+  {
+   "n": "w-chadianr",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Suýt rơi",
+   "use": "Từ 差点儿",
+   "p": "A waiter saves a falling cake at the last second."
+  },
+  {
+   "n": "w-pai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chụp ảnh",
+   "use": "Từ 拍",
+   "p": "A hand holds a phone before a long bridge at sunset."
+  },
+  {
+   "n": "w-gege",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từng nhóm",
+   "use": "Từ 各个",
+   "p": "Four small tables, each with a team in its own colour."
+  },
+  {
+   "n": "w-xiaozu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhóm nhỏ",
+   "use": "Từ 小组",
+   "p": "Four students lean over one laptop and laugh."
+  },
+  {
+   "n": "w-taolun",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thảo luận",
+   "use": "Từ 讨论",
+   "p": "Two people with blank speech bubbles across a round table."
+  },
+  {
+   "n": "w-yan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đóng vai",
+   "use": "Từ 演",
+   "p": "A boy in a paper lion mask on a small school stage."
+  },
+  {
+   "n": "w-chushi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đầu bếp",
+   "use": "Từ 厨师",
+   "p": "A chef in a tall white hat tosses vegetables in a flaming wok."
+  },
+  {
+   "n": "w-gedi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khắp nơi",
+   "use": "Từ 各地",
+   "p": "A blank globe with many small coloured pins."
+  },
+  {
+   "n": "w-zhuming",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nổi tiếng",
+   "use": "Từ 著名",
+   "p": "The Great Wall winds over green hills in morning light."
+  },
+  {
+   "n": "w-xiaochi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ăn vặt",
+   "use": "Từ 小吃",
+   "p": "Bamboo steamers and small golden pancakes on a street stall."
+  },
+  {
+   "n": "w-hulianwang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Internet",
+   "use": "Từ 互联网",
+   "p": "Many small houses joined by thin glowing threads at night."
+  },
+  {
+   "n": "w-dianzan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thả tim",
+   "use": "Từ 点赞",
+   "p": "A thumb touches a phone, hearts float up."
+  },
+  {
+   "n": "w-aiyanjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kính AI",
+   "use": "Từ AI眼镜",
+   "p": "A young man in smart glasses, soft light shapes float before his eyes."
+  },
+  {
+   "n": "w-dayinji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Máy in 3D",
+   "use": "Từ 3D打印机",
+   "p": "A 3D printer nozzle finishes a coral coloured vase."
+  },
+  {
+   "n": "w-shangmen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đến tận nhà",
+   "use": "Từ 上门",
+   "p": "A cook with a tool bag rings at a flat door."
+  },
+  {
+   "n": "w-daodi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rốt cuộc sao?",
+   "use": "Từ 到底",
+   "p": "A woman with hands on hips waits before a man who scratches his head."
+  },
+  {
+   "n": "w-jin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉ còn một",
+   "use": "Từ 仅",
+   "p": "One single cookie left on a very large plate."
+  },
+  {
+   "n": "w-duoyang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đa dạng",
+   "use": "Từ 多样",
+   "p": "A tray with twelve different small dishes in many colours."
+  },
+  {
+   "n": "w-tuichu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ra mắt",
+   "use": "Từ 推出",
+   "p": "A hand pulls a cloth from a new phone on a small stage."
+  },
+  {
+   "n": "w-yuyue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đặt hẹn",
+   "use": "Từ 预约",
+   "p": "A finger circles an empty square on a calendar page."
+  },
+  {
+   "n": "w-qu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lấy hàng",
+   "use": "Từ 取",
+   "p": "A hand takes a parcel out of a locker door."
+  },
+  {
+   "n": "w-yuanyin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tìm nguyên nhân",
+   "use": "Từ 原因",
+   "p": "A detective dog follows wet paw prints to a tipped vase."
+  },
+  {
+   "n": "w-raner",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thế nhưng",
+   "use": "Từ 然而",
+   "p": "A tall sandcastle, a wave already at its foot."
+  },
+  {
+   "n": "w-bubi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không cần đâu",
+   "use": "Từ 不必",
+   "p": "A man waves off an umbrella, the sky is clearing."
+  },
+  {
+   "n": "w-qinqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Họ hàng",
+   "use": "Từ 亲戚",
+   "p": "A big family takes a selfie around a long table."
+  },
+  {
+   "n": "w-an",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ấn nút",
+   "use": "Từ 按",
+   "p": "A finger presses a round lift button."
+  },
+  {
+   "n": "w-tichu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nêu ý kiến",
+   "use": "Từ 提出",
+   "p": "A woman stands up in a meeting and shows a paper model."
+  },
+  {
+   "n": "w-dada",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiện hơn hẳn",
+   "use": "Từ 大大",
+   "p": "A new bridge joins two villages, bikes stream over it."
+  },
+  {
+   "n": "w-xianyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chưa đủ ghế",
+   "use": "Từ 现有",
+   "p": "Three chairs and five waiting people in a small room."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhóm học",
+   "use": "Nhìn hình nói câu",
+   "p": "Four students discuss over a laptop, one points at the screen."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gặp họ hàng",
+   "use": "Nhìn hình nói câu",
+   "p": "A crowded happy selfie of relatives around a dinner table."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở ngân hàng",
+   "use": "Nhìn hình nói câu",
+   "p": "A woman signs a paper at a bank counter, the clerk helps."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đẩy xe ra",
+   "use": "Nhìn hình nói câu",
+   "p": "A man pushes a trolley towards a bright doorway of a shop."
+  }
+ ]
+}
