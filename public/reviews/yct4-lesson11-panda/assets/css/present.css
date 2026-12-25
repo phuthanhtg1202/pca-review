@@ -1,0 +1,3 @@
+/* a bamboo sign */
+.s-cover > img { height: 100%; } .cv { inset: 6vh auto auto 4vw; background: var(--deep); color: #fff; border-radius: 1.6vw; border-left: 1.4vw solid var(--main); padding: 2.6vh 3.4vw; gap: 3vw; max-width: 92vw; } .cv h2 { font-family: var(--display); color: var(--accent); } .cv-zh { font-size: calc(12.4 * var(--u)); } .is-long .cv-zh { font-size: calc(8.4 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-grow { background: var(--pale); } .s-w .gr-chart { height: calc(40 * var(--u)); } .s-w-maker { background: var(--pale); }

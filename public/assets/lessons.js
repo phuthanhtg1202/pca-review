@@ -232,6 +232,8 @@ window.PCA_LIBRARY = [
       about: "Hỏi đi bằng gì với 怎么去, nói cách đi với 坐公共汽车去 và 开车去, nói xa gần với 很近 và 有一点儿远, hỏi lại cho chắc với 对吗, chỉ chỗ với 就在旁边. Trang làm theo một tuyến xe buýt: năm bến để chạm, máy ghép câu đi học, bốn loại xe để đoán, trò tìm quy luật, bài hát 我爱开公共汽车 và trò Bingo." },
     { n: 9, zh: "你是什么时候去的？", py: "nǐ shì shén me shí hou qù de", vi: "Bạn đi lúc nào?", href: "reviews/yct4-lesson9-first-flight/", id: "yct4-lesson9-first-flight", total: 25, color: "#0e6f7c",
       about: "Hỏi đã từng đi đâu chưa với 去过, nói đi lúc nào và đi bằng gì với 是……的, kể lần đầu tiên với 第一次. Trang làm theo chuyến bay đầu tiên: bấm để bay mười ba tiếng đến Bắc Kinh, ghép câu từ ba tập hồ sơ, bài vè 坐飞机 và truyện gấu trúc con hỏi nhà mình ở đâu." },
+    { n: 11, zh: "它长得很快。", py: "tā zhǎng de hěn kuài", vi: "Nó lớn rất nhanh.", href: "reviews/yct4-lesson11-panda/", id: "yct4-lesson11-panda", total: 24, color: "#2f7d4f",
+      about: "Chọn quần áo với 一件衣服, 一条裙子, 一条裤子, hỏi 为什么 và trả lời 因为, nói ai đó lớn thế nào với 长得很快, 长得比我们高. Trang làm theo vườn tre của gấu trúc: thước đo chiều cao, tủ quần áo trắng đen, bài vè em gái lớn rồi và chiếc váy của Mặt Trăng." },
     { n: 12, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 4", href: "reviews/yct4-lesson12-review/", id: "yct4-lesson12-review", total: 24, color: "#b5541c",
       about: "Ôn cả sách qua chiếc tủ gỗ nhiều ngăn: xếp 21 hình vào bốn ngăn hồ sơ (học tập, cuộc sống, sức khỏe, đi lại), vỗ tay đoán 14 từ trong tủ ngăn kéo, nối 10 cặp đèn lồng trái nghĩa, hỏi đáp theo tranh, vòng ôn 11 bài và giấy khen in được." },
   ] },
