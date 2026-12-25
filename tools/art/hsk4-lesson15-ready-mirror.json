@@ -1,0 +1,472 @@
+{
+ "unit": "hsk4-lesson15-ready-mirror",
+ "title": "HSK 4B, Bài 15: 我去应聘了",
+ "paper": "#eaf0ff",
+ "ink": "#101a4d",
+ "style": "Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngày đầu đi làm",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{LIWEN} in a neat suit walks into a bright glass lobby with a folder, morning sun, other staff smile."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đi dạo trong trường",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{TIAN} and {LIWEN} walk past a red-brick campus building and talk, bags on their shoulders."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Buổi phỏng vấn",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIWEN} sits upright before three interviewers at a long table in a glass meeting room."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tin vui",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{LIWEN} jumps on the bedroom floor, a phone bounces on the bed."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Học việc",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A group of young interns gather round a senior colleague and a plan on a table."
+  },
+  {
+   "n": "w-qizhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thi giữa kỳ",
+   "use": "Từ 期中",
+   "p": "Students write a test in a quiet sunny classroom."
+  },
+  {
+   "n": "w-yiyao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Y dược",
+   "use": "Từ 医药",
+   "p": "A pharmacist in a white coat before shelves of blank boxes."
+  },
+  {
+   "n": "w-yingpin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi xin việc",
+   "use": "Từ 应聘",
+   "p": "A young man with a folder walks up to a glass office door."
+  },
+  {
+   "n": "w-zhaopin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tuyển người",
+   "use": "Từ 招聘",
+   "p": "Two staff at a job fair booth talk to a queue of students."
+  },
+  {
+   "n": "w-shixi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thực tập",
+   "use": "Từ 实习",
+   "p": "A young trainee in a white coat watches a doctor at work."
+  },
+  {
+   "n": "w-kaolü",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cân nhắc",
+   "use": "Từ 考虑",
+   "p": "A woman on a sofa thinks with a pen at her lip, two paths drawn above."
+  },
+  {
+   "n": "w-danwei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nơi làm việc",
+   "use": "Từ 单位",
+   "p": "People with badges walk into a big office building in the morning."
+  },
+  {
+   "n": "w-biyesheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tốt nghiệp",
+   "use": "Từ 毕业生",
+   "p": "Graduates in black gowns throw their caps into a blue sky."
+  },
+  {
+   "n": "w-jingli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trải nghiệm",
+   "use": "Từ 经历",
+   "p": "A backpacker in a small boat between ice and seals."
+  },
+  {
+   "n": "w-xiaoxi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi tin",
+   "use": "Từ 消息",
+   "p": "A woman looks at her silent phone beside a cold cup of tea."
+  },
+  {
+   "n": "w-baoming",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đăng ký",
+   "use": "Từ 报名",
+   "p": "A runner signs up at a desk with a blank list."
+  },
+  {
+   "n": "w-tianxie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điền đơn",
+   "use": "Từ 填写",
+   "p": "A hand with a pen over a form with empty boxes."
+  },
+  {
+   "n": "w-bishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thi viết",
+   "use": "Từ 笔试",
+   "p": "Rows of candidates write at separate desks, a clock on the wall."
+  },
+  {
+   "n": "w-mianshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phỏng vấn",
+   "use": "Từ 面试",
+   "p": "A young man sits opposite three interviewers at a long table."
+  },
+  {
+   "n": "w-da",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trả lời",
+   "use": "Từ 答",
+   "p": "A boy raises his hand high in class, others look at him."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Để tôi làm",
+   "use": "Từ 由",
+   "p": "A man ties an apron and waves his wife out of the kitchen."
+  },
+  {
+   "n": "w-bumen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các phòng ban",
+   "use": "Từ 部门",
+   "p": "An office floor from above, four groups at four coloured tables."
+  },
+  {
+   "n": "w-fuzeren",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Người phụ trách",
+   "use": "Từ 负责人",
+   "p": "A woman in a hard hat explains a plan to her team."
+  },
+  {
+   "n": "w-bulun",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lúc nào cũng tập",
+   "use": "Từ 不论",
+   "p": "A man in office clothes lifts a dumbbell while reading papers."
+  },
+  {
+   "n": "w-kending",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chắc chắn",
+   "use": "Từ 肯定",
+   "p": "A coach gives a firm thumbs-up to a nervous swimmer."
+  },
+  {
+   "n": "w-duanxin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tin nhắn mới",
+   "use": "Từ 短信",
+   "p": "A phone in a hand, two empty chat bubbles float above."
+  },
+  {
+   "n": "w-jidong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mừng quá",
+   "use": "Từ 激动",
+   "p": "A young man jumps with a fist in the air, phone in the other hand."
+  },
+  {
+   "n": "w-reng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ném bóng",
+   "use": "Từ 扔",
+   "p": "A girl throws a ball to a waiting dog in a park."
+  },
+  {
+   "n": "w-lifa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cắt tóc",
+   "use": "Từ 理发",
+   "p": "A barber trims a young man's hair, cape and comb."
+  },
+  {
+   "n": "w-jingzi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái gương",
+   "use": "Từ 镜子",
+   "p": "A round hand mirror held up, it reflects a window."
+  },
+  {
+   "n": "w-ziwo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tự giới thiệu",
+   "use": "Từ 自我",
+   "p": "A girl before a class points to herself and smiles."
+  },
+  {
+   "n": "w-nenggou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tự làm được",
+   "use": "Từ 能够",
+   "p": "A small girl ties her own shoelaces, very proud."
+  },
+  {
+   "n": "w-yunyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vận dụng",
+   "use": "Từ 运用",
+   "p": "An engineer uses a book beside him to repair a machine."
+  },
+  {
+   "n": "w-gongchang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà máy",
+   "use": "Từ 工厂",
+   "p": "A clean factory hall, robots and workers build a small car."
+  },
+  {
+   "n": "w-guiding",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quy định",
+   "use": "Từ 规定",
+   "p": "A guard points at a sign with a crossed-out camera symbol."
+  },
+  {
+   "n": "w-ketang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong lớp",
+   "use": "Từ 课堂",
+   "p": "A lecture hall full of students, a teacher at a blank board."
+  },
+  {
+   "n": "w-wanquan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giống hệt",
+   "use": "Từ 完全",
+   "p": "Two identical twins in identical red coats and glasses."
+  },
+  {
+   "n": "w-liru",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ví dụ",
+   "use": "Từ 例如",
+   "p": "A teacher holds up an apple, a pear and a peach one by one."
+  },
+  {
+   "n": "w-buru",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không bằng",
+   "use": "Từ 不如",
+   "p": "Two snowmen, one small and crooked, one big and splendid."
+  },
+  {
+   "n": "w-xijie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chi tiết nhỏ",
+   "use": "Từ 细节",
+   "p": "A tailor sews one tiny button under a lamp."
+  },
+  {
+   "n": "w-daan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tìm đáp án",
+   "use": "Từ 答案",
+   "p": "A student turns the last pages of a thick book with a hopeful look."
+  },
+  {
+   "n": "w-zhiye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều nghề",
+   "use": "Từ 职业",
+   "p": "A cook, a nurse, a pilot and a firefighter stand in a row."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vứt rác",
+   "use": "Nhìn hình nói câu",
+   "p": "A hand drops a plastic bottle into a round green bin."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghĩ đáp án",
+   "use": "Nhìn hình nói câu",
+   "p": "A schoolgirl with a pencil at her chin looks up from an open exercise book."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đọc tin nhắn",
+   "use": "Nhìn hình nói câu",
+   "p": "A curly-haired man holds a phone and raises his fist with joy, plain background."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tóc dài quá",
+   "use": "Nhìn hình nói câu",
+   "p": "A young man with hair over his eyes looks into a shop window."
+  }
+ ]
+}
