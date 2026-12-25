@@ -1,0 +1,420 @@
+{
+ "unit": "yct2-lesson8-taller",
+ "title": "YCT 2, Bài 8: 马丁比我大三岁。",
+ "paper": "#e4d8f4",
+ "ink": "#33195a",
+ "style": "Bright children's picture-book illustration in a cosy home with purple walls and yellow details, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by purple #6a3fa0 and #33195a, pencil yellow #ffd23f, green #1f8a70, soft lilac #f5effc, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Sáu ảnh f-… dùng cho trò xếp hàng chiều cao: mỗi ảnh một nhân vật đứng thẳng, nền màu trơn, mặt ở phần trên của ảnh để cắt khung vẫn thấy.",
+  "Truyện lạc đà và dê: giữ hai con vật giống nhau ở cả bốn ảnh và scene-4."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà Minh Minh xếp hàng cạnh bức tường đo chiều cao",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YCTMING} draws a pencil mark on a purple wall over the head of his little sister; big brother, big sister, little brother and a yellow dog wait in a row from tall to short. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh đo chiều cao cho em bên tường",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMING} measures his little brother against a wall with pencil marks, a yellow dog sits upright as if it waits for its turn. The bottom quarter is only wooden floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tiệc sinh nhật với bánh số 8",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YUEYUE} at a birthday table with a cake with a candle in the shape of the figure 8; next to her a taller girl with red curls and a taller boy with blond hair, all in party hats. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh so hai quả táo và hai chiếc cặp",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING} holds an apple in each hand and compares them; two schoolbags stand on the table. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Lạc đà cao và dê nhỏ đứng cạnh nhau",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A tall proud camel looks down at a small white goat with a tiny beard beside an oasis wall. The bottom quarter is only sand."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài dưới bức tường có vạch",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YCTMING} writes on a blank worksheet at a low table under the wall with pencil marks. The bottom quarter is only table."
+  },
+  {
+   "n": "w-didi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em trai nhỏ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTDIDI} waves with a toy car in his hand."
+  },
+  {
+   "n": "w-meimei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em gái buộc hai bím",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small girl of four with two pigtails hugs a bunny."
+  },
+  {
+   "n": "w-gege",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai cao",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A tall teenage big brother with a basketball smiles."
+  },
+  {
+   "n": "w-jiejie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chị gái",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTJIEJIE} smiles and holds a book."
+  },
+  {
+   "n": "w-pengyou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn khoác vai nhau",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{XINGXING} and {YCTMING} stand arm in arm and laugh."
+  },
+  {
+   "n": "w-tongxue",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn cùng bàn trong lớp",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} and {YCTDAVID} sit at one school desk and share a book."
+  },
+  {
+   "n": "w-xuesheng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Học sinh đeo cặp trước cổng trường",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A pupil with a schoolbag stands in front of a school gate."
+  },
+  {
+   "n": "w-ye",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai anh em cùng đeo cặp giống nhau",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} and {YCTDIDI} both wear the same schoolbag and point at themselves."
+  },
+  {
+   "n": "w-much",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé cao hơn chú chó rất nhiều",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} stands beside a small yellow dog that reaches only to his knee."
+  },
+  {
+   "n": "w-older",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai 11 tuổi đứng cạnh bạn gái 8 tuổi",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A tall blond boy with a cake with eleven candles stands beside {YUEYUE} with a cake with eight candles."
+  },
+  {
+   "n": "w-gao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người rất cao đứng cạnh cửa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A very tall man bends his head to go through a door."
+  },
+  {
+   "n": "w-ai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú lùn đứng cạnh ghế",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A short garden dwarf looks up at a high chair."
+  },
+  {
+   "n": "f-ge",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai đứng thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A tall teenage big brother stands straight, full body.",
+   "cut": true
+  },
+  {
+   "n": "f-jie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chị gái đứng thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YCTJIEJIE} stands straight, full body.",
+   "cut": true
+  },
+  {
+   "n": "f-ming",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Minh Minh đứng thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YCTMING} stands straight, full body.",
+   "cut": true
+  },
+  {
+   "n": "f-di",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em trai đứng thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{YCTDIDI} stands straight, full body.",
+   "cut": true
+  },
+  {
+   "n": "f-mei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em gái đứng thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small girl of four with two pigtails stands straight, full body.",
+   "cut": true
+  },
+  {
+   "n": "f-dog",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú chó vàng ngồi thẳng, nền trơn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A yellow dog sits upright, full body.",
+   "cut": true
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà 70 tuổi và ông 73 tuổi",
+   "use": "Hình đóng vai 1",
+   "p": "A smiling grandmother and grandfather sit side by side on a sofa, each with a birthday balloon."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn gái có 5 quả táo, bạn trai có 3 quả",
+   "use": "Hình đóng vai 2",
+   "p": "A girl with exactly five red apples in front of her and a boy with exactly three red apples in front of him at one table."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn trai đứng cạnh nhau",
+   "use": "Hình đóng vai 3",
+   "p": "Two boys stand side by side, one a little taller, both wear party hats."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cặp đỏ và cặp xanh trên kệ",
+   "use": "Hình đóng vai 4",
+   "p": "A red schoolbag and a blue schoolbag on a shop shelf with blank price tags."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lạc đà với lá trên cây cao, dê với không tới",
+   "use": "Truyện ngắn, hình 1",
+   "p": "The camel eats leaves from a tall tree over a wall and laughs; the small goat stretches but cannot reach."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lạc đà ngẩng cao đầu, dê cúi đầu",
+   "use": "Truyện ngắn, hình 2",
+   "p": "The camel lifts its head very high and laughs loudly; the goat looks at the ground."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dê chui qua cửa nhỏ, lạc đà không vào được",
+   "use": "Truyện ngắn, hình 3",
+   "p": "The goat walks through a small low door in the garden wall; the camel's head is stuck at the door."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dê ăn cỏ non trong vườn, lạc đà nhìn qua tường",
+   "use": "Truyện ngắn, hình 4",
+   "p": "Inside the garden the goat eats fresh grass happily; the camel looks over the wall with surprise."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé ngủ gục trên chồng sách",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A small boy sleeps with his head on a pile of books."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó to và chó nhỏ đứng cạnh nhau",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A big dog and a tiny dog stand side by side."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái khoác vai cười",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two girls hug and laugh, best friends."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bốn học sinh đứng thành hàng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Exactly four pupils with schoolbags stand in a row."
+  },
+  {
+   "n": "test-e",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái nhìn nhau nói chuyện",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two girls of the same age face each other and talk."
+  },
+  {
+   "n": "test-f",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai anh em với quả bóng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two boys, one a little smaller, with a football."
+  },
+  {
+   "n": "test-g",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cầu thủ, một cao một thấp",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two basketball players stand side by side, one much taller than the other."
+  },
+  {
+   "n": "test-h",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô bế em bé",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman holds a toddler in her arms."
+  }
+ ]
+}

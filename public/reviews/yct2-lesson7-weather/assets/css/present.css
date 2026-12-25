@@ -1,0 +1,3 @@
+/* a news band: blue for the Chinese, orange for the question */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 0 0; padding: 0; gap: 0; align-items: stretch; background: var(--accent); color: var(--ink); } .cv > * { padding: 2vh 3vw; } .cv > :first-child { background: var(--deep); color: #fff; } .cv h2 { color: var(--ink); } .is-long .cv-zh { font-size: calc(9.2 * var(--u)); } .cv .vi, .cv rt { color: inherit; } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } .s-w-three { background: var(--main); color: #fff; } .s-w-three .vi { color: #fff; } .s-w .tmp, .s-w .th { text-align: left; }
