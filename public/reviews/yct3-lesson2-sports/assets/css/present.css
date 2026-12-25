@@ -1,0 +1,4 @@
+/* YCT 3 Lesson 2 on the class screen: every part opens on the night-blue scoreboard. */
+:root { --main: #1c6fb8; --main-d: #15558f; --deep: #0d2f52; --ink: #10233a; --pale: #eaf4fd; --pale-d: #c5dff5; --accent: #ff9f1c; --soft: #48607a; --red: #e8452c; --display: "Paytone One", "Arial Rounded MT Bold", sans-serif; }
+.s-cover > img { height: 100%; } .cv { inset: auto 5% 8%; background: var(--deep); border: .9vh solid #fff; border-left: 3vh solid var(--red); border-radius: 2vh; padding: 2.4vh 3vw; } .cv-zh { color: var(--accent); } .is-long .cv-zh { font-size: calc(9.4 * var(--u)); } .cv h2 { font-size: calc(4.8 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .flower { height: 1.8em; } .rib { fill: var(--red); } .st { fill: #c9d6e2; } .is-got .st { fill: var(--accent); }

@@ -1,0 +1,254 @@
+{
+ "unit": "yct3-lesson5-dumplings",
+ "title": "YCT 3, Bài 5: 再吃几个。",
+ "paper": "#f3ddb8",
+ "ink": "#46200a",
+ "style": "Bright children's picture-book illustration, rounded simple shapes with soft gouache textures and clean friendly outlines, original character design. Warm kitchen lamplight with soft white steam. Palette led by bamboo brown #a4511b and soy dark #46200a, lamp yellow #ffc24d, chilli red #c8321f, spring-onion green #6b8e3a and steam cream #fff6e6. Natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, books and screens are blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn nhỏ và người nhà giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tiêu đề nằm ở góc dưới bên trái, nên để trống phần đó. Ở hero.webp, một phần ba dưới cùng nên để trống."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bà mở nắp xửng há cảo, khói thơm bay lên, Minh Minh và các bạn tròn mắt",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "Wide view of a cosy Chinese home kitchen. In the upper half {YCTGRANDMA} lifts the lid of a big bamboo steamer, white steam curls up, {YCTMINGMING}, {YUEYUE} and {XINGXING} lean in with shining eyes, chopsticks ready. Red paper lanterns, garlic strings, a wok on the stove. The lower half is only a wooden table and steam, because a steamer with text covers it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh đi học về ôm bụng đói, bà đang nặn há cảo",
+   "use": "Mở đầu và bài đọc 1, ngữ pháp 最爱",
+   "p": "{YCTMINGMING} with his school bag still on holds his rumbling tummy in the kitchen doorway, {YCTGRANDMA} at the table folds a dumpling, a tray of neat dumplings beside her, flour on her hands. The lower-left third is only table top."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Đĩa há cảo gần hết, bà gắp thêm, Minh Minh ôm bụng no căng",
+   "use": "Mở đầu và bài đọc 2",
+   "p": "At the dinner table {YCTGRANDMA} happily offers one more dumpling with chopsticks, {YCTMINGMING} leans back with a round tummy, both palms up to say no, an almost empty plate in front. The lower-left third is only checked tablecloth."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn ngồi quanh bàn đủ món, giơ tay chọn món mình thích",
+   "use": "Mở đầu phần nói, ô cờ 一起吃",
+   "p": "A round table full of dishes: dumplings, noodles, rice, steamed buns, tea, milk. {XINGXING}, {YUEYUE}, {YCTMINGMING} and two more children raise their hands to vote for their favourite. The lower-left third is only checked tablecloth."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bàn cờ đồ ăn trải trên khăn ca rô, hai bạn lắc xúc xắc",
+   "use": "Mở đầu trò bàn cờ",
+   "p": "Seen from above at an angle: a big homemade board game with empty squares and tiny dishes laid out on a red checked cloth, {XINGXING} throws a giant die, {YUEYUE} moves a chopstick-shaped piece. The lower-left third is only checked cloth."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bà rót trà, các bạn ngồi làm bài",
+   "use": "Mở đầu bài kiểm tra trong sách",
+   "p": "{YCTGRANDMA} pours tea at the cleared table, {YCTMINGMING} and {YUEYUE} work on blank sheets with pencils. The lower-left third is only table top."
+  },
+  {
+   "n": "w-miantiao",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "面条儿 mì sợi",
+   "use": "Thẻ từ 面条儿, trò chơi",
+   "p": "A big steaming bowl of noodles with an egg and greens, chopsticks lift long noodles."
+  },
+  {
+   "n": "w-jiaozi",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "饺子 há cảo",
+   "use": "Thẻ từ 饺子, trò chơi",
+   "p": "A round plate of plump half-moon Chinese dumplings with a small dish of sauce."
+  },
+  {
+   "n": "w-e",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "饿 đói",
+   "use": "Thẻ từ 饿, ngữ pháp, bài vè",
+   "p": "{YCTMINGMING} holds his empty tummy with a hungry face in front of an empty bowl."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "想 muốn, nghĩ",
+   "use": "Thẻ từ 想, bài vè",
+   "p": "{XINGXING} rests his chin on his hand, a thought cloud with a plate of dumplings floats over his head."
+  },
+  {
+   "n": "w-zui",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "最 nhất: món thích nhất đứng trên bục cao",
+   "use": "Thẻ từ 最, ô cờ",
+   "p": "Three dishes on a winners' podium: dumplings on the highest step with a small gold crown, noodles and rice lower."
+  },
+  {
+   "n": "w-gei",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "给 đưa cho",
+   "use": "Thẻ từ 给",
+   "p": "{YUEYUE} gives a plate to a friend with both hands, polite smile."
+  },
+  {
+   "n": "w-zai",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "再 thêm nữa",
+   "use": "Thẻ từ 再, ngữ pháp, bài vè",
+   "p": "Chopsticks put one more dumpling onto a plate that already holds five."
+  },
+  {
+   "n": "w-bao",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "饱 no",
+   "use": "Thẻ từ 饱, ngữ pháp, ô cờ",
+   "p": "{YCTMINGMING} with a round full tummy leans back in a chair, eyes closed, happy."
+  },
+  {
+   "n": "i-rice",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "米饭 cơm",
+   "use": "Thay từ, thẻ trò chơi",
+   "p": "A bowl of white rice with steam."
+  },
+  {
+   "n": "i-bao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "包子 bánh bao",
+   "use": "Thay từ, bài vè",
+   "p": "Three round white steamed buns in a bamboo basket."
+  },
+  {
+   "n": "i-water",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "水 nước",
+   "use": "Phần nói",
+   "p": "A clear glass of water."
+  },
+  {
+   "n": "i-tea",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "茶 trà",
+   "use": "Phần nói",
+   "p": "A Chinese teapot and a cup of tea."
+  },
+  {
+   "n": "i-milk",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "牛奶 sữa",
+   "use": "Phần nói",
+   "p": "A glass of milk and a milk bottle without a label."
+  },
+  {
+   "n": "i-chop",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đôi đũa đang bước đi",
+   "use": "Ô cờ tiến lùi",
+   "p": "A funny pair of chopsticks with little shoes walking over a checked tablecloth."
+  },
+  {
+   "n": "t-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đang suy nghĩ",
+   "use": "Bài đọc, hình A",
+   "p": "A girl looks up with a finger on her cheek, thinking."
+  },
+  {
+   "n": "t-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đưa tờ giấy cho cô",
+   "use": "Bài đọc, hình B",
+   "p": "A boy hands a blank sheet of paper to a woman with both hands."
+  },
+  {
+   "n": "t-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngán ngẩm nhìn đĩa ăn",
+   "use": "Bài đọc, hình C",
+   "p": "A girl sits before a plate of food, chin in her hand, not wanting to eat any more."
+  },
+  {
+   "n": "t-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái trước bàn đồ ăn",
+   "use": "Bài đọc, hình D",
+   "p": "Two girls at a table with tasty food, looking up and asking."
+  }
+ ]
+}

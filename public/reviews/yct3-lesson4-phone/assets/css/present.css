@@ -1,0 +1,5 @@
+/* YCT 3 Lesson 4 on the class screen: every part opens as an incoming call along the bottom of the picture. */
+:root { --main: #4b3fbf; --main-d: #392f9c; --deep: #1d1650; --ink: #1f1a3d; --pale: #f2f0fd; --pale-d: #d8d3f7; --accent: #35c98e; --soft: #575075; --display: "Comfortaa", "Arial Rounded MT Bold", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700; }
+.s-cover > img { height: 100%; } .cv { inset: auto 7% 9%; background: var(--deep); border-radius: 9vh; padding: 3vh 5vw; border: .8vh solid #35286f; } .cv::after { content: ""; margin-left: auto; flex: none; width: 13vh; height: 13vh; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2vh rgba(53,201,142,.3), 0 0 0 4vh rgba(53,201,142,.15); } .cv h2 { font-size: calc(4.6 * var(--u)); } .is-long .cv-zh { font-size: calc(9.4 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .bub { border-radius: 3vh; } .flower { height: 1.6em; } .st { fill: var(--pale-d); } .is-got .st { fill: var(--accent-d, #1f9f6d); }
