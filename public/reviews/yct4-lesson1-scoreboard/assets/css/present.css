@@ -1,0 +1,3 @@
+/* the scoreboard hangs across the top of every cover */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 0 0; max-width: none; background: var(--deep); color: #fff; border-top: 1.6vh solid var(--accent); padding: 2.4vh 5vw 3vh; gap: 4vw; } .cv h2 { font-family: var(--display); color: var(--accent); } .cv-zh { font-size: calc(12 * var(--u)); } .is-long .cv-zh { font-size: calc(8.4 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-board { background: var(--deep); color: #fff; } .s-w-board h2 { color: var(--accent); } .s-w .sb-d output { font-size: 5em; } .s-w-find, .s-w-price { background: var(--main); color: #fff; } .s-w-count { background: var(--pale); } .s-w .fd-g button { font-size: 1.05em; min-height: 0; } .s-w .wp-g { width: 100%; }

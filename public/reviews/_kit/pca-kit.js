@@ -31,7 +31,7 @@ window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = name
   const LEX = Object.entries(U.lexicon || {}).sort((a, b) => b[0].length - a[0].length);
   const missing = new Set();
   /* meta.digits: numbers inside a Chinese sentence get pinyin too, as the children's books print them (7点: qī diǎn; 2点: liǎng diǎn) */
-  const number = (d, next) => { const n = +d, D = PHONE.map((x, i) => (i === 1 ? "yī" : x)), t = Math.floor(n / 10), u = n % 10; if (n > 100) return ""; if (n === 100) return "yì bǎi"; if (n === 2 && /[点个块岁只杯本]/.test(next || "")) return "liǎng"; return n < 10 ? D[n] : `${t > 1 ? `${D[t]} ` : ""}shí${u ? ` ${D[u]}` : ""}`; };
+  const number = (d, next) => { const n = +d, D = PHONE.map((x, i) => (i === 1 ? "yī" : x)), t = Math.floor(n / 10), u = n % 10; if (n > 9999) return ""; if (n >= 100) { const k = Math.floor(n / 1000), h = Math.floor(n / 100) % 10, r = n % 100, one = (x) => (x === 1 ? "yì" : D[x]); return [k && `${k === 2 ? "liǎng" : one(k)} qiān`, h ? `${one(h)} bǎi` : k && r ? "líng" : "", r && (r < 10 ? `${h ? "líng " : ""}${D[r]}` : `${r < 20 ? "yī " : ""}${number(String(r))}`)].filter(Boolean).join(" "); } if (n === 2 && /[点个块岁只杯本]/.test(next || "")) return "liǎng"; return n < 10 ? D[n] : `${t > 1 ? `${D[t]} ` : ""}shí${u ? ` ${D[u]}` : ""}`; };
   /* a run of Chinese as [character, syllable] pairs */
   function read(run) {
     const out = [];

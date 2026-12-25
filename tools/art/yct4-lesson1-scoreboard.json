@@ -1,0 +1,444 @@
+{
+ "unit": "yct4-lesson1-scoreboard",
+ "title": "YCT 4, Bài 1: 我们有一百零八个学生。",
+ "paper": "#f3dcc6",
+ "ink": "#3a1a0c",
+ "style": "Bright children's picture-book illustration on a sunny sports day in a school stadium, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by track brick red #b23a1e, lawn green #4f8f3a, warm cream #fbf1e6, amber #ffb000, charcoal #1c1a17, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Không vẽ số trên bảng điểm hay áo thi đấu.",
+  "test-2 chỉ vẽ sáu tờ tiền, không đủ mười tờ: đáp án của sách là sai."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Sân vận động trường, khán đài đông học sinh, Minh Minh và Mary vẫy cờ",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A school stadium on sports day: stands full of cheering children, red running track, green lawn; {YCTMING} and {YCTMARY} wave small plain flags at the right side. The left third is calm sky and stands."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn khởi động trên đường chạy",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{XINGXING}, {YUEYUE} and friends stretch and warm up on a red running track in the morning. The bottom quarter is only track."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh dang tay khoe trường to, Mary chỉ trường nhỏ xinh",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMING} spreads his arms proudly, above him in a thought cloud a big modern school; {YCTMARY} points at her own thought cloud with a tiny school with a red pointed roof. The bottom quarter is only lawn."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh đứng trước bố đang đọc báo trên ghế xanh",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "In a cosy living room {YCTBABA} sits on a green-blue sofa with a newspaper without letters and looks over his glasses; {YCTMING} stands before him and shows two coins. The bottom quarter is only rug."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả khán đài vỗ tay theo nhịp",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A stand full of children clapping in rhythm, {XINGXING} beats a big drum in front. The bottom quarter is only track."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh cầm bút bên bảng điểm trống",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} holds a giant pencil next to an empty dark scoreboard at the finish line. The bottom quarter is only track."
+  },
+  {
+   "n": "warm-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vận động viên bơi",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A swimmer in a blue cap does butterfly stroke."
+  },
+  {
+   "n": "warm-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát mì",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A bowl of noodles."
+  },
+  {
+   "n": "warm-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời cười",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A smiling sun."
+  },
+  {
+   "n": "warm-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé làm bài tập",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A boy writes his homework at a desk."
+  },
+  {
+   "n": "warm-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Dưa hấu",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A watermelon and a red slice."
+  },
+  {
+   "n": "warm-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con hổ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A friendly tiger walks in the grass."
+  },
+  {
+   "n": "warm-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái hát",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A girl sings into a microphone with one arm up."
+  },
+  {
+   "n": "warm-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai đôi giày",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Two pairs of shoes in a row."
+  },
+  {
+   "n": "warm-9",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Áo phơi trên dây",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A green, a yellow and a red T-shirt on a clothes line."
+  },
+  {
+   "n": "warm-10",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh kem",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A chocolate birthday cake with strawberries."
+  },
+  {
+   "n": "warm-11",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạy bộ",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A girl jogs on a running track."
+  },
+  {
+   "n": "warm-12",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trứng gà",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Eggs in a circle around a bowl with a cracked egg."
+  },
+  {
+   "n": "warm-13",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn đá bóng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Two boys in red shirts play football."
+  },
+  {
+   "n": "warm-14",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vạn Lý Trường Thành",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The Great Wall on green hills."
+  },
+  {
+   "n": "warm-15",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hộp quà",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Three presents with red ribbons."
+  },
+  {
+   "n": "warm-16",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A plate of dumplings."
+  },
+  {
+   "n": "w-bai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một hội trường nhỏ một trăm bạn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small theatre with about a hundred children seen from behind."
+  },
+  {
+   "n": "w-qian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Sân trường rất đông học sinh xếp hàng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A huge schoolyard with many rows of children seen from above."
+  },
+  {
+   "n": "w-ling",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vòng lá xanh hình tròn như số không",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An oval wreath of green leaves."
+  },
+  {
+   "n": "w-shao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa chỉ còn một chiếc bánh quy",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big plate with one single cookie, a girl looks at it with a pout."
+  },
+  {
+   "n": "w-shouji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Điện thoại di động",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A smartphone with a dark blank screen."
+  },
+  {
+   "n": "w-diannao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy tính để bàn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A desktop computer with a blank screen and keyboard."
+  },
+  {
+   "n": "w-shangwang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái ngồi gõ máy tính, quả địa cầu nối dây",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A young woman types on a laptop, a dotted line goes from it to a small globe."
+  },
+  {
+   "n": "p-pencil",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cây bút chì",
+   "use": "Trò chơi riêng của bài",
+   "p": "[sq] One yellow pencil on a plain background."
+  },
+  {
+   "n": "p-cake",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bánh kem nhỏ",
+   "use": "Trò chơi riêng của bài",
+   "p": "[sq] One small birthday cake on a plain background."
+  },
+  {
+   "n": "p-shoes",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đôi giày thể thao",
+   "use": "Trò chơi riêng của bài",
+   "p": "[sq] One pair of blue sneakers on a plain background."
+  },
+  {
+   "n": "p-phone",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Điện thoại mới",
+   "use": "Trò chơi riêng của bài",
+   "p": "[sq] One shiny new smartphone with a blank screen on a plain background."
+  },
+  {
+   "n": "p-computer",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Máy tính xách tay mới",
+   "use": "Trò chơi riêng của bài",
+   "p": "[sq] One new laptop with a blank screen on a plain background."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hình tròn âm dương: một bên khán đài nhỏ, một bên sân đông người",
+   "use": "Bài hát",
+   "p": "A big circle split like a yin-yang: one half a small theatre with a hundred children, the other half a field with a thousand children."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy tính xách tay màn hình đen",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A black laptop with a dark screen."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay cầm sáu tờ tiền đỏ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A hand holds a fan of six plain red banknotes."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay xòe năm ngón",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An open hand with five fingers."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chồng sách",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A stack of five books with red covers."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chống cằm suy nghĩ, tay cầm bút",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl rests her chin on her hand and thinks, a pencil over blank paper."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người đứng trước máy rút tiền",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman and a girl stand in front of a cash machine in a red wall."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái gọi điện thoại, nhìn đồng hồ tay",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A woman in a black jacket talks on the phone and looks at her wrist watch."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhỏ nằm chơi bên máy tính",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy and a girl lie on a carpet in front of a laptop."
+  }
+ ]
+}
