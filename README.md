@@ -19,7 +19,7 @@ One book lesson is taught in one class session, so keep a presentation to about 
 
 ## Pictures
 
-The pictures are blank placeholders. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
+Most pictures are still blank placeholders. HSK 1 lesson 1 uses public domain and CC0 photos, listed in its `PICTURE-CREDITS.md`. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
 
 ## After changing the text
 
