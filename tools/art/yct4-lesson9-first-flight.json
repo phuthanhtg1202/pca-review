@@ -1,0 +1,292 @@
+{
+ "unit": "yct4-lesson9-first-flight",
+ "title": "YCT 4, Bài 9: 你是什么时候去的？",
+ "paper": "#cfe9e8",
+ "ink": "#083d47",
+ "style": "Bright children's picture-book illustration of travel and the sky, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by sky teal #0e6f7c and #083d47, pale sky #e9f5f4, sunny orange #ffb547, coral #e8573d, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "cast": {
+  "L9GIRL": "a girl of about 9 (long blond hair in two high pigtails, pink T-shirt with a small white bunny, denim dungaree shorts, pink trainers)",
+  "L9BOY": "a boy of about 9 (short light-brown hair, purple wide-brimmed hat with a feather, white shirt with a purple waistcoat)",
+  "L9MUM": "the boy's mother (about 35, wavy brown hair, green cardigan)",
+  "L9DAD": "the boy's father (about 38, short brown hair, glasses, blue shirt)",
+  "BABYPANDA": "a small round baby panda with big shiny eyes and pink cheeks",
+  "MAMAPANDA": "a big gentle mother panda with a soft smile and pink cheeks"
+ },
+ "tips": [
+  "Bạn gái và bạn trai chỉ có trong bài này, nên tả ngay trong prompt, không cần ảnh mặt chung.",
+  "Gấu trúc con và gấu trúc mẹ cần giống nhau ở scene-4 và story-1 đến story-4: làm story-1 trước rồi đưa làm ảnh tham chiếu.",
+  "test-5 đến test-8 là hình của bài kiểm tra trong sách: chỉ cần đúng ý hình, không cần giống ảnh chụp trong sách."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bạn trai ngồi ghế cạnh cửa sổ máy bay, bố mẹ ngồi bên, ngoài kia là mây",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{L9BOY} sits at the window seat of a plane with {L9MUM} and {L9DAD} beside him; he presses his nose to the round window, fluffy clouds and a bright sky outside. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn đứng trước bản đồ thế giới, bạn trai chỉ vào Trung Quốc",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{L9GIRL} and {L9BOY} stand in front of a big world map on a classroom wall; he points at China, she listens with a finger raised. A small wooden cabinet at the side. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Máy bay bay trên Vạn Lý Trường Thành, bạn trai vẫy qua cửa sổ",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "A friendly white plane with round windows flies over green mountains and the Great Wall; {L9BOY} waves from one window. Soft clouds. The bottom quarter is only mountains."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ba tập hồ sơ trên bàn: nơi chốn, lúc nào, đi bằng gì",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "Three colourful paper folders lie open on a classroom desk, each with picture cards peeking out: a school, a hospital, a zoo, a calendar, a plane and a car. A child's hands pick one card. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Gấu trúc con và gấu trúc mẹ ngồi trong vườn tre",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{BABYPANDA} sits beside {MAMAPANDA} in a bamboo garden; the little panda looks up and asks something, a small plane in the sky. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bạn trai làm bài trên bàn gập của ghế máy bay",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{L9BOY} writes on a blank worksheet on the fold-down tray of a plane seat; a round window with clouds beside him. The bottom quarter is only seat and tray."
+  },
+  {
+   "n": "w-shihou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nhìn đồng hồ và cuốn lịch, đang nghĩ",
+   "use": "Thẻ từ 时候",
+   "p": "{L9GIRL} looks at a round wall clock and a calendar with a thinking face, a question bubble without text."
+  },
+  {
+   "n": "w-qunian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cuốn lịch năm cũ có ảnh chuyến đi mùa hè",
+   "use": "Thẻ từ 去年, ngữ pháp 是……的",
+   "p": "An old wall calendar turned back to a summer month, with a small holiday photo of a family at the Great Wall pinned on it."
+  },
+  {
+   "n": "w-feiji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy bay chở khách to bay trên trời xanh",
+   "use": "Thẻ từ 飞机, ngữ pháp 是……的",
+   "p": "A big friendly passenger plane flies across a clear blue sky with small white clouds."
+  },
+  {
+   "n": "w-lei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố ngồi ở bàn máy tính, dụi mắt vì mệt",
+   "use": "Thẻ từ 累",
+   "p": "A tired father sits at a laptop on a desk and rubs his eyes, a cup of tea beside him."
+  },
+  {
+   "n": "w-ci",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai giơ một ngón tay, lần đầu bước lên máy bay",
+   "use": "Thẻ từ 次, ngữ pháp 第一次",
+   "p": "{L9BOY} stands on the plane stairs and proudly holds up one finger, his first time on a plane."
+  },
+  {
+   "n": "p-beijing",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Quảng trường và cổng lớn ở Bắc Kinh",
+   "use": "Thẻ ghép câu: Bắc Kinh",
+   "p": "A big red Chinese gate with a golden roof in front of a wide square, blue sky."
+  },
+  {
+   "n": "p-zoo",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cổng sở thú có hươu cao cổ ló đầu",
+   "use": "Thẻ ghép câu: sở thú",
+   "p": "A colourful zoo gate with a giraffe and a panda peeking over the fence."
+  },
+  {
+   "n": "p-hospital",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tòa nhà bệnh viện có dấu chữ thập",
+   "use": "Thẻ ghép câu: bệnh viện",
+   "p": "A friendly white hospital building with a red cross sign and a small ambulance."
+  },
+  {
+   "n": "p-school",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ngôi trường mới sơn màu tươi",
+   "use": "Thẻ ghép câu: trường mới",
+   "p": "A brand-new bright school building with a flag pole and a little playground, balloons at the gate."
+  },
+  {
+   "n": "p-plane",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Máy bay cất cánh",
+   "use": "Thẻ ghép câu: đi máy bay",
+   "p": "A small passenger plane taking off from a runway, nose up."
+  },
+  {
+   "n": "p-car",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bố lái ô tô, con ngồi sau",
+   "use": "Thẻ ghép câu: đi ô tô",
+   "p": "A father drives a small red family car on a road, a child waves from the back seat."
+  },
+  {
+   "n": "game-touch",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn chạy lên bảng chạm thẻ từ",
+   "use": "Trò chơi chạm thẻ",
+   "p": "Two children race to a blackboard with five blank picture cards stuck on it (a plane, a tired face, a clock, a calendar, a number one); one child slaps a card, classmates cheer."
+  },
+  {
+   "n": "song-plane",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn trai và bố ngồi máy bay bay trên Hoàng Hà, núi và đồng cỏ",
+   "use": "Bài vè 坐飞机",
+   "p": "{L9BOY} and {L9DAD} look out of a plane window together; below are a yellow winding river, high mountains, green grassland and the Great Wall."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc con nghĩ đến anh trai cầm vé máy bay",
+   "use": "Truyện, hình 1",
+   "p": "{BABYPANDA} talks to {MAMAPANDA}; a thought bubble shows an older panda brother with a backpack holding up a blank plane ticket."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc con hỏi, gấu trúc mẹ mỉm cười trả lời",
+   "use": "Truyện, hình 2",
+   "p": "{BABYPANDA} looks up and asks with wide eyes, {MAMAPANDA} smiles gently and answers."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc con mơ bay trên quảng trường, Trường Thành và núi",
+   "use": "Truyện, hình 3",
+   "p": "{BABYPANDA} dreams of flying in a plane above a huge square, the long Great Wall and high mountains; a thought bubble of a happy panda face."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc con mơ ăn tre, mẹ cười",
+   "use": "Truyện, hình 4",
+   "p": "{BABYPANDA} dreams of munching fresh green bamboo; {MAMAPANDA} laughs and nods beside a bamboo grove."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn gái ôm vai nhau cười tươi",
+   "use": "Bài kiểm tra câu 5",
+   "p": "Three smiling children hug each other's shoulders and laugh at the camera."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái dụi mắt, trông mệt",
+   "use": "Bài kiểm tra câu 6",
+   "p": "A girl in a red sweater rubs her eyes and looks tired, sitting on a sofa."
+  },
+  {
+   "n": "test-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ giơ chiếc đồng hồ tường to trước mặt",
+   "use": "Bài kiểm tra câu 7",
+   "p": "A child holds a big round wall clock in front of the face; only the hands of the child are visible."
+  },
+  {
+   "n": "test-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Máy bay chở khách bay ngang",
+   "use": "Bài kiểm tra câu 8",
+   "p": "A long white passenger plane flies sideways across a pale sky."
+  }
+ ]
+}

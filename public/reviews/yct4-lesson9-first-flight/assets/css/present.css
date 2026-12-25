@@ -1,0 +1,3 @@
+/* the class screen: a window seat */
+.s-cover > img { height: 100%; } .cv { inset: 6vh auto auto 4vw; background: var(--deep); color: #fff; border-radius: 3vw; border-bottom: 1.4vh solid var(--accent); padding: 2.6vh 3.4vw; gap: 3vw; max-width: 92vw; } .cv h2 { font-family: var(--display); color: var(--accent); } .cv-zh { font-size: calc(12.4 * var(--u)); } .is-long .cv-zh { font-size: calc(8.4 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-flight { background: var(--deep); color: #fff; } .s-w .fl { font-size: calc(2.2 * var(--u)); }

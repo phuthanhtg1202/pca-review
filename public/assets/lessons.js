@@ -225,4 +225,8 @@ window.PCA_LIBRARY = [
     { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", id: "yct3-lesson12-review", total: 24, color: "#0a78a8",
       about: "Ôn cả sách YCT 3." },
   ] },
+  { id: "yct4", book: "YCT 4", bookZh: "YCT标准教程 4", lessons: [
+    { n: 9, zh: "你是什么时候去的？", py: "nǐ shì shén me shí hou qù de", vi: "Bạn đi lúc nào?", href: "reviews/yct4-lesson9-first-flight/", id: "yct4-lesson9-first-flight", total: 25, color: "#0e6f7c",
+      about: "Hỏi đã từng đi đâu chưa với 去过, nói đi lúc nào và đi bằng gì với 是……的, kể lần đầu tiên với 第一次. Trang làm theo chuyến bay đầu tiên: bấm để bay mười ba tiếng đến Bắc Kinh, ghép câu từ ba tập hồ sơ, bài vè 坐飞机 và truyện gấu trúc con hỏi nhà mình ở đâu." },
+  ] },
 ];

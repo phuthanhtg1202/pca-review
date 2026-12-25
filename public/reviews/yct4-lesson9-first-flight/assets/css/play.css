@@ -1,0 +1,13 @@
+/* YCT 4 Lesson 9: sky teal with a sunny wing light. The unit's colours and the thirteen-hour flight. */
+:root { --main: #0e6f7c; --main-d: #0a5560; --deep: #083d47; --ink: #10313a; --pale: #e9f5f4; --pale-d: #bfe1de; --accent: #ffb547; --accent-d: #d98a14; --soft: #4b6870; --pop: #c8452f; --display: "Baloo 2", "Trebuchet MS", sans-serif; --card: 22px; }
+.fl-say rt, .on-main .fl-say rt, .on-main .fl-say .vi { color: var(--soft); }
+.fl { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.6em; align-items: center; --h: 0; }
+.fl-sky { position: relative; border-radius: var(--card); background: linear-gradient(#7fc8d8, #d9f1f3); padding: 3.6em 1em 1.4em; overflow: hidden; }
+.fl-hours { list-style: none; display: grid; grid-template-columns: repeat(13, 1fr); gap: .25em; margin: 0 2.6em; } .fl-hours li { height: 2.2em; border-radius: .5em; background: rgba(255,255,255,.65); display: grid; place-items: center; } .fl-hours b { font: 800 .9em/1 var(--display); color: var(--soft); } .fl-hours .is-on { background: var(--accent); } .fl-hours .is-on b { color: var(--ink); }
+.fl-end { position: absolute; bottom: 1.5em; font-size: 1.3em; background: #fff; color: var(--ink); border-radius: .5em; padding: 0 .3em; } .fl-end.is-from { left: .4em; } .fl-end.is-to { right: .4em; }
+.fl-plane { position: absolute; top: .6em; left: calc(.6em + var(--h) * (100% - 4.2em)); width: 3em; transition: left .5s, transform .5s; color: var(--deep); } .fl-plane svg { width: 100%; fill: currentColor; display: block; } .fl-plane.is-down { transform: translateY(.6em) rotate(8deg); color: var(--pop); }
+.fl-side { display: grid; gap: .9em; } .fl-say { background: #fff; color: var(--ink); border-radius: var(--card); padding: .7em 1em; min-height: 6em; } .fl-say output { display: block; font: 800 2.2em/1.1 var(--display); color: var(--main); } .fl-say .zh { font-size: 1.6em; line-height: 1.7; } .fl-say .vi { display: block; color: var(--soft); }
+.fl-b { display: flex; flex-wrap: wrap; gap: .6em; } .on-main .fl-b .btn-line, .s-w-flight .fl-b .btn-line { border-color: #fff; color: #fff; background: none; }
+.plane-b .o { fill: #fff; stroke: var(--pale-d); stroke-width: 3; } .plane-b .c { fill: var(--pale-d); } .is-got .plane-b .o { fill: var(--main); stroke: var(--main); } .is-got .plane-b .c { fill: var(--accent); }
+@media (max-width: 860px) { .fl { grid-template-columns: minmax(0, 1fr); } .fl-hours { margin: 0 2.2em; } .fl-hours li { height: 1.6em; } .fl-hours b { font-size: .7em; } }
+@media (prefers-reduced-motion: reduce) { .fl-plane { transition: none; } }
