@@ -497,6 +497,56 @@
    "vi": "Trước bảng xanh",
    "use": "Nhìn hình nói câu",
    "p": "A student teacher writes shapes on a green board, small children look on."
+  },
+  {
+   "n": "d-tushuguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thư viện trường",
+   "use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 图书馆",
+   "p": "A large brick university library with tall lit windows and wide steps, seen from outside."
+  },
+  {
+   "n": "d-tiyuguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà thi đấu",
+   "use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 体育馆",
+   "p": "A modern university sports hall with a curved roof, students with sports bags walk to the door."
+  },
+  {
+   "n": "d-bangongshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Toà văn phòng",
+   "use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 办公室",
+   "p": "A tall white university office building with a glass door, seen from outside."
+  },
+  {
+   "n": "d-chaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Siêu thị trong trường",
+   "use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 超市",
+   "p": "A small campus supermarket with full shelves behind the glass front, a student leaves with a bag."
+  },
+  {
+   "n": "d-jiaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phòng học",
+   "use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 教室",
+   "p": "A bright university classroom with rows of desks and a blackboard without writing, students sit down."
   }
  ]
 }

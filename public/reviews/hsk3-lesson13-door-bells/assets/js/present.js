@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => '<i class="knob"></i>', me: "yixue", endImage: "assets/img/hero.webp", endSay: "欢迎来我家做客！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="7" y="2" width="26" height="36" rx="13"/><circle class="l" cx="20" cy="20" r="8"/><circle class="t" cx="20" cy="20" r="4"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "今天我请客！", title: "Mời đồng nghiệp ăn cơm", say: "今天我请客！" }, 2: { zh: "客人快来了！", title: "Chuẩn bị đón hàng xóm", say: "客人快来了！" }, 3: { zh: "生日快乐！", title: "Tiệc của Tiểu Minh", say: "生日快乐！" }, 4: { zh: "我来自英国", title: "Hàng xóm từ nước Anh", say: "我来自英国。" }, big: { zh: "欢迎来我家！", title: "Ôn cả bài", sub: "Ôn cả bài 13", say: "欢迎来我家做客！" } },
   plan: { 1: [["……的话，就……", "Nếu … thì …"], ["把饮料拿出来", "Lấy ra, cất vào"], ["一边……一边……", "Vừa … vừa …"], ["来自英国的邻居", "Đọc nhật ký"]] },
   warm: { 1: [["assets/img/w-fuqi.webp", "夫妻", "vợ chồng"], ["assets/img/w-panzi.webp", "盘子", "cái đĩa"], ["assets/img/w-liwu.webp", "礼物", "món quà"], ["assets/img/w-linju.webp", "邻居", "hàng xóm"], ["assets/img/w-huajia.webp", "画家", "hoạ sĩ"], ["assets/img/w-ditu.webp", "地图", "bản đồ"]] },

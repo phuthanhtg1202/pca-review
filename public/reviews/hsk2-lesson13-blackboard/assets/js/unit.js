@@ -218,20 +218,6 @@
   U.give = (p, g) => [`我送给${U.people[p][0]}${U.gifts[g][1]}。`, `Mình tặng ${U.people[p][1]} ${U.gifts[g][2]}.`];
   U.more = (i) => { const [a, b, n] = U.pens[i]; return `“${a}”比“${b}”多${n === 1 ? "一" : "两"}笔。`; };
   U.extraSay = [...U.people.flatMap((_, p) => U.gifts.map((_, g) => U.give(p, g)[0])), ...U.pens.map((_, i) => U.more(i)), "送给谁？", "多一笔！", "贵一点儿！", "新年快乐！", "过个新年", "你送给谁什么？"];
-  const G = [
-    '<path d="M0-60L-26 6M0-60V6M0-60l26 66" stroke="#4f9a4a" stroke-width="7"/><g fill="#ff8fb3"><circle cx="-30" cy="-92" r="17"/><circle cx="-10" cy="-112" r="17"/><circle cx="-14" cy="-84" r="17"/></g><circle cx="-18" cy="-96" r="9" fill="#ffe27a"/><g fill="#ffb347"><circle cx="16" cy="-118" r="16"/><circle cx="38" cy="-110" r="16"/><circle cx="26" cy="-94" r="16"/></g><circle cx="27" cy="-108" r="8" fill="#fff"/><g fill="#8fd3ff"><circle cx="-2" cy="-72" r="14"/><circle cx="18" cy="-70" r="14"/><circle cx="8" cy="-56" r="14"/></g><circle cx="8" cy="-66" r="7" fill="#ffe27a"/><path d="M-38-42h76L10 6h-20z" fill="#fff"/><path d="M-22-14h44l-6 12h-32z" fill="#ff8fb3"/>',
-    '<rect x="-42" y="-112" width="84" height="112" rx="8" fill="#3c8f5e"/><path d="M-42-112h16V0h-16z" fill="#2a6b45"/><circle cx="10" cy="-58" r="27" fill="#fff"/><circle cx="-10" cy="-82" r="9" fill="#1b3026"/><circle cx="30" cy="-82" r="9" fill="#1b3026"/><ellipse cx="0" cy="-60" rx="7" ry="9" fill="#1b3026"/><ellipse cx="21" cy="-60" rx="7" ry="9" fill="#1b3026"/><circle cx="10" cy="-47" r="4" fill="#1b3026"/>',
-    '<path d="M-44-88h72v62q0 26-26 26h-20q-26 0-26-26z" fill="#ff8a5c"/><path d="M28-74q32-2 26 24T28-26" fill="none" stroke="#ff8a5c" stroke-width="11"/><ellipse cx="-8" cy="-88" rx="36" ry="9" fill="#5a3418"/><path d="M-8-34q-22-16-14-26 8-8 14 4 6-12 14-4 8 10-14 26z" fill="#fff"/><path d="M-20-104q-7-9 0-18M4-104q-7-9 0-18" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>',
-    '<path d="M-54-96q30-14 54 4 24-18 54-4V-4Q24-16 0 0q-24-16-54-4z" fill="#fff"/><path d="M0-92V0" stroke="#b9c8c0" stroke-width="4"/><path d="M-42-78q18-6 32 2M-42-58q18-6 32 2M-42-38q18-6 32 2M42-78q-18-6-32 2M42-58q-18-6-32 2M42-38q-18-6-32 2" stroke="#5c86d6" stroke-width="5" fill="none"/><path d="M-54-4Q-24-16 0 0q24-16 54-4v9Q24-7 0 9-24-7-54 5z" fill="#d8453b"/>',
-  ];
-  U.gift = (g) => `<svg class="gf" viewBox="-70 -136 140 146" aria-hidden="true">${G[g]}</svg>`;
-  const L = 'fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"';
-  const H = [
-    `<path d="M-46-190q-8-62 46-62t46 62q2 40 12 62-22 6-30-10M-46-190q-2 40-12 62 22 6 30-10M-44-196q34 2 54-30 10 24 34 28" ${L}/>`,
-    `<path d="M-46-186q-10-66 46-66t46 66M-46-190q44-34 92 0" ${L}/><path d="M-52-196q-34-8-34 22 0 24 18 30M52-196q34-8 34 22 0 24-18 30" ${L.replace("#fff", "#ffe27a")}/>`,
-    `<path d="M-46-184q-12-68 46-68t46 68M-44-200q20-22 44-22t44 22" ${L}/><path d="M-20-252q0-26 20-26t20 26" ${L}/>`,
-  ];
-  const B = [`<path d="M-34-130L-66 0H66L34-130M0-118V-60M-34-130l34 14 34-14" ${L}/>`, `<path d="M-32-128L-44-60-72 0H72L44-60 32-128M-44-60h88" ${L}/>`, `<path d="M-36-130L-58 0H58L36-130M-26-96h52V0M-26-96V0M-26-96l-8-34M26-96l8-34" ${L}/>`];
-  U.person = (p) => `<svg class="pn" viewBox="-130 -286 260 296" aria-hidden="true"><g filter="url(#chalk)">${H[p]}<circle cy="-186" r="44" ${L}/><path d="M-15-192v1M15-192v1" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M-14-170q14 14 28 0" ${L}/>${B[p]}<path d="M-34-122l-42 56 26 12M34-122l42 56-26 12" ${L}/></g></svg>`;
-  U.chalk = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="chalk" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 2.600" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg>';
+  U.gift = (g) => PCA_PIC("d-liwu", 200, 200, { cls: "gf", n: 4, i: g });
+  U.person = (p) => PCA_PIC(`../_cast/assets/img/face-${["wang", "anni", "yixue"][p]}.webp`, 260, 296, { cls: "pn" });
 })();

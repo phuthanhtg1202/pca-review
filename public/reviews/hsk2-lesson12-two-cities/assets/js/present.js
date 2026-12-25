@@ -6,7 +6,7 @@
    复习    a mystery word, matching, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M24 0l5 8 9-3 1 9 9 3-5 7 5 8-9 2-1 10-9-3-5 7-5-7-9 3-1-10-9-2 5-8-5-7 9-3 1-9 9 3z"/><circle class="p" cx="24" cy="24" r="12"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "冷多了！", title: "Bên cô trời thế nào?", say: "冷多了！" }, 2: { zh: "下得大不大？", title: "Tuyết rơi có to không?", say: "下得大不大？" }, 3: { zh: "去跑步吧！", title: "Bạn chạy nhanh hơn mình", say: "去跑步吧！" }, 4: { zh: "大晴天！", title: "Nhật ký ngày nắng", say: "大晴天！" }, big: { zh: "楼下见！", title: "Hẹn gặp, ôn cả bài", sub: "Ôn cả bài 12", say: "楼下见！" } },
   plan: { 1: [["冷多了！", "Nói hơn nhiều"], ["下得大不大？", "So hai lần làm một việc"], ["去跑步吧！", "Khen bạn làm giỏi hơn mình"], ["大晴天！", "Đọc nhật ký ngày nắng"]] },
   warm: { 1: [["assets/img/w-ditie.webp", "地铁", "tàu điện ngầm"], ["assets/img/w-qing.webp", "晴", "nắng"], ["assets/img/w-yin.webp", "阴", "âm u"], ["assets/img/w-lou.webp", "楼", "tòa nhà"]] },

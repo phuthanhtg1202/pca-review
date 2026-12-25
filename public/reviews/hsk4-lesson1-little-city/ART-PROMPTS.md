@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 1: 我们来中国学习了
 
-49 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+54 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -396,4 +396,44 @@ Trước bảng xanh. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A student teacher writes shapes on a green board, small children look on. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-tushuguan.webp` (1200 × 900)
+
+Thư viện trường. Dùng cho: Sáu toà nhà ở trang mở đầu và trình chiếu: 图书馆.
+
+```text
+A large brick university library with tall lit windows and wide steps, seen from outside. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-tiyuguan.webp` (1200 × 900)
+
+Nhà thi đấu. Dùng cho: Sáu toà nhà ở trang mở đầu và trình chiếu: 体育馆.
+
+```text
+A modern university sports hall with a curved roof, students with sports bags walk to the door. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-bangongshi.webp` (1200 × 900)
+
+Toà văn phòng. Dùng cho: Sáu toà nhà ở trang mở đầu và trình chiếu: 办公室.
+
+```text
+A tall white university office building with a glass door, seen from outside. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-chaoshi.webp` (1200 × 900)
+
+Siêu thị trong trường. Dùng cho: Sáu toà nhà ở trang mở đầu và trình chiếu: 超市.
+
+```text
+A small campus supermarket with full shelves behind the glass front, a student leaves with a bag. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-jiaoshi.webp` (1200 × 900)
+
+Phòng học. Dùng cho: Sáu toà nhà ở trang mở đầu và trình chiếu: 教室.
+
+```text
+A bright university classroom with rows of desks and a blackboard without writing, students sit down. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

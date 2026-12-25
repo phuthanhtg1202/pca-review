@@ -6,7 +6,7 @@
    复习    match, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "liuming", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M22 6h4v32h10v4H12v-4h10zM4 10l20-4 20 4v3L24 11 4 13z"/><path class="p" d="M1 26h16q-1 8-8 8t-8-8zM31 26h16q-1 8-8 8t-8-8z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "哪个好看？", title: "So sánh bằng 比", say: "哪个好看？" }, 2: { zh: "更有意思！", title: "Xem phim nào?", say: "更有意思！" }, 3: { zh: "虽然……但是……", title: "Tuy … nhưng …", say: "虽然你忘了，但是我记得。" }, 4: { zh: "妻子和丈夫", title: "Tiểu Ngữ kể chuyện", say: "妻子和丈夫" }, big: { zh: "我记得！", title: "Mình nhớ hết", sub: "Ôn cả bài 8", say: "我记得！" } },
   plan: { 1: [["哪个好看？", "So sánh hai thứ bằng 比"], ["更有意思！", "Nói còn hơn nữa với 更, 还"], ["虽然……但是……", "Nối hai điều trái nhau"], ["妻子和丈夫", "Nghe kể lại một ngày"]] },
   warm: { 1: [["assets/img/w-zuobian.webp", "左边", "bên trái"], ["assets/img/w-youbian.webp", "右边", "bên phải"], ["assets/img/w-qizi.webp", "妻子", "vợ"], ["assets/img/w-zhangfu.webp", "丈夫", "chồng"]] },

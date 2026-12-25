@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 8: a pill box. Pick a medicine, tap a lid: 红色的药睡前吃 */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PILL = '<svg class="flower" viewBox="0 0 48 32" aria-hidden="true"><rect class="o" x="2" y="5" width="44" height="22" rx="11"/><path class="p" d="M24 5h11a11 11 0 010 22H24z"/><path class="l" d="M12 11h9"/></svg>';
+  const PILL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const box = (root) => { const has = [[0, 0, 0], [0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 0, 0]]; let p = 0, open = 4, last = [0, 4, 1];
     $(".pb-m", root).innerHTML = U.pills.map((x, i) => `<button type="button" data-pill="${i}">${U.pillIcon(i)}<span>${zh(x[0])}</span></button>`).join("");
     $(".pb-c", root).innerHTML = U.lids.map((x, i) => `<button type="button" data-lid="${i}" style="--c:${x[2]};--k:${x[3]}"><span class="cell"></span><b>${zh(x[0])}<small>${esc(x[1])}</small></b></button>`).join("");

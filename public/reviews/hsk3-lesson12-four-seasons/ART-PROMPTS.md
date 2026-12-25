@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 12: 这个季节天气变化很快
 
-35 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+38 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -284,4 +284,28 @@ Cây phong đỏ. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A single red maple stands by a dark lake. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `d-yu.webp` (1600 × 900)
+
+Đổ mưa. Dùng cho: Trời đổi: 下起雨来了.
+
+```text
+Heavy rain starts over a park with a big tree, people run with bags over their heads. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `d-xue.webp` (1600 × 900)
+
+Tuyết rơi. Dùng cho: Trời đổi: 下起雪来了.
+
+```text
+Snow starts to fall over a park with a big bare tree, children hold out their hands. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `d-qing.webp` (1600 × 900)
+
+Trời đẹp lên. Dùng cho: Trời đổi: 天气好起来了.
+
+```text
+The sun breaks through the clouds over a wet park with a big tree, a rainbow behind. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

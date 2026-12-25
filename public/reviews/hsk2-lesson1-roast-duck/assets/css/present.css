@@ -5,3 +5,4 @@
 li.is-b:not(.is-hid) .bub { background: var(--main); color: #fff; } li.is-b:not(.is-hid) .bub :is(rt, .zh, ruby) { color: #fff; }
 .s-ls { background: var(--main); color: #fff; height: 100%; display: grid; grid-template-columns: 1fr min(84vh, 52vw); align-items: center; gap: 3vw; padding: 2vh 4vw !important; } .s-ls .big { font-size: calc(8 * var(--u)); line-height: 1.7; text-align: left; } .s-ls rt { color: #fff; } .s-ls .ask { color: var(--accent); font-size: calc(5 * var(--u)); text-align: left; } .ls-w, .ls-d { transition: transform .9s cubic-bezier(.4, 0, .2, 1); }
 .flower .o { fill: var(--main); } .flower .p { fill: var(--accent); }
+.ls-t { fill: var(--pale); } .ls-r { fill: none; } .is-on > .ls-r { fill: #ffbf47; }

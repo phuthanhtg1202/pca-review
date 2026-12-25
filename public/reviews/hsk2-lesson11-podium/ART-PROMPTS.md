@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 11: 我最喜欢吃中国菜
 
-22 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -181,4 +181,68 @@ Ngồi lại rạp phim. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A small girl sits alone in an empty cinema, the projector light behind her. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-chi.webp` (1600 × 900)
+
+Sủi cảo, mì, cá. Dùng cho: Bục nhất nhì ba: trang cắt ba phần.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a plate of dumplings; a bowl of noodles; a plate with one whole cooked fish. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-he.webp` (1600 × 900)
+
+Trà sữa, trà, cà phê. Dùng cho: Bục nhất nhì ba: trang cắt ba phần.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a cup of milk tea with pearls; a teacup beside a small teapot; a white cup of coffee. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-cheng.webp` (1600 × 900)
+
+Bắc Kinh, Thượng Hải, Tây An. Dùng cho: Bục nhất nhì ba: trang cắt ba phần.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: the round Temple of Heaven of Beijing; the Oriental Pearl Tower of Shanghai; the Giant Wild Goose Pagoda of Xi’an. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-yundong.webp` (1600 × 900)
+
+Bóng rổ, bóng đá, bơi. Dùng cho: Bục nhất nhì ba: trang cắt ba phần.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy with a basketball; a boy kicks a football; a girl in a swimming cap swims, blue water under her only. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-men.webp` (1600 × 900)
+
+Cửa mở, cửa đóng. Dùng cho: Trong phòng: trang cắt đôi, trái là có, phải là không.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a wooden door in a wall stands wide open; the same door is closed. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-xue.webp` (1600 × 900)
+
+Ngoài cửa sổ: có tuyết, không có tuyết. Dùng cho: Trong phòng: trang cắt đôi, trái là có, phải là không.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a window with snow falling outside; the same window with a clear blue sky outside. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-zuo.webp` (1600 × 900)
+
+Đang ngồi, đang đứng. Dùng cho: Trong phòng: trang cắt đôi, trái là có, phải là không.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a young woman sits on a chair; the same young woman stands beside the chair. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
+```
+
+## `d-shouji.webp` (1600 × 900)
+
+Cầm điện thoại, không cầm. Dùng cho: Trong phòng: trang cắt đôi, trái là có, phải là không.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a young woman holds a phone and looks at it, chest up; the same young woman with empty open hands, chest up. One plain light background behind all of them. Cut-paper collage: layered coloured paper with soft real shadows between layers, torn and scissor-cut edges, visible paper grain, expressive original characters. Palette led by dragon-fruit pink #a0106a, soft pink #f9b9dc and lime #d3ea6e, natural skin tones, white paper snow. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, signs and screens stay blank.
 ```

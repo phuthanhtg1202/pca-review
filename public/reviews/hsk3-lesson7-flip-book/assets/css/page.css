@@ -29,3 +29,4 @@ h1, h2, h3, h4 { font-weight: 600; }
   .flp-k, .is-in .flp-k { margin: 0 -14px; height: auto; display: block; } .flp-t, .flp-l { height: auto; display: flex; flex-direction: column; } .flp-l { padding-bottom: 12px; } .flp-p, .flp-t .flp-p, .is-in .flp-t .flp-p { position: static; } .flp-p svg { height: auto; width: 84%; margin: 0 auto; } .flp-t { padding-top: 6px; } .flp-p.is-off { display: none; } .flp-o { position: static; order: -1; width: auto; grid-template-columns: repeat(5, 1fr); gap: 5px; padding: 4px 10px 8px 22px; } .flp-l .flp-o { order: 2; grid-template-columns: repeat(3, 1fr); padding: 8px 10px 0 22px; } .flp-o button { font-size: 1.080rem; min-height: 50px; padding-inline: 0; } .flp-t .flp-o { grid-template-columns: repeat(3, 1fr); }
   .l-t { display: block; padding: 12px 16px; } .l-t h2 { font-size: 1.700rem; } .l-t p { font-size: 1rem; } .l-head img { height: 34vh; }
 }
+.flp-p svg { --pic-r: 0px; }

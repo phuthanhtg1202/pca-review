@@ -1,23 +1,15 @@
 /* HSK 1 Lesson 8, 我爸爸也在医院工作 All content of the review page and the presentation. Source: 新HSK教程 1, pages 54–60. */
 (() => {
   const img = (n) => `assets/img/${n}.webp`;
-  /* the ginger cat, sitting; x, y is where its paws stand */
-  const cat = (x, y, s = 1) => `<g class="cat" transform="translate(${x} ${y}) scale(${s})"><path d="M34-14c34 4 38-34 20-44" fill="none" stroke="#e8892e" stroke-width="13" stroke-linecap="round"/><path d="M-32 0c-10-34 2-72 30-72S42-34 34 0z" fill="#ffab57"/><path d="M-14 0c-4-18 0-34 10-34S14-18 10 0z" fill="#fff3e2"/><path d="M-36-118l6 30M32-118l-6 30" stroke="#ffab57" stroke-width="2"/><path d="M-37-124l30 16-26 22zM35-124L5-108l26 22z" fill="#ffab57" stroke="#ffab57" stroke-width="6" stroke-linejoin="round"/><path d="M-32-116l14 8-12 10zM30-116l-14 8 12 10z" fill="#f7c6c6"/><ellipse cx="-1" cy="-84" rx="39" ry="32" fill="#ffab57"/><path d="M-1-116v13M-12-114l3 11M10-114l-3 11" stroke="#d9741d" stroke-width="5" stroke-linecap="round"/><circle cx="-16" cy="-86" r="5.500" fill="#3b0d2a"/><circle cx="14" cy="-86" r="5.500" fill="#3b0d2a"/><path d="M-5-75h8l-4 5z" fill="#8c1d55"/><path d="M-1-70c-1 7-9 7-11 3M-1-70c1 7 9 7 11 3" fill="none" stroke="#3b0d2a" stroke-width="2.500" stroke-linecap="round"/><path d="M-26-76l-22-4M-26-71l-21 4M24-76l22-4M24-71l21 4" stroke="#fff" stroke-width="2"/></g>`;
   /* where the cat can be: phrase, meaning, position, tap area */
   const SPOTS = {
-    shangzi: ["桌子上", "trên bàn", 800, 352, .72, [690, 240, 220, 110]], xiazi: ["桌子下", "dưới gầm bàn", 800, 548, .78, [712, 390, 176, 164]], fangjian: ["房间里", "trong phòng", 1056, 560, .95, [950, 410, 210, 160]],
-    waibian: ["房间外", "ngoài phòng", 512, 570, .95, [440, 420, 140, 160]], qian: ["书店前", "trước hiệu sách", 300, 596, 1, [210, 450, 190, 152]], li: ["书店里", "trong hiệu sách", 128, 520, .72, [52, 380, 150, 146]], hou: ["书店后", "sau hiệu sách", 226, 232, .9, [130, 96, 200, 118]],
+    shangzi: ["桌子上", "trên bàn", "look-4"], xiazi: ["桌子下", "dưới gầm bàn", "w-xia"], fangjian: ["房间里", "trong phòng", "cat-fangjian"],
+    waibian: ["房间外", "ngoài phòng", "w-wai"], qian: ["书店前", "trước hiệu sách", "cat-qian"], li: ["书店里", "trong hiệu sách", "cat-li"], hou: ["书店后", "sau hiệu sách", "cat-hou"],
   };
-  const scene = (at, { hot } = {}) => { const S = SPOTS[at], c = S ? cat(S[2], S[3], S[4]) : "", on = (k) => (at === k ? c : "");
-    return `<svg class="scene" viewBox="0 0 1200 640" role="img" aria-label="Con mèo: ${S ? S[1] : ""}"><rect width="1200" height="640" fill="#bfe0ee"/><circle cx="470" cy="96" r="44" fill="#ffe08a"/><rect y="560" width="600" height="80" fill="#7fae5b"/>${on("hou")}
-      <path d="M30 210h400v370H30z" fill="#8c1d55"/><path d="M14 190h432l-22 58H36z" fill="#3b0d2a"/><rect x="120" y="120" width="0" height="0"/><rect x="120" y="262" width="210" height="62" rx="8" fill="#fff"/><text x="225" y="309" text-anchor="middle" font-size="46" fill="#3b0d2a" font-family="PCA Kai, KaiTi, serif">书店</text>
-      <rect x="52" y="352" width="150" height="176" fill="#fff3e2"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<rect x="${60 + i * 19}" y="${366 + (i % 3) * 6}" width="14" height="${50 - (i % 3) * 6}" fill="${["#0b6a86", "#ffab57", "#2f7a4d", "#8c1d55"][i % 4]}"/>`).join("")}<path d="M52 418h150" stroke="#b98a5e" stroke-width="6"/>${on("li")}<path d="M52 352h150v176H52z" fill="none" stroke="#3b0d2a" stroke-width="8"/><rect x="236" y="352" width="116" height="228" rx="6" fill="#ffab57"/><circle cx="334" cy="470" r="7" fill="#3b0d2a"/>
-      <rect x="600" width="600" height="640" fill="#fbe9f1"/><rect x="600" y="540" width="600" height="100" fill="#e3b48f"/><rect x="592" width="18" height="640" fill="#3b0d2a"/><rect x="592" y="330" width="18" height="230" fill="#c98a4e"/><rect x="1000" y="84" width="150" height="150" rx="6" fill="#bfe0ee" stroke="#fff" stroke-width="12"/><path d="M1075 84v150M1000 159h150" stroke="#fff" stroke-width="8"/><rect x="690" y="110" width="120" height="86" fill="#fff" stroke="#c98a4e" stroke-width="8"/><path d="M700 186l30-40 22 24 16-18 32 34z" fill="#8c1d55"/>
-      <ellipse cx="1050" cy="582" rx="130" ry="22" fill="#f0bdd3"/>${on("xiazi")}<rect x="664" y="352" width="272" height="24" rx="6" fill="#a9683a"/><path d="M688 376v188M912 376v188" stroke="#a9683a" stroke-width="18"/>${on("shangzi")}${on("fangjian")}${on("waibian")}${on("qian")}
-      ${hot ? Object.entries(SPOTS).map(([k, s]) => `<g class="spot${k === at ? " is-on" : ""}" data-spot="${k}" role="button" tabindex="0" aria-label="${s[1]}"><rect x="${s[5][0]}" y="${s[5][1]}" width="${s[5][2]}" height="${s[5][3]}" rx="16"/></g>`).join("") : ""}</svg>`; };
-
+  /* one picture for each place; hot adds the row of places to choose from */
+  const scene = (at, { hot } = {}) => PCA_PIC(SPOTS[at] ? SPOTS[at][2] : "w-mao", 1200, 760, { cls: "scene" }) + (hot ? `<div class="hs-th">${Object.entries(SPOTS).map(([k, s]) => `<button type="button" data-spot="${k}" aria-pressed="${k === at}" lang="zh-CN">${s[0]}<span lang="vi">${s[1]}</span></button>`).join("")}</div>` : "");
   window.PCA_UNIT = {
-    cat, scene, SPOTS,
+    scene, SPOTS,
     meta: {
       id: "hsk1-lesson8-little-cat", course: "HSK 1", lesson: "Bài 8",
       title: "我爸爸也在医院工作", titlePy: "wǒ bà ba yě zài yī yuàn gōng zuò", titleVi: "Bố tôi cũng làm ở bệnh viện",
@@ -237,6 +229,5 @@
 
     extraSay: Object.values(SPOTS).map((s) => `小猫在${s[0]}。`).concat("小猫在哪儿呢？"),
   };
-  const items = window.PCA_UNIT.lessons[0].chain.items, uri = (k) => `data:image/svg+xml,${encodeURIComponent(scene(k).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" ').replace('viewBox="0 0 1200 640"', `viewBox="${k === "qian" ? 0 : k === "waibian" ? 340 : 600} 40 600 560"`))}`;
-  ["shangzi", "fangjian", "waibian", "qian"].forEach((k, i) => { items[i][2] = uri(k); });
+  const items = window.PCA_UNIT.lessons[0].chain.items; ["shangzi", "fangjian", "waibian", "qian"].forEach((k, i) => { items[i][2] = img(SPOTS[k][2]); });
 })();

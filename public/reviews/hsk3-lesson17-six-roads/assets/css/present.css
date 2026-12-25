@@ -9,3 +9,5 @@ li.is-b:not(.is-hid) .bub { background: var(--pale-d); color: var(--ink); } li.i
 .s-isnt, .s-only { display: grid; align-content: center; justify-items: center; text-align: center; gap: 5vh; background: var(--pale); padding: 0 4vw !important; } .s-isnt .a { font-size: calc(9 * var(--u)); line-height: 1.500; } .s-isnt .z, .s-only .z { font-size: calc(12 * var(--u)); line-height: 1.500; background: #fff; border-radius: 1.600vh; padding: 0 3vw 1.500vh; } .s-isnt .z.is-on, .s-only .z.is-on { background: var(--orange); } .s-isnt .is-on :is(.zh, ruby, rt), .s-only .is-on :is(.zh, ruby, rt) { color: var(--ink) !important; } .s-isnt .vi, .s-only .vi { font-size: calc(5.200 * var(--u)); } .s-only .z b { font-weight: 400; background: var(--accent); border-radius: 1vh; padding: 0 .8vw; margin: 0 .5vw; } .s-only { gap: 3.500vh; }
 .flower .o { fill: var(--orange); } .flower .l { stroke: #fff; fill: none; } .flower .t { fill: var(--ink); }
 .cv-zh { font-size: 3.500vw; }
+.sg { border-radius: 50%; } .s-way .sg { padding: 1vh; width: 34vh; height: 34vh; }
+.s-cover .cv-zh { font-size: 3.500vw; }

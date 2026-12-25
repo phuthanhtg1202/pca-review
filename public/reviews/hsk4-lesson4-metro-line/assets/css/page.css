@@ -26,3 +26,4 @@ h1, h2, h3, h4 { font-weight: 800; }
   .ml-m, .is-in .ml-m { position: relative; order: 3; right: auto; top: auto; height: auto; width: 100%; margin: 14px 0 18px; } .ml-m > button { font-size: 1rem; padding: 0 9px 3px; min-height: 44px; } .ml.is-in { padding: 14px 10px; }
   .l-head { grid-template-columns: 1fr; } .l-p { padding: 12px 12px 0; } .l-p img { height: 30vh; border-radius: 40px; border-width: 7px; } .l-t { padding: 14px; } .l-t h2 { font-size: 1.800rem; } .l-t p { font-size: 1rem; margin-top: 2px; }
 }
+.st > .ph { fill: #fff; stroke: none; } .st.is-on > .ph { fill: var(--ink); r: 70px; } .mm .tr rect { fill: var(--ink); stroke: #fff; stroke-width: 6; }

@@ -236,14 +236,6 @@
   const U = window.PCA_UNIT;
   U.mid = (t) => `不${t[0]}不${t[1]}`;
   U.extraSay = [...U.seasons.map((s) => s[1]), ...U.skies.map((s) => s[1]), ...U.middles.map(U.mid), "花都开了！", "今年就下了一次雪。", "你最喜欢哪个季节？", "天气好起来了！", "什么季节？"];
-  /* one tree on a hill, 1200 x 560: season 0-3, sky -1 none, 0 wind, 1 rain, 2 snow, 3 sun */
-  const SKY = ["#cfe9f7", "#7cc4ea", "#ffd58a", "#c3cfe6"], HILL = ["#9ed39a", "#5cb368", "#e09a4a", "#f7faff"], BACK = ["#bfe3bd", "#83c98a", "#edb468", "#dfe7f5"];
-  const LEAF = [["#ff9cc2", "#ffc0d8", "#f57aab"], ["#3f9950", "#5cb368", "#2f7d41"], ["#e8542c", "#ff8a3c", "#f5b72e"], []];
-  const BLOB = [[690, 190, 74], [780, 130, 84], [890, 110, 92], [990, 150, 80], [1050, 215, 66], [740, 235, 62], [850, 200, 88], [960, 225, 74]];
-  const DOT = Array.from({ length: 46 }, (_, i) => [(i * 173) % 1240, (i * 97) % 470]);
-  U.tree = (s, k = -1) => { const dark = k === 1 || k === 2, L = LEAF[s];
-    return `<svg class="tr" viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path d="M-600-900h2400v1500H-600z" fill="${SKY[s]}"/>${dark ? '<path d="M-600-900h2400v1500H-600z" fill="#2a2f5b" opacity=".16"/>' : ""}${k === 3 || (k < 0 && s === 1) ? '<circle cx="560" cy="110" r="56" fill="#fff3a8"/>' : ""}<path d="M-600 470q500-130 1000-40t1400 0v300H-600z" fill="${BACK[s]}"/><path d="M-600 560q700-60 1200-110 300-30 700 0t500 60v900H-600z" fill="${HILL[s]}"/>
-    <g class="tk${k === 0 ? " is-wind" : ""}"><path d="M838 480q22-110 8-190l-86-92 10-8 84 70-14-118 12-2 26 110 60-84 10 8-52 104 92-52 6 10-98 74q-14 90 14 170z" fill="#5b3a2e"/>${s === 3 ? '<path d="M760 192l84 78M834 146l14 90M948 162l-52 80M984 210l-88 52" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>' : BLOB.map(([x, y, r], i) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${L[i % 3]}"/>`).join("")}${s === 0 ? DOT.slice(0, 26).map(([x, y]) => `<circle cx="${680 + (x % 400)}" cy="${70 + (y % 200)}" r="7" fill="#fff" opacity=".85"/>`).join("") : ""}</g>
-    ${s === 2 ? DOT.slice(0, 18).map(([x, y], i) => `<path d="M${640 + (x % 520)} ${478 + (y % 56)}q12-14 26 0-12 14-26 0" fill="${L[i % 3]}"/>`).join("") : ""}${s === 0 ? DOT.slice(0, 18).map(([x, y]) => `<circle cx="${640 + (x % 520)}" cy="${478 + (y % 60)}" r="5" fill="#ff9cc2"/>`).join("") : ""}
-    ${k === 0 ? '<g class="wd" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M60 190h330q46 0 46-36t-34-34-30 28"/><path d="M180 250h420q44 0 44 34t-32 32-28-24"/><path d="M20 320h260"/></g>' : ""}${k === 1 ? `<g class="rn" opacity=".6" stroke="#2a6fb0" stroke-width="5" stroke-linecap="round">${DOT.map(([x, y]) => `<path d="M${x} ${y}l-14 40"/>`).join("")}</g>` : ""}${k === 2 ? `<g class="sn" fill="#fff">${DOT.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${6 + (i % 3) * 3}"/>`).join("")}</g>` : ""}</svg>`; };
+  /* a picture for each season, or for what the sky does: k = -1 none, 0 wind, 1 rain, 2 snow, 3 sun */
+  U.tree = (s, k = -1) => PCA_PIC(k < 0 ? ["w-chuntian", "w-xiatian", "w-qiutian", "w-dongtian"][s] : ["w-gua", "d-yu", "d-xue", "d-qing"][k], 1200, 560, { cls: "tr" });
 })();

@@ -1,10 +1,10 @@
 /* HSK 2 Lesson 9: the road is a straw, each pearl is five minutes on foot. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const CUP = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="p" d="M25 1h5l-3 12h-5z"/><path class="o" d="M8 11h32v5h-3l-4 30H15l-4-30H8z"/><g fill="#3a1a08"><circle cx="19" cy="40" r="3"/><circle cx="26" cy="41" r="3"/><circle cx="23" cy="34" r="3"/><circle cx="30" cy="35" r="3"/></g></svg>';
+  const CUP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const town = (box) => { let on = 0; const btns = () => { $(".bt-w", box).innerHTML = U.places.map((p, i) => `<button type="button" data-place="${i}" aria-pressed="${i === on}">${zh(p[0])}</button>`).join(""); const p = U.places[on]; $(".bt-l", box).innerHTML = `<button type="button" data-say="${p[2]}">${zh(p[2])}</button><p>${esc(p[3])}</p>`; };
     $(".bt-m", box).innerHTML = U.town(0); btns();
-    box.addEventListener("click", (e) => { const b = e.target.closest("[data-place]"); if (!b) return; on = +b.dataset.place; const n = U.places[on][1]; $(".bt-m", box).innerHTML = U.town(on); $$(".pl", box).forEach((c, i) => { if (i < n) { c.classList.remove("is-in"); void c.getBBox(); c.classList.add("is-in"); } }); U.stroll(box, on); btns(); $(`button[data-place="${on}"]`, box).focus(); K.say(U.places[on][2]); }); };
+    box.addEventListener("click", (e) => { const b = e.target.closest("[data-place]"); if (!b) return; on = +b.dataset.place; const n = U.places[on][1]; $(".bt-m", box).innerHTML = U.town(on); $$(".pl", box).forEach((c, i) => { if (i < n) { c.classList.remove("is-in"); void c.getBBox(); c.classList.add("is-in"); } }); btns(); $(`button[data-place="${on}"]`, box).focus(); K.say(U.places[on][2]); }); };
   const ctl = '<div class="bt-c"><p class="bt-q">Từ nhà mình đi đâu? Một hạt trân châu là năm phút đi bộ.</p><div class="bt-w" role="group" aria-label="Nơi muốn đến"></div><div class="bt-l" aria-live="polite"></div></div>';
   return {
     names: {

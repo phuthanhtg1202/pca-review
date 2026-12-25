@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 6: a phone. The landing keypad reads every digit; the parts are apps in a dock at the bottom of the screen. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, SAY = [..."零幺二三四五六七八九"], lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id); let num = "13552721160";
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M6 22C6 12 14 6 24 6s18 6 18 15-8 15-18 15c-2 0-5 0-7-1l-9 6 2-9c-3-3-4-6-4-10z"/><path class="p" d="M15 21l6 6 12-12" fill="none" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const screen = () => (num ? `<p class="dl-n">${[...num].map((c) => `<ruby>${c}<rt>${K.pinyinOf(SAY[c])}</rt></ruby>`).join("")}</p>` : `<p class="dl-n is-empty">Bấm số của bạn</p>`);
   const KEYS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "del", "0", "call"];
   return {

@@ -220,29 +220,14 @@
       { id: "q28", l: 4, mode: "mc", q: "他们结婚三十年了，是一对好___。", a: "夫妻", o: ["画家","客人"] },
     ],
 
-    /* who, first thing, second thing, Vietnamese, two pictures, door colour */
-    doors: [["我们", "喝茶", "聊天儿", "Chúng tôi vừa uống trà vừa trò chuyện.", "tea", "talk"], ["妈妈", "做饭", "听音乐", "Mẹ vừa nấu cơm vừa nghe nhạc.", "pot", "music"], ["弟弟", "吃蛋糕", "看电视", "Em trai vừa ăn bánh vừa xem tivi.", "cake", "tv"], ["姐姐", "画画", "唱歌", "Chị vừa vẽ vừa hát.", "paint", "mic"], ["爸爸", "跑步", "打电话", "Bố vừa chạy bộ vừa gọi điện.", "shoe", "phone"], ["奶奶", "看书", "喝咖啡", "Bà vừa đọc sách vừa uống cà phê.", "book", "cup"]],
+    /* who, first thing, second thing, Vietnamese */
+    doors: [["我们", "喝茶", "聊天儿", "Chúng tôi vừa uống trà vừa trò chuyện."], ["妈妈", "做饭", "听音乐", "Mẹ vừa nấu cơm vừa nghe nhạc."], ["弟弟", "吃蛋糕", "看电视", "Em trai vừa ăn bánh vừa xem tivi."], ["姐姐", "画画", "唱歌", "Chị vừa vẽ vừa hát."], ["爸爸", "跑步", "打电话", "Bố vừa chạy bộ vừa gọi điện."], ["奶奶", "看书", "喝咖啡", "Bà vừa đọc sách vừa uống cà phê."]],
     ifs: [["明天下雨", "在家看电影", "Mai mưa", "ở nhà xem phim"], ["你有时间", "来我家做客", "Bạn có thời gian", "đến nhà mình chơi"], ["你不舒服", "早点儿休息", "Bạn mệt", "nghỉ sớm đi"], ["你觉得贵", "别买了", "Bạn thấy đắt", "đừng mua nữa"]],
     moves: [["饮料", "拿出来", "Lấy nước ngọt ra rồi."], ["蛋糕", "放进去", "Cất bánh vào rồi."], ["声音", "开得太大", "Mở tiếng to quá rồi."], ["房间", "打扫得很干净", "Dọn phòng sạch bong rồi."], ["盘子", "拿过来", "Mang đĩa sang đây rồi."]],
   };
   const U = window.PCA_UNIT;
   U.both = (d) => `${d[0]}一边${d[1]}，一边${d[2]}。`; U.ifSay = (t) => `${t[0]}的话，就${t[1]}。`; U.moveSay = (t) => `我把${t[0]}${t[1]}了。`;
   U.extraSay = [...U.doors.map(U.both), ...U.ifs.map(U.ifSay), ...U.moves.map(U.moveSay), "有人在家吗？", "今天我请客！", "客人快来了！", "生日快乐！", "我来自英国。", "欢迎来我家做客！"];
-  /* ten small pictures, 100 x 100 */
-  const N = "#14284b", R = "#c92a2f", G = "#e8b04a", B = "#5b9bc8", W = "#ffffff";
-  const I = {
-    tea: `<path d="M18 46h54v14q0 24-27 24T18 60z" fill="${W}" stroke="${N}" stroke-width="5"/><path d="M72 50q16 0 14 12t-18 10" fill="none" stroke="${N}" stroke-width="5"/><path d="M34 34q-6-8 0-16M52 34q-6-8 0-16" stroke="${R}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
-    talk: `<path d="M8 18h54v34H34L20 66V52H8z" fill="${B}"/><path d="M40 60h28v-26h24v38H82v14L68 72H40z" fill="${R}"/>`,
-    pot: `<path d="M18 44h64v26q0 14-14 14H32q-14 0-14-14z" fill="${R}"/><path d="M12 36h76v10H12zM44 24h12v12H44zM4 50h14v9H4zM82 50h14v9H82z" fill="${N}"/>`,
-    music: `<path d="M34 22l46-10v52" fill="none" stroke="${N}" stroke-width="8"/><path d="M34 22v52" stroke="${N}" stroke-width="8"/><ellipse cx="25" cy="76" rx="15" ry="11" fill="${R}"/><ellipse cx="71" cy="66" rx="15" ry="11" fill="${R}"/>`,
-    cake: `<path d="M12 50h76v34H12z" fill="${G}"/><path d="M12 50h76v10q-9 12-18 0-10 12-20 0-10 12-20 0-9 12-18 0z" fill="${W}"/><path d="M46 28h8v22h-8z" fill="${B}"/><path d="M50 10q9 10 0 16-9-6 0-16z" fill="${R}"/>`,
-    tv: `<rect x="8" y="20" width="84" height="56" rx="6" fill="${N}"/><rect x="15" y="27" width="70" height="42" fill="${B}"/><path d="M32 76h36v10H32z" fill="${N}"/><path d="M42 36l18 12-18 12z" fill="${W}"/>`,
-    paint: `<path d="M50 14c-26 0-42 16-42 36s18 34 34 34c10 0 6-10 12-14 8-6 34 4 38-20 2-22-18-36-42-36z" fill="${G}"/><circle cx="32" cy="38" r="8" fill="${R}"/><circle cx="54" cy="30" r="8" fill="${B}"/><circle cx="74" cy="42" r="8" fill="${N}"/><circle cx="28" cy="60" r="8" fill="${W}"/>`,
-    mic: `<rect x="36" y="8" width="28" height="48" rx="14" fill="${R}"/><path d="M24 42q0 28 26 28t26-28M50 70v18M34 90h32" fill="none" stroke="${N}" stroke-width="7" stroke-linecap="round"/>`,
-    shoe: `<path d="M8 34q14 8 24-8l22 26q22 6 34 12 6 4 6 12H8z" fill="${B}"/><path d="M8 76h86v9H8z" fill="${N}"/><path d="M38 42l-9 7M46 50l-9 8" stroke="${W}" stroke-width="5" stroke-linecap="round"/>`,
-    phone: `<rect x="30" y="8" width="40" height="84" rx="9" fill="${N}"/><rect x="36" y="18" width="28" height="56" fill="${G}"/><path d="M82 34q8 14 0 28M18 34q-8 14 0 28" stroke="${R}" stroke-width="6" fill="none" stroke-linecap="round"/>`,
-    book: `<path d="M8 24q22-10 42 4v58q-20-14-42-4zM92 24q-22-10-42 4v58q20-14 42-4z" fill="${W}" stroke="${N}" stroke-width="5" stroke-linejoin="round"/><path d="M18 40q12-4 22 2M18 54q12-4 22 2M82 40q-12-4-22 2M82 54q-12-4-22 2" stroke="${R}" stroke-width="4" fill="none"/>`,
-    cup: `<path d="M22 32h52l-7 56H29z" fill="${W}" stroke="${N}" stroke-width="5"/><path d="M25 50h46l-3 20H28z" fill="${G}"/><path d="M18 22h60v11H18z" fill="${N}"/>` };
-  U.pic = (k) => `<svg class="ic" viewBox="0 0 100 100" aria-hidden="true">${I[k]}</svg>`;
-  U.door = (d, i) => `<span class="dr-in">${U.pic(d[4])}${U.pic(d[5])}</span><span class="dr-d"><i></i><i></i><em></em></span>`;
+  /* behind each door one picture with both things */
+  U.door = (d, i) => `<span class="dr-in">${PCA_PIC(`d-men${i}`, 300, 400)}</span><span class="dr-d"></span>`;
 })();

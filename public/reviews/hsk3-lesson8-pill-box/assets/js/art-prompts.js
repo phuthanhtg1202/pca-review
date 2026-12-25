@@ -368,5 +368,35 @@ window.PCA_ART = [
 "vi": "Mưa mãi không dứt",
 "use": "Nhìn hình nói câu",
 "t": "A boy with a football looks sadly at rain on a window. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank."
+},
+{
+"n": "d-yao0",
+"s": [
+1000,
+1000
+],
+"vi": "Thuốc đỏ",
+"use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+"t": "Two round red tablets, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank."
+},
+{
+"n": "d-yao1",
+"s": [
+1000,
+1000
+],
+"vi": "Thuốc trắng",
+"use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+"t": "Two white oval tablets, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank."
+},
+{
+"n": "d-yao2",
+"s": [
+1000,
+1000
+],
+"vi": "Thuốc vàng",
+"use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+"t": "Two yellow capsules, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank."
 }
 ];

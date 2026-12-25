@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 18: 我学会了包饺子
 
-38 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+40 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -308,4 +308,20 @@ Bạn bè gặp nhau. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Five friends hug at a cafe door in winter. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain.
+```
+
+## `d-mianpi.webp` (1000 × 1000)
+
+Vỏ bánh có nhân. Dùng cho: Gói sủi cảo.
+
+```text
+One round flat dumpling wrapper with a spoon of meat and vegetable filling in the middle, seen from straight above on a floured table, the wrapper fills the picture. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain.
+```
+
+## `d-jiaozi.webp` (1000 × 1000)
+
+Một chiếc sủi cảo đã gói. Dùng cho: Gói sủi cảo và xửng hấp (dùng nhiều lần).
+
+```text
+One folded raw dumpling with neat pleats, seen from above in the centre, plain cream background, the dumpling fills most of the picture. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain.
 ```

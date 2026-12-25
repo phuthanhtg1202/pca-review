@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 4: 很高兴能帮到你
 
-47 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+52 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -380,4 +380,44 @@ Giờ cao điểm. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A crowded metro train with people who hold the handles. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-shoupiao.webp` (1000 × 1000)
+
+Quầy vé tàu điện. Dùng cho: Sáu ga ở trang mở đầu: 售票处.
+
+```text
+A traveller at a metro ticket machine holds up a phone and looks for a signal. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-luren.webp` (1000 × 1000)
+
+Người qua đường giúp. Dùng cho: Sáu ga ở trang mở đầu: 路人.
+
+```text
+A passer-by points the way for a traveller with a suitcase, both smile. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-linju.webp` (1000 × 1000)
+
+Hàng xóm giúp nhau. Dùng cho: Sáu ga ở trang mở đầu: 邻居家.
+
+```text
+A neighbour hands a full plate of food over at an open flat door. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-yusan.webp` (1000 × 1000)
+
+Giá ô miễn phí. Dùng cho: Sáu ga ở trang mở đầu: 雨伞架.
+
+```text
+A rack full of colourful umbrellas at a metro exit, rain outside, a hand takes one. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
+```
+
+## `d-zaocan.webp` (1000 × 1000)
+
+Xe đồ ăn sáng. Dùng cho: Sáu ga ở trang mở đầu: 早餐车.
+
+```text
+A small breakfast cart with steaming baozi in bamboo baskets, a seller in an apron. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank.
 ```

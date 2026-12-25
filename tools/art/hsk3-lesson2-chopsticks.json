@@ -378,6 +378,56 @@
    "vi": "Tự nấu trong bếp",
    "use": "Nhìn hình nói câu",
    "p": "A woman in an apron cuts vegetables in a bright white kitchen."
+  },
+  {
+   "n": "d-jiaozi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đĩa sủi cảo bốc khói",
+   "use": "Bàn ăn: 饺子",
+   "p": "A plate of steaming boiled dumplings on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it."
+  },
+  {
+   "n": "d-jirou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cơm gà",
+   "use": "Bàn ăn: 鸡肉饭",
+   "p": "A bowl of rice with sliced chicken and greens on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it."
+  },
+  {
+   "n": "d-miantiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bát mì",
+   "use": "Bàn ăn: 面条儿",
+   "p": "A big bowl of noodles with an egg on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it."
+  },
+  {
+   "n": "d-lvcha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chén trà xanh",
+   "use": "Bàn ăn: 绿茶",
+   "p": "A glass of hot green tea with leaves on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it."
+  },
+  {
+   "n": "d-shuiguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đĩa trái cây đầy",
+   "use": "Bàn ăn: 水果",
+   "p": "A big plate piled with cut fruit on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it."
   }
  ]
 }

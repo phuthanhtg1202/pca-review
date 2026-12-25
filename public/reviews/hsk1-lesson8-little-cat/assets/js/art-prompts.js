@@ -318,5 +318,45 @@ window.PCA_ART = [
 "vi": "Mèo ngồi trên bàn cạnh hoa",
 "use": "Nhìn hình nói câu",
 "t": "The ginger kitten sits on a table beside a vase of sunflowers. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank."
+},
+{
+"n": "cat-fangjian",
+"s": [
+1200,
+900
+],
+"vi": "Mèo ngồi giữa phòng",
+"use": "Trang mở đầu và trình chiếu: 房间里",
+"t": "A ginger cat, the same cat in every picture of this lesson, sits in the middle of a cosy bedroom floor on a round rug, bed and lamp behind. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank."
+},
+{
+"n": "cat-qian",
+"s": [
+1200,
+900
+],
+"vi": "Mèo trước hiệu sách",
+"use": "Trang mở đầu và trình chiếu: 书店前",
+"t": "A ginger cat, the same cat in every picture of this lesson, sits on the pavement in front of a small bookshop with a big window full of books, blank sign. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank."
+},
+{
+"n": "cat-li",
+"s": [
+1200,
+900
+],
+"vi": "Mèo trong hiệu sách",
+"use": "Trang mở đầu và trình chiếu: 书店里",
+"t": "A ginger cat, the same cat in every picture of this lesson, sits inside a bookshop between tall shelves of books, warm lamps. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank."
+},
+{
+"n": "cat-hou",
+"s": [
+1200,
+900
+],
+"vi": "Mèo sau hiệu sách",
+"use": "Trang mở đầu và trình chiếu: 书店后",
+"t": "A ginger cat, the same cat in every picture of this lesson, peeks out from behind the back corner of a small bookshop building, a quiet back lane with bins and plants. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank."
 }
 ];

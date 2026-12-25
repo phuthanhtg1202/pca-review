@@ -6,7 +6,7 @@
    复习    the turning table, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="21"/><path class="p" d="M12 26c0-10 8-13 15-12 9 1 12 8 9 14-4 8-24 8-24-2z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "接朋友", title: "Đón bạn ở sân bay", say: "接朋友" }, 2: { zh: "来旅游", title: "Hai em đến để làm gì?", say: "来旅游" }, 3: { zh: "请你帮忙", title: "Nhờ bạn giúp một việc", say: "请你帮忙" }, 4: { zh: "北京烤鸭", title: "Tin nhắn gửi cô Vương", say: "北京烤鸭" }, big: { zh: "吃烤鸭！", title: "Vào bàn, ôn cả bài", sub: "Ôn cả bài 1", say: "吃烤鸭！" } },
   plan: { 1: [["接朋友", "Đoán và hỏi lại bằng 吧"], ["来旅游", "Hỏi kỹ chuyến đi bằng 是……的"], ["请你帮忙", "Nhờ, mời, bảo ai làm gì"], ["北京烤鸭", "Đọc một tin nhắn từ Bắc Kinh"]] },
   warm: { 1: [["assets/img/w-bangmang.webp", "帮忙", "giúp đỡ"], ["assets/img/w-buhaoyisi.webp", "不好意思", "ngại quá"], ["assets/img/w-lvyou.webp", "旅游", "du lịch"], ["assets/img/w-jieshao.webp", "介绍", "giới thiệu"]] },

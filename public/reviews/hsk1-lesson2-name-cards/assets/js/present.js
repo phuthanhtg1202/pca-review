@@ -6,7 +6,7 @@
    复习    the wheel, the rest of the walk, can-do badges */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endSay: "很高兴认识你们！", endImage: "assets/img/scene-3.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="cord" d="M16 2l8 12L32 2" fill="none" stroke-width="4"/><rect class="tg" x="6" y="13" width="36" height="31" rx="5"/><circle class="hd" cx="24" cy="25" r="5.5"/><path class="hd" d="M14 40a10 9 0 0 1 20 0z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { title: "Cô Vương muốn biết tên từng bạn" }, 2: { title: "Gọi nhầm tên thì nói gì?" }, 3: { zh: "认识你", title: "Lý Văn gặp bạn mới", say: "很高兴认识你！" }, 4: { title: "Cộng một, trừ một, còn mấy?" }, big: { zh: "你叫什么？", title: "Cả lớp mình đã quen nhau chưa?", sub: "Ôn cả bài 2", say: "你叫什么名字？" } },
   plan: { 1: [["名字", "Hỏi tên và nói tên mình"], ["对不起", "Xin lỗi, không sao"], ["认识", "Tên người Trung Quốc, rất vui được quen bạn"], ["绕口令", "Âm j, q, x và bài vè đếm số"]] },
   names: { 1: [["", "请问，你叫什么名字？", "Cho hỏi, bạn tên là gì?"], ["", "我叫…", "nói tên của mình"], ["", "你好，…！", "gọi tên bạn"], ["", "你好！", "Chào bạn!"]],

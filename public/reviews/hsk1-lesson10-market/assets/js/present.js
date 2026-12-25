@@ -7,7 +7,7 @@
    复习     match, round the market, can-do */
 PcaPresent.start({
   coverArt: () => '<span class="c-awn"></span>', me: "seller", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M22 4h18a4 4 0 0 1 4 4v18L25 45 3 23z"/><circle class="p" cx="35" cy="13" r="4"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "多少钱？", title: "Hỏi giá cái cốc", say: "多少钱？" }, 2: { zh: "两斤苹果", title: "Mua hai cân táo", say: "两斤苹果" }, 3: { zh: "怎么样？", title: "Mua áo cho con", say: "怎么样？" }, 4: { zh: "买东西", title: "Một người bán, hai người mua", say: "买东西" }, big: { zh: "真便宜！", title: "Một vòng chợ sáu quầy", sub: "Ôn cả bài 10", say: "真便宜！" } },
   plan: { 1: [["多少钱？", "Hỏi giá và đọc giá tiền"], ["水果", "Mua hoa quả, khen rẻ"], ["衣服", "Hỏi người khác thấy sao"], ["买东西", "Đóng vai người bán, người mua"]] },
   warm: { 1: [["assets/img/w-pingguo.webp", "苹果", "quả táo"], ["assets/img/w-yifu.webp", "衣服", "quần áo"], ["assets/img/w-beizi.webp", "杯子", "cái cốc"], ["assets/img/w-chuan.webp", "穿", "mặc"], ["assets/img/w-shangdian.webp", "商店", "cửa hàng"], ["assets/img/w-pianyi.webp", "便宜", "rẻ"]] },

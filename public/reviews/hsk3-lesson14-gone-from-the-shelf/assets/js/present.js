@@ -5,8 +5,8 @@
    课文 4  the diary, a wall, blanks, pictures, talk in pairs
    复习    a quick look, situations, can-do */
 PcaPresent.start({
-  coverArt: () => '<i class="sp"></i><i class="sp"></i><i class="sp"></i>', me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我相信你！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="4" y="2" width="32" height="36" rx="3"/><path class="l" d="M9 10h22M9 17h22" stroke-width="3"/><circle class="t" cx="25" cy="28" r="7"/></svg>',
+  coverArt: () => '', me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我相信你！",
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "书呢？", title: "Nhờ trả sách hộ", say: "书呢？" }, 2: { zh: "我的卡不见了！", title: "Thẻ thư viện đâu rồi?", say: "我的卡不见了！" }, 3: { zh: "我有些紧张……", title: "Dạ hội của trường", say: "我有些紧张……" }, 4: { zh: "新年快乐！", title: "Dạ hội năm mới", say: "新年快乐！" }, big: { zh: "我相信你！", title: "Ôn cả bài", sub: "Ôn cả bài 14", say: "我相信你！" } },
   plan: { 1: [["书被别人借走了", "Đồ vật bị ai làm gì"], ["先……，然后……", "Trước tiên … rồi …"], ["紧张什么啊", "An ủi bạn"], ["新年晚会", "Đọc nhật ký"]] },
   warm: { 1: [["assets/img/w-xiaozhang.webp", "校长", "hiệu trưởng"], ["assets/img/w-cidian.webp", "词典", "từ điển"], ["assets/img/w-tushuguan.webp", "图书馆", "thư viện"], ["assets/img/w-dianzishu.webp", "电子书", "sách điện tử"], ["assets/img/w-baozhi.webp", "报纸", "báo giấy"], ["assets/img/w-banji.webp", "班级", "lớp học"]] },

@@ -6,7 +6,7 @@
       id: "hsk4-lesson6-warm-forehead", course: "HSK 4A", lesson: "Bài 6",
       title: "我陪你去看病", titlePy: "wǒ péi nǐ qù kàn bìng", titleVi: "Mình đi khám bệnh cùng bạn",
       hero: "我陪你去看病！", line: "Từ sốt cao đến khoẻ lại: đi khám bệnh ở Trung Quốc.",
-      about: "厉害, 有什么好×的, 偶尔, ……，好……. Trang có một nhiệt kế dài và bạn đang ốm: kéo từ sáng hôm nay đến sáng hôm sau, nhiệt độ hạ dần. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "厉害, 有什么好×的, 偶尔, ……，好……. Trang kể một ngày bị ốm: chọn từ sáng hôm nay đến sáng hôm sau, nhiệt độ hạ dần. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#e5304f", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: { concept: "one long thermometer and a feverish face, the red line goes down as the day goes on", navigation: "capsules, the open one is half red", signature: "pick a moment of the day, the mercury falls and the face gets better", fonts: ["Dosis","LXGW WenKai GB","Andika"], palette: ["#ffc9cf","#0b3d45","#e5304f","#17a398","#ffffff"] },
@@ -245,10 +245,9 @@
   };
   const U = window.PCA_UNIT;
   U.extraSay = [...U.day6.map((r) => r[2]), ...U.hurts.flatMap((r) => [r[0], r[1]]), ...U.often.map((r) => r[0]), ...U.steps.map((r) => r[0]), "你怎么了？", "我陪你去！", "别着急！", "按时吃药！", "一步一步来！", "早点儿好起来！"];
-  const D = "#0b3d45", G = `stroke="${D}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
-  /* the face: five states from fever to well again; css shows the right parts */
-  U.face = () => `<svg class="fc" viewBox="0 0 400 400" aria-hidden="true"><path d="M44 230C20 90 110 30 200 30s180 60 156 200c-4 40-10 90-30 130H74c-20-40-26-90-30-130z" fill="#c98a3d" ${G}/><path d="M78 190c0-66 50-108 122-108s122 42 122 108c0 88-50 152-122 152S78 278 78 190z" fill="#ffe3d3" ${G}/><path d="M78 196c10-60 60-70 90-114 20 40 90 50 154 114 0-80-50-128-122-128S74 116 78 196z" fill="#e2a554" ${G}/><g class="ck"><circle cx="124" cy="232" r="28" fill="#e5304f"/><circle cx="276" cy="232" r="28" fill="#e5304f"/></g><g class="ey ey0" fill="none" ${G}><path d="M124 190l26 12-26 12M276 190l-26 12 26 12"/></g><g class="ey ey1" fill="none" ${G}><path d="M118 204q18 14 36 0M246 204q18 14 36 0"/></g><g class="ey ey2" fill="${D}"><ellipse cx="138" cy="204" rx="11" ry="15"/><ellipse cx="262" cy="204" rx="11" ry="15"/></g><path class="mo mo0" d="M170 278q8-16 16 0t16 0 16 0 14 0" fill="none" ${G}/><path class="mo mo1" d="M178 276h44" fill="none" ${G}/><path class="mo mo2" d="M156 258q44 52 88 0z" fill="#fff" ${G}/><g class="ic"><path d="M112 104c30-26 146-26 176 0 14 14 12 44-6 50-50 14-114 14-164 0-18-6-20-36-6-50z" fill="#bfeef0" ${G}/><path d="M150 112l18 14M196 104l10 20M238 112l12 18" ${G} stroke-width="4"/></g><g class="sw6" fill="#5cc8da" ${G} stroke-width="4"><path d="M92 128c12 16 12 28 0 28s-12-12 0-28zM312 150c12 16 12 28 0 28s-12-12 0-28zM68 200c12 16 12 28 0 28s-12-12 0-28z"/></g></svg>`;
-  /* the thermometer lies on its side: 36 at the left, 40 at the right */
-  U.tx = (t) => 150 + (t - 36) * 190;
-  U.thermo = (t) => `<svg class="th" viewBox="0 0 1000 190" aria-hidden="true"><rect x="60" y="34" width="920" height="92" rx="46" fill="#fff" ${G}/><rect x="120" y="64" width="822" height="32" rx="16" fill="#ffe3e6"/>${Array.from({ length: 21 }, (_, i) => `<path d="M${150 + i * 38} 112v${i % 5 ? 10 : 20}" stroke="${D}" stroke-width="${i % 5 ? 3 : 6}" stroke-linecap="round"/>`).join("")}${[36, 37, 38, 39, 40].map((n) => `<text x="${U.tx(n)}" y="172" text-anchor="middle" font-size="34" font-family="Dosis" font-weight="700" fill="${D}">${n}</text>`).join("")}<rect class="hg" x="80" y="64" width="${U.tx(t) - 80}" height="32" rx="16" fill="#e5304f"/><circle cx="74" cy="80" r="58" fill="#e5304f" ${G}/><path d="M46 58q10-16 28-18" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/></svg>`;
+  /* one day of a fever, one picture for each time of the day */
+  U.face = (i = 0) => PCA_PIC(`d-bing${i}`, 400, 400, { cls: "fc" });
+  /* a plain temperature scale: 36 at the left, 40 at the right */
+  U.tx = (t) => 60 + (t - 36) * 220;
+  U.thermo = (t) => `<svg class="th" viewBox="0 0 1000 130" aria-hidden="true"><rect class="tb" x="20" y="16" width="960" height="54" rx="27"/><rect class="hg" x="20" y="16" height="54" rx="27" style="width:${U.tx(t) - 20}px"/>${[36, 37, 38, 39, 40].map((n) => `<text x="${U.tx(n)}" y="118" text-anchor="middle" font-size="36" font-family="Dosis" font-weight="700">${n}</text>`).join("")}</svg>`;
 })();

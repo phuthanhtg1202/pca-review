@@ -7,7 +7,7 @@
    复习     teams, frames on the wall, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tongle", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="cord" d="M24 3L12 13M24 3l12 10" fill="none" stroke-width="2"/><rect class="o" x="5" y="12" width="38" height="33" rx="3"/><rect class="i" x="10" y="17" width="28" height="23"/><path class="p" d="M24 37c-9-6-10-9-10-11.500a5 5 0 0 1 10-1.500 5 5 0 0 1 10 1.500C34 28 33 31 24 37z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "多少？", title: "Cô Nhất Phi có bao nhiêu học sinh?", say: "多少" }, 2: { zh: "几口人？", title: "Nhà bạn có mấy người?", say: "你家有几口人？" }, 3: { zh: "几岁？", title: "Con trai mấy tuổi, con gái bao nhiêu tuổi?", say: "您儿子几岁？" }, 4: { zh: "我家", title: "Giờ kể về nhà mình", say: "我家有四口人。" }, big: { zh: "你呢？", title: "Nhà của cả lớp mình", sub: "Ôn cả bài 4", say: "你呢？" } },
   plan: { 1: [["多少", "Có, không có, và đếm số"], ["我家", "Nhà có mấy người, gồm những ai"], ["几岁", "Hỏi tuổi trẻ em và người lớn"], ["练习", "Kể về gia đình mình"]] },
   warm: { 1: [["assets/img/w-gege.webp", "哥哥", "anh trai"], ["assets/img/w-mama.webp", "妈妈", "mẹ"], ["assets/img/w-wu.webp", "五", "số năm"], ["assets/img/w-xuesheng.webp", "学生", "học sinh"], ["assets/img/w-laoshi.webp", "老师", "giáo viên"], ["assets/img/w-sui.webp", "六十岁", "sáu mươi tuổi"]] },

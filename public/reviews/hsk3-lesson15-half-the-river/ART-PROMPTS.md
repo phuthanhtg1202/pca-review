@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 15: 我是半个南京人
 
-33 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -268,4 +268,28 @@ Ngồi bên sông. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Two friends sit on a river bank and watch ducks. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank.
+```
+
+## `d-laojie.webp` (1200 × 900)
+
+Phố cổ. Dùng cho: Bản đồ bên sông: 老街.
+
+```text
+An old Chinese street with grey tiled roofs, red lanterns and small shops. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank.
+```
+
+## `d-daxue.webp` (1200 × 900)
+
+Trường đại học. Dùng cho: Bản đồ bên sông: 大学.
+
+```text
+A university gate with wide steps, trees and students with bags. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank.
+```
+
+## `d-chuan.webp` (800 × 800)
+
+Con thuyền. Dùng cho: Bản đồ bên sông.
+
+```text
+A small wooden boat on calm water seen from slightly above, the boat in the middle, only water around it. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank.
 ```

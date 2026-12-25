@@ -1,9 +1,9 @@
 /* HSK 2 Lesson 7: a painted court. Choose the sport and how well; the shot shows what 得 means. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const BALL = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><circle class="o" cx="24" cy="24" r="21"/><path class="p" d="M3 22.500h42v3H3zM22.500 3h3v42h-3zM9 9q13 15 0 30l2 2q15-17 0-34zM39 9q-13 15 0 30l-2 2q-15-17 0-34z"/></svg>';
+  const BALL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const court = (box) => { let s = 0, l = 0;
-    const draw = (go) => { $(".cb-f", box).innerHTML = U.court(s, l); $(".cb-s", box).innerHTML = U.sports.map((x, i) => `<button type="button" data-sport="${i}" aria-pressed="${i === s}">${zh(x[0])}</button>`).join(""); $(".cb-l", box).innerHTML = U.sports[s][3].map((x, i) => `<button type="button" data-level="${i}" aria-pressed="${i === l}">${zh(x[0])}</button>`).join(""); $(".cb-z", box).innerHTML = `<button type="button" data-say="${U.sp(s, l)}">${zh(U.sp(s, l))}</button><p>${esc(U.spVi(s, l))}</p>`; if (go) { U.play(box, s, l); K.say(U.sp(s, l)); } };
+    const draw = (go) => { $(".cb-f", box).innerHTML = U.court(s, l); $(".cb-s", box).innerHTML = U.sports.map((x, i) => `<button type="button" data-sport="${i}" aria-pressed="${i === s}">${zh(x[0])}</button>`).join(""); $(".cb-l", box).innerHTML = U.sports[s][3].map((x, i) => `<button type="button" data-level="${i}" aria-pressed="${i === l}">${zh(x[0])}</button>`).join(""); $(".cb-z", box).innerHTML = `<button type="button" data-say="${U.sp(s, l)}">${zh(U.sp(s, l))}</button><p>${esc(U.spVi(s, l))}</p>`; if (go) K.say(U.sp(s, l)); };
     box.addEventListener("click", (e) => { const a = e.target.closest("[data-sport]"), b = e.target.closest("[data-level]"); if (a) { s = +a.dataset.sport; draw(true); $(`[data-sport="${s}"]`, box).focus(); } if (b) { l = +b.dataset.level; draw(true); $(`[data-level="${l}"]`, box).focus(); } }); draw(); };
   const board = '<div class="cb-s" role="group" aria-label="Môn thể thao"></div><div class="cb-z" aria-live="polite"></div><div class="cb-l" role="group" aria-label="Chơi thế nào"></div>';
   return {

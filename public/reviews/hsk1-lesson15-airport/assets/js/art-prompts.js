@@ -278,5 +278,45 @@ window.PCA_ART = [
 "vi": "Cô Vương mỉm cười",
 "use": "Nhìn hình nói câu",
 "t": "Portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt) in a white top, long black hair, gentle smile, grey background. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank."
+},
+{
+"n": "d-gaotie",
+"s": [
+1200,
+900
+],
+"vi": "Tàu cao tốc",
+"use": "Trang mở đầu và trình chiếu: 坐火车",
+"t": "A white high-speed train rushes past green fields, seen from the side in front. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank."
+},
+{
+"n": "d-jiaozi",
+"s": [
+1200,
+900
+],
+"vi": "Đĩa sủi cảo",
+"use": "Phần chọn món",
+"t": "A plate of boiled dumplings on a table, a small dish of vinegar beside it. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank."
+},
+{
+"n": "d-mifan",
+"s": [
+1200,
+900
+],
+"vi": "Bát cơm",
+"use": "Phần chọn món",
+"t": "A bowl of white rice with chopsticks laid across it. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank."
+},
+{
+"n": "d-mianbao",
+"s": [
+1200,
+900
+],
+"vi": "Bánh mì",
+"use": "Phần chọn món",
+"t": "A loaf of fresh bread with two slices cut off on a wooden board. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank."
 }
 ];

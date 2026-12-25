@@ -478,5 +478,15 @@ window.PCA_ART = [
 "vi": "Trên đường công tác",
 "use": "Nhìn hình nói câu",
 "t": "A man with a suitcase looks at a train from the platform at dawn. Crisp flat illustration of modern city offices, simple solid shapes, long clean shadows, confident friendly people at work. Palette led by pale grey #e6ecef, petrol #0d3b47, construction orange #ff6a13, sky #9fd6e8 and white, natural skin tones. No text, letters, Chinese characters, numbers, charts with labels, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-jihui",
+"s": [
+1200,
+900
+],
+"vi": "Cơ hội mới",
+"use": "Khối cuối ở trang mở đầu: 机会",
+"t": "Wang Yixue (a Chinese woman about 35, shoulder-length straight black hair, small pearl earrings, pale-pink blouse, navy trousers) shakes hands with a smiling manager at an open office door, bright light behind them. Crisp flat illustration of modern city offices, simple solid shapes, long clean shadows, confident friendly people at work. Palette led by pale grey #e6ecef, petrol #0d3b47, construction orange #ff6a13, sky #9fd6e8 and white, natural skin tones. No text, letters, Chinese characters, numbers, charts with labels, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

@@ -377,6 +377,36 @@
    "vi": "Mưa mãi không dứt",
    "use": "Nhìn hình nói câu",
    "p": "A boy with a football looks sadly at rain on a window."
+  },
+  {
+   "n": "d-yao0",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Thuốc đỏ",
+   "use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+   "p": "Two round red tablets, seen from above, very close, plain white background."
+  },
+  {
+   "n": "d-yao1",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Thuốc trắng",
+   "use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+   "p": "Two white oval tablets, seen from above, very close, plain white background."
+  },
+  {
+   "n": "d-yao2",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Thuốc vàng",
+   "use": "Hộp thuốc ở trang mở đầu và trình chiếu",
+   "p": "Two yellow capsules, seen from above, very close, plain white background."
   }
  ]
 }

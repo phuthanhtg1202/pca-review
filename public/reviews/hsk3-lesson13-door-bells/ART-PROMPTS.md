@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 13: 我的新邻居来自英国
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+42 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,52 @@ Mời bạn ăn cơm. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A woman at a set table waves to somebody at the door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men0.webp` (900 × 1200)
+
+Uống trà, trò chuyện. Dùng cho: Sau cánh cửa: 我们一边喝茶，一边聊天儿.
+
+```text
+Three friends drink tea at a low table and talk. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men1.webp` (900 × 1200)
+
+Nấu cơm, nghe nhạc. Dùng cho: Sau cánh cửa: 妈妈一边做饭，一边听音乐.
+
+```text
+A mother cooks at the stove with headphones on and moves to the music. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men2.webp` (900 × 1200)
+
+Ăn bánh, xem tivi. Dùng cho: Sau cánh cửa: 弟弟一边吃蛋糕，一边看电视.
+
+```text
+A small boy eats a piece of cake on the sofa and watches television. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men3.webp` (900 × 1200)
+
+Vẽ tranh, hát. Dùng cho: Sau cánh cửa: 姐姐一边画画，一边唱歌.
+
+```text
+A girl paints at an easel and sings with an open mouth. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men4.webp` (900 × 1200)
+
+Chạy bộ, gọi điện. Dùng cho: Sau cánh cửa: 爸爸一边跑步，一边打电话.
+
+```text
+A father runs on a treadmill at home and talks on the phone. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
+```
+
+## `d-men5.webp` (900 × 1200)
+
+Đọc sách, uống cà phê. Dùng cho: Sau cánh cửa: 奶奶一边看书，一边喝咖啡.
+
+```text
+A grandmother reads a book in an armchair with a cup of coffee in her hand. Upright picture, seen as if through an open door. Charming row-house illustration in gouache with crisp edges, front doors, letter boxes, potted plants and warm windows. Palette led by post-box red #c92a2f, navy #14284b, brass #e8b04a, pale sky #bcd7ea and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; plates and labels stay blank.
 ```

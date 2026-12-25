@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tian", endImage: "assets/img/hero.webp", endSay: "好好休息！",
-  badge: '<svg class="flower" viewBox="0 0 48 32" aria-hidden="true"><rect class="o" x="2" y="5" width="44" height="22" rx="11"/><path class="p" d="M24 5h11a11 11 0 010 22H24z"/><path class="l" d="M12 11h9"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "别胖下去了！", title: "Ở phòng thể thao", say: "别胖下去了！" }, 2: { zh: "你怎么了？", title: "Đau tai", say: "你怎么了？" }, 3: { zh: "别担心！", title: "Nằm viện", say: "别担心！" }, 4: { zh: "睡前吃！", title: "Ra viện", say: "睡前吃！" }, big: { zh: "好好休息！", title: "Ôn cả bài", sub: "Ôn cả bài 8", say: "好好休息！" } },
   plan: { 1: [["再胖下去", "Nếu cứ tiếp tục như thế"], ["游完泳以后", "Xong việc này rồi mới việc kia"], ["已经两年了", "Đã bao lâu rồi"], ["睡前，饭后", "Trước khi ngủ, sau bữa ăn"]] },
   warm: { 1: [["assets/img/w-erduo.webp", "耳朵", "tai"], ["assets/img/w-tui.webp", "腿", "chân"], ["assets/img/w-fashao.webp", "发烧", "sốt"], ["assets/img/w-bingren.webp", "病人", "bệnh nhân"], ["assets/img/w-ganmao.webp", "感冒", "cảm"], ["assets/img/w-pang.webp", "胖", "béo"]] },

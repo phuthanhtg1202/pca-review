@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 4: a fitting room. Choose a piece and a colour; Xiaoxue wears it and the whole room takes that colour. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SHIRT = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M17 6q7 6 14 0l13 7-5 11-6-3v21H15V21l-6 3L4 13z"/><path class="p" d="M24 20l2.500 5 5.500.8-4 4 1 5.500-5-2.600-5 2.600 1-5.500-4-4 5.500-.8z"/></svg>';
+  const SHIRT = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const other = (n) => [0, 1, 2].map((k) => (n + k) % U.why.length).sort((a, b) => ((a * 3 + n) % 4) - ((b * 3 + n) % 4));
   return {
     names: {

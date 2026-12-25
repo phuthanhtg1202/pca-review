@@ -228,5 +228,105 @@ window.PCA_ART = [
 "vi": "Gọi điện trong rạp phim",
 "use": "Nhìn hình nói câu",
 "t": "In a full cinema a woman whispers into her phone and looks back at the door, the seat beside her empty. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-yu0",
+"s": [
+1200,
+900
+],
+"vi": "Trời quang",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 还没下雨",
+"t": "A girl hangs a shirt on a line in a sunny yard under a blue sky with one small cloud. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-yu2",
+"s": [
+1200,
+900
+],
+"vi": "Trời đang mưa",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 下雨了",
+"t": "The same girl runs through heavy rain in the yard with the shirt over her head. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-che0",
+"s": [
+1200,
+900
+],
+"vi": "Tàu đỗ ở ga",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 火车还没开",
+"t": "A train stands at a quiet platform with open doors, a boy sits on a bench and reads. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-che1",
+"s": [
+1200,
+900
+],
+"vi": "Tàu sắp chạy",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 火车快要开了",
+"t": "The boy runs along the platform to the train, a conductor holds up a hand, the doors begin to close. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-che2",
+"s": [
+1200,
+900
+],
+"vi": "Tàu đã chạy",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 火车开了",
+"t": "The train leaves the station fast, the boy waves from its window. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-fan0",
+"s": [
+1200,
+900
+],
+"vi": "Mới thái rau",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 饭菜还没做好",
+"t": "A father cuts vegetables in the kitchen, the stove is off, the table is empty. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-fan1",
+"s": [
+1200,
+900
+],
+"vi": "Đang xào, sắp xong",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 饭菜快要做好了",
+"t": "The father stirs a steaming pan at the stove, his daughter brings plates. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-fan2",
+"s": [
+1200,
+900
+],
+"vi": "Cơm đã dọn",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 饭菜做好了",
+"t": "The table is full of hot dishes, the father and daughter sit down with chopsticks. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-kao0",
+"s": [
+1200,
+900
+],
+"vi": "Ôn bài trước nhiều ngày",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 还没考试",
+"t": "A student reads relaxed on the sofa with books beside, sunny afternoon. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
+},
+{
+"n": "d-kao1",
+"s": [
+1200,
+900
+],
+"vi": "Trước phòng thi",
+"use": "Cuốn sổ ở trang mở đầu và trình chiếu: 快要考试了",
+"t": "Students wait nervously in front of a classroom door, one looks at a watch, one turns pages fast. Ink-and-watercolour storybook sketch: loose dark petrol pen lines, light transparent washes, paper white left open, lively gestures, expressive original characters. Palette led by petrol #0b6470, coral #ffab97 and pale blue-green, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; notebooks, test papers and calendars show only blank lines or squiggles, clocks have hands only."
 }
 ];

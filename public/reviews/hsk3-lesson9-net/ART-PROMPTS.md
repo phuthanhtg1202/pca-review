@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 9: 打不好没关系
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+42 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,52 @@ Bà đọc báo. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A grandmother holds a newspaper with blank pages far from her eyes. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-jiezhu.webp` (1600 × 900)
+
+Đỡ được bóng, đỡ hụt. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy catches a ball with both hands, happy; the same boy misses, the ball flies past his hands. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-tijinqu.webp` (1600 × 900)
+
+Đá vào, đá không vào. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a football flies into the goal net, a boy cheers; the football hits the goal post, the same boy holds his head. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-dahao.webp` (1600 × 900)
+
+Đánh cầu lông hay, đánh dở. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl hits a shuttlecock perfectly with her racket; the same girl swings and misses, the shuttlecock lands behind her. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-kandong.webp` (1600 × 900)
+
+Đọc hiểu, đọc không hiểu. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl reads a book and smiles, a bright look; the same girl looks at the book confused and scratches her head. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-tingjian.webp` (1600 × 900)
+
+Nghe thấy, không nghe thấy. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a man on the phone listens and nods; the same man holds the phone away and cups his other ear. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
+```
+
+## `d-zuowan.webp` (1600 × 900)
+
+Làm hết bài, làm không hết. Dùng cho: Được và không được: trang cắt đôi.
+
+```text
+One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a boy closes his notebook and stretches happily; the same boy sits tired behind a tall pile of notebooks. One plain light background behind all of them. Dynamic sports poster illustration, bold flat shapes with grainy shading, strong diagonals, long shadows on a clay court. Palette led by clay #c14f28, tennis-ball lime #d8ee3f, dark brown #33170f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; shirts, score boards and screens stay blank.
 ```

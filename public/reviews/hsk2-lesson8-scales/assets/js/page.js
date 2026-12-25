@@ -1,7 +1,7 @@
-/* HSK 2 Lesson 8: the page is two halves with a brass scale between. Tap the side you prefer, 比 says it. */
+/* HSK 2 Lesson 8: the page is two halves, a picture on each. Tap the side you prefer, 比 says it. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), [a1, a2] = M.title.split("，");
-  const SCALE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M22 6h4v32h10v4H12v-4h10zM4 10l20-4 20 4v3L24 11 4 13z"/><path class="p" d="M1 26h16q-1 8-8 8t-8-8zM31 26h16q-1 8-8 8t-8-8z"/></svg>';
+  const SCALE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const scale = (box) => { let t = 0, s = 0, more = 0;
     const say = () => K.say(U.cmp(t, s, more));
     const text = () => { const p = U.pairs[t]; $(".sl-t", box).innerHTML = U.pairs.map((x, i) => `<button type="button" data-topic="${i}" aria-pressed="${i === t}">${zh(x[0])}</button>`).join(""); [0, 1].forEach((i) => { const b = $(`[data-side="${i}"]`, box); b.setAttribute("aria-pressed", i === s); b.innerHTML = zh(p[1 + i]); }); const m = $(".sl-m", box); m.setAttribute("aria-pressed", !!more); $(".sl-z", box).innerHTML = `<button type="button" data-say="${U.cmp(t, s, more)}">${zh(U.cmp(t, s, more))}</button><p>${esc(U.cmpVi(t, s, more))}</p>`; };

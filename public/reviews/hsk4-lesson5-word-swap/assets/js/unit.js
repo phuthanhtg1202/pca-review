@@ -6,7 +6,7 @@
       id: "hsk4-lesson5-word-swap", course: "HSK 4A", lesson: "Bài 5",
       title: "“不怕辣”和“怕不辣”", titlePy: "“bú pà là” hé “pà bú là”", titleVi: "“Không sợ cay” và “sợ không cay”",
       hero: "不怕辣！", line: "Cùng ba chữ, đổi chỗ là đổi nghĩa. Bạn ăn cay cỡ nào?",
-      about: "至少, 够, 各×各的, 等. Trang có ba chữ 不, 怕, 辣: chạm để đổi chỗ, nghĩa đổi theo và quả ớt đỏ dần lên. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "至少, 够, 各×各的, 等. Trang có ba chữ 不, 怕, 辣: chạm để đổi chỗ, nghĩa đổi theo và món ăn cay dần lên. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#d9201a", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: { concept: "the chilli plant, leaf green ground, one long chilli that turns red", navigation: "a row of chillies with green caps, one for each part", signature: "three big characters swap places, the meaning changes and the chilli gets redder", fonts: ["Sriracha","LXGW WenKai GB","Andika"], palette: ["#c8ea9a","#3c0b10","#d9201a","#3f8f3a","#ffffff"] },
@@ -244,10 +244,9 @@
   const U = window.PCA_UNIT;
   U.eachSay = (t) => `${t[0]}，${t[1]}。`;
   U.extraSay = [...U.swaps.map((r) => r[0]), ...U.swaps.map((r) => r[2]), ...U.eachs.map(U.eachSay), ...U.seats.flatMap((r) => [r[0], r[1]]), "你怕不怕辣？", "多吃点儿！", "不怕辣！", "各付各的！", "请坐！", "下次再聚餐！"];
-  /* one long chilli; the red fills it from the tip as the heat goes up */
-  U.chilli = (h) => { const P = "M96 92C70 170 120 268 300 318C470 364 700 330 868 214C884 203 878 188 860 192C700 226 540 214 420 166C330 130 290 66 214 48C160 36 112 48 96 92Z";
-    return `<svg class="ch" viewBox="0 0 960 380" aria-hidden="true"><defs><clipPath id="chp"><path d="${P}"/></clipPath></defs><path d="${P}" fill="#8cc152"/><g clip-path="url(#chp)"><rect class="hot" x="0" y="0" width="960" height="380" fill="#d9201a" style="transform:scaleX(${[.06, .4, .68, 1][h]})"/><path d="M170 96C230 180 400 262 640 250" stroke="#fff" stroke-opacity=".45" stroke-width="20" fill="none" stroke-linecap="round"/></g><path d="${P}" fill="none" stroke="#3c0b10" stroke-width="7" stroke-linejoin="round"/><path d="M96 98C116 126 150 96 172 112C186 90 216 92 222 52C190 34 176 30 160 34C150 10 118-2 84 8C78 10 78 22 86 24C106 26 118 36 122 46C108 56 98 74 96 98Z" fill="#3f8f3a" stroke="#3c0b10" stroke-width="7" stroke-linejoin="round"/></svg>`; };
-  /* the round table from above: seat 0 faces the door */
-  U.table = (on, st) => { const c = Array.from({ length: 8 }, (_, i) => { const a = (i * 45 - 90) * Math.PI / 180; return [300 + 178 * Math.cos(a), 236 + 178 * Math.sin(a)]; });
-    return `<svg class="tb8" viewBox="0 0 600 560" aria-hidden="true"><path d="M14 500h206M380 500h206" stroke="#3c0b10" stroke-width="16" stroke-linecap="round"/><path d="M220 500a160 160 0 0 1 113-153" stroke="#3c0b10" stroke-width="5" fill="none" stroke-dasharray="4 12" stroke-linecap="round"/>${c.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="42" fill="${on.includes(i) ? ([0, 1, 7].includes(i) ? "#d9201a" : "#ffcf3f") : "#fff"}" stroke="#3c0b10" stroke-width="6"/>`).join("")}<circle cx="300" cy="236" r="128" fill="#fff" stroke="#3c0b10" stroke-width="7"/><circle cx="300" cy="236" r="78" fill="#fdf1c9" stroke="#3c0b10" stroke-width="4"/>${[[300, 200, "#d9201a"], [262, 256, "#3f8f3a"], [340, 256, "#f0a33a"]].map(([x, y, f]) => `<circle cx="${x}" cy="${y}" r="25" fill="${f}" stroke="#3c0b10" stroke-width="4"/>`).join("")}</svg>`; };
+  /* how hot it is: one picture for each of the three orders */
+  U.chilli = (h) => PCA_PIC(`d-la${h}`, 960, 560, { cls: "ch" });
+  /* the seats around the table: seat 0 faces the door */
+  U.table = (on) => { const c = Array.from({ length: 8 }, (_, i) => { const a = (i * 45 - 90) * Math.PI / 180; return [300 + 200 * Math.cos(a), 240 + 200 * Math.sin(a)]; });
+    return `<svg class="tb8" viewBox="0 0 600 560" aria-hidden="true">${PCA_AT("d-canzhuo", 154, 94, 292, 292, "50%")}${c.map(([x, y], i) => `<circle class="se${on.includes(i) ? " is-on" : ""}" cx="${x}" cy="${y}" r="38"/>`).join("")}<rect class="do" x="220" y="496" width="160" height="60" rx="12"/><text x="300" y="542" text-anchor="middle">门</text></svg>`; };
 })();

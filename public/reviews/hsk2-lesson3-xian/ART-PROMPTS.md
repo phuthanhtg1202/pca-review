@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 3: 我想去西安旅游
 
-26 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -213,4 +213,12 @@ Bà bày bàn cơm. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A cheerful grandmother in an apron sets the last dish on a round table full of food. Hand-sculpted clay look: every figure and object modelled in matte terracotta-like clay with visible tool marks, painted in soft mineral colours, miniature stage sets, gentle side light, expressive original characters. Palette led by clay red #933a1f, Han blue #3a7fc1 and pale sky #e8f0f6, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens stay blank.
+```
+
+## `d-bing.webp` (900 × 1200)
+
+Một chiến binh đất nung. Dùng cho: Xếp hàng động từ, trang mở đầu và trình chiếu.
+
+```text
+One terracotta warrior of Xi’an stands facing the viewer, seen from head to feet, calm face, dark earth wall behind, filling a tall picture. Hand-sculpted clay look: every figure and object modelled in matte terracotta-like clay with visible tool marks, painted in soft mineral colours, miniature stage sets, gentle side light, expressive original characters. Palette led by clay red #933a1f, Han blue #3a7fc1 and pale sky #e8f0f6, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens stay blank.
 ```

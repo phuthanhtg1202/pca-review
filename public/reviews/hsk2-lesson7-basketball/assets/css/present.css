@@ -4,3 +4,5 @@
 li.is-b:not(.is-hid) .bub { background: #ffd9bd; color: var(--ink); } li.is-b:not(.is-hid) .bub :is(rt, .zh, ruby) { color: var(--ink); }
 .s-court { height: 100%; background: #2b5ed6; color: #fff; display: grid; grid-template-rows: 1fr auto; justify-items: center; padding: 1vh 0 0 !important; } .s-court .ct { height: 56vh; width: auto; } .s-court > div { width: 100%; background: var(--deep); text-align: center; padding: 1vh 2vw 1.500vh; } .s-court .z { font-size: calc(11 * var(--u)); line-height: 1.600; } .s-court rt { color: #fff; } .s-court .v { font-size: calc(4.200 * var(--u)); min-height: 1.400em; }
 .flower .o { fill: var(--accent); } .flower .p { fill: #7a3208; }
+.ct { position: relative; } .ct .pic { width: 100%; height: auto; } .ct .ct-k { position: absolute; right: 3%; bottom: 4%; width: 27%; box-shadow: 0 0 0 6px #fff; } .s-court .ct { height: auto; width: 74vh; }
+.s-court > .ct { background: none; padding: 0; }

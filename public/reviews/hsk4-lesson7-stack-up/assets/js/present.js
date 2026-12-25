@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "colleague", endImage: "assets/img/hero.webp", endSay: "先把基础打好！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M3 28C3 12 11 6 20 6s17 6 17 22z"/><path class="o" d="M1 29h38v5H1z"/><path class="t" d="M12 21l6 5 10-11" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "打扰您一下！", title: "Báo cáo với giám đốc", say: "打扰您一下！" }, 2: { zh: "提前准备好！", title: "Chuẩn bị đi công tác", say: "提前准备好！" }, 3: { zh: "谈成了！", title: "Mỗi khách một cách", say: "谈成了！" }, 4: { zh: "打好基础！", title: "Đổi việc hay làm tiếp?", say: "打好基础！" }, big: { zh: "先把基础打好！", title: "Ôn cả bài", sub: "Ôn cả bài 7", say: "先把基础打好！" } },
   plan: { 1: [["在内容方面", "Về mặt …"], ["既然来了，就……", "Đã … thì …"], ["拿购物来说", "Lấy … mà nói"], ["使我很高兴", "Khiến …"]] },
   warm: { 1: [["assets/img/w-shichang.webp", "市场", "chợ, thị trường"], ["assets/img/w-xiangfa.webp", "想法", "ý tưởng"], ["assets/img/w-darao.webp", "打扰", "làm phiền"], ["assets/img/w-tan.webp", "谈", "nói chuyện, bàn"], ["assets/img/w-jihua.webp", "计划", "kế hoạch"], ["assets/img/w-chuchai.webp", "出差", "đi công tác"]] },

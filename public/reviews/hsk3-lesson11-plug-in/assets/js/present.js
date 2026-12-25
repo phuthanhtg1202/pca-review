@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "yixue", endImage: "assets/img/hero.webp", endSay: "接好了！",
-  badge: '<svg class="flower" viewBox="0 0 44 44" aria-hidden="true"><path class="l" d="M22 30v12" /><path class="o" d="M10 14h24v8q0 11-12 11T10 22z"/><path class="t" d="M14 3h5v11h-5zM25 3h5v11h-5z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "会议几点开始？", title: "Dời buổi họp", say: "会议几点开始？" }, 2: { zh: "什么都看不见！", title: "Máy tính hỏng rồi", say: "什么都看不见！" }, 3: { zh: "走，吃饭去！", title: "Nhiều việc quá", say: "走，吃饭去！" }, 4: { zh: "你愿意去上海吗？", title: "Có đi Thượng Hải không?", say: "你愿意去上海吗？" }, big: { zh: "接好了！", title: "Ôn cả bài", sub: "Ôn cả bài 11", say: "接好了！" } },
   plan: { 1: [["还是，或者", "Hai chữ “hoặc, hay”"], ["看来", "Nhìn dấu hiệu mà đoán"], ["把工作做完", "Làm cho xong"], ["对我来说", "Với mình thì …"]] },
   warm: { 1: [["assets/img/w-shi.webp", "会议室", "phòng họp"], ["assets/img/w-kaihui.webp", "开会", "họp"], ["assets/img/w-xiujia.webp", "休假", "nghỉ phép"], ["assets/img/w-bijiben.webp", "笔记本电脑", "máy tính xách tay"], ["assets/img/w-fa.webp", "发邮件", "gửi thư"], ["assets/img/w-jingli.webp", "经理", "giám đốc"]] },

@@ -358,5 +358,55 @@ window.PCA_ART = [
 "vi": "Phơi áo trắng",
 "use": "Nhìn hình nói câu",
 "t": "A boy proudly hangs a very white shirt on a line. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-kan0",
+"s": [
+1200,
+900
+],
+"vi": "Mây đen sắp mưa",
+"use": "Màn hình ở trang mở đầu và trình chiếu: 外面天阴得很",
+"t": "Dark clouds over a city street, a woman looks up and opens her umbrella. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-kan1",
+"s": [
+1200,
+900
+],
+"vi": "Thang máy hỏng",
+"use": "Màn hình ở trang mở đầu và trình chiếu: 电梯坏了",
+"t": "Two colleagues stand in front of a broken lift with a barrier and look at the staircase beside it. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-kan2",
+"s": [
+1200,
+900
+],
+"vi": "Không nghe máy",
+"use": "Màn hình ở trang mở đầu và trình chiếu: 他一直没接电话",
+"t": "A phone rings on a desk while a busy man types on a computer between piles of paper. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-kan3",
+"s": [
+1200,
+900
+],
+"vi": "Không có tiếng",
+"use": "Màn hình ở trang mở đầu và trình chiếu: 听不见声音",
+"t": "A woman with headphones looks puzzled at a laptop, an unplugged cable lies beside it. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-kan4",
+"s": [
+1200,
+900
+],
+"vi": "Phòng họp vắng",
+"use": "Màn hình ở trang mở đầu và trình chiếu: 好几个同事没来",
+"t": "A meeting room with a long table and many empty chairs, one man sits there alone. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
 }
 ];

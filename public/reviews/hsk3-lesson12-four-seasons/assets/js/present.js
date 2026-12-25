@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: ({ L }) => `<i class="cs cs-${L ? L.id : 0}"></i>`, me: "jiayue", endImage: "assets/img/hero.webp", endSay: "天气好起来了！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M6 34Q2 8 34 5 38 36 10 33z"/><path class="l" d="M4 37Q16 24 28 12"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "花都开了！", title: "Hoa nở đầy phố", say: "花都开了！" }, 2: { zh: "下起雨来了！", title: "Trời đổi nhanh quá", say: "下起雨来了！" }, 3: { zh: "今年就下了一次雪", title: "Trú mưa trong lớp", say: "今年就下了一次雪。" }, 4: { zh: "你最喜欢哪个季节？", title: "Nhật ký bốn mùa", say: "你最喜欢哪个季节？" }, big: { zh: "天气好起来了！", title: "Ôn cả bài", sub: "Ôn cả bài 12", say: "天气好起来了！" } },
   plan: { 1: [["或者……或者……", "Hoặc … hoặc …"], ["下起雨来了", "Bắt đầu mưa rồi"], ["就今天没带", "Chỉ riêng hôm nay"], ["北京的四季", "Nghe kể bốn mùa"]] },
   warm: { 1: [["assets/img/w-dongtian.webp", "冬天", "mùa đông"], ["assets/img/w-yuyi.webp", "雨衣", "áo mưa"], ["assets/img/w-chuan.webp", "船", "thuyền"], ["assets/img/w-san.webp", "雨伞", "cái ô"], ["assets/img/w-gongyuan.webp", "公园", "công viên"], ["assets/img/w-jie.webp", "街", "phố"]] },

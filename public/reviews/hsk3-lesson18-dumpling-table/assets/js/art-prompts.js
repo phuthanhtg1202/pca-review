@@ -378,5 +378,25 @@ window.PCA_ART = [
 "vi": "Bạn bè gặp nhau",
 "use": "Nhìn hình nói câu",
 "t": "Five friends hug at a cafe door in winter. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain."
+},
+{
+"n": "d-mianpi",
+"s": [
+1000,
+1000
+],
+"vi": "Vỏ bánh có nhân",
+"use": "Gói sủi cảo",
+"t": "One round flat dumpling wrapper with a spoon of meat and vegetable filling in the middle, seen from straight above on a floured table, the wrapper fills the picture. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain."
+},
+{
+"n": "d-jiaozi",
+"s": [
+1000,
+1000
+],
+"vi": "Một chiếc sủi cảo đã gói",
+"use": "Gói sủi cảo và xửng hấp (dùng nhiều lần)",
+"t": "One folded raw dumpling with neat pleats, seen from above in the centre, plain cream background, the dumpling fills most of the picture. Homely gouache illustration with soft floury textures, round shapes and lantern light, a Spring Festival family home. Palette led by lavender #cdbcf5, chili red #d8321f, dough white #fffaf0, steamer wood #dba765 and deep plum #2d1a52, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red paper decorations stay plain."
 }
 ];

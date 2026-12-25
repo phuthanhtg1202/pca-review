@@ -24,3 +24,4 @@ h1, h2, h3, h4 { font-weight: 400; }
   .hl { grid-template-columns: 1fr; grid-template-rows: auto 1fr; } .hl-t { padding: 74px 16px 0; } .hl h1 { font-size: 2.100rem; } .hl-t > p { font-size: 1.02rem; margin: 2px 0 12px; } .hl-s { margin-top: 12px; min-height: 104px; } .hl-s button { font-size: 1.400rem; } .hl-w { min-height: 330px; margin-top: 14px; } .hl-ls { left: 10px; top: 0; width: 440px; transform: none; } .hl-b { gap: 6px; } .hl-b button { font-size: 1.080rem; min-height: 48px; padding: 0 12px 3px; }
   .l-head { grid-template-columns: 1fr; min-height: 0; } .l-head img { grid-column: 1; height: 40vh; clip-path: ellipse(90% 100% at 50% 0); } .l-t { grid-row: 2; padding: 18px 16px 8px; } .aq { grid-template-columns: 1fr; gap: 18px; } .aq-b { grid-template-columns: 1fr 1fr; } .aq-b button { font-size: 1rem; }
 }
+.ls-t { fill: var(--pale); } .ls-r { fill: none; } .is-on > .ls-r { fill: #ffbf47; }

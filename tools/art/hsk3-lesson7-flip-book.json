@@ -370,6 +370,106 @@
    "vi": "Trong bếp",
    "use": "Nhìn hình nói câu",
    "p": "A mother stands at the kitchen counter chopping, a girl sits on a patterned sofa with a cup of milk."
+  },
+  {
+   "n": "d-xigua",
+   "s": [
+    1600,
+    750
+   ],
+   "vi": "Nửa trên: ăn dưa hấu",
+   "use": "Nửa trên của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She bites into a big slice of watermelon with both hands. Plain light mint background."
+  },
+  {
+   "n": "d-dianshi",
+   "s": [
+    1600,
+    750
+   ],
+   "vi": "Nửa trên: xem tivi",
+   "use": "Nửa trên của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She holds a remote control and laughs at a television at the edge of the picture. Plain light mint background."
+  },
+  {
+   "n": "d-niunai",
+   "s": [
+    1600,
+    750
+   ],
+   "vi": "Nửa trên: uống sữa",
+   "use": "Nửa trên của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She drinks a glass of milk. Plain light mint background."
+  },
+  {
+   "n": "d-dianhua",
+   "s": [
+    1600,
+    750
+   ],
+   "vi": "Nửa trên: gọi điện",
+   "use": "Nửa trên của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She talks on a phone at her ear. Plain light mint background."
+  },
+  {
+   "n": "d-yinyue",
+   "s": [
+    1600,
+    750
+   ],
+   "vi": "Nửa trên: nghe nhạc",
+   "use": "Nửa trên của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She listens to music with headphones and closed eyes. Plain light mint background."
+  },
+  {
+   "n": "d-zhan",
+   "s": [
+    1600,
+    650
+   ],
+   "vi": "Nửa dưới: đứng",
+   "use": "Nửa dưới của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She stands with both feet on the floor. Plain cream background."
+  },
+  {
+   "n": "d-zuo",
+   "s": [
+    1600,
+    650
+   ],
+   "vi": "Nửa dưới: ngồi",
+   "use": "Nửa dưới của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She sits on a chair, knees bent. Plain cream background."
+  },
+  {
+   "n": "d-zou",
+   "s": [
+    1600,
+    650
+   ],
+   "vi": "Nửa dưới: đi",
+   "use": "Nửa dưới của cuốn sách lật",
+   "p": "The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She walks, one leg in front. Plain cream background."
+  },
+  {
+   "n": "d-che1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe đạp đỏ",
+   "use": "So giá hai chiếc xe",
+   "p": "A new red bicycle, seen from the side, plain light background."
+  },
+  {
+   "n": "d-che2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe đạp xanh",
+   "use": "So giá hai chiếc xe",
+   "p": "A mint green bicycle with a basket, seen from the side, plain light background."
   }
  ]
 }

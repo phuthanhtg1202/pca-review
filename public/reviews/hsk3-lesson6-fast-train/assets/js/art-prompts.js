@@ -348,5 +348,35 @@ window.PCA_ART = [
 "vi": "Đồ ăn trên bàn gấp",
 "use": "Nhìn hình nói câu",
 "t": "A steaming takeaway bowl and chopsticks on a train tray table. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank."
+},
+{
+"n": "d-kuai",
+"s": [
+1600,
+900
+],
+"vi": "Tàu đỗ, tàu chạy, tàu lao vút",
+"use": "Khoang tàu: trang cắt ba phần, từ ít đến nhiều",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a white high-speed train front standing still at a platform; the same train front moving; the same train front rushing with streaks of speed. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank."
+},
+{
+"n": "d-ren",
+"s": [
+1600,
+900
+],
+"vi": "Toa vắng, toa có người, toa chật",
+"use": "Khoang tàu: trang cắt ba phần, từ ít đến nhiều",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: one passenger alone in a row of train seats; three passengers in the seats; a crowd of passengers sitting and standing close together. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank."
+},
+{
+"n": "d-tianqi",
+"s": [
+1600,
+900
+],
+"vi": "Lạnh, mát, nóng",
+"use": "Khoang tàu: trang cắt ba phần, từ ít đến nhiều",
+"t": "One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl in a thick coat and scarf shivers in the snow; the same girl in a light sweater under a soft sky; the same girl in a T-shirt with a fan under a strong sun. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank."
 }
 ];

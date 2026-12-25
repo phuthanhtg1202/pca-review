@@ -248,5 +248,35 @@ window.PCA_ART = [
 "vi": "Chỉ sang bên kia đường",
 "use": "Nhìn hình nói câu",
 "t": "On a pavement a Chinese woman points across the street to a school building, a friend with a phone looks there. Fashion-sketch watercolour: loose confident ink lines, transparent washes, generous white, fabrics with visible folds, lively original characters. Palette led by crimson #a8103a, blush #ffc9d2 and mint #9fe3c4, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tags and signs stay blank."
+},
+{
+"n": "d-kuzi",
+"s": [
+1600,
+900
+],
+"vi": "Bốn cái quần: đỏ, trắng, xanh lá, đen",
+"use": "Phòng thử đồ: trang cắt theo từng màu",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: red long trousers on a hanger; white long trousers on a hanger; green long trousers on a hanger; black long trousers on a hanger. One plain light background behind all of them. Fashion-sketch watercolour: loose confident ink lines, transparent washes, generous white, fabrics with visible folds, lively original characters. Palette led by crimson #a8103a, blush #ffc9d2 and mint #9fe3c4, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tags and signs stay blank."
+},
+{
+"n": "d-yifu",
+"s": [
+1600,
+900
+],
+"vi": "Bốn cái áo: đỏ, trắng, xanh lá, đen",
+"use": "Phòng thử đồ: trang cắt theo từng màu",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a red blouse on a hanger; a white blouse on a hanger; a green blouse on a hanger; a black blouse on a hanger. One plain light background behind all of them. Fashion-sketch watercolour: loose confident ink lines, transparent washes, generous white, fabrics with visible folds, lively original characters. Palette led by crimson #a8103a, blush #ffc9d2 and mint #9fe3c4, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tags and signs stay blank."
+},
+{
+"n": "d-shubao",
+"s": [
+1600,
+900
+],
+"vi": "Bốn cái cặp: đỏ, trắng, xanh lá, đen",
+"use": "Phòng thử đồ: trang cắt theo từng màu",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a red school backpack; a white school backpack; a green school backpack; a black school backpack. One plain light background behind all of them. Fashion-sketch watercolour: loose confident ink lines, transparent washes, generous white, fabrics with visible folds, lively original characters. Palette led by crimson #a8103a, blush #ffc9d2 and mint #9fe3c4, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tags and signs stay blank."
 }
 ];

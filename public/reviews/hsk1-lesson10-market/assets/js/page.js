@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 10: a market stall. Goods on the counter say their price; the parts are price tags on a rail; lesson 1 has a till to pay at. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), yuan = (v) => (v / 10).toLocaleString("vi-VN"); let g = 0;
-  const BADGE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M22 4h18a4 4 0 0 1 4 4v18L25 45 3 23z"/><circle class="p" cx="35" cy="13" r="4"/></svg>', AWN = '<div class="awn" aria-hidden="true"></div>';
+  const BADGE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>', AWN = '<div class="awn" aria-hidden="true"></div>';
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi đi chợ qua sáu quầy."] },

@@ -238,13 +238,5 @@
   const U = window.PCA_UNIT;
   U.orSay = (t) => t[0] + (t[2] ? "或者" : "还是") + t[1]; U.reSay = (t) => `我把${t[0]}${t[1]}${t[2]}了。`;
   U.extraSay = [...U.clues.flatMap((c) => [c[0], c[2]]), ...U.either.map(U.orSay), ...U.results.map(U.reSay), "会议几点开始？", "什么都看不见！", "走，吃饭去！", "你愿意去上海吗？", "接好了！"];
-  /* one drawing for each clue, 200 x 150, ink lines and flat colours */
-  const D = '#2d1b3d', C = '#ff5a4f', T = '#2fbdb0', W = '#ffffff';
-  const PIC = [
-    `<path d="M58 88a26 26 0 0 1 6-51 34 34 0 0 1 64-4 28 28 0 0 1 12 55z" fill="#8f86a3"/><path d="M70 104l-8 24M100 104l-8 24M130 104l-8 24" stroke="${T}" stroke-width="8" stroke-linecap="round"/>`,
-    `<path d="M54 18h92v120H54z" fill="#8f86a3"/><path d="M62 28h36v110H62zM104 28h34v110h-34z" fill="${W}"/><path d="M50 30l100 96M150 30L50 126" stroke="${C}" stroke-width="12" stroke-linecap="round"/>`,
-    `<rect x="70" y="14" width="60" height="122" rx="10" fill="${D}"/><rect x="77" y="26" width="46" height="88" fill="${T}"/><path d="M52 50q-14 24 0 48M148 50q14 24 0 48M36 38q-22 36 0 72M164 38q22 36 0 72" fill="none" stroke="${C}" stroke-width="7" stroke-linecap="round"/>`,
-    `<path d="M38 58h28l36-30v94l-36-30H38z" fill="${D}"/><path d="M122 56l38 38M160 56l-38 38" stroke="${C}" stroke-width="11" stroke-linecap="round"/>`,
-    `<path d="M20 92h160v12H20z" fill="${D}"/><path d="M34 104h10v34H34zM156 104h10v34h-10z" fill="${D}"/><path d="M36 40h30v44H36zM86 40h30v44H86zM136 40h30v44h-30z" fill="${C}"/>`];
-  U.pic = (i) => `<svg class="cp" viewBox="0 0 200 150" aria-hidden="true">${PIC[i]}</svg>`;
+  U.pic = (i) => PCA_PIC(i < 0 ? "w-bijiben" : `d-kan${i}`, 200, 150, { cls: "cp" });
 })();

@@ -198,5 +198,55 @@ window.PCA_ART = [
 "vi": "Hát trên sân khấu",
 "use": "Nhìn hình nói câu",
 "t": "A woman sings with one arm raised on a small stage with red curtains, the audience in silhouette. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
+},
+{
+"n": "d-haerbin",
+"s": [
+1200,
+900
+],
+"vi": "Cáp Nhĩ Tân, tuyết rơi",
+"use": "Hai thành phố ở trang mở đầu và trình chiếu",
+"t": "Harbin in winter: the green-domed Saint Sophia Cathedral under falling snow, people in thick coats. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
+},
+{
+"n": "d-beijing",
+"s": [
+1200,
+900
+],
+"vi": "Bắc Kinh, nắng lạnh",
+"use": "Hai thành phố ở trang mở đầu và trình chiếu",
+"t": "Beijing on a clear cold winter day: the Temple of Heaven, bare trees, blue sky. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
+},
+{
+"n": "d-xian",
+"s": [
+1200,
+900
+],
+"vi": "Tây An, trời âm u",
+"use": "Hai thành phố ở trang mở đầu và trình chiếu",
+"t": "Xi’an under a grey overcast sky: the Giant Wild Goose Pagoda and people with jackets. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
+},
+{
+"n": "d-shanghai",
+"s": [
+1200,
+900
+],
+"vi": "Thượng Hải, mưa",
+"use": "Hai thành phố ở trang mở đầu và trình chiếu",
+"t": "Shanghai in the rain: the Bund and the Oriental Pearl Tower, wet pavement, umbrellas. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
+},
+{
+"n": "d-henei",
+"s": [
+1200,
+900
+],
+"vi": "Hà Nội, nắng to",
+"use": "Hai thành phố ở trang mở đầu và trình chiếu",
+"t": "Hanoi in strong sunshine: Hoan Kiem Lake with the Turtle Tower, people in T-shirts and a cone hat. Knitted-wool and felt miniature scene photographed as stop motion: felt figures with yarn hair and stitched clothes, wool snow, soft low winter light, shallow depth of field. Palette led by periwinkle #4450a8, pale snow blue #c9d4ff and apricot #ffb86b, natural felt skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, signs and thermometers stay blank."
 }
 ];

@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 17: 我要多向认真的人学习
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,44 @@ Không gọi được. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A worried man holds a phone to his ear at a bus stop. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-pao.webp` (1000 × 1000)
+
+Bé chạy về phía mẹ. Dùng cho: Sáu con đường: 孩子向妈妈跑过去.
+
+```text
+A small child runs with open arms towards the mother, who kneels and waits. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-qingjia.webp` (1000 × 1000)
+
+Xin cô giáo nghỉ. Dùng cho: Sáu con đường: 我向老师请假.
+
+```text
+A student with a hand on the forehead gives a note to the teacher at her desk. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-xuexi.webp` (1000 × 1000)
+
+Học hỏi bạn chăm chỉ. Dùng cho: Sáu con đường: 向认真的人学习.
+
+```text
+A boy watches how a girl beside him writes carefully in her notebook, he copies her way of sitting. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-jie.webp` (1000 × 1000)
+
+Mượn sách của bạn. Dùng cho: Sáu con đường: 我向朋友借书.
+
+```text
+A girl gives a book from her shelf to a boy who holds out his hands. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
+```
+
+## `d-kan.webp` (1000 × 1000)
+
+Nhìn sang phải. Dùng cho: Sáu con đường: 请大家向右边看.
+
+```text
+A guide points to the right with one arm, a small group turns their heads that way. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank.
 ```

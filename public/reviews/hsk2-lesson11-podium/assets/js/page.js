@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 11: a podium as wide as the page. Your favourite climbs to the top step. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const CUP = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 46V28h14V14h14v18h14v14z"/><path class="p" d="M24 0l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1z"/></svg>';
+  const CUP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const SPOT = ["is-1", "is-2", "is-3"];
   const podium = (box) => { let c = 0, rank = [0, 1, 2];
     const say = () => { const x = U.best[c][3][rank[0]]; $(".po-l", box).innerHTML = `<button type="button" data-say="${x[1]}">${zh(x[1])}</button><p>${esc(x[2])}</p>`; };
@@ -29,7 +29,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
     head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
     order: { 1: ["talk", "words", "grammar", "strokes", "practice"], 2: ["talk", "words", "room", "grammar", "strokes", "practice"], 3: ["words", "talk", "grammar", "strokes", "practice"], 4: ["talk", "words", "fill", "look", "pair", "strokes", "practice"] },
-    parts: { room: () => `<section class="field" data-part="room"><div class="wrap"><div class="h3"><h3>Chạm vào phòng, đổi trạng thái</h3></div><div class="rm-in"><div class="rm-m"></div><div class="rm-w"></div></div></div></section>` },
+    parts: { room: () => `<section class="field" data-part="room"><div class="wrap"><div class="h3"><h3>Chạm vào tranh, đổi trạng thái</h3></div><div class="rm-in"><div class="rm-m"></div><div class="rm-w"></div></div></div></section>` },
     wire: { room: (s) => room($(".rm-in", s)) },
   };
 };

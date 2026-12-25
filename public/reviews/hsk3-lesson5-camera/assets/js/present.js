@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "张张都好看！",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M5 5h38v38H5z"/><path class="p" d="M9 9h30v24H9z"/><path class="l" d="M9 33l10-14 8 9 5-5 7 10z"/><circle class="c" cx="31" cy="16" r="4"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "好得很！", title: "Đi leo núi thôi!", say: "好得很！" }, 2: { zh: "张张都好看！", title: "Xem ảnh trên xe", say: "张张都好看！" }, 3: { zh: "等一下！", title: "Đứng ở đâu cho đẹp?", say: "等一下！" }, 4: { zh: "尝尝我做的菜！", title: "Tin nhắn cảm ơn", say: "尝尝我做的菜！" }, big: { zh: "张张都好看！", title: "Ôn cả bài", sub: "Ôn cả bài 5", say: "张张都好看！" } },
   plan: { 1: [["天气好得很", "Nhấn mạnh: … lắm"], ["张张都好看", "Tấm nào cũng đẹp"], ["树上飞来了几只鸟", "Kể có gì vừa hiện ra"], ["听完了就来", "Xong việc này là làm việc kia"]] },
   warm: { 1: [["assets/img/w-taiyang.webp", "太阳", "mặt trời"], ["assets/img/w-shan.webp", "山", "núi"], ["assets/img/w-xie.webp", "鞋", "giày"], ["assets/img/w-paizhao.webp", "拍照", "chụp ảnh"], ["assets/img/w-yinyue.webp", "音乐", "âm nhạc"], ["assets/img/w-shu.webp", "树", "cây"]] },

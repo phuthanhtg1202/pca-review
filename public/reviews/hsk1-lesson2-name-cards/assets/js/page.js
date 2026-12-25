@@ -1,7 +1,7 @@
 /* HSK 1 Lesson 2: a rack of lanyard name badges. The landing is one big badge; the learner writes their own name on it. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, store, btn, $, $$ }) => {
   const M = U.meta, name = () => store.get("name", "");
-  const TAG = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="cord" d="M16 2l8 12L32 2" fill="none" stroke-width="4"/><rect class="tg" x="6" y="13" width="36" height="31" rx="5"/><circle class="hd" cx="24" cy="25" r="5.5"/><path class="hd" d="M14 40a10 9 0 0 1 20 0z"/></svg>';
+  const TAG = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const clip = '<span class="clip" aria-hidden="true"></span>';
   return {
     names: {

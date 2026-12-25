@@ -497,6 +497,36 @@
    "vi": "Xe giao hàng",
    "use": "Nhìn hình nói câu",
    "p": "Two couriers pass parcels to each other out of a van."
+  },
+  {
+   "n": "d-kafei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cốc cà phê và mã quét",
+   "use": "Đồ trên bàn ở trang mở đầu: 咖啡",
+   "p": "A paper cup of coffee on a café counter beside a small stand with a square pattern code, seen close, no readable text."
+  },
+  {
+   "n": "d-ditu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bản đồ trên điện thoại",
+   "use": "Đồ trên bàn ở trang mở đầu: 地图",
+   "p": "A phone lies on a table and shows a simple city map with one route line and a pin, no text."
+  },
+  {
+   "n": "d-chepiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai tấm vé tàu",
+   "use": "Đồ trên bàn ở trang mở đầu: 车票",
+   "p": "Two train tickets lie on a table, seen from above, all print blurred, no readable text."
   }
  ]
 }

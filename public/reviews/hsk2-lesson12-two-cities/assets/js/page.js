@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 12: two windows, two cities, one long thermometer. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, C = U.cities, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SUN = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M24 0l5 8 9-3 1 9 9 3-5 7 5 8-9 2-1 10-9-3-5 7-5-7-9 3-1-10-9-2 5-8-5-7 9-3 1-9 9 3z"/><circle class="p" cx="24" cy="24" r="12"/></svg>';
+  const SUN = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const deg = (n) => `${n < 0 ? "−" : ""}${Math.abs(n)}°`;
   const cities = (box) => { let on = [0, 1];
     const draw = () => { on.forEach((c, i) => { const w = $$(".tc-v", box)[i]; if (w.dataset.city !== String(c)) { w.dataset.city = c; w.innerHTML = `<div class="tc-f">${U.view(c)}</div><p><b>${zh(C[c][0])}</b><i>${deg(C[c][2])}</i><span>${zh(C[c][3])}</span></p>`; } });
@@ -21,7 +21,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
     landing: () => `<div class="tc"><div class="tc-h"><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p><div class="row"><a class="${btn.m}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div><div class="tc-v"></div><div class="tc-v"></div><div class="tc-l" aria-live="polite"></div>${tube}</div>`,
     start: (root) => cities($(".tc", root)),
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
-    head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><svg class="l-s" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110C200 20 420 30 620 90S1000 150 1200 60V220H0z"/></svg><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
+    head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
     order: { 1: ["talk", "words", "grammar", "strokes", "practice"], 2: ["words", "talk", "ways", "grammar", "strokes", "practice"], 3: ["talk", "words", "grammar", "strokes", "practice"], 4: ["talk", "words", "fill", "look", "pair", "strokes", "practice"] },
     parts: { ways: () => `<section class="field" data-part="ways"><div class="wrap"><div class="h3"><h3>Chạm để dời 比</h3></div><div class="wy"></div></div></section>` },
     wire: { ways: (s) => way($(".wy", s)) },

@@ -1,13 +1,13 @@
-/* HSK 2 Lesson 6: a birthday table. Doubled adjectives dress the cake; tap the candles to blow them out. */
+/* HSK 2 Lesson 6: a birthday table. Doubled adjectives choose the cake. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const CANDLE = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="p" d="M24 2q11 13 0 21q-11-8 0-21z"/><path class="o" d="M17 24h14v22H17z"/></svg>';
-  const cake = (box) => { let s = 0, c = 0, lit = [1, 1, 1];
-    const draw = () => { const out = !lit.some(Boolean); $(".bd-c", box).innerHTML = U.cake(s, c, lit, true); $(".bd-s", box).innerHTML = U.sizes.map((x, i) => `<button type="button" data-size="${i}" aria-pressed="${i === s}">${zh(x[0])}</button>`).join(""); $(".bd-k", box).innerHTML = U.colors.map((x, i) => `<button type="button" data-ice="${i}" aria-pressed="${i === c}">${zh(x[0])}</button>`).join("");
-      $(".bd-l", box).innerHTML = out ? `<button type="button" data-say="生日快乐！">${zh("生日快乐！")}</button><p>Chúc mừng sinh nhật! <button type="button" class="again" data-blow="1">Thắp lại nến</button></p>` : `<button type="button" data-say="${U.say(s, c)}">${zh(U.say(s, c))}</button><p>${esc(U.vi(s, c))} <button type="button" class="again" data-blow="0">Thổi nến</button></p>`; };
-    box.addEventListener("click", (e) => { const a = e.target.closest("[data-size]"), b = e.target.closest("[data-ice]"), k = e.target.closest("[data-candle]"), w = e.target.closest("[data-blow]"); let f = "";
-      if (a) { s = +a.dataset.size; f = `[data-size="${s}"]`; } else if (b) { c = +b.dataset.ice; f = `[data-ice="${c}"]`; } else if (k) lit[+k.dataset.candle] ^= 1; else if (w) { lit = lit.map(() => +w.dataset.blow); f = "[data-blow]"; } else return;
-      draw(); if (f) $(f, box).focus(); if (a || b) K.say(U.say(s, c)); else if (!lit.some(Boolean)) K.say("生日快乐！"); }); draw(); };
+  const CANDLE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
+  const cake = (box) => { let s = 0, c = 0;
+    const draw = () => { $(".bd-c", box).innerHTML = U.cake(s, c); $(".bd-s", box).innerHTML = U.sizes.map((x, i) => `<button type="button" data-size="${i}" aria-pressed="${i === s}">${zh(x[0])}</button>`).join(""); $(".bd-k", box).innerHTML = U.colors.map((x, i) => `<button type="button" data-ice="${i}" aria-pressed="${i === c}">${zh(x[0])}</button>`).join("");
+      $(".bd-l", box).innerHTML = `<button type="button" data-say="${U.say(s, c)}">${zh(U.say(s, c))}</button><p>${esc(U.vi(s, c))}</p>`; };
+    box.addEventListener("click", (e) => { const a = e.target.closest("[data-size]"), b = e.target.closest("[data-ice]"); let f = "";
+      if (a) { s = +a.dataset.size; f = `[data-size="${s}"]`; } else if (b) { c = +b.dataset.ice; f = `[data-ice="${c}"]`; } else return;
+      draw(); $(f, box).focus(); K.say(U.say(s, c)); }); draw(); };
   const tools = '<div class="bd-s" role="group" aria-label="Cỡ bánh"></div><div class="bd-c"></div><div class="bd-k" role="group" aria-label="Màu bánh"></div><div class="bd-l" aria-live="polite"></div>';
   return {
     names: {

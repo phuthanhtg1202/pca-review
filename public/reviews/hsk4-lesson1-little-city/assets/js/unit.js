@@ -6,7 +6,7 @@
       id: "hsk4-lesson1-little-city", course: "HSK 4A", lesson: "Bài 1",
       title: "我们来中国学习了", titlePy: "wǒ men lái Zhōng guó xué xí le", titleVi: "Chúng tôi đến Trung Quốc học rồi",
       hero: "我们来中国学习了！", line: "Ngôi trường giống như một thành phố nhỏ. Bạn cần đi đâu?",
-      about: "任何, 要是……就……, 随着, 一方面……另一方面……. Trang là một khuôn viên đại học nhìn từ trên cao: chạm vào một toà nhà, đèn sáng lên và câu 要是 chỉ đường. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "任何, 要是……就……, 随着, 一方面……另一方面……. Trang là một khuôn viên đại học có sáu toà nhà: chạm vào một toà nhà, câu 要是 chỉ đường. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#c4502f", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: { concept: "the campus as a small city, brick blocks seen from above on a pale blue ground", navigation: "a street of roofs, one house for each part", signature: "tap a building, its windows light up and 要是 tells you when to go there", fonts: ["Red Rose","LXGW WenKai GB","Andika"], palette: ["#d6e8f0","#c4502f","#1c2a38","#ffd451","#ffffff"] },
@@ -245,14 +245,7 @@
   U.growSay = (t) => `随着${t[0]}，${t[1]}`;
   U.sideSay = (t) => `${t[0]}，一方面${t[1]}，另一方面${t[2]}。`;
   U.extraSay = [...U.campus.map((r) => r[1]), ...U.grow.map(U.growSay), ...U.sides.map(U.sideSay), "学校就像一座小城市！", "欢迎来到中国！", "校园真大！", "我们一起学习！", "将来做什么？", "我们一起加油！"];
-  /* one block of the little city, seen from above: x y of the ground corner, width, depth, height */
-  const D = "#1c2a38", iso = (x, y, w, d, h, c, win) => { const a = [x, y], b = [x + w * .87, y - w * .5], e = [x - d * .87, y - d * .5], f = [x + (w - d) * .87, y - (w + d) * .5], up = ([p, q]) => `${p} ${q - h}`, at = ([p, q]) => `${p} ${q}`; const W = []; const nw = Math.max(1, Math.round(w / 34)), nd = Math.max(1, Math.round(d / 34)), nh = Math.max(1, Math.round((h - 10) / 34));
-    for (let r = 0; r < nh; r++) { const yy = h - 12 - r * ((h - 8) / nh), hh = Math.min(20, (h - 8) / nh - 9); for (let i = 0; i < nw; i++) { const s = (i + .28) * w / nw, t = s + w / nw * .46; W.push(`M${x + s * .87} ${y - s * .5 - yy}L${x + t * .87} ${y - t * .5 - yy}v${hh}L${x + s * .87} ${y - s * .5 - yy + hh}z`); } for (let i = 0; i < nd; i++) { const s = (i + .28) * d / nd, t = s + d / nd * .46; W.push(`M${x - s * .87} ${y - s * .5 - yy}L${x - t * .87} ${y - t * .5 - yy}v${hh}L${x - s * .87} ${y - s * .5 - yy + hh}z`); } }
-    return `<g stroke="${D}" stroke-width="3" stroke-linejoin="round"><path d="M${at(a)}L${at(b)}L${up(b)}L${up(a)}z" fill="${c[0]}"/><path d="M${at(a)}L${at(e)}L${up(e)}L${up(a)}z" fill="${c[1]}"/><path d="M${up(a)}L${up(b)}L${up(f)}L${up(e)}z" fill="${c[2]}"/></g><path class="win" d="${W.join("")}"/>`; };
-  const RED = ["#c4502f", "#9c3b20", "#e58a6a"], WHT = ["#f4f7f8", "#c9d6dc", "#ffffff"], TEAL = ["#3e8a93", "#2a676f", "#7cbcc2"], TAN = ["#e3b071", "#bd8747", "#f3d2a2"];
-  const tree = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0v-16" stroke="#6b4a2e" stroke-width="6"/><circle cy="-32" r="20" fill="#4f9a5f" stroke="${D}" stroke-width="3"/></g>`;
-  U.block = { 0: () => iso(330, 330, 150, 110, 120, RED) + iso(300, 372, 60, 60, 60, RED), 1: () => iso(700, 350, 190, 130, 66, TEAL), 2: () => iso(196, 566, 150, 120, 60, TAN), 3: () => iso(560, 520, 90, 90, 170, WHT), 4: () => iso(830, 575, 120, 100, 64, WHT) + iso(830, 511, 120, 100, 14, RED), 5: () => iso(470, 726, 180, 90, 92, RED) };
-  U.city = (on) => `<svg class="ct" viewBox="20 90 960 660" aria-hidden="true"><path d="M-40 420L520 90 1080 420 520 760z" fill="#bcd9c0"/><path d="M130 420L560 170 M300 620L860 300M180 330L760 670M420 200L960 520" stroke="#fff" stroke-width="30" stroke-linecap="round"/>${[0, 1, 3, 2, 4, 5].map((i) => `<g class="bl${on === i ? " is-lit" : ""}" data-b="${i}">${U.block[i]()}</g>`).join("")}${tree(440, 440)}${tree(690, 420, .9)}${tree(60, 470)}${tree(330, 660, .9)}${tree(720, 660)}${tree(930, 440, .9)}${tree(585, 245, .8)}</svg>`;
-  /* where each name plate sits, in % of the picture */
-  U.plates = [[36, 45], [77, 45], [18, 78], [71, 66], [86, 81], [44, 101]];
+  /* six buildings, one photo each */
+  U.block = (i) => `<img src="${PCA_SRC(["d-tushuguan", "d-tiyuguan", "w-shitang", "d-bangongshi", "d-chaoshi", "d-jiaoshi"][i])}" alt="">`;
+  U.city = (on) => `<div class="ct">${U.campus.map((r, i) => `<span class="${on === i ? "is-lit" : ""}">${U.block(i)}</span>`).join("")}</div>`;
 })();

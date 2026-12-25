@@ -488,5 +488,35 @@ window.PCA_ART = [
 "vi": "Xe giao hàng",
 "use": "Nhìn hình nói câu",
 "t": "Two couriers pass parcels to each other out of a van. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank."
+},
+{
+"n": "d-kafei",
+"s": [
+1200,
+900
+],
+"vi": "Cốc cà phê và mã quét",
+"use": "Đồ trên bàn ở trang mở đầu: 咖啡",
+"t": "A paper cup of coffee on a café counter beside a small stand with a square pattern code, seen close, no readable text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank."
+},
+{
+"n": "d-ditu",
+"s": [
+1200,
+900
+],
+"vi": "Bản đồ trên điện thoại",
+"use": "Đồ trên bàn ở trang mở đầu: 地图",
+"t": "A phone lies on a table and shows a simple city map with one route line and a pin, no text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank."
+},
+{
+"n": "d-chepiao",
+"s": [
+1200,
+900
+],
+"vi": "Hai tấm vé tàu",
+"use": "Đồ trên bàn ở trang mở đầu: 车票",
+"t": "Two train tickets lie on a table, seen from above, all print blurred, no readable text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank."
 }
 ];

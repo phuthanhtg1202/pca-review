@@ -13,7 +13,7 @@
   const I = {
     play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18.5V5.5L7.6 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
     ok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-    flower: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true">' + [0, 72, 144, 216, 288].map((a) => `<ellipse cx="24" cy="12.5" rx="8.5" ry="10" transform="rotate(${a} 24 24)"/>`).join("") + '<circle cx="24" cy="24" r="6.5"/></svg>',
+    flower: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   };
   const vi = (t, c = "") => (t ? `<span class="vi ${c}">${esc(t)}</span>` : "");
   const hear = (t, who, label = "Nghe") => `<button class="hear" type="button" data-say="${esc(t)}"${who ? ` data-who="${who}"` : ""} aria-label="${label}: ${esc(t)}">${I.play}</button>`;

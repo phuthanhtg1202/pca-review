@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 5: 这样的照片才好看
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,44 @@ Bố con leo núi. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A father and child with backpacks climb to a rocky top. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
+```
+
+## `d-gou.webp` (1200 × 900)
+
+Chó con chạy từ núi xuống. Dùng cho: Máy ảnh ở trang mở đầu: 山上跑下来一只小狗.
+
+```text
+A small dog runs down a green hill path towards the viewer, ears flying. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
+```
+
+## `d-liangren.webp` (1200 × 900)
+
+Hai người đi qua phía sau. Dùng cho: Máy ảnh ở trang mở đầu: 后边走过去两个人.
+
+```text
+A girl poses for a photo in a park; behind her two people walk past. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
+```
+
+## `d-niao.webp` (1200 × 900)
+
+Chim bay đến cây. Dùng cho: Máy ảnh ở trang mở đầu: 树上飞来了几只鸟.
+
+```text
+Several birds fly to a big tree and land on its branches. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
+```
+
+## `d-louti.webp` (1200 × 900)
+
+Mấy người từ trên lầu xuống. Dùng cho: Máy ảnh ở trang mở đầu: 楼上下来了几个人.
+
+```text
+Four people come down an outdoor staircase from the upper floor of a building. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
+```
+
+## `d-che.webp` (1200 × 900)
+
+Nhiều xe chạy tới. Dùng cho: Máy ảnh ở trang mở đầu: 前面开过来很多车.
+
+```text
+Many cars drive along a street towards the viewer, seen from the pavement ahead. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank.
 ```

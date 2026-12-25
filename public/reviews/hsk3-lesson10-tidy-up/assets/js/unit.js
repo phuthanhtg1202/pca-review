@@ -229,12 +229,8 @@
   U.put = (t, p) => { const a = U.things[t], b = U.spots[p]; return p === 3 ? [`我把${a[0]}拿给老师了。`, `Tôi đưa ${a[1]} cho cô giáo rồi.`] : [`我把${a[0]}放在${b[0]}了。`, `Tôi cất ${a[1]} ${b[1]} rồi.`]; };
   U.scopes = [["学习", "上", "在学习上", "về mặt học tập"], ["比赛", "中", "在比赛中", "trong trận đấu"], ["假期", "中", "在假期中", "trong kì nghỉ"], ["老师的帮助", "下", "在老师的帮助下", "nhờ cô giúp đỡ"], ["朋友的影响", "下", "在朋友的影响下", "nhờ ảnh hưởng của bạn"]];
   U.extraSay = [...U.things.flatMap((_, t) => U.spots.map((_, p) => U.put(t, p)[0])), ...U.scopes.map((s) => s[2]), "放在哪儿？", "这个方法真好！", "你考得怎么样？", "我终于懂了！", "你最近忙不忙？", "都放好了！"];
-  /* the study corner, 900 x 430. every thing is a group moved by its own place */
-  const AT = [[190, 214], [382, 250], [566, 272], [776, 262]], FLOOR = [[90, 408], [330, 408], [430, 420], [720, 408]], W = [58, 27, 32, 42];
-  U.at = (i, p) => { const f = p === null; return `transform:translate(${f ? FLOOR[i][0] : AT[p][0] + (i - 1.5) * W[p]}px,${f ? FLOOR[i][1] : AT[p][1]}px) rotate(${f ? [-10, 74, -64, 10][i] : p === 2 ? [-3, 4, 0, 6][i] : 0}deg)`; };
-  U.room = (at) => `<svg class="rm" viewBox="0 0 900 430" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M-1800 350h4500v600h-4500z" fill="#ee9fae"/><path d="M30 214h270v20h-270zM48 234h16v138h-16zM266 234h16v138h-16z" fill="#21463d"/><path d="M330 250h118v16h-118zM330 110h14v262h-14zM434 266h14v106h-14z" fill="#8a4b20"/><path d="M344 128h12v90h-12z" fill="#b8713a"/><path d="M900 236h-60q-14 0-28 12l-24 14h-88q-18 2-16 12t18 10l70 4q22 16 60 16h68z" fill="#f2c3a0"/><path d="M856 226h2000v88h-2000z" fill="#8d97a3"/>${[
-      '<path d="M-32-44h60v44h-60z" fill="#ff7d1f"/><path d="M-32-44h10v44h-10z" fill="#c94f00"/><path d="M-12-32h30v10h-30z" fill="#fff"/>',
-      '<rect x="-17" y="-58" width="34" height="58" rx="6" fill="#23343f"/><rect x="-12" y="-51" width="24" height="42" rx="2" fill="#9fdcf2"/>',
-      '<path d="M-6-66h12v52l-6 14-6-14z" fill="#7a4fd0"/><path d="M-6-66h12v9h-12z" fill="#ff7d1f"/><path d="M-6-14h12l-6 14z" fill="#ffe0b8"/>',
-      '<path d="M-26-6q0-34 26-34t26 34z" fill="#e0304e"/><path d="M-26-8h64q-4 9-20 8h-44z" fill="#a81a35"/>'].map((d, i) => `<g class="th" data-th="${i}" style="${U.at(i, at[i])}">${d}</g>`).join("")}<path d="M480 254q0-10 16-10h132q16 0 16 10v104q0 16-16 16H496q-16 0-16-16z" fill="#3b7fc4"/><path d="M510 300h104v52h-104z" fill="#2a629e"/><path d="M556 292h12v18h-12z" fill="#ffd34d"/></svg>`;
+  const W = 205, X = (p) => 14 + p * 222;
+  U.at = (i, p) => (p === null ? `transform:translate(${X(i) + W / 2}px,372px)` : `transform:translate(${X(p) + 32 + i * 47}px,218px) scale(.86)`);
+  /* four places above, four things below; a thing moves up to its place */
+  U.room = (at) => `<svg class="rm" viewBox="0 0 900 430" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${["d-zhuozi", "d-yizi", "d-shubao", "d-laoshi"].map((n, p) => PCA_AT(n, X(p), 4, W, 280, 16)).join("")}${at.map((p, i) => `<g class="th" data-th="${i}" style="${U.at(i, p)}"><rect x="-49" y="-49" width="98" height="98" rx="16" fill="#fff"/>${PCA_AT(`d-wu${i}`, -44, -44, 88, 88, 12)}</g>`).join("")}</svg>`;
 })();

@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 16: one enormous panda. Pick a pair: it does the first thing, then the second, in turn */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const STALK = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M13 3h14v34H13z"/><path class="l" d="M10 13h20M10 26h20" stroke-width="3"/><path class="t" d="M27 12q3-9 11-9 0 9-11 9z"/></svg>';
+  const STALK = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const panda = (box) => { const bs = [...box.querySelectorAll("[data-turn]")], pd = $(".pz-p", box); let timer = 0;
     const tell = (z, v) => { $(".pz-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; }, show = (k) => { pd.innerHTML = U.panda(k); };
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-turn]"); if (!b) return; const t = U.turns[+b.dataset.turn]; clearInterval(timer); bs.forEach((x) => { x.setAttribute("aria-pressed", x === b); x.dataset.now = ""; });

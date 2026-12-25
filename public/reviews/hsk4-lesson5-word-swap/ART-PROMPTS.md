@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 5: “不怕辣”和“怕不辣”
 
-47 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+51 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -380,4 +380,36 @@ Mời ông bà ngồi. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young man pulls out a chair for an old woman at a round table opposite the door. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.
+```
+
+## `d-la1.webp` (1600 × 930)
+
+Ăn cay được. Dùng cho: Ba mức cay ở trang mở đầu và trình chiếu: 不怕辣.
+
+```text
+Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) smiles and eats a dish with a few red chilli slices. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.
+```
+
+## `d-la2.webp` (1600 × 930)
+
+Cay cỡ nào cũng được. Dùng cho: Ba mức cay ở trang mở đầu và trình chiếu: 辣不怕.
+
+```text
+Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) takes a big bite from a dish covered in red chillies, cheeks red, thumb up. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.
+```
+
+## `d-la3.webp` (1600 × 930)
+
+Chỉ sợ không cay. Dùng cho: Ba mức cay ở trang mở đầu và trình chiếu: 怕不辣.
+
+```text
+Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) pours even more chillies over a bowl that is already full of red chillies, eyes shining. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.
+```
+
+## `d-canzhuo.webp` (1000 × 1000)
+
+Bàn tròn nhìn từ trên. Dùng cho: Trình chiếu: ngồi ở đâu.
+
+```text
+A round dinner table with many Chinese dishes, seen from straight above, the table fills the whole picture, no people and no chairs. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank.
 ```

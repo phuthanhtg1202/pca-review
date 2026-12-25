@@ -3,30 +3,33 @@
 # tools/preview.sh <out folder>
 set -e; cd "$(dirname "$0")/.."; O=$1; rm -rf "$O"; cp -r public "$O"
 python3 - "$O" <<'P'
-import sys,pathlib,json,base64,re,shutil
+import sys,os,pathlib,json,base64,re,shutil
+small=os.environ.get('SMALL_AUDIO') and pathlib.Path(os.environ['SMALL_AUDIO'])  # folder of the same recordings at a lower bit rate
 O=pathlib.Path(sys.argv[1]); R=O/"reviews"; b64=lambda p,t:f"data:{t};base64,"+base64.b64encode(p.read_bytes()).decode()
 cast={p.stem:b64(p,"image/webp") for p in (R/"_cast/assets/img").glob("*.webp")}
 for u in R.iterdir():
     j=u/"assets/js"
     if not j.is_dir(): continue
     pics={p.stem:b64(p,"image/webp") for p in (u/"assets/img").glob("*.webp")}
-    (j/"pics.js").write_text("window.PCA_PICS="+json.dumps(pics)+";\n")
+    (j/"pics.js").write_text("window.PCA_PIX="+json.dumps(pics)+";\n")
     for p in (u/"assets/img").glob("*.webp"):
         if p.stem!="hero": p.unlink()
     a=u/"art-prompts.html"; a.write_text(a.read_text().replace('<script src="assets/js/art-prompts.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/art-prompts.js">'))
     if not (j/"unit.js").exists(): continue
-    s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PICS[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
-    faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s)}
+    s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PIX[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
+    tpl=r'`\.\./_cast/assets/img/face-\$\{([^}]+)\}\.webp`'; every=s+(j/"page.js").read_text()+(j/"present.js").read_text(); loose=bool(re.search(tpl,every)); s=re.sub(tpl,r'PCA_FACES[\1]',s)
+    faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s) or (loose and f'"{n[5:]}"' in every)}
     for x,e in (("audio.js","window.PCA_AUDIO = {};\n"),("strokes.js","window.PCA_STROKES = {};\n")):
         if not (j/x).exists(): (j/x).write_text(e)
     (u/"assets/audio").mkdir(exist_ok=True)
     t=(j/"audio.js").read_text(); m=json.loads(t[t.index("{"):t.rindex("}")+1]); f=sorted(set(m.values()))
-    au="window.PCA_AUDIO=(()=>{const d="+json.dumps([b64(u/x,"audio/mpeg") for x in f])+",m="+json.dumps({k:f.index(v) for k,v in m.items()},ensure_ascii=False)+";for(const k in m)m[k]=d[m[k]];return m})();\n"
+    au="window.PCA_AUDIO=(()=>{const d="+json.dumps([b64(small/pathlib.Path(x).name if small and (small/pathlib.Path(x).name).exists() else u/x,"audio/mpeg") for x in f])+",m="+json.dumps({k:f.index(v) for k,v in m.items()},ensure_ascii=False)+";for(const k in m)m[k]=d[m[k]];return m})();\n"
     (j/"unit.js").write_text("window.PCA_FACES="+json.dumps(faces)+";\n"+s+au+(j/"strokes.js").read_text()); (j/"audio.js").unlink(); (j/"strokes.js").unlink(); shutil.rmtree(u/"assets/audio")
     for x in ("page.js","present.js"):
-        q=j/x; q.write_text(re.sub(r'assets/img/\$\{(\w+)\}\.webp',r'${PCA_PICS[\1]}',re.sub(r'"assets/img/([\w-]+)\.webp"',r'PCA_PICS["\1"]',q.read_text())))
+        q=j/x; q.write_text(re.sub(r'`\.\./_cast/assets/img/face-\$\{([^}]+)\}\.webp`',r'PCA_FACES[\1]',re.sub(r'(?<!/)assets/img/([\w-]*)\$\{([^}]+)\}\.webp',r'${PCA_PIX[`\1${\2}`]}',re.sub(r'"assets/img/([\w-]+)\.webp"',r'PCA_PIX["\1"]',q.read_text()))))
     for x in ("index.html","present.html"):
         q=u/x; q.write_text(q.read_text().replace('  <script src="assets/js/audio.js"></script>\n  <script src="assets/js/strokes.js"></script>\n','').replace('<script src="assets/js/unit.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/unit.js">'))
+k=R/"_kit/pca-kit.js"; s=k.read_text(); old="`assets/img/${n}.webp`"; assert old in s; k.write_text(s.replace(old,"PCA_PIX[n]",1))
 used="".join(p.read_text() for p in O.rglob("fonts.css"))
 for c in (R/"_kit/fonts").glob("*.css"):
     if c.name not in used:

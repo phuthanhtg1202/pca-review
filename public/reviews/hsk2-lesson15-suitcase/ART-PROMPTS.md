@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 15: 我想再去一次中国
 
-20 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+24 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -165,4 +165,36 @@ Dusk outside an airport terminal, a long wet road with taxis, a plane in the sky
 
 ```text
 Boys in white shirts chase a football on a green pitch. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.
+```
+
+## `d-beijing.webp` (1000 × 1000)
+
+Nhãn Bắc Kinh. Dùng cho: Nhãn dán tròn trên vali.
+
+```text
+The Great Wall near Beijing winding over green hills. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.
+```
+
+## `d-shanghai.webp` (1000 × 1000)
+
+Nhãn Thượng Hải. Dùng cho: Nhãn dán tròn trên vali.
+
+```text
+The Oriental Pearl Tower of Shanghai at dusk. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.
+```
+
+## `d-xian.webp` (1000 × 1000)
+
+Nhãn Tây An. Dùng cho: Nhãn dán tròn trên vali.
+
+```text
+A terracotta warrior of Xi’an, chest up. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.
+```
+
+## `d-faguo.webp` (1000 × 1000)
+
+Nhãn nước Pháp. Dùng cho: Nhãn dán tròn trên vali.
+
+```text
+The Eiffel Tower in Paris with a blue sky. The subject sits in the middle, everything important inside a circle. 1980s travel-brochure airbrush illustration: smooth airbrushed gradients, soft grain, clean confident shapes, long afternoon light, friendly original characters with modern clothes. Palette led by mint sky #8ee3c8, aubergine #3f3650, sunny yellow #ffd84d and coral, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs, screens and papers stay blank or carry only simple shapes.
 ```

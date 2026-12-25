@@ -1,34 +1,313 @@
 {
- "unit": "hsk2-lesson5-visit", "title": "HSK 2, Bài 5: 第一次去中国朋友家", "paper": "#cfe5c4", "ink": "#17330f",
+ "unit": "hsk2-lesson5-visit",
+ "title": "HSK 2, Bài 5: 第一次去中国朋友家",
+ "paper": "#cfe5c4",
+ "ink": "#17330f",
  "style": "Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank.",
- "tips": ["Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Bài này có thêm ông Lưu (刘爷爷).", "Ảnh cảnh hiện thành khung ngang rất rộng, nên để người ở giữa và chừa ít khoảng trống trên dưới."],
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Bài này có thêm ông Lưu (刘爷爷).",
+  "Ảnh cảnh hiện thành khung ngang rất rộng, nên để người ở giữa và chừa ít khoảng trống trên dưới."
+ ],
  "art": [
-  {"n": "hero", "s": [1920, 1080], "vi": "Bữa cơm đông vui", "use": "Phần ôn tập, slide kết", "p": "A round family table full of dishes: {YIXUE}, {LIUMING}, {GRANDPA}, a grandmother, {XIAOXUE}, {XIAOMING}, {JIAYUE} and {ANNI} raise cups of milk tea."},
-  {"n": "scene-1", "s": [1920, 1080], "vi": "Annie gọi điện dưới sảnh", "use": "Mở đầu và bài khóa 1", "p": "{ANNI} stands at a hotel entrance on the phone looking up; high above {JIAYUE} leans out of a window with a phone. Wide view."},
-  {"n": "scene-2", "s": [1920, 1080], "vi": "Khách đến nhà, tặng quà", "use": "Mở đầu và bài khóa 2", "p": "At an apartment door {YIXUE} welcomes {JIAYUE} and {ANNI} carrying gift boxes, {GRANDPA} and a smiling grandmother beside her. Wide view."},
-  {"n": "scene-3", "s": [1920, 1080], "vi": "Cả nhà ăn cơm trưa", "use": "Mở đầu và bài khóa 3", "p": "Lunch at a round wooden table, {YIXUE} serves food to {JIAYUE} and {ANNI}, cups of milk tea, a wall clock with both hands straight up. Wide view."},
-  {"n": "scene-4", "s": [1920, 1080], "vi": "Đi bộ về khách sạn", "use": "Mở đầu và bài khóa 4", "p": "Evening street with trees, {JIAYUE} and {ANNI} walk back to a hotel holding their full stomachs and laughing. Wide view."},
-  {"n": "w-kuai", "s": [1200, 900], "vi": "Chạy thật nhanh", "use": "Từ 快", "p": "A girl sprints past with speed lines, leaves whirl behind her."},
-  {"n": "w-xialai", "s": [1200, 900], "vi": "Đứng dưới gọi bạn xuống", "use": "Từ 下来, ngữ pháp", "p": "View from the bottom of a staircase: a boy walks down the steps towards us."},
-  {"n": "w-shanglai", "s": [1200, 900], "vi": "Đứng trên gọi bạn lên", "use": "Từ 上来", "p": "View from the top of a staircase: a girl climbs up the steps towards us."},
-  {"n": "w-shangqu", "s": [1200, 900], "vi": "Nhìn bạn đi lên", "use": "Từ 上去", "p": "View from the bottom of a staircase: a boy walks up the steps away from us, back view."},
-  {"n": "w-xiaqu", "s": [1200, 900], "vi": "Nhìn bạn đi xuống", "use": "Từ 下去", "p": "View from the top of a staircase: a girl walks down the steps away from us, back view."},
-  {"n": "w-xiamian", "s": [1200, 900], "vi": "Mèo nằm dưới bàn", "use": "Từ 下面", "p": "A cat sleeps under a table, a bowl stands on it."},
-  {"n": "w-deng", "s": [1200, 900], "vi": "Đợi bạn ở bến xe", "use": "Từ 等", "p": "A boy waits on a bench, looks at his wristwatch, swings his legs."},
-  {"n": "w-yihuir", "s": [1200, 900], "vi": "Đồng hồ cát nhỏ", "use": "Từ 一会儿", "p": "A small sand timer beside a cup of tea with steam, a woman rests on a sofa behind."},
-  {"n": "w-jinlai", "s": [1200, 900], "vi": "Mời khách vào", "use": "Từ 进来", "p": "View from inside a home: a guest steps in through the open door towards us, coat in hand."},
-  {"n": "w-yeye", "s": [1200, 900], "vi": "Ông nội", "use": "Từ 爷爷, khởi động", "p": "A cheerful Chinese grandfather in a red sweater laughs."},
-  {"n": "w-nainai", "s": [1200, 900], "vi": "Bà nội", "use": "Từ 奶奶, khởi động", "p": "A kind Chinese grandmother with short grey hair and a brown cardigan smiles."},
-  {"n": "w-liwu", "s": [1200, 900], "vi": "Hộp quà nơ đỏ", "use": "Từ 礼物, khởi động, ngữ pháp", "p": "A gift box in brown paper with a big red ribbon."},
-  {"n": "w-zhunbei", "s": [1200, 900], "vi": "Chuẩn bị ba lô đi chơi", "use": "Từ 准备", "p": "A boy packs a backpack: water bottle, hat, snacks laid out neatly on a bed."},
-  {"n": "w-naicha", "s": [1200, 900], "vi": "Cốc trà sữa trân châu", "use": "Từ 奶茶", "p": "A clear cup of bubble tea with pearls and a wide straw."},
-  {"n": "w-gen", "s": [1200, 900], "vi": "Đàn vịt con theo mẹ", "use": "Từ 跟", "p": "A mother duck walks ahead, a line of ducklings follows her."},
-  {"n": "w-dou", "s": [1200, 900], "vi": "Muộn rồi!", "use": "Ngữ pháp bài 3", "p": "A woman points at a wall clock with a shocked face, a boy still in pyjamas jumps up."},
-  {"n": "w-zou", "s": [1200, 900], "vi": "Đi bộ trên đường", "use": "Từ 走", "p": "A man walks along a tree-lined path, side view, one leg forward."},
-  {"n": "w-jiudian", "s": [1200, 900], "vi": "Phòng khách sạn", "use": "Từ 酒店, khởi động", "p": "A tidy hotel room with two white beds and a city view."},
-  {"n": "look-1", "s": [1200, 900], "vi": "Với tay tắt đồng hồ", "use": "Nhìn hình nói câu", "p": "A sleepy arm reaches from a bed to an alarm clock with hands showing eight."},
-  {"n": "look-2", "s": [1200, 900], "vi": "Vào rạp phim tối", "use": "Nhìn hình nói câu", "p": "Seen from the hall outside, a mother and son with popcorn walk into a dark cinema."},
-  {"n": "look-3", "s": [1200, 900], "vi": "Bé xem nấu cơm", "use": "Nhìn hình nói câu", "p": "A small girl on tiptoe watches a parent stir a pan in the kitchen."},
-  {"n": "look-4", "s": [1200, 900], "vi": "Lấy táo trong tủ lạnh", "use": "Nhìn hình nói câu", "p": "A young woman takes a red apple out of an open fridge full of fruit."}
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bữa cơm đông vui",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A round family table full of dishes: {YIXUE}, {LIUMING}, {GRANDPA}, a grandmother, {XIAOXUE}, {XIAOMING}, {JIAYUE} and {ANNI} raise cups of milk tea."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Annie gọi điện dưới sảnh",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{ANNI} stands at a hotel entrance on the phone looking up; high above {JIAYUE} leans out of a window with a phone. Wide view."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Khách đến nhà, tặng quà",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "At an apartment door {YIXUE} welcomes {JIAYUE} and {ANNI} carrying gift boxes, {GRANDPA} and a smiling grandmother beside her. Wide view."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cả nhà ăn cơm trưa",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "Lunch at a round wooden table, {YIXUE} serves food to {JIAYUE} and {ANNI}, cups of milk tea, a wall clock with both hands straight up. Wide view."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đi bộ về khách sạn",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "Evening street with trees, {JIAYUE} and {ANNI} walk back to a hotel holding their full stomachs and laughing. Wide view."
+  },
+  {
+   "n": "w-kuai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy thật nhanh",
+   "use": "Từ 快",
+   "p": "A girl sprints past with speed lines, leaves whirl behind her."
+  },
+  {
+   "n": "w-xialai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đứng dưới gọi bạn xuống",
+   "use": "Từ 下来, ngữ pháp",
+   "p": "View from the bottom of a staircase: a boy walks down the steps towards us."
+  },
+  {
+   "n": "w-shanglai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đứng trên gọi bạn lên",
+   "use": "Từ 上来",
+   "p": "View from the top of a staircase: a girl climbs up the steps towards us."
+  },
+  {
+   "n": "w-shangqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn bạn đi lên",
+   "use": "Từ 上去",
+   "p": "View from the bottom of a staircase: a boy walks up the steps away from us, back view."
+  },
+  {
+   "n": "w-xiaqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhìn bạn đi xuống",
+   "use": "Từ 下去",
+   "p": "View from the top of a staircase: a girl walks down the steps away from us, back view."
+  },
+  {
+   "n": "w-xiamian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo nằm dưới bàn",
+   "use": "Từ 下面",
+   "p": "A cat sleeps under a table, a bowl stands on it."
+  },
+  {
+   "n": "w-deng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi bạn ở bến xe",
+   "use": "Từ 等",
+   "p": "A boy waits on a bench, looks at his wristwatch, swings his legs."
+  },
+  {
+   "n": "w-yihuir",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đồng hồ cát nhỏ",
+   "use": "Từ 一会儿",
+   "p": "A small sand timer beside a cup of tea with steam, a woman rests on a sofa behind."
+  },
+  {
+   "n": "w-jinlai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mời khách vào",
+   "use": "Từ 进来",
+   "p": "View from inside a home: a guest steps in through the open door towards us, coat in hand."
+  },
+  {
+   "n": "w-yeye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ông nội",
+   "use": "Từ 爷爷, khởi động",
+   "p": "A cheerful Chinese grandfather in a red sweater laughs."
+  },
+  {
+   "n": "w-nainai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà nội",
+   "use": "Từ 奶奶, khởi động",
+   "p": "A kind Chinese grandmother with short grey hair and a brown cardigan smiles."
+  },
+  {
+   "n": "w-liwu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hộp quà nơ đỏ",
+   "use": "Từ 礼物, khởi động, ngữ pháp",
+   "p": "A gift box in brown paper with a big red ribbon."
+  },
+  {
+   "n": "w-zhunbei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuẩn bị ba lô đi chơi",
+   "use": "Từ 准备",
+   "p": "A boy packs a backpack: water bottle, hat, snacks laid out neatly on a bed."
+  },
+  {
+   "n": "w-naicha",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cốc trà sữa trân châu",
+   "use": "Từ 奶茶",
+   "p": "A clear cup of bubble tea with pearls and a wide straw."
+  },
+  {
+   "n": "w-gen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đàn vịt con theo mẹ",
+   "use": "Từ 跟",
+   "p": "A mother duck walks ahead, a line of ducklings follows her."
+  },
+  {
+   "n": "w-dou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Muộn rồi!",
+   "use": "Ngữ pháp bài 3",
+   "p": "A woman points at a wall clock with a shocked face, a boy still in pyjamas jumps up."
+  },
+  {
+   "n": "w-zou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi bộ trên đường",
+   "use": "Từ 走",
+   "p": "A man walks along a tree-lined path, side view, one leg forward."
+  },
+  {
+   "n": "w-jiudian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phòng khách sạn",
+   "use": "Từ 酒店, khởi động",
+   "p": "A tidy hotel room with two white beds and a city view."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Với tay tắt đồng hồ",
+   "use": "Nhìn hình nói câu",
+   "p": "A sleepy arm reaches from a bed to an alarm clock with hands showing eight."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vào rạp phim tối",
+   "use": "Nhìn hình nói câu",
+   "p": "Seen from the hall outside, a mother and son with popcorn walk into a dark cinema."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bé xem nấu cơm",
+   "use": "Nhìn hình nói câu",
+   "p": "A small girl on tiptoe watches a parent stir a pan in the kitchen."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lấy táo trong tủ lạnh",
+   "use": "Nhìn hình nói câu",
+   "p": "A young woman takes a red apple out of an open fridge full of fruit."
+  },
+  {
+   "n": "d-chuqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở trong nhà, bảo bạn ra ngoài",
+   "use": "Trang mở đầu và trình chiếu: 你出去吧",
+   "p": "Seen from inside a living room: a boy points to the open front door, his friend walks out through it into the bright yard, seen from behind."
+  },
+  {
+   "n": "d-chulai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở ngoài sân, gọi bạn ra",
+   "use": "Trang mở đầu và trình chiếu: 你出来吧",
+   "p": "Seen from the yard: a girl stands outside in the sun and waves, her friend comes out of the front door towards her."
+  },
+  {
+   "n": "d-jinqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở ngoài sân, bảo bạn vào",
+   "use": "Trang mở đầu và trình chiếu: 你进去吧",
+   "p": "Seen from the yard: a girl stands outside and points to the open front door, her friend walks into the house, seen from behind."
+  }
  ]
 }

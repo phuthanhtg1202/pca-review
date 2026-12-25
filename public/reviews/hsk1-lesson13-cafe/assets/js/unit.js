@@ -207,15 +207,7 @@
   const U = window.PCA_UNIT, M = U.menu;
   U.order = (d, f) => `请给我${M.drink[d][1]}和${M.food[f][1]}。`; U.orderVi = (d, f) => `Cho tôi ${M.drink[d][2]} và ${M.food[f][2]}.`;
   U.extraSay = ["好的。", "您要什么？", "一斤饺子四十个。", "半斤饺子二十个。"]; M.drink.forEach((_, d) => M.food.forEach((__, f) => U.extraSay.push(U.order(d, f))));
-  const steam = '<path d="M-22-96q-12-16 0-32t0-32M8-96q-12-16 0-32t0-32" fill="none" stroke="#cfe9dd" stroke-width="7" stroke-linecap="round"/>';
-  U.food = {
-    "茶": `<g>${steam}<ellipse cy="4" rx="100" ry="16" fill="#d9ece3"/><path d="M-62-84H58c0 56-20 84-44 88h-32c-24-4-44-32-44-88z" fill="#fff" stroke="#2d1216" stroke-width="5"/><path d="M56-70c44-8 44 48-8 46" fill="none" stroke="#2d1216" stroke-width="9"/><ellipse cx="-2" cy="-84" rx="60" ry="13" fill="#b5651d" stroke="#2d1216" stroke-width="5"/></g>`,
-    "牛奶": '<g><path d="M-44-150h88L36 6h-72z" fill="#d6ebf5" stroke="#2d1216" stroke-width="5" stroke-linejoin="round"/><path d="M-39-112h78L33 2h-66z" fill="#fff"/><ellipse cy="-112" rx="39" ry="8" fill="#f1f4f6"/></g>',
-    "热水": `<g>${steam}<path d="M-54-90H46V-8q0 14-14 14h-72q-14 0-14-14z" fill="#9fe0c3" stroke="#2d1216" stroke-width="5"/><path d="M46-72c44 0 44 52 0 52" fill="none" stroke="#2d1216" stroke-width="9"/><ellipse cx="-4" cy="-90" rx="50" ry="11" fill="#d6ebf5" stroke="#2d1216" stroke-width="5"/></g>`,
-    "面包": '<g><ellipse cy="4" rx="116" ry="17" fill="#d9ece3"/><path d="M-88-2c-22-40-6-86 88-86S110-42 88-2z" fill="#d98f45" stroke="#2d1216" stroke-width="5" stroke-linejoin="round"/><path d="M-46-70q10 16 4 34M-6-78q10 18 4 38M36-74q10 16 4 34" fill="none" stroke="#fbe0b0" stroke-width="9" stroke-linecap="round"/></g>',
-    "鸡蛋": '<g><ellipse cy="2" rx="118" ry="24" fill="#d9ece3"/><path d="M-96-14c4-26 40-24 58-26s46 2 44 20-26 18-52 20-54 8-50-14z" fill="#fff" stroke="#2d1216" stroke-width="4"/><ellipse cx="-44" cy="-24" rx="19" ry="12" fill="#ffb52e"/><path d="M4-8c2-24 36-26 54-26s42 6 38 22-24 16-46 18S0 12 4-8z" fill="#fff" stroke="#2d1216" stroke-width="4"/><ellipse cx="50" cy="-18" rx="19" ry="12" fill="#ffb52e"/></g>',
-    "饺子": '<g><ellipse cy="0" rx="128" ry="28" fill="#d9ece3"/>' + [[-66, -14], [0, -10], [66, -14], [-34, -42], [34, -42]].map(([x, y]) => `<g transform="translate(${x} ${y})"><path d="M-40 6C-36-34 36-34 40 6 22 18-22 18-40 6z" fill="#fff6e4" stroke="#2d1216" stroke-width="4"/><path d="M-26-10q4 8 2 14M-8-17q4 10 2 16M10-17q4 10 2 16M26-10q2 8 0 12" fill="none" stroke="#c9ad7c" stroke-width="4" stroke-linecap="round"/></g>`).join("") + "</g>",
-  };
-  U.icon = (k) => `<svg class="fd" viewBox="-135 -170 270 200" aria-hidden="true">${U.food[k]}</svg>`;
-  U.tray = (d, f) => `<svg class="tray" viewBox="0 0 640 300" aria-hidden="true"><path d="M30 232h580l-34 48H64z" fill="#c98d4f"/><path d="M14 214h612v24H14z" rx="12" fill="#e0a766"/><g transform="translate(180 214)">${U.food[M.drink[d][0]]}</g><g transform="translate(430 212)">${U.food[M.food[f][0]]}</g></svg>`;
+  const F = { "茶": "w-cha", "牛奶": "w-bei", "热水": "look-3", "面包": "w-mianbao", "鸡蛋": "w-jidan", "饺子": "look-4" };
+  U.icon = (k) => PCA_PIC(F[k], 270, 200, { cls: "fd" });
+  U.tray = (d, f) => PCA_PICS([F[M.drink[d][0]], F[M.food[f][0]]], 640, 300, { cls: "tray" });
 })();

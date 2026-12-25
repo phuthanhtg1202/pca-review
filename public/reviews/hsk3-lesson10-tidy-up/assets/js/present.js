@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "xiaoxue", endImage: "assets/img/hero.webp", endSay: "都放好了！",
-  badge: '<svg class="flower" viewBox="0 0 60 34" aria-hidden="true"><path class="o" d="M2 9h40v16H2z"/><path class="l" d="M42 9l16 8-16 8z"/><path class="t" d="M52 14l6 3-6 3z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "这个方法真好！", title: "Hỏi cách học", say: "这个方法真好！" }, 2: { zh: "你考得怎么样？", title: "Sau giờ thi", say: "你考得怎么样？" }, 3: { zh: "我终于懂了！", title: "Lên hỏi cô Lý", say: "我终于懂了！" }, 4: { zh: "你最近忙不忙？", title: "Thư gửi chị Gia Nguyệt", say: "你最近忙不忙？" }, big: { zh: "都放好了！", title: "Ôn cả bài", sub: "Ôn cả bài 10", say: "都放好了！" } },
   plan: { 1: [["把书放在桌子上", "Đặt đồ ở đâu"], ["在学习上", "Về mặt nào, nhờ điều gì"], ["把书还给我", "Đưa đồ cho ai"], ["家月姐姐：", "Đọc một lá thư"]] },
   warm: { 1: [["assets/img/w-bangongshi.webp", "办公室", "văn phòng"], ["assets/img/w-heiban.webp", "黑板", "bảng đen"], ["assets/img/w-shuxue.webp", "数学", "môn toán"], ["assets/img/w-zuoye.webp", "作业", "bài tập"], ["assets/img/w-lishi.webp", "历史", "lịch sử"], ["assets/img/w-fuxi.webp", "复习", "ôn bài"]] },

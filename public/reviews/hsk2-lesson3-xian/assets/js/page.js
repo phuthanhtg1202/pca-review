@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 3: verbs are clay soldiers. Pick a verb, then a form; the twin steps out beside it. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $, $$ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const HEAD = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M8 24Q6 6 24 6q3-7 9-4 4 3 0 8 9 5 7 16-2 18-16 20Q10 44 8 24z"/><path class="p" d="M12 24q2-9 12-9t12 9q-1 14-12 17-11-3-12-17z"/><path d="M17 25h4M27 25h4M20 34q4-3 8 0" stroke="#2a120a" stroke-width="2.500" fill="none" stroke-linecap="round"/></svg>';
+  const HEAD = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   /* one army machine, used on the landing and in lesson 2 */
   const machine = (box) => { let v = 1, f = 2;
     const draw = (say) => { const V = U.verbs[v], F = V[2][f]; box.querySelector(".ar-v").innerHTML = U.verbs.map((x, i) => `<button type="button" data-verb="${i}" aria-pressed="${i === v}">${zh(x[0])}<small>${esc(x[1])}</small></button>`).join(""); box.querySelector(".ar-f").innerHTML = V[2].map((x, i) => `<button type="button" data-form="${i}" aria-pressed="${i === f}">${zh(x[0].replaceAll(" ", ""))}</button>`).join(""); box.querySelector(".ar-s").innerHTML = U.army(F[0]); box.querySelector(".ar-l").innerHTML = `<button type="button" data-say="${F[1]}">${zh(F[1])}</button><p>${esc(F[2])}</p>`; if (say) K.say(F[1]); };

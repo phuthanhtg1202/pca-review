@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "liwen", endImage: "assets/img/hero.webp", endSay: "越来越快！",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M8 6h32q6 0 6 6v24q0 6-6 6H8q-6 0-6-6V12q0-6 6-6z"/><path class="p" d="M6 32q18-10 36 0v2q0 4-4 4H10q-4 0-4-4z"/><circle class="c" cx="32" cy="17" r="5"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "该买票了！", title: "Mua vé đi Thượng Hải", say: "该买票了！" }, 2: { zh: "小心点儿！", title: "Đi nhầm đường", say: "小心点儿！" }, 3: { zh: "别分开！", title: "Vào ga", say: "别分开！" }, 4: { zh: "又安静又舒服！", title: "Kể chuyện chuyến đi", say: "又安静又舒服！" }, big: { zh: "越来越快！", title: "Ôn cả bài", sub: "Ôn cả bài 6", say: "越来越快！" } },
   plan: { 1: [["该买票了", "Nói đến lúc phải làm gì"], ["如果……就……", "Nói nếu … thì …"], ["人越来越多", "Càng lúc càng …"], ["又安静又舒服", "Nghe kể chuyến đi tàu"]] },
   warm: { 1: [["assets/img/w-gaotie.webp", "高铁", "tàu cao tốc"], ["assets/img/w-jianpiao.webp", "检票", "soát vé"], ["assets/img/w-erji.webp", "耳机", "tai nghe"], ["assets/img/w-lukou.webp", "路口", "ngã tư"], ["assets/img/w-honglvdeng.webp", "红绿灯", "đèn giao thông"], ["assets/img/w-shafa.webp", "沙发", "ghế sofa"]] },

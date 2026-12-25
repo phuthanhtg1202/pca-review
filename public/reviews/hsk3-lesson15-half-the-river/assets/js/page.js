@@ -1,7 +1,7 @@
 /* HSK 3 Lesson 15: a page in two halves with one long river. Tap a place: the boat floats there and the people tell their opinion */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id), Y = [.12, .2, .43, .51, .74, .82];
-  const STONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M4 24C3 12 12 6 22 6s15 8 14 17-8 13-17 12S5 33 4 24z"/><path class="l" d="M11 20q4-7 11-8" stroke-width="3.500" stroke-linecap="round"/></svg>';
+  const STONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const river = (box) => { const bs = [...box.querySelectorAll("[data-pl]")], boat = $(".bo", box), wet = $(".wet", box); let at = .16, raf = 0;
     const put = (y) => { at = y; boat.style.top = `${y * 100}%`; boat.style.left = `${U.rx(y)}%`; wet.style.clipPath = `inset(0 0 ${100 - y * 100}% 0)`; };
     const go = (to) => { cancelAnimationFrame(raf); if (matchMedia("(prefers-reduced-motion: reduce)").matches) return put(to); const from = at, t0 = performance.now(), d = 500 + Math.abs(to - from) * 1500; const f = (t) => { const k = Math.min(1, (t - t0) / d), e = k * k * (3 - 2 * k); put(from + (to - from) * e); if (k < 1) raf = requestAnimationFrame(f); }; raf = requestAnimationFrame(f); };
@@ -9,7 +9,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-pl]"); if (!b) return; const i = +b.dataset.pl; bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); go(Y[i]); tell(U.view(U.places[i]), U.places[i][3]); K.say(U.view(U.places[i])); });
     put(.16); tell("你想去哪儿？", "Bạn muốn đi đâu?"); };
   const panel = `<div class="hr-s" aria-live="polite"></div>`;
-  const map = `<div class="hr-m" role="group" aria-label="Những nơi bên sông">${U.river(75)}<div class="wet">${U.river(75)}</div>${U.places.map((p, i) => `<button type="button" class="pl pl-${i % 2}" style="top:${Y[i] * 100}%" data-pl="${i}" aria-pressed="false">${U.spot(p[4])}<b>${zh(p[0])}</b></button>`).join("")}<span class="bo">${U.boat}</span></div>`;
+  const map = `<div class="hr-m" role="group" aria-label="Những nơi bên sông">${U.river(75)}<div class="wet">${U.river(75)}</div>${U.places.map((p, i) => `<button type="button" class="pl pl-${i % 2}" style="top:${Y[i] * 100}%" data-pl="${i}" aria-pressed="false">${U.spot(p[4])}<b>${zh(p[0])}</b></button>`).join("")}<span class="bo">${U.boat()}</span></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi bước qua sáu hòn đá sang bờ bên kia."] },

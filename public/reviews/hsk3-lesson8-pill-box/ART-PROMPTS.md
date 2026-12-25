@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 8: 今天我出院了
 
-37 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+40 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -300,4 +300,28 @@ Mưa mãi không dứt. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A boy with a football looks sadly at rain on a window. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank.
+```
+
+## `d-yao0.webp` (1000 × 1000)
+
+Thuốc đỏ. Dùng cho: Hộp thuốc ở trang mở đầu và trình chiếu.
+
+```text
+Two round red tablets, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank.
+```
+
+## `d-yao1.webp` (1000 × 1000)
+
+Thuốc trắng. Dùng cho: Hộp thuốc ở trang mở đầu và trình chiếu.
+
+```text
+Two white oval tablets, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank.
+```
+
+## `d-yao2.webp` (1000 × 1000)
+
+Thuốc vàng. Dùng cho: Hộp thuốc ở trang mở đầu và trình chiếu.
+
+```text
+Two yellow capsules, seen from above, very close, plain white background. Gentle modern illustration with rounded shapes, thin ink-blue outlines and soft watercolour washes, plenty of clean light, calm hospital and home scenes. Palette led by eucalyptus #d9ebe2, ink blue #143642 and brick red #b3402a with touches of honey yellow and lilac, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; medicine boxes, charts and screens stay blank.
 ```

@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 14: 一个人过年多没意思啊
 
-21 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+29 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -173,4 +173,68 @@ Cả nhà đứng trước nhà. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A family of four stands in front of a big house with a garage and a lawn. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-louxia.webp` (1200 × 900)
+
+Một người đứng dưới nhà. Dùng cho: Trang mở đầu và trình chiếu: 楼下站着一个人.
+
+```text
+Evening, seen from a window above: one man in a dark coat stands alone in front of an apartment building under a street lamp. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-shouli.webp` (1200 × 900)
+
+Tay cầm một chiếc túi. Dùng cho: Trang mở đầu và trình chiếu: 手里拿着一个包.
+
+```text
+A man in a dark coat holds a black bag in his hand, the bag is close to the viewer. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-loushang.webp` (1200 × 900)
+
+Gia đình ở tầng trên. Dùng cho: Trang mở đầu và trình chiếu: 楼上住着一家中国人.
+
+```text
+Seen from the street: behind a warm lit window on the upper floor a Chinese family of three stands and smiles, red lanterns at the window. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-yizi.webp` (1200 × 900)
+
+Bé gái ngồi trên ghế. Dùng cho: Trang mở đầu và trình chiếu: 椅子上坐着一个女孩儿.
+
+```text
+A small girl with two hair buns and a red jacket sits on a wooden chair and swings her feet. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-shanglai.webp` (1200 × 900)
+
+Chạy lên chỗ mình. Dùng cho: Lên hay xuống: 跑上来.
+
+```text
+Seen from the top of the stairs: the girl runs up towards the viewer, face to us. The same small girl with two hair buns and a red jacket in all four pictures, on the stairs inside a house. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-shangqu.webp` (1200 × 900)
+
+Chạy lên, xa mình. Dùng cho: Lên hay xuống: 跑上去.
+
+```text
+Seen from the bottom of the stairs: the girl runs up away from the viewer, her back to us. The same small girl with two hair buns and a red jacket in all four pictures, on the stairs inside a house. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-xialai.webp` (1200 × 900)
+
+Chạy xuống chỗ mình. Dùng cho: Lên hay xuống: 跑下来.
+
+```text
+Seen from the bottom of the stairs: the girl runs down towards the viewer, face to us. The same small girl with two hair buns and a red jacket in all four pictures, on the stairs inside a house. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
+```
+
+## `d-xiaqu.webp` (1200 × 900)
+
+Chạy xuống, xa mình. Dùng cho: Lên hay xuống: 跑下去.
+
+```text
+Seen from the top of the stairs: the girl runs down away from the viewer, her back to us. The same small girl with two hair buns and a red jacket in all four pictures, on the stairs inside a house. Contemporary Chinese folk woodblock print (nianhua feeling, modern faces): bold dark-red key lines, flat slightly misregistered inks, visible paper texture, rounded friendly figures. Palette led by festival red #b01812, gold #ffd060 and warm cream #fff0e6 with touches of teal and pink, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; red banners, cards and books stay blank or carry only patterns.
 ```

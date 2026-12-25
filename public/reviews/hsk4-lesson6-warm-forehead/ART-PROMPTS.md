@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 6: 我陪你去看病
 
-48 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+53 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -388,4 +388,44 @@ Có bạn bên cạnh. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Two friends sit side by side on hospital chairs, one holds the other's hand. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
+```
+
+## `d-bing0.webp` (1000 × 1000)
+
+Buổi sáng sốt cao. Dùng cho: Một ngày bị ốm: 早上 39.5.
+
+```text
+Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) lies in bed with very red cheeks and coughs into a hand. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
+```
+
+## `d-bing1.webp` (1000 × 1000)
+
+Buổi trưa ở bệnh viện. Dùng cho: Một ngày bị ốm: 中午 39.1.
+
+```text
+Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sits in a hospital waiting hall with a scarf, red cheeks and tired eyes. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
+```
+
+## `d-bing2.webp` (1000 × 1000)
+
+Buổi chiều uống thuốc. Dùng cho: Một ngày bị ốm: 下午 38.6.
+
+```text
+Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) takes a pill with a glass of water at home, cheeks a little red. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
+```
+
+## `d-bing3.webp` (1000 × 1000)
+
+Buổi tối ra mồ hôi. Dùng cho: Một ngày bị ốm: 晚上 37.8.
+
+```text
+Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sleeps in bed, drops of sweat on the forehead, a calm face. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
+```
+
+## `d-bing4.webp` (1000 × 1000)
+
+Hôm sau khoẻ rồi. Dùng cho: Một ngày bị ốm: 第二天 36.6.
+
+```text
+Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sits up in bed in morning light, smiles and stretches the arms. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.
 ```

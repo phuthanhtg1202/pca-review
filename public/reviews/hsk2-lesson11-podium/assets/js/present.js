@@ -6,7 +6,7 @@
    复习    spin the wheel, matching, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp",
-  badge: '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><path class="o" d="M3 46V28h14V14h14v18h14v14z"/><path class="p" d="M24 0l4 8 9 1-6 6 1 9-8-4-8 4 1-9-6-6 9-1z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "我头疼！", title: "Đau đầu, đi viện thôi", say: "我头疼！" }, 2: { zh: "下着雪！", title: "Lái xe trong tuyết", say: "下着雪！" }, 3: { zh: "我最喜欢！", title: "Món bạn thích nhất", say: "我最喜欢！" }, 4: { zh: "去药店吧！", title: "Nhật ký ngày ốm", say: "去药店吧！" }, big: { zh: "快请进！", title: "Khách đến, ôn cả bài", sub: "Ôn cả bài 11", say: "快请进！" } },
   plan: { 1: [["我头疼！", "Nói mình không khỏe"], ["下着雪！", "Tả thứ đang diễn ra, đang giữ nguyên"], ["我最喜欢！", "Nói thứ mình thích nhất"], ["去药店吧！", "Đọc nhật ký ngày ốm"]] },
   warm: { 1: [["assets/img/w-teng.webp", "疼", "đau"], ["assets/img/w-yao.webp", "药", "thuốc"], ["assets/img/w-yaodian.webp", "药店", "hiệu thuốc"], ["assets/img/w-lushang.webp", "路上", "trên đường"]] },

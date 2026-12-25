@@ -340,6 +340,36 @@
    "vi": "Ngồi bên sông",
    "use": "Nhìn hình nói câu",
    "p": "Two friends sit on a river bank and watch ducks."
+  },
+  {
+   "n": "d-laojie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phố cổ",
+   "use": "Bản đồ bên sông: 老街",
+   "p": "An old Chinese street with grey tiled roofs, red lanterns and small shops."
+  },
+  {
+   "n": "d-daxue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trường đại học",
+   "use": "Bản đồ bên sông: 大学",
+   "p": "A university gate with wide steps, trees and students with bags."
+  },
+  {
+   "n": "d-chuan",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Con thuyền",
+   "use": "Bản đồ bên sông",
+   "p": "A small wooden boat on calm water seen from slightly above, the boat in the middle, only water around it."
   }
  ]
 }

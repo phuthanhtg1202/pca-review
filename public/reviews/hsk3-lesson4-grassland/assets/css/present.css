@@ -4,3 +4,7 @@
 li.is-b:not(.is-hid) .bub { background: var(--pale-d); color: var(--ink); } li.is-b:not(.is-hid) .bub :is(rt, .zh, ruby) { color: var(--ink); }
 .s-night { position: relative; background: #0f3d4c; color: #fff; padding: 0 !important; max-width: none !important; } .s-night .v { position: absolute; inset: 0; } .yv { width: 100%; height: 100%; display: block; } .is-away { display: none; } .s-night .t { position: absolute; inset: 5vh 24vw auto 5vw; text-align: left; } .s-night .z { font-size: calc(11 * var(--u)); line-height: 1.500; } .s-night .z rt { color: #ffe07a; } .s-night .vi { font-size: calc(5 * var(--u)); color: #fff; } .s-night .vi rt { color: #ffe07a; } .s-night .m { translate: 330px -4px; }
 .flower .o { fill: #fff; stroke: var(--ink); stroke-width: 1.500; } .flower .p { fill: #3b2b25; }
+.m.is-away, .a.is-away { translate: none; opacity: .13; } .s-night .m { translate: none; }
+.s-night .t { inset: 3vh 5vw auto 5vw; }
+.s-night .z { font-size: calc(8 * var(--u)); white-space: nowrap; }
+.s-night .vi { font-size: calc(4.4 * var(--u)); }

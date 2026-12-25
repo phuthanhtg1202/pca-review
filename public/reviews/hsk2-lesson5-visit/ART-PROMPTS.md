@@ -1,6 +1,6 @@
 # Picture prompts: HSK 2, Bài 5: 第一次去中国朋友家
 
-27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Bài này có thêm ông Lưu (刘爷爷).
@@ -221,4 +221,28 @@ Lấy táo trong tủ lạnh. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young woman takes a red apple out of an open fridge full of fruit. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank.
+```
+
+## `d-chuqu.webp` (1200 × 900)
+
+Ở trong nhà, bảo bạn ra ngoài. Dùng cho: Trang mở đầu và trình chiếu: 你出去吧.
+
+```text
+Seen from inside a living room: a boy points to the open front door, his friend walks out through it into the bright yard, seen from behind. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank.
+```
+
+## `d-chulai.webp` (1200 × 900)
+
+Ở ngoài sân, gọi bạn ra. Dùng cho: Trang mở đầu và trình chiếu: 你出来吧.
+
+```text
+Seen from the yard: a girl stands outside in the sun and waves, her friend comes out of the front door towards her. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank.
+```
+
+## `d-jinqu.webp` (1200 × 900)
+
+Ở ngoài sân, bảo bạn vào. Dùng cho: Trang mở đầu và trình chiếu: 你进去吧.
+
+```text
+Seen from the yard: a girl stands outside and points to the open front door, her friend walks into the house, seen from behind. Cosy picture-book gouache: rounded shapes, dry-brush texture, warm lamplight inside and clear sky outside, homely details, expressive original characters. Palette led by leaf green #2f6b24, peach #ffb48f and sky #bfe4f7, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; clocks have hands only, signs and screens stay blank.
 ```

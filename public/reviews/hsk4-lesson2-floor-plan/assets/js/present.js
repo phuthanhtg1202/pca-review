@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "jiayue", endImage: "assets/img/hero.webp", endSay: "欢迎来我的新家！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M5 22v-7a6 6 0 0 1 6-6h18a6 6 0 0 1 6 6v7z"/><path class="l" d="M2 19a5 5 0 0 1 9 3v4h18v-4a5 5 0 0 1 9 3v9H2z"/><path class="t" d="M6 34h5v4H6zM29 34h5v4h-5z"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "请进！", title: "Đi xem nhà", say: "请进！" }, 2: { zh: "环境真不错！", title: "Xem quanh khu nhà", say: "环境真不错！" }, 3: { zh: "我搬家了！", title: "Nhật ký dọn nhà", say: "我搬家了！" }, 4: { zh: "租房还是买房？", title: "Làm sao thuê được nhà vừa ý", say: "租房还是买房？" }, big: { zh: "欢迎来我的新家！", title: "Ôn cả bài", sub: "Ôn cả bài 2", say: "欢迎来我的新家！" } },
   plan: { 1: [["告诉我就是了", "Cứ … là được"], ["很小，不过很亮", "…, có điều …"], ["并告诉我怎么用", "Và còn …"], ["由于……，所以……", "Do … nên …"]] },
   warm: { 1: [["assets/img/w-biye.webp", "毕业", "tốt nghiệp"], ["assets/img/w-shoushi.webp", "收拾", "dọn dẹp"], ["assets/img/w-keting.webp", "客厅", "phòng khách"], ["assets/img/w-chufang.webp", "厨房", "nhà bếp"], ["assets/img/w-jiage.webp", "价格", "giá cả"], ["assets/img/w-zhong.webp", "种", "trồng"]] },

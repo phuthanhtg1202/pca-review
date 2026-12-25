@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 6: 高铁上还可以点外卖
 
-35 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+38 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -284,4 +284,28 @@ A young man with a backpack waves goodbye to friends in a station hall. Clean co
 
 ```text
 A steaming takeaway bowl and chopsticks on a train tray table. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank.
+```
+
+## `d-kuai.webp` (1600 × 900)
+
+Tàu đỗ, tàu chạy, tàu lao vút. Dùng cho: Khoang tàu: trang cắt ba phần, từ ít đến nhiều.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a white high-speed train front standing still at a platform; the same train front moving; the same train front rushing with streaks of speed. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank.
+```
+
+## `d-ren.webp` (1600 × 900)
+
+Toa vắng, toa có người, toa chật. Dùng cho: Khoang tàu: trang cắt ba phần, từ ít đến nhiều.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: one passenger alone in a row of train seats; three passengers in the seats; a crowd of passengers sitting and standing close together. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank.
+```
+
+## `d-tianqi.webp` (1600 × 900)
+
+Lạnh, mát, nóng. Dùng cho: Khoang tàu: trang cắt ba phần, từ ít đến nhiều.
+
+```text
+One wide picture with three things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into three equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a girl in a thick coat and scarf shivers in the snow; the same girl in a light sweater under a soft sky; the same girl in a T-shirt with a fan under a strong sun. One plain light background behind all of them. Clean contemporary vector illustration with thin, even dark-slate outlines and flat colour, wide airy compositions, a sense of smooth travel. Palette led by raspberry #c2185b, clear aqua #7fd3e8, slate #26323d, cool white and a little yellow #ffc23d, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets, trains and signs stay blank.
 ```

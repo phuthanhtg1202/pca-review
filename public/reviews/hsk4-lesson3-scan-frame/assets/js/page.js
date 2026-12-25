@@ -1,7 +1,7 @@
 /* HSK 4 Lesson 3: a table of everyday things. Tap one: the scan frame glides there, a line sweeps, the phone reads a sentence */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PHONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="10" y="2" width="20" height="36" rx="4"/><rect class="l" x="13" y="6" width="14" height="25"/><path class="t" d="M16 18l3 4 6-8" fill="none"/></svg>';
+  const PHONE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const table = (box) => { const f = $(".sf-t", box), bs = [...f.querySelectorAll("[data-thing]")], q = $(".qr", f);
     const tell = (z, v) => { $(".sf-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const put = (b) => { q.style.cssText = `left:${b.offsetLeft}px;top:${b.offsetTop}px;width:${b.offsetWidth}px;height:${b.offsetHeight}px`; };
@@ -9,7 +9,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     f.addEventListener("click", (e) => { const b = e.target.closest("[data-thing]"); if (!b) return; at = +b.dataset.thing; bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); put(b); q.classList.remove("is-scan"); void q.offsetWidth; q.classList.add("is-scan"); const r = U.things[at]; tell(r[1], r[2]); K.say(r[1]); });
     new ResizeObserver(() => put(bs[at])).observe(f); put(bs[0]);
     tell("手机扫一下！", "Chạm vào một món đồ để quét nhé!"); };
-  const desk = `<div class="sf-t" role="group" aria-label="Sáu món đồ trên bàn">${U.things.map((r, i) => `<button type="button" data-thing="${i}" aria-pressed="false"><svg viewBox="0 0 260 220" aria-hidden="true">${U.thing[i]}</svg><b>${zh(r[0])}</b></button>`).join("")}${U.frame}</div>`, panel = `<div class="sf-s" aria-live="polite"></div>`;
+  const desk = `<div class="sf-t" role="group" aria-label="Sáu món đồ trên bàn">${U.things.map((r, i) => `<button type="button" data-thing="${i}" aria-pressed="false">${U.thing(i)}<b>${zh(r[0])}</b></button>`).join("")}${U.frame}</div>`, panel = `<div class="sf-s" aria-live="polite"></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi quét đủ sáu mã."] },

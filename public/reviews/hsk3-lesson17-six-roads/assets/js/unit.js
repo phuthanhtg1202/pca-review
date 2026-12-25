@@ -237,15 +237,6 @@
   const U = window.PCA_UNIT;
   U.onlySay = (t) => `只有${t[0]}，${t[1]}才${t[2]}。`;
   U.extraSay = [...U.roads.map((r) => r[1]), ...U.isnt.map((r) => r[0]), ...U.isnt.map((r) => r[1]), ...U.only.map(U.onlySay), "你想向哪边走？", "别再向前走了！", "怎么总看见你？", "去哪个国家？", "以后想做什么？", "我要多向你学习！"];
-  /* six signs, 100 x 100 */
-  const N = "#33180a", R = "#e23a2e", Y = "#ffe45c", W = "#ffffff", B = "#2f7fb8", G = "#2f9a5f";
-  const I = {
-    heart: `<circle cx="38" cy="22" r="15" fill="${N}"/><path d="M14 92V62q0-22 24-22t24 22v30z" fill="${R}"/><path d="M62 58l24-14" stroke="${R}" stroke-width="12" stroke-linecap="round"/><path d="M80 82V66q0-8 8-8t8 8v16z" fill="${B}"/><circle cx="88" cy="50" r="8" fill="${N}"/>`,
-    board: `<path d="M6 14h88v56H6z" fill="${G}" stroke="${N}" stroke-width="6"/><path d="M20 34h40M20 48h26" stroke="${W}" stroke-width="6" stroke-linecap="round"/><path d="M28 70L18 94M72 70l10 24" stroke="${N}" stroke-width="7"/>`,
-    flag: `<path d="M26 6v88" stroke="${N}" stroke-width="8" stroke-linecap="round"/><path d="M30 10h56L72 30l14 20H30z" fill="${R}"/><path d="M8 94h44" stroke="${N}" stroke-width="8" stroke-linecap="round"/>`,
-    star: `<path d="M30 6h40L58 40H42z" fill="${B}"/><circle cx="50" cy="64" r="30" fill="${Y}" stroke="${N}" stroke-width="5"/><path d="M50 44l6 13 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="${R}"/>`,
-    books: `<path d="M8 72h78v20H8z" fill="${B}"/><path d="M16 50h70v20H16z" fill="${R}"/><path d="M10 28h72v20H10z" fill="${G}"/><path d="M20 38h22M26 60h22M18 82h22" stroke="${W}" stroke-width="6"/>`,
-    eye: `<path d="M4 52q46-54 92 0-46 54-92 0z" fill="${W}" stroke="${N}" stroke-width="6"/><circle cx="60" cy="52" r="19" fill="${B}"/><circle cx="64" cy="52" r="9" fill="${N}"/>` };
-  U.sign = (k) => `<svg class="sg" viewBox="0 0 100 100" aria-hidden="true">${I[k]}</svg>`;
-  U.arrow = `<svg class="aw" viewBox="0 0 100 260" aria-hidden="true"><path d="M50 4l46 78H70v172q0 4-4 4H34q-4 0-4-4V82H4z" fill="${W}" stroke="${N}" stroke-width="7" stroke-linejoin="round"/></svg>`;
+  U.sign = (k) => PCA_PIC({ heart: "d-pao", board: "d-qingjia", flag: "w-xiang", star: "d-xuexi", books: "d-jie", eye: "d-kan" }[k], 100, 100, { cls: "sg" });
+  U.arrow = `<svg class="aw" viewBox="0 0 100 260" aria-hidden="true"><path d="M50 4l46 78H70v172q0 4-4 4H34q-4 0-4-4V82H4z" fill="#ffffff" stroke="#33180a" stroke-width="7" stroke-linejoin="round"/></svg>`;
 })();

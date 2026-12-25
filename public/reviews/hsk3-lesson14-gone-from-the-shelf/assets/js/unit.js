@@ -225,14 +225,5 @@
   const U = window.PCA_UNIT;
   U.goneSay = (g) => `${g[0]}被${g[1]}${g[2]}。`; U.stepSay = (t) => `先${t[0]}，然后${t[1]}。`; U.calmSay = (t) => `${t[1]}什么啊，${t[2]}`;
   U.extraSay = [...U.gone.map(U.goneSay), ...U.gone.map((g) => `${g[0]}呢？`), ...U.steps.map(U.stepSay), ...U.calm.map((t) => t[0]), ...U.calm.map(U.calmSay), "东西都在。", "书呢？", "我的卡不见了！", "我有些紧张……", "新年快乐！", "我相信你！"];
-  /* six things on the shelf, 120 x 120, standing on y = 116 */
-  const D = "#3a0f20", P = "#ffc9a3", B = "#2f55d4", W = "#ffffff", R = "#e8505b", G = "#2e9e7a", Y = "#ffd35c";
-  const I = {
-    dict: `<path d="M22 14h66q10 0 10 10v92H30q-10 0-10-10V20q0-6 2-6z" fill="${B}"/><path d="M30 98h68v18H30q-9 0-9-9t9-9z" fill="${W}"/><path d="M30 107h66" stroke="${P}" stroke-width="3"/><rect x="40" y="32" width="40" height="22" rx="3" fill="${Y}"/>`,
-    fruit: `<circle cx="42" cy="66" r="24" fill="${R}"/><circle cx="80" cy="66" r="24" fill="#f28c28"/><circle cx="60" cy="44" r="22" fill="${G}"/><path d="M60 24q2-12 12-14" stroke="${D}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M12 74h96q-4 42-48 42T12 74z" fill="${W}"/><path d="M14 88h92" stroke="${B}" stroke-width="5"/>`,
-    bike: `<circle cx="28" cy="90" r="23" fill="none" stroke="${W}" stroke-width="7"/><circle cx="92" cy="90" r="23" fill="none" stroke="${W}" stroke-width="7"/><path d="M28 90l18-36h34l12 36M46 54l16 36h-34M62 90l18-36-5-14h12M46 54l-5-12M32 42h18" fill="none" stroke="${Y}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`,
-    cup: `<path d="M22 50h66v36q0 30-33 30T22 86z" fill="${W}"/><path d="M88 60q20 0 18 16T86 92" fill="none" stroke="${W}" stroke-width="8"/><path d="M28 50h54v8H28z" fill="#8a4a24"/><path d="M42 38q-8-10 0-20M66 38q-8-10 0-20" fill="none" stroke="${P}" stroke-width="6" stroke-linecap="round"/><path d="M22 78h66" stroke="${R}" stroke-width="7"/>`,
-    cam: `<path d="M10 42h100v74H10zM38 28h44l8 14H30z" fill="${D}"/><path d="M10 58h100v14H10z" fill="${R}"/><circle cx="60" cy="78" r="27" fill="${W}"/><circle cx="60" cy="78" r="18" fill="${B}"/><circle cx="54" cy="72" r="6" fill="${W}"/><circle cx="98" cy="50" r="5" fill="${Y}"/>`,
-    umb: `<path d="M8 66q4-50 52-54 48 4 52 54-9-10-18 0-8-10-17 0-8-10-17 0-8-10-17 0-9-10-17 0-9-10-18 0z" fill="${Y}"/><path d="M60 12q-26 18-17 54M60 12q26 18 17 54" stroke="${D}" stroke-width="3" fill="none" opacity=".5"/><path d="M60 60v42q0 13 12 13t12-12" fill="none" stroke="${W}" stroke-width="7" stroke-linecap="round"/>` };
-  U.thing = (k) => `<svg class="th" viewBox="0 0 120 120" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${I[k]}</svg>`;
+  U.thing = (k) => PCA_PIC({ dict: "w-cidian", fruit: "d-shuiguo", bike: "d-che", cup: "d-kafei", cam: "d-xiangji", umb: "d-san" }[k], 120, 120, { cls: "th", attr: 'preserveAspectRatio="xMidYMax meet"' });
 })();

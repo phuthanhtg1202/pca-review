@@ -1,0 +1,602 @@
+{
+ "unit": "hsk4-lesson10-north-south",
+ "title": "HSK 4A, Bài 10: 南方不懂北方的冷",
+ "paper": "#dcecf4",
+ "ink": "#0a2440",
+ "style": "Clear colour-pencil and watercolour illustration with crisp light, wide open spaces and fresh air, simple big shapes. Palette led by winter blue #12406b, ice #bfe0f3, warm orange #ff9466, leaf green and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, screens and posters stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bạn bè giữa trời tuyết",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{TIAN} in a big padded coat and fur hat laughs in falling snow in front of a glowing ice castle at dusk, {WANG} and {JIAYUE} beside him in thick scarves."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chàng trai lạnh cóng",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "A young man in a thin shirt shivers on a snowy station square, his breath is white, people in thick coats look at him."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Kế hoạch nghỉ đông",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{WANG}, {TIAN} and {JIAYUE} in winter coats talk on a campus path with bare trees."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chợ hoa và phố tuyết",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "One wide view: on the left a sunny street full of flowers and palm trees, on the right a snowy square with an old round-roofed church, a train track joins them."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ngày môi trường ở trường",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{XIAOXUE} and classmates in a green school yard sort bottles, paper and leaves into three plain bins, bikes in a row behind them."
+  },
+  {
+   "n": "w-xiaohuozi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chàng trai nhiệt tình",
+   "use": "Từ 小伙子",
+   "p": "A cheerful young man carries a heavy suitcase up the stairs for an old woman."
+  },
+  {
+   "n": "w-qiwen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời nóng",
+   "use": "Từ 气温",
+   "p": "People with fans and sun hats walk on a hot street, the air shimmers."
+  },
+  {
+   "n": "w-dong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tay cóng đỏ",
+   "use": "Từ 冻, ngữ pháp",
+   "p": "A girl blows warm breath on her two red hands in the snow, close view."
+  },
+  {
+   "n": "w-houhui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hối hận",
+   "use": "Từ 后悔",
+   "p": "A boy soaked by rain under a small roof holds his head, a dry umbrella stands in a window behind him."
+  },
+  {
+   "n": "w-lingxia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dưới không độ",
+   "use": "Từ 零下",
+   "p": "Long icicles hang from a wooden roof, a frozen lake behind."
+  },
+  {
+   "n": "w-du",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba mươi lăm độ",
+   "use": "Từ 度",
+   "p": "A dog lies flat on cool stone in the strong sun beside a melting ice cream."
+  },
+  {
+   "n": "w-jiushi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tôi cũng nghĩ vậy",
+   "use": "Từ 就是",
+   "p": "Two women at a table, one points a finger up and nods strongly at the other."
+  },
+  {
+   "n": "w-wendu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dễ chịu trong phòng",
+   "use": "Từ 温度",
+   "p": "A man in a T-shirt reads in a warm room, snow falls outside the window."
+  },
+  {
+   "n": "w-chabie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bức ảnh",
+   "use": "Từ 差别",
+   "p": "A girl compares two almost equal photos of one tree, held side by side."
+  },
+  {
+   "n": "w-hou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quyển sách dày",
+   "use": "Từ 厚",
+   "p": "A boy lifts a very thick book with both arms."
+  },
+  {
+   "n": "w-hanjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghỉ đông về nhà",
+   "use": "Từ 寒假",
+   "p": "A student with a suitcase runs through snow to a house where parents wave."
+  },
+  {
+   "n": "w-nuanhuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời ấm lên rồi",
+   "use": "Từ 暖和",
+   "p": "A girl opens her coat under a blossoming tree in soft sun."
+  },
+  {
+   "n": "w-shoubuliao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không chịu nổi",
+   "use": "Từ 受不了",
+   "p": "A man wipes sweat and leans on an open fridge door."
+  },
+  {
+   "n": "w-zhiwu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều cây",
+   "use": "Từ 植物",
+   "p": "A sunny balcony full of green pot plants, a woman waters them."
+  },
+  {
+   "n": "w-diyu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dưới không độ",
+   "use": "Từ 低于",
+   "p": "A frozen puddle with thin cracks, a boot beside it."
+  },
+  {
+   "n": "w-sheshidu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nước sôi",
+   "use": "Từ 摄氏度",
+   "p": "A kettle on a stove boils strongly, white steam rises."
+  },
+  {
+   "n": "w-juban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hội thao",
+   "use": "Từ 举办",
+   "p": "Children run a race on a school track, coloured flags above."
+  },
+  {
+   "n": "w-gezhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đủ loại hoa quả",
+   "use": "Từ 各种, ngữ pháp",
+   "p": "A long fruit shelf with many kinds and colours of fruit."
+  },
+  {
+   "n": "w-gongli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba cây số",
+   "use": "Từ 公里",
+   "p": "A long straight road from a small house to a school far away, a boy on a bike."
+  },
+  {
+   "n": "w-qihou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không lạnh không nóng",
+   "use": "Từ 气候",
+   "p": "People drink tea outside beside a lake with green hills, light clothes."
+  },
+  {
+   "n": "w-fangyan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà nói tiếng quê",
+   "use": "Từ 方言",
+   "p": "An old woman tells a story with her hands to children in a village yard."
+  },
+  {
+   "n": "w-wuhui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hiểu lầm",
+   "use": "Từ 误会",
+   "p": "A woman turns away with crossed arms, a man behind her holds up both hands and explains."
+  },
+  {
+   "n": "w-er",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đông và hè",
+   "use": "Từ 而, ngữ pháp",
+   "p": "Two friends back to back, one with a scarf and a snowball, one with sunglasses and a swim ring."
+  },
+  {
+   "n": "w-ciwai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biết hai thứ tiếng",
+   "use": "Từ 此外",
+   "p": "A tour guide talks with two groups of visitors, one on each side."
+  },
+  {
+   "n": "w-putonghua",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nói rất tốt",
+   "use": "Từ 普通话",
+   "p": "A young man speaks into a microphone in a radio room."
+  },
+  {
+   "n": "w-jiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa đông dài",
+   "use": "Từ 较",
+   "p": "A small village deep in snow, a man digs a path to his door."
+  },
+  {
+   "n": "w-shiyong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trên máy bay",
+   "use": "Từ 使用",
+   "p": "A flight attendant kindly asks a passenger to put a phone away."
+  },
+  {
+   "n": "w-yinqi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gợi hứng thú",
+   "use": "Từ 引起",
+   "p": "A woman speaks at a table, everyone leans in with wide eyes."
+  },
+  {
+   "n": "w-langfei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lãng phí nước",
+   "use": "Từ 浪费",
+   "p": "A tap runs into an overflowing sink, a boy hurries to close it."
+  },
+  {
+   "n": "w-jieyue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiết kiệm nước",
+   "use": "Từ 节约",
+   "p": "A girl waters flowers with water from a bowl in which she washed vegetables."
+  },
+  {
+   "n": "w-laji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đừng vứt rác",
+   "use": "Từ 垃圾",
+   "p": "A boy picks up a bottle on a beach and carries a bag."
+  },
+  {
+   "n": "w-jujue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ chối",
+   "use": "Từ 拒绝",
+   "p": "A man with a heavy box shakes his head and lifts a hand at a friend who offers help."
+  },
+  {
+   "n": "w-qinai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mẹ yêu",
+   "use": "Từ 亲爱",
+   "p": "A small girl gives a handmade card to her mother."
+  },
+  {
+   "n": "w-zaici",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chào mừng trở lại",
+   "use": "Từ 再次, ngữ pháp",
+   "p": "A hotel porter opens the door and smiles at a returning guest."
+  },
+  {
+   "n": "w-kaizhan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoạt động đọc sách",
+   "use": "Từ 开展",
+   "p": "Pupils sit on grass in a circle, each with a book."
+  },
+  {
+   "n": "w-lvse",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi lại xanh",
+   "use": "Từ 绿色",
+   "p": "Three people ride bikes on a tree-lined lane."
+  },
+  {
+   "n": "w-huanbao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Túi vải",
+   "use": "Từ 环保",
+   "p": "A woman puts vegetables into a cloth bag at a market."
+  },
+  {
+   "n": "w-ziyuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nước quý",
+   "use": "Từ 资源",
+   "p": "Clear water of a mountain river runs into two cupped hands."
+  },
+  {
+   "n": "w-guang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ăn hết sạch",
+   "use": "Từ 光",
+   "p": "A family smiles behind a table with only empty clean plates."
+  },
+  {
+   "n": "w-fenlei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xếp sách theo loại",
+   "use": "Từ 分类",
+   "p": "A librarian puts books into three shelves by colour."
+  },
+  {
+   "n": "w-richang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thói quen hằng ngày",
+   "use": "Từ 日常",
+   "p": "A woman ties her running shoes at the door in the morning light."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoa mùa xuân",
+   "use": "Nhìn hình nói câu",
+   "p": "A branch with pink blossoms in front of a soft blue sky."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đổ thức ăn",
+   "use": "Nhìn hình nói câu",
+   "p": "Hands scrape good food from a plate into a bin."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gục đầu trên bàn",
+   "use": "Nhìn hình nói câu",
+   "p": "A boy lays his head in his arms on a desk with books and a lamp."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trường Thành mùa đông",
+   "use": "Nhìn hình nói câu",
+   "p": "Friends in thick coats on a snowy great stone wall over the hills."
+  },
+  {
+   "n": "d-nb0",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Quảng Châu 20 độ",
+   "use": "Tranh chuyến đi lên phía bắc ở trang mở đầu và trên slide. ",
+   "p": "A sunny flower market street in Guangzhou in January with palm trees and orange trees, people in T-shirts, a woman carries peach blossom branches. Very wide street view at eye level, the horizon at the same height as in the other four city pictures, people in the lower middle, calm open sky in the upper third."
+  },
+  {
+   "n": "d-nb1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Vũ Hán 10 độ",
+   "use": "Tranh chuyến đi lên phía bắc ở trang mở đầu và trên slide. ",
+   "p": "A long bridge and riverside path in Wuhan on a mild grey winter day, people in light jackets and one thin scarf. Very wide street view at eye level, the horizon at the same height as in the other four city pictures, people in the lower middle, calm open sky in the upper third."
+  },
+  {
+   "n": "d-nb2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bắc Kinh 0 độ",
+   "use": "Tranh chuyến đi lên phía bắc ở trang mở đầu và trên slide. ",
+   "p": "A grey-brick hutong lane in Beijing with red doors and bare trees, the first snow flakes fall, people in coats look up. Very wide street view at eye level, the horizon at the same height as in the other four city pictures, people in the lower middle, calm open sky in the upper third."
+  },
+  {
+   "n": "d-nb3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Thẩm Dương âm 10 độ",
+   "use": "Tranh chuyến đi lên phía bắc ở trang mở đầu và trên slide. ",
+   "p": "A city street in Shenyang with thick snow on roofs and parked bikes, people in padded coats, hats and gloves, white breath. Very wide street view at eye level, the horizon at the same height as in the other four city pictures, people in the lower middle, calm open sky in the upper third."
+  },
+  {
+   "n": "d-nb4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cáp Nhĩ Tân âm 20 độ",
+   "use": "Tranh chuyến đi lên phía bắc ở trang mở đầu và trên slide. ",
+   "p": "The snowy square in Harbin with the green domed old church and big ice sculptures, blue frosty air, a young man in too thin clothes shivers beside a man in a fur hat. Very wide street view at eye level, the horizon at the same height as in the other four city pictures, people in the lower middle, calm open sky in the upper third."
+  },
+  {
+   "n": "d-lv0",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tắt đèn khi ra ngoài",
+   "use": "Slide chọn 环保 hay 浪费",
+   "p": "A boy leaves a classroom and presses the light switch, the room behind him is dark and tidy."
+  },
+  {
+   "n": "d-lv1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bỏ thức ăn",
+   "use": "Slide chọn 环保 hay 浪费",
+   "p": "A half full plate of good food is pushed away toward a bin on a canteen table."
+  },
+  {
+   "n": "d-lv2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đạp xe đến trường",
+   "use": "Slide chọn 环保 hay 浪费",
+   "p": "A girl with a school bag rides a bike along a green lane."
+  },
+  {
+   "n": "d-lv3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bật đèn đi ngủ",
+   "use": "Slide chọn 环保 hay 浪费",
+   "p": "A man sleeps in bed while a ceiling lamp, a desk lamp and a television shine brightly."
+  }
+ ]
+}

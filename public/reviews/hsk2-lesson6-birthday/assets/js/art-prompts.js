@@ -228,5 +228,25 @@ window.PCA_ART = [
 "vi": "Nghỉ bên lò sưởi",
 "use": "Nhìn hình nói câu",
 "t": "A man with headphones rests on a sofa beside a fireplace, a book on his lap. Cheerful crayon and coloured-pencil children's illustration on smooth paper: visible waxy strokes, wobbly confident outlines, candlelight glow, expressive original characters. Palette led by party purple #5b2a86, candle yellow #ffd84d and lilac #e4d4fa, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; cakes and cards stay blank."
+},
+{
+"n": "d-dangao",
+"s": [
+1600,
+900
+],
+"vi": "Bốn cái bánh kem: đỏ, vàng, xanh lá, trắng",
+"use": "Trang trí chiếc bánh: trang cắt theo từng màu",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a round birthday cake with red icing and three candles; a round birthday cake with yellow icing and three candles; a round birthday cake with green icing and three candles; a round birthday cake with white icing and three candles. One plain light background behind all of them. The four cakes are the same cake in four colours. Cheerful crayon and coloured-pencil children's illustration on smooth paper: visible waxy strokes, wobbly confident outlines, candlelight glow, expressive original characters. Palette led by party purple #5b2a86, candle yellow #ffd84d and lilac #e4d4fa, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; cakes and cards stay blank."
+},
+{
+"n": "d-gao",
+"s": [
+1600,
+900
+],
+"vi": "Bốn cái bánh thật cao: đỏ, vàng, xanh lá, trắng",
+"use": "Trang trí chiếc bánh: trang cắt theo từng màu",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a very tall narrow birthday cake of four layers with red icing; a very tall narrow birthday cake of four layers with yellow icing; a very tall narrow birthday cake of four layers with green icing; a very tall narrow birthday cake of four layers with white icing. One plain light background behind all of them. The four cakes are the same cake in four colours. Cheerful crayon and coloured-pencil children's illustration on smooth paper: visible waxy strokes, wobbly confident outlines, candlelight glow, expressive original characters. Palette led by party purple #5b2a86, candle yellow #ffd84d and lilac #e4d4fa, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; cakes and cards stay blank."
 }
 ];

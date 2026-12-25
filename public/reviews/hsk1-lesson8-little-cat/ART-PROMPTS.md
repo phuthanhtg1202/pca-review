@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 8: 我爸爸也在医院工作
 
-32 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Bài này có thêm bác sĩ Hồ.
@@ -261,4 +261,36 @@ Mèo ngồi trên bàn cạnh hoa. Dùng cho: Nhìn hình nói câu.
 
 ```text
 The ginger kitten sits on a table beside a vase of sunflowers. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank.
+```
+
+## `cat-fangjian.webp` (1200 × 900)
+
+Mèo ngồi giữa phòng. Dùng cho: Trang mở đầu và trình chiếu: 房间里.
+
+```text
+A ginger cat, the same cat in every picture of this lesson, sits in the middle of a cosy bedroom floor on a round rug, bed and lamp behind. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank.
+```
+
+## `cat-qian.webp` (1200 × 900)
+
+Mèo trước hiệu sách. Dùng cho: Trang mở đầu và trình chiếu: 书店前.
+
+```text
+A ginger cat, the same cat in every picture of this lesson, sits on the pavement in front of a small bookshop with a big window full of books, blank sign. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank.
+```
+
+## `cat-li.webp` (1200 × 900)
+
+Mèo trong hiệu sách. Dùng cho: Trang mở đầu và trình chiếu: 书店里.
+
+```text
+A ginger cat, the same cat in every picture of this lesson, sits inside a bookshop between tall shelves of books, warm lamps. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank.
+```
+
+## `cat-hou.webp` (1200 × 900)
+
+Mèo sau hiệu sách. Dùng cho: Trang mở đầu và trình chiếu: 书店后.
+
+```text
+A ginger cat, the same cat in every picture of this lesson, peeks out from behind the back corner of a small bookshop building, a quiet back lane with bins and plants. Handmade miniature look, as if every scene were a doll's house built from felt, paper and wood and photographed close up with soft light and shallow depth of field, original character design. Palette led by plum #8c1d55, pink #fbe9f1, ginger #ffab57 and light blue #bfe0ee with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and book covers stay blank.
 ```

@@ -1,7 +1,7 @@
 /* HSK 2 Lesson 13: a blackboard. Pick a gift from the ledge, pick who gets it. */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const FLOWER = '<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><g class="o"><circle cx="24" cy="10" r="9"/><circle cx="37" cy="20" r="9"/><circle cx="32" cy="36" r="9"/><circle cx="16" cy="36" r="9"/><circle cx="11" cy="20" r="9"/></g><circle class="p" cx="24" cy="24" r="8"/></svg>';
+  const FLOWER = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const board = (box) => { let p = 0, g = 0; const draw = () => { const s = U.give(p, g);
       $(".bd-p", box).innerHTML = U.people.map((x, i) => `<button type="button" data-person="${i}" aria-pressed="${i === p}">${U.person(i)}${i === p ? U.gift(g) : ""}<b>${zh(x[0])}</b></button>`).join("");
       $(".bd-l", box).innerHTML = `<button type="button" data-say="${s[0]}">${zh(s[0])}</button><p>${esc(s[1])}</p>`;
@@ -16,7 +16,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
       bank: { time: "作业", zh: "作业", vi: "Câu hỏi", head: ["", "Bài tập về nhà", "{n} câu của cả bài. Ô xanh là câu đã làm đúng."] },
     },
     badge: FLOWER, walk: { zh: "新年快乐", vi: "Ngày học cuối năm" },
-    landing: () => `<div class="bd">${U.chalk}<div class="bd-b"><div class="bd-h"><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p><div class="row"><a class="${btn.a}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div><div class="bd-l" aria-live="polite"></div><div class="bd-p" role="group" aria-label="Tặng ai"></div></div><div class="bd-g" role="group" aria-label="Tặng gì"></div></div>`,
+    landing: () => `<div class="bd"><div class="bd-b"><div class="bd-h"><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p><div class="row"><a class="${btn.a}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div><div class="bd-l" aria-live="polite"></div><div class="bd-p" role="group" aria-label="Tặng ai"></div></div><div class="bd-g" role="group" aria-label="Tặng gì"></div></div>`,
     start: (root) => board($(".bd", root)),
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
     head: ({ img, title, text }) => `<header class="l-head"><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div><img src="${img}" alt=""></header>`,

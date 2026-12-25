@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => "", me: "tian", endImage: "assets/img/hero.webp", endSay: "我会用手机了！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><rect class="o" x="10" y="2" width="20" height="36" rx="4"/><rect class="l" x="13" y="6" width="14" height="25"/><path class="t" d="M16 18l3 4 6-8" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "请问，怎么走？", title: "Hỏi đường", say: "请问，怎么走？" }, 2: { zh: "扫码结账！", title: "Dùng điện thoại ở Trung Quốc", say: "扫码结账！" }, 3: { zh: "动动手指！", title: "Trải nghiệm mới", say: "动动手指！" }, 4: { zh: "保护好密码！", title: "Bảo vệ thông tin cá nhân", say: "保护好密码！" }, big: { zh: "我会用手机了！", title: "Ôn cả bài", sub: "Ôn cả bài 3", say: "我会用手机了！" } },
   plan: { 1: [["大是大，不过……", "To thì to thật, có điều …"], ["不仅……，还……", "Không những … mà còn …"], ["甚至还有……", "Thậm chí …"], ["……，于是……", "…, thế là …"]] },
   warm: { 1: [["assets/img/w-falv.webp", "法律", "pháp luật"], ["assets/img/w-saoma.webp", "扫码", "quét mã"], ["assets/img/w-wanggou.webp", "网购", "mua hàng trên mạng"], ["assets/img/w-kuaidi.webp", "快递", "chuyển phát nhanh"], ["assets/img/w-guan.webp", "管", "quản, trông"], ["assets/img/w-baohu.webp", "保护", "bảo vệ"]] },

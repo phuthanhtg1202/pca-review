@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 15: 大兴机场见！
 
-28 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+32 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -229,4 +229,36 @@ Cô Vương mỉm cười. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Portrait of Teacher Wang (a Chinese woman about 30, black hair in a low ponytail, thin round glasses, coral-red cardigan over a white blouse, long wine-coloured skirt) in a white top, long black hair, gentle smile, grey background. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.
+```
+
+## `d-gaotie.webp` (1200 × 900)
+
+Tàu cao tốc. Dùng cho: Trang mở đầu và trình chiếu: 坐火车.
+
+```text
+A white high-speed train rushes past green fields, seen from the side in front. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.
+```
+
+## `d-jiaozi.webp` (1200 × 900)
+
+Đĩa sủi cảo. Dùng cho: Phần chọn món.
+
+```text
+A plate of boiled dumplings on a table, a small dish of vinegar beside it. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.
+```
+
+## `d-mifan.webp` (1200 × 900)
+
+Bát cơm. Dùng cho: Phần chọn món.
+
+```text
+A bowl of white rice with chopsticks laid across it. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.
+```
+
+## `d-mianbao.webp` (1200 × 900)
+
+Bánh mì. Dùng cho: Phần chọn món.
+
+```text
+A loaf of fresh bread with two slices cut off on a wooden board. Vivid screen-print travel poster illustration with three or four flat ink layers, slight misregistration, bold shadows, grand architecture and small lively people, original character design. Palette led by fuchsia #b5127f, lemon #ffe45c and white with deep plum shadows and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; tickets, signs and screens stay blank.
 ```

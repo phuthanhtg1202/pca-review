@@ -468,5 +468,55 @@ window.PCA_ART = [
 "vi": "Giờ cao điểm",
 "use": "Nhìn hình nói câu",
 "t": "A crowded metro train with people who hold the handles. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-shoupiao",
+"s": [
+1000,
+1000
+],
+"vi": "Quầy vé tàu điện",
+"use": "Sáu ga ở trang mở đầu: 售票处",
+"t": "A traveller at a metro ticket machine holds up a phone and looks for a signal. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-luren",
+"s": [
+1000,
+1000
+],
+"vi": "Người qua đường giúp",
+"use": "Sáu ga ở trang mở đầu: 路人",
+"t": "A passer-by points the way for a traveller with a suitcase, both smile. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-linju",
+"s": [
+1000,
+1000
+],
+"vi": "Hàng xóm giúp nhau",
+"use": "Sáu ga ở trang mở đầu: 邻居家",
+"t": "A neighbour hands a full plate of food over at an open flat door. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-yusan",
+"s": [
+1000,
+1000
+],
+"vi": "Giá ô miễn phí",
+"use": "Sáu ga ở trang mở đầu: 雨伞架",
+"t": "A rack full of colourful umbrellas at a metro exit, rain outside, a hand takes one. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
+},
+{
+"n": "d-zaocan",
+"s": [
+1000,
+1000
+],
+"vi": "Xe đồ ăn sáng",
+"use": "Sáu ga ở trang mở đầu: 早餐车",
+"t": "A small breakfast cart with steaming baozi in bamboo baskets, a seller in an apron. Everything important inside a circle in the middle. Warm city illustration with rounded simple forms, clean metro stations and streets, soft shadows, people who help each other. Palette led by periwinkle #ccd6ff, navy #1a1f4d, metro red #e8323c, yellow #ffc21a and white, natural skin tones. No text, letters, Chinese characters, numbers, line maps with names, logos or watermarks anywhere; signs, tickets and screens stay blank."
 }
 ];

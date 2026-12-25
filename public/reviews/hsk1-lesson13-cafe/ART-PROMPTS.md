@@ -1,6 +1,6 @@
 # Picture prompts: HSK 1, Bài 13: 请给我一杯茶
 
-29 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+30 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo gương mặt cô và anh phục vụ ở trang prompt nhân vật trước (reviews/_cast/).
@@ -237,4 +237,12 @@ A steel kettle pours steaming water into a white mug, dark background. Appetisin
 
 ```text
 A plate of about twenty jiaozi with a dish of dark vinegar and chopsticks. Appetising coloured pencil and gouache illustration in the manner of a hand-made café menu, soft morning window light, visible pencil grain, round friendly shapes, original character design. Palette led by burgundy #7d2230, mint #9fe0c3 and white with warm bread browns and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, signs, cups and screens stay blank.
+```
+
+## `one-jiaozi.webp` (600 × 400)
+
+Một cái sủi cảo. Dùng cho: Phần đếm sủi cảo theo cân.
+
+```text
+A single boiled Chinese dumpling seen from above, plain pale background, the dumpling fills the picture. Appetising coloured pencil and gouache illustration in the manner of a hand-made café menu, soft morning window light, visible pencil grain, round friendly shapes, original character design. Palette led by burgundy #7d2230, mint #9fe0c3 and white with warm bread browns and natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, signs, cups and screens stay blank.
 ```
