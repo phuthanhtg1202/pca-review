@@ -1,0 +1,3 @@
+/* a school notice board: a blue band on the left holds the title */
+.s-cover > img { height: 100%; } .cv { inset: 0 auto 0 0; width: 44vw; padding: 4vh 3vw; background: rgba(6,52,74,.93); border-right: 1.4vh solid var(--accent); flex-direction: column; align-items: flex-start; justify-content: center; gap: 2vh; } .cv h2 { color: var(--accent); } .cv-zh { white-space: normal; } .is-long .cv-zh { font-size: calc(9.6 * var(--u)); } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } .bubs img { border-radius: 50%; } .s-w-doors { background: var(--main); color: #fff; } .s-w-doors .vi, .s-w-doors rt { color: #fff; }
