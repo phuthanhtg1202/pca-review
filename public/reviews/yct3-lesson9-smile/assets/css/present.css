@@ -1,0 +1,4 @@
+/* a white speech bubble with a yellow shadow on the picture */
+.s-cover > img { height: 100%; } .cv { inset: auto auto 6vh 4vw; border-radius: 4vh 4vh 4vh 1vh; background: #fff; color: var(--ink); padding: 2.4vh 4vw; gap: 3vw; max-width: 92vw; box-shadow: 0 1.4vh 0 var(--accent); } .cv .vi, .cv rt { color: inherit; } .cv h2 { font-family: var(--display); color: var(--main-d); } .cv-zh { font-size: calc(12 * var(--u)); } .is-long .cv-zh { font-size: calc(8.6 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-search { background: var(--pale); } .s-w-opposite { background: var(--main); color: #fff; } .s-w .sr-room > img { aspect-ratio: auto; height: calc(56 * var(--u)); } .s-w .op-word .zh { font-size: calc(9 * var(--u)); }
+.is-sheet.is-wide .opts .zh { font-size: calc(3.8 * var(--u)); }
