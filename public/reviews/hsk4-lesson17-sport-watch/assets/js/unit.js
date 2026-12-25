@@ -1,0 +1,261 @@
+/* HSK 4B Lesson 17, 运动让我更健康. All content of the review page and the presentation. Source: 新HSK教程 4下, pages 74–84. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  window.PCA_UNIT = {
+    meta: {
+      id: "hsk4-lesson17-sport-watch", course: "HSK 4B", lesson: "Bài 17",
+      title: "运动让我更健康", titlePy: "yùn dòng ràng wǒ gèng jiàn kāng", titleVi: "Vận động giúp tôi khoẻ hơn",
+      hero: "坚持锻炼，身体越来越好！", line: "Sáu việc cho một ngày khoẻ. Làm xong việc nào, vòng sáng thêm một đoạn.",
+      about: "你走你的吧, 一A一B, 表扬 / 批评 + người + việc, 连……都……，……更……. Trang là một chiếc đồng hồ thể thao khổng lồ: chạm vào từng việc để khép kín vòng tròn. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      theme: "#c4f135", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
+    },
+    design: {"concept":"a giant sports watch on an electric lime page, its strap runs off the top and the bottom","navigation":"pills on a dark strap, the open one glows lime","signature":"each healthy act lights one part of the ring until the ring is closed","fonts":["Archivo","LXGW WenKai GB","Andika"],"palette":["#c4f135","#0f2a22","#ff3f81","#19b7c9","#ffffff"]},
+    hero: { image: img("hero"), focus: "50% 45%" },
+
+    lexicon: {
+      /* earlier lessons */ "健": "jiàn", "操": "cāo", "鼓": "gǔ", "谢谢": "xiè xie", "课文": "kè wén", "心": "xīn", "你们": "nǐ men", "大家": "dà jiā", "学生": "xué shēng", "老师": "lǎo shī", "同学": "tóng xué", "再见": "zài jiàn", "小语": "Xiǎo yǔ", "王一飞": "Wáng Yī fēi", "王": "Wáng", "白": "Bái", "好": "hǎo", "们": "men", "您": "nín", "你": "nǐ", "不": "bù", "妈": "mā", "种": "zhòng", "我": "wǒ", "吃": "chī", "大": "dà", "家": "jiā", "学": "xué", "生": "shēng", "老": "lǎo", "师": "shī", "谢": "xiè", "客": "kè", "同": "tóng", "再": "zài", "见": "jiàn", "小": "xiǎo", "语": "yǔ", "什么": "shén me", "陈天中": "Chén Tiān zhōng", "天": "tiān", "李文": "Lǐ Wén", "安妮": "Ān nī", "文": "Wén", "是": "shì", "很": "hěn", "也": "yě", "一": "yī", "请": "qǐng", "妈妈": "mā ma", "人": "rén", "的": "de", "这": "zhè", "她": "tā", "吗": "ma", "太": "tài", "想": "xiǎng", "十": "shí", "两个": "liǎng gè", "复习": "fù xí", "刘明": "Liú Míng", "有": "yǒu", "个": "gè", "没": "méi", "多": "duō", "两": "liǎng", "本": "běn", "书": "shū", "三": "sān", "五": "wǔ", "六": "liù", "八": "bā", "今天": "jīn tiān", "喜欢": "xǐ huan", "今": "jīn", "会": "huì", "新": "xīn", "真": "zhēn", "去": "qù", "些": "xiē", "手机": "shǒu jī", "非常": "fēi cháng", "怎么": "zěn me", "好的": "hǎo de", "刘小雪": "Liú Xiǎo xuě", "刘小明": "Liú Xiǎo míng", "机": "jī", "手": "shǒu", "明": "míng", "看": "kàn", "课": "kè", "吧": "ba", "在": "zài", "店": "diàn", "电": "diàn", "影": "yǐng", "书店": "shū diàn", "前": "qián", "能": "néng", "胡医生": "Hú yī shēng", "作": "zuò", "那": "nà", "玩": "wán", "边": "biān", "售货员": "shòu huò yuán", "少": "shǎo", "件": "jiàn", "这件": "zhè jiàn", "穿": "chuān", "分": "fēn", "这家": "zhè jiā", "不大": "bú dà", "不太": "bú tài", "这个": "zhè ge", "水": "shuǐ", "衣": "yī", "果": "guǒ", "中": "zhōng", "朋友": "péng you", "我们": "wǒ men", "他": "tā", "还": "hái", "忙": "máng", "和": "hé", "星期": "xīng qī", "做": "zuò", "它": "tā", "饭": "fàn", "他们": "tā men", "坐": "zuò", "里": "li", "后": "hòu", "上": "shàng", "到": "dào", "吃饭": "chī fàn", "友": "yǒu", "朋": "péng", "时候": "shí hou", "找": "zhǎo", "车": "chē", "医": "yī", "睡": "shuì", "昨天": "zuó tiān", "问": "wèn", "对": "duì", "说": "shuō", "要": "yào", "不要": "bú yào", "学生们": "xué shēng men", "觉": "jiào", "开": "kāi", "高": "gāo", "杨": "Yáng", "日": "rì", "班": "bān", "半": "bàn", "下": "xià", "外": "wài", "工": "gōng", "这里": "zhè lǐ", "雨": "yǔ", "了": "le", "雪": "xuě", "来": "lái", "公司": "gōng sī", "回": "huí", "回家": "huí jiā", "喝": "hē", "热": "rè", "看看": "kàn kan", "没来": "méi lái", "高兴": "gāo xìng", "可以": "kě yǐ", "可": "kě", "以": "yǐ", "打": "dǎ", "家月": "Jiā yuè", "月": "yuè", "问题": "wèn tí", "服务员": "fú wù yuán", "给": "gěi", "杯": "bēi", "国": "guó", "明天": "míng tiān", "年": "nián", "都": "dōu", "话": "huà", "听": "tīng", "字": "zì", "早": "zǎo", "晚": "wǎn", "很多": "hěn duō", "一本": "yì běn", "同学们": "tóng xué men", "爱": "ài", "小时": "xiǎo shí", "时间": "shí jiān", "晚上": "wǎn shang", "十五": "shí wǔ", "时": "shí", "名": "míng", "叫": "jiào", "加": "jiā", "完": "wán", "一起": "yì qǐ", "现在": "xiàn zài", "分钟": "fēn zhōng", "事": "shì", "钟": "zhōng", "只": "zhī", "第": "dì", "第一": "dì yī", "中文书": "Zhōng wén shū", "游": "yóu", "间": "jiān", "帮": "bāng", "就": "jiù", "让": "ràng", "次": "cì", "第一次": "dì yī cì", "已经": "yǐ jīng", "有时": "yǒu shí", "懂": "dǒng", "过": "guò", "教": "jiào", "但": "dàn", "啊": "a", "走": "zǒu", "起": "qǐ", "样": "yàng", "回来": "huí lái", "洗": "xǐ", "试": "shì", "更": "gèng", "面": "miàn", "礼": "lǐ", "刘爷爷": "Liú yé ye", "踢": "tī", "球": "qiú", "得": "de", "左": "zuǒ", "右": "yòu", "比": "bǐ", "但是": "dàn shì", "路": "lù", "咖啡": "kā fēi", "支": "zhī", "错": "cuò", "题": "tí", "身": "shēn", "别": "bié", "休": "xiū", "息": "xi", "这么": "zhè me", "送": "sòng", "吃完": "chī wán", "爷爷": "yé ye", "服": "fú", "步": "bù", "跑": "pǎo", "离": "lí", "近": "jìn", "动": "dòng", "着": "zhe", "进": "jìn", "最": "zuì", "最好": "zuì hǎo", "踢球": "tī qiú", "儿": "ér", "情": "qíng", "每": "měi", "每天": "měi tiān", "等": "děng", "乐": "lè", "记": "jì", "正": "zhèng", "站": "zhàn", "多了": "duō le", "一次": "yí cì", "来得": "lái de", "花": "huā", "小李": "Xiǎo Lǐ", "房": "fáng", "孩": "hái", "跳": "tiào", "下来": "xià lái", "下去": "xià qù", "起来": "qǐ lái", "这样": "zhè yàng", "位": "wèi", "多好": "duō hǎo", "中国人": "Zhōng guó rén", "长": "cháng", "两年": "liǎng nián", "张": "zhāng", "三次": "sān cì", "以后": "yǐ hòu", "吃得": "chī de", "进去": "jìn qù", "新开": "xīn kāi", "太多": "tài duō", "发": "fā", "银行": "yín háng", "周": "zhōu", "半个": "bàn gè", "一周": "yì zhōu", "子": "zi", "一雪": "Yī xuě", "应该": "yīng gāi", "短": "duǎn", "带": "dài", "帮助": "bāng zhù", "清": "qīng", "方": "fāng", "还有": "hái yǒu", "咱们": "zán men", "挺": "tǐng", "办": "bàn", "平": "píng", "越": "yuè", "游戏": "yóu xì", "什": "shén", "么": "me", "复": "fù", "习": "xí", "戏": "xì", "业": "yè", "我的": "wǒ de", "你的": "nǐ de", "姐": "jiě", "兴": "xìng", "常": "cháng", "习惯": "xí guàn", "方法": "fāng fǎ", "成": "chéng", "认": "rèn", "练": "liàn", "不在": "bú zài", "把": "bǎ", "有时间": "yǒu shí jiān", "不懂": "bù dǒng", "比赛中": "bǐ sài zhōng", "一句": "yí jù", "作业": "zuò yè", "遍": "biàn", "难": "nán", "讲": "jiǎng", "句": "jù", "法": "fǎ", "市": "shì", "行": "xíng", "用": "yòng", "下周": "xià zhōu", "才": "cái", "自": "zì", "海": "hǎi", "总是": "zǒng shì", "决": "jué", "准": "zhǔn", "声": "shēng", "星": "xīng", "才能": "cái néng", "现": "xiàn", "喜": "xǐ", "欢": "huān", "司": "sī", "昨": "zuó", "期": "qī", "干": "gàn", "为": "wèi", "经理": "jīng lǐ", "同事": "tóng shì", "比较": "bǐ jiào", "该": "gāi", "我家": "wǒ jiā", "在家": "zài jiā", "体": "tǐ", "开了": "kāi le", "变": "biàn", "单": "dān", "参": "cān", "界": "jiè", "奶": "nǎi", "的话": "de huà", "有人": "yǒu rén", "邻居": "lín jū", "表": "biǎo", "视": "shì", "卡": "kǎ", "只有": "zhǐ yǒu", "一定": "yí dìng", "被": "bèi", "解": "jiě", "经": "jīng", "员": "yuán", "这种": "zhè zhǒng", "不吃": "bù chī", "早起": "zǎo qǐ", "全": "quán", "脸": "liǎn", "意": "yì", "活": "huó", "易": "yì", "总": "zǒng", "当": "dāng", "健康": "jiàn kāng", "早睡": "zǎo shuì", "国家": "guó jiā", "回答": "huí dá", "坚": "jiān", "更好": "gèng hǎo", "得更好": "de gèng hǎo", "李叔叔": "Lǐ shū shu", "张阿姨": "Zhāng ā yí", "要不要": "yào bu yào", "新的": "xīn de", "大小": "dà xiǎo", "甜": "tián", "早睡早起": "zǎo shuì zǎo qǐ", "饭后": "fàn hòu", "晚饭后": "wǎn fàn hòu", "锻炼身体": "duàn liàn shēn tǐ", "一回": "yì huí", "任": "rèn", "程": "chéng", "专": "zhuān", "当医生": "dāng yī shēng", "更多": "gèng duō", "另": "lìng", "直": "zhí", "处": "chù", "感": "gǎn", "提": "tí", "重": "zhòng", "交": "jiāo", "按": "àn", "护士": "hù shi", "者": "zhě", "任务": "rèn wu", "休息一下": "xiū xi yí xià", "人生": "rén shēng", "还能": "hái néng", "折": "zhé", "伤": "shāng", "评": "píng", "扫": "sǎo", "个人": "gè rén", "物": "wù", "各": "gè", "困": "kùn", "不错的": "bú cuò de", "酸": "suān", "公": "gōng", "不了": "bu liǎo", "已": "yǐ", "饼": "bǐng", "通": "tōng", "越来越好": "yuè lái yuè hǎo", "理": "lǐ", "获": "huò", "并": "bìng", "部": "bù", "答": "dá", "跳了起来": "tiào le qǐ lai", "公交": "gōng jiāo", "确": "què", "定": "dìng", "得了": "de liǎo", "部分": "bù fen", "约": "yuē", "一部": "yí bù", "及": "jí", "来得及": "lái de jí", "十五分钟": "shí wǔ fēn zhōng", "费": "fèi", "普通": "pǔ tōng", "汗": "hàn", "谈": "tán",
+      "路过": "lù guò", "趟": "tàng", "健身房": "jiàn shēn fáng", "健身": "jiàn shēn", "体重": "tǐ zhòng", "会员": "huì yuán", "饼干": "bǐng gān", "酸奶": "suān nǎi", "果汁": "guǒ zhī", "教练": "jiào liàn", "动作": "dòng zuò", "科学": "kē xué", "受伤": "shòu shāng", "操场": "cāo chǎng", "其中": "qí zhōng", "之": "zhī", "火": "huǒ", "好处": "hǎo chù", "设备": "shè bèi", "全身": "quán shēn", "准确": "zhǔn què", "仅仅": "jǐn jǐn", "表扬": "biǎo yáng", "进步": "jìn bù", "鼓励": "gǔ lì", "帅": "shuài", "乒乓球": "pīng pāng qiú", "队": "duì", "项": "xiàng", "赢得": "yíng dé", "叫作": "jiào zuò", "梦": "mèng", "不断": "bú duàn", "队员": "duì yuán", "训练": "xùn liàn", "球队": "qiú duì", "球迷": "qiú mí", "梦想": "mèng xiǎng", "大赛": "dà sài", "赢": "yíng", "连": "lián", "耐心": "nài xīn", "玫瑰": "méi gui", "运动让我更健康": "yùn dòng ràng wǒ gèng jiàn kāng", "运动员": "yùn dòng yuán", "运动": "yùn dòng", "杨同乐": "Yáng Tóng lè", "同乐": "Tóng lè", "一雪姐": "Yī xuě jiě", "王一雪": "Wáng Yī xuě", "白家月": "Bái Jiā yuè", "上海": "Shàng hǎi", "中国": "Zhōng guó", "国家队": "guó jiā duì", "梦之队": "mèng zhī duì", "下班了": "xià bān le", "下班": "xià bān", "正好": "zhèng hǎo", "那边": "nà biān", "用不用": "yòng bu yòng", "开车": "kāi chē", "送你": "sòng nǐ", "不过": "bú guò", "一会儿": "yí huì r", "一趟": "yí tàng", "什么时候": "shén me shí hou", "开始": "kāi shǐ", "上个星期": "shàng ge xīng qī", "发现": "fā xiàn", "单位": "dān wèi", "旁边": "páng biān", "新开了一家": "xīn kāi le yì jiā", "一家": "yì jiā", "最近": "zuì jìn", "增加": "zēng jiā", "不少": "bù shǎo", "运动一下": "yùn dòng yí xià", "一下": "yí xià", "看了看": "kàn le kàn", "感觉": "gǎn jué", "怎么样": "zěn me yàng", "挺不错的": "tǐng bú cuò de", "不错": "bú cuò", "当时": "dāng shí", "打折": "dǎ zhé", "活动": "huó dòng", "一张": "yì zhāng", "会员卡": "huì yuán kǎ", "走您的": "zǒu nín de", "你们玩你们的吧": "nǐ men wán nǐ men de ba", "自己": "zì jǐ", "不吃饭": "bù chī fàn", "不会": "bú huì", "饿": "è", "吃完了": "chī wán le", "为什么": "wèi shén me", "附近": "fù jìn", "晚饭": "wǎn fàn", "不是": "bú shì", "两站": "liǎng zhàn", "公交车": "gōng jiāo chē", "一来一回": "yì lái yì huí", "一字一句": "yí zì yí jù", "一问一答": "yí wèn yì dá", "一大一小": "yí dà yì xiǎo", "一长一短": "yì cháng yì duǎn", "一前一后": "yì qián yí hòu", "得半个小时": "děi bàn ge xiǎo shí", "半个小时": "bàn ge xiǎo shí", "浪费": "làng fèi", "确实": "què shí", "热情": "rè qíng", "专业": "zhuān yè", "讲得": "jiǎng de", "清楚": "qīng chu", "这么一说": "zhè me yì shuō", "试试": "shì shi", "看着": "kàn zhe", "视频": "shì pín", "不一定": "bù yí dìng", "标准": "biāo zhǔn", "锻炼": "duàn liàn", "否则": "fǒu zé", "容易": "róng yì", "说话": "shuō huà", "声音": "shēng yīn", "说得": "shuō de", "记者": "jì zhě", "谈到": "tán dào", "通过": "tōng guò", "打球": "dǎ qiú", "一部分": "yí bù fen", "愿意": "yuàn yì", "其中之一": "qí zhōng zhī yī", "之一": "zhī yī", "认为": "rèn wéi", "火起来": "huǒ qǐ lái", "因为": "yīn wèi", "环境": "huán jìng", "另外": "lìng wài", "一般": "yì bān", "做准确": "zuò zhǔn què", "练习": "liàn xí", "效果": "xiào guǒ", "经过": "jīng guò", "一个月": "yí ge yuè", "左右": "zuǒ yòu", "以前": "yǐ qián", "取得": "qǔ dé", "坚持下去": "jiān chí xià qù", "坚持": "jiān chí", "随着": "suí zhe", "越来越": "yuè lái yuè", "看起来": "kàn qǐ lái", "批评": "pī píng", "没有": "méi yǒu", "按时": "àn shí", "完成": "wán chéng", "工作": "gōng zuò", "有名": "yǒu míng", "比赛": "bǐ sài", "第一名": "dì yī míng", "被叫作": "bèi jiào zuò", "为了": "wèi le", "提高": "tí gāo", "水平": "shuǐ píng", "进行": "jìn xíng", "严格": "yán gé", "正因为": "zhèng yīn wèi", "成绩": "chéng jì", "获得": "huò dé", "喜爱": "xǐ ài", "许多": "xǔ duō", "年轻人": "nián qīng rén", "年轻": "nián qīng", "一个": "yí ge", "进入": "jìn rù", "参加": "cān jiā", "世界": "shì jiè", "为球队": "wèi qiú duì", "赢下": "yíng xià", "除了": "chú le", "普通人": "pǔ tōng rén", "特别": "tè bié", "一些": "yì xiē", "年龄": "nián líng", "老人": "lǎo rén", "更是": "gèng shì", "把它作为": "bǎ tā zuò wéi", "作为": "zuò wéi", "一种": "yì zhǒng", "日常": "rì cháng", "方式": "fāng shì", "可以说": "kě yǐ shuō", "最常见": "zuì cháng jiàn", "常见": "cháng jiàn", "有时候": "yǒu shí hou", "说的话": "shuō de huà", "听不懂": "tīng bu dǒng", "广播": "guǎng bō", "早上": "zǎo shang", "没来得及": "méi lái de jí", "没有时间": "méi yǒu shí jiān", "早饭": "zǎo fàn", "走路": "zǒu lù", "困难": "kùn nan", "篮球": "lán qiú", "事情": "shì qing", "解决": "jiě jué", "发展": "fā zhǎn", "人们": "rén men", "生活": "shēng huó", "发生": "fā shēng", "变化": "biàn huà", "咖啡店": "kā fēi diàn", "一杯": "yì bēi", "觉得": "jué de", "见面": "jiàn miàn", "超市": "chāo shì", "礼物": "lǐ wù", "最后": "zuì hòu", "儿子": "ér zi", "一名": "yì míng", "医生": "yī shēng", "学习": "xué xí", "中文": "Zhōng wén", "房间": "fáng jiān", "打扫": "dǎ sǎo", "细心": "xì xīn", "迟到": "chí dào", "客人": "kè ren", "走不了": "zǒu bu liǎo", "跑步": "pǎo bù", "跑得": "pǎo de", "打得": "dǎ de", "下雨": "xià yǔ", "身体": "shēn tǐ", "电话": "diàn huà", "一直": "yì zhí", "回去": "huí qù", "不对": "bú duì", "不断提高": "bú duàn tí gāo", "水果": "shuǐ guǒ", "孩子": "hái zi", "不用": "bú yòng", "休息": "xiū xi", "一边": "yì biān", "不用等我": "bú yòng děng wǒ", "电影": "diàn yǐng", "路上": "lù shang", "不好": "bù hǎo", "不去": "bú qù", "衣服": "yī fu", "裤子": "kù zi", "厉害": "lì hai", "一遍": "yí biàn",
+    },
+
+    cast: {
+      yixue: { zh: "王一雪", vi: "Vương Nhất Tuyết", image: "../_cast/assets/img/face-yixue.webp", voice: "zh-CN-XiaoyiNeural" },
+      tongle: { zh: "杨同乐", vi: "Dương Đồng Lạc", image: "../_cast/assets/img/face-tongle.webp", voice: "zh-CN-YunxiNeural" },
+      xiaoyu: { zh: "小语", vi: "Tiểu Ngữ", image: "../_cast/assets/img/face-xiaoyu.webp", voice: "zh-CN-XiaoyiNeural" },
+    },
+
+    lessons: [
+      {
+        id: "1", time: "课文 1", zh: "您走您的吧", tone: "nín zǒu nín de ba", title: "Không cần đưa em về", say: "您走您的吧，我一会儿还要去一趟健身房。", map: "您走您的吧", app: "Phòng tập mới",
+        place: "Ở công ty, Vương Nhất Tuyết sắp tan làm, chào Dương Đồng Lạc.", image: img("scene-1"), book: "Sách trang 75 và 76",
+        dialogue: [
+          ["yixue","下班了！同乐，我今天正好要路过你们家那边，用不用我开车送你？","Tan làm rồi! Đồng Lạc, hôm nay chị đi ngang qua khu nhà em, có cần chị lái xe đưa về không?"],
+          ["tongle","谢谢一雪姐，不过您走您的吧，我一会儿还要去一趟健身房。","Cảm ơn chị Nhất Tuyết, nhưng chị cứ đi đi ạ, lát nữa em còn ghé phòng tập."],
+          ["yixue","去健身房？你什么时候开始健身的？","Đi phòng tập á? Em bắt đầu tập từ bao giờ thế?"],
+          ["tongle","我上个星期发现单位旁边新开了一家健身房。我最近体重增加了不少，正好想运动一下，就进去看了看。","Tuần trước em thấy cạnh cơ quan mới mở một phòng tập. Dạo này em tăng cân khá nhiều, đang muốn vận động nên vào xem thử."],
+          ["yixue","感觉怎么样？","Thấy thế nào?"],
+          ["tongle","挺不错的。当时正好有打折活动，我就办了一张会员卡。","Khá ổn ạ. Lúc đó đúng dịp giảm giá nên em làm luôn thẻ hội viên."],
+        ],
+        words: [
+          { zh: "路过", py: "lùguò", pos: "động từ", vi: "đi ngang qua", en: "pass by", hv: "lộ quá", image: img("w-luguo"), ex: [["我每天路过这家书店。", "Ngày nào tôi cũng đi ngang hiệu sách này."]] },
+          { zh: "趟", py: "tàng", pos: "lượng từ", vi: "chuyến, lượt", en: "for a round trip", hv: "thảng", image: img("w-tang"), ex: [["我要去一趟银行。", "Tôi phải ghé ngân hàng một chuyến."]] },
+          { zh: "健身房", py: "jiànshēnfáng", pos: "danh từ", vi: "phòng tập", en: "gym", hv: "kiện thân phòng", image: img("w-jianshenfang"), ex: [["这家健身房很大。", "Phòng tập này rất rộng."]] },
+          { zh: "健身", py: "jiànshēn", pos: "động từ", vi: "tập thể hình", en: "keep fit", hv: "kiện thân", image: img("w-jianshen"), ex: [["他一周健身三次。", "Anh ấy tập ba buổi một tuần."]] },
+          { zh: "体重", py: "tǐzhòng", pos: "danh từ", vi: "cân nặng", en: "body weight", hv: "thể trọng", image: img("w-tizhong"), ex: [["我的体重增加了。", "Cân nặng của tôi tăng rồi."]] },
+          { zh: "会员", py: "huìyuán", pos: "danh từ", vi: "hội viên", en: "member", hv: "hội viên", image: img("w-huiyuan"), ex: [["会员可以打八折。", "Hội viên được giảm hai mươi phần trăm."]] },
+        ],
+        grammar: [
+          { title: "你走你的吧: bạn cứ làm việc của bạn", formula: ["你","động từ","你的吧"], image: img("w-jianshenfang"),
+            vi: "Từ chối lịch sự: ai làm việc nấy, không cần chờ hay giúp.",
+            arrows: [
+              { from: "你走吧，不用等我。", to: "你走你的吧，不用等我。", why: "Lặp lại 你 rồi thêm 的吧." },
+              { from: "您忙吧，我自己看看。", to: "您忙您的吧，我自己看看。", why: "Với người lớn dùng 您 cả hai chỗ." },
+              { from: "你们玩你的吧，我在家休息。", to: "你们玩你们的吧，我在家休息。", why: "Hai chỗ phải cùng một người.", fix: true },
+            ],
+            ex: [["你忙你的吧，我自己就能完成。","Bạn cứ làm việc của bạn đi, tôi tự làm xong được."]],
+          },
+        ],
+        chain: { frame: "你___你的吧，不用等我。", vi: "Bạn cứ … đi, không cần chờ tôi.", title: "Cứ tự nhiên nhé", items: [["走","Bạn cứ đi đi, không cần chờ tôi."],["吃","Bạn cứ ăn đi, không cần chờ tôi."],["忙","Bạn cứ làm việc đi, không cần chờ tôi."]] },
+        strokes: ["健","趟"],
+      },
+      {
+        id: "2", time: "课文 2", zh: "一来一回", tone: "yì lái yì huí", title: "Ăn nhẹ rồi đi tập", say: "一来一回得半个小时，太浪费时间了。", map: "一来一回", app: "Huấn luyện viên",
+        place: "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện sau giờ làm.", image: img("scene-2"), book: "Sách trang 77 và 78",
+        dialogue: [
+          ["yixue","同乐，你晚上不吃饭就去健身，不会饿吗？","Đồng Lạc, tối em không ăn mà đi tập luôn, không đói à?"],
+          ["tongle","我带了饼干、酸奶和果汁，一会儿吃完了再去。","Em mang bánh quy, sữa chua và nước ép, lát ăn xong rồi mới đi."],
+          ["yixue","那你为什么不在家附近找健身房？吃完晚饭，休息一下再去，不是更好吗？","Thế sao em không tìm phòng tập gần nhà? Ăn tối xong, nghỉ một lát rồi đi chẳng tốt hơn sao?"],
+          ["tongle","离我家最近的健身房也要坐两站公交车，一来一回得半个小时，太浪费时间了。","Phòng tập gần nhà em nhất cũng phải đi hai trạm xe buýt, cả đi cả về mất nửa tiếng, phí thời gian lắm."],
+          ["yixue","确实。那这家健身房的教练怎么样？","Đúng thật. Thế huấn luyện viên ở đây thế nào?"],
+          ["tongle","教练很热情，也非常专业，动作讲得很清楚。","Huấn luyện viên nhiệt tình, cũng rất chuyên nghiệp, giảng động tác rất rõ."],
+          ["yixue","听你这么一说，我也想试试了。我现在都是在家看着视频练，动作不一定标准。","Nghe em nói thế chị cũng muốn thử. Giờ chị toàn tập ở nhà theo video, động tác chưa chắc đã chuẩn."],
+          ["tongle","好啊，那您也来吧。锻炼要科学，否则容易受伤。","Hay quá, vậy chị cũng đến đi. Tập phải đúng khoa học, không thì dễ chấn thương."],
+        ],
+        words: [
+          { zh: "饼干", py: "bǐnggān", pos: "danh từ", vi: "bánh quy", en: "biscuit", hv: "bính can", image: img("w-binggan"), ex: [["这种饼干不太甜。", "Loại bánh quy này không ngọt lắm."]] },
+          { zh: "酸奶", py: "suānnǎi", pos: "danh từ", vi: "sữa chua", en: "yogurt", hv: "toan nãi", image: img("w-suannai"), ex: [["早上我喝一杯酸奶。", "Buổi sáng tôi uống một cốc sữa chua."]] },
+          { zh: "果汁", py: "guǒzhī", pos: "danh từ", vi: "nước ép", en: "fruit juice", hv: "quả trấp", image: img("w-guozhi"), ex: [["请给我一杯果汁。", "Cho tôi một cốc nước ép."]] },
+          { zh: "教练", py: "jiàoliàn", pos: "danh từ", vi: "huấn luyện viên", en: "coach", hv: "giáo luyện", image: img("w-jiaolian"), ex: [["我的教练很有耐心。", "Huấn luyện viên của tôi rất kiên nhẫn."]] },
+          { zh: "动作", py: "dòngzuò", pos: "danh từ", vi: "động tác", en: "movement", hv: "động tác", image: img("w-dongzuo"), ex: [["请看我的动作。", "Xin hãy nhìn động tác của tôi."]] },
+          { zh: "科学", py: "kēxué", pos: "tính từ, danh từ", vi: "khoa học", en: "scientific; science", hv: "khoa học", image: img("w-kexue"), ex: [["这个方法很科学。", "Cách này rất khoa học."]] },
+          { zh: "受伤", py: "shòushāng", pos: "động từ", vi: "bị thương", en: "be injured", hv: "thụ thương", image: img("w-shoushang"), ex: [["他踢球时受伤了。", "Anh ấy bị thương khi đá bóng."]] },
+        ],
+        grammar: [
+          { title: "一A一B: hai phía, hai chiều", formula: ["一","A","一","B"], image: img("w-dongzuo"),
+            vi: "A và B là hai từ một chữ, đi thành cặp: đi và về, hỏi và đáp.",
+            arrows: [
+              { from: "去要十五分钟，回来也要十五分钟。", to: "一来一回得半个小时。", why: "Gộp lượt đi và lượt về." },
+              { from: "这两个房间，一个大，一个小。", to: "这两个房间一大一小。", why: "Hai thứ trái nhau." },
+              { from: "老师和学生一问题一回答。", to: "老师和学生一问一答。", why: "A và B chỉ có một chữ.", fix: true },
+            ],
+            ex: [["她说话的声音不大，但是一字一句说得很清楚。","Giọng cô ấy không to, nhưng nói rõ từng chữ từng câu."]],
+          },
+        ],
+        strokes: ["酸","饼"],
+      },
+      {
+        id: "3", time: "课文 3", zh: "教练表扬了他", tone: "jiào liàn biǎo yáng le tā", title: "Một tháng ở phòng tập", say: "教练也表扬他取得了很大的进步。", map: "教练表扬了他", app: "Tiến bộ",
+        place: "Bài đọc kể chuyện tập luyện của Dương Đồng Lạc.", image: img("scene-3"), book: "Sách trang 78 đến 80", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu","有人爱在操场跑步，有人喜欢通过打球锻炼身体，还有一部分人愿意去健身房健身，杨同乐就是其中之一。","Có người thích chạy ở sân vận động, có người thích chơi bóng để rèn sức, còn một số người muốn đến phòng tập, Dương Đồng Lạc là một trong số đó."],
+          ["xiaoyu","杨同乐认为健身房火起来是因为它有很多好处——环境好、设备全，可以锻炼全身。","Dương Đồng Lạc cho rằng phòng tập trở nên hot là vì có nhiều cái lợi: không gian đẹp, thiết bị đầy đủ, tập được toàn thân."],
+          ["xiaoyu","另外，健身房里一般还有专业教练，能帮助大家把动作做准确，练习的效果也更好。","Ngoài ra phòng tập thường có huấn luyện viên chuyên nghiệp, giúp mọi người làm động tác chính xác, hiệu quả cũng tốt hơn."],
+          ["xiaoyu","仅仅经过一个月左右的锻炼，杨同乐就感觉自己的身体比以前更健康了。","Chỉ sau khoảng một tháng luyện tập, Dương Đồng Lạc đã thấy mình khoẻ hơn trước."],
+          ["xiaoyu","教练也表扬他取得了很大的进步，并鼓励他坚持下去，还说随着身体越来越好，人看起来也会更帅。","Huấn luyện viên cũng khen anh tiến bộ nhiều, động viên anh kiên trì, còn nói sức khoẻ càng tốt thì trông cũng càng đẹp trai hơn."],
+        ],
+        words: [
+          { zh: "操场", py: "cāochǎng", pos: "danh từ", vi: "sân tập, sân vận động", en: "playground", hv: "thao trường", image: img("w-caochang"), ex: [["学生们在操场踢球。", "Học sinh đá bóng ở sân trường."]] },
+          { zh: "其中", py: "qízhōng", pos: "danh từ", vi: "trong số đó", en: "among them", hv: "kỳ trung", image: img("w-qizhong"), ex: [["我有三本书，其中一本是中文书。", "Tôi có ba cuốn sách, trong đó một cuốn là sách tiếng Trung."]] },
+          { zh: "之", py: "zhī", pos: "trợ từ", vi: "(một) trong những; của", en: "used between an attribute and a noun", hv: "chi", image: img("w-zhi"), ex: [["他是我最好的朋友之一。", "Anh ấy là một trong những bạn thân nhất của tôi."]] },
+          { zh: "火", py: "huǒ", pos: "tính từ, danh từ", vi: "hot, nổi tiếng; lửa", en: "popular; fire", hv: "hoả", image: img("w-huo"), ex: [["这家店最近很火。", "Quán này dạo này rất hot."]] },
+          { zh: "好处", py: "hǎochù", pos: "danh từ", vi: "cái lợi, ích lợi", en: "benefit", hv: "hảo xứ", image: img("w-haochu"), ex: [["早睡有很多好处。", "Ngủ sớm có nhiều cái lợi."]] },
+          { zh: "设备", py: "shèbèi", pos: "danh từ", vi: "thiết bị", en: "equipment", hv: "thiết bị", image: img("w-shebei"), ex: [["这里的设备都是新的。", "Thiết bị ở đây đều mới."]] },
+          { zh: "全身", py: "quánshēn", pos: "danh từ", vi: "toàn thân", en: "whole body", hv: "toàn thân", image: img("w-quanshen"), ex: [["跑完步，我全身都是汗。", "Chạy xong, cả người tôi toàn mồ hôi."]] },
+          { zh: "准确", py: "zhǔnquè", pos: "tính từ", vi: "chính xác", en: "accurate", hv: "chuẩn xác", image: img("w-zhunque"), ex: [["他的回答很准确。", "Câu trả lời của anh ấy rất chính xác."]] },
+          { zh: "仅仅", py: "jǐnjǐn", pos: "phó từ", vi: "chỉ, vỏn vẹn", en: "only", hv: "cẩn cẩn", image: img("w-jinjin"), ex: [["他仅仅用了五分钟。", "Anh ấy chỉ mất có năm phút."]] },
+          { zh: "表扬", py: "biǎoyáng", pos: "động từ", vi: "khen, biểu dương", en: "praise", hv: "biểu dương", image: img("w-biaoyang"), ex: [["老师今天表扬我了。", "Hôm nay thầy khen tôi."]] },
+          { zh: "进步", py: "jìnbù", pos: "động từ, tính từ", vi: "tiến bộ", en: "progress", hv: "tiến bộ", image: img("w-jinbu"), ex: [["你的中文进步了很多。", "Tiếng Trung của bạn tiến bộ nhiều."]] },
+          { zh: "鼓励", py: "gǔlì", pos: "động từ", vi: "cổ vũ, động viên", en: "encourage", hv: "cổ lệ", image: img("w-guli"), ex: [["妈妈总是鼓励我。", "Mẹ luôn động viên tôi."]] },
+          { zh: "帅", py: "shuài", pos: "tính từ", vi: "đẹp trai", en: "handsome", hv: "soái", image: img("w-shuai"), ex: [["他穿这件衣服很帅。", "Anh ấy mặc áo này rất đẹp trai."]] },
+        ],
+        grammar: [
+          { title: "表扬 / 批评 + ai + làm gì", formula: ["ai","表扬 / 批评","người","việc người ấy làm"], image: img("w-biaoyang"),
+            vi: "Khen hay chê ai vì việc gì. Người đứng giữa vừa được khen vừa là người làm.",
+            arrows: [
+              { from: "他取得了进步。教练表扬他。", to: "教练表扬他取得了进步。", why: "Ghép hai câu, 他 chỉ nói một lần." },
+              { from: "他没有按时完成工作。经理批评他。", to: "经理批评他没有按时完成工作。", why: "批评: chê, phê bình." },
+              { from: "老师表扬我的学习中文。", to: "老师表扬我坚持学习中文。", why: "Sau người là việc làm, không có 的.", fix: true },
+            ],
+            ex: [["老师表扬白家月坚持每天学习中文。","Cô giáo khen Bạch Gia Nguyệt kiên trì học tiếng Trung mỗi ngày."]],
+          },
+        ],
+        strokes: ["操","鼓"],
+      },
+      {
+        id: "4", time: "课文 4", zh: "中国的“国球”", tone: "zhōng guó de guó qiú", title: "Môn bóng quốc dân", say: "乒乓球是中国人生活中最常见的运动之一。", map: "中国的“国球”", app: "Bóng bàn",
+        place: "Bài đọc về đội tuyển bóng bàn và người chơi bóng bàn ở Trung Quốc.", image: img("scene-4"), book: "Sách trang 80 đến 84", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu","中国乒乓球队非常有名，常在各项比赛中赢得第一名，被叫作“梦之队”。","Đội bóng bàn Trung Quốc rất nổi tiếng, thường giành hạng nhất ở các giải, được gọi là “đội tuyển trong mơ”."],
+          ["xiaoyu","为了不断提高自己的水平，队员们每天都要进行严格的训练。正因为这样，球队才能在比赛中取得更好的成绩，获得更多球迷的喜爱。","Để không ngừng nâng cao trình độ, ngày nào các tuyển thủ cũng tập luyện nghiêm ngặt. Chính vì thế đội mới đạt thành tích tốt hơn và được nhiều người hâm mộ yêu mến hơn."],
+          ["xiaoyu","许多年轻的乒乓球运动员都有一个梦想，那就是进入国家队，参加世界大赛，为球队赢下比赛。","Nhiều vận động viên bóng bàn trẻ có một ước mơ: vào đội tuyển quốc gia, dự giải thế giới và thắng trận cho đội."],
+          ["xiaoyu","在中国，除了专业运动员，喜欢打乒乓球的普通人也特别多。","Ở Trung Quốc, ngoài vận động viên chuyên nghiệp, người bình thường thích chơi bóng bàn cũng rất đông."],
+          ["xiaoyu","连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。可以说，乒乓球是中国人生活中最常见的运动之一。","Ngay cả một số cụ già cũng kiên trì chơi, người trẻ lại càng xem đó là cách tập hằng ngày. Có thể nói bóng bàn là một trong những môn phổ biến nhất trong đời sống người Trung Quốc."],
+        ],
+        words: [
+          { zh: "乒乓球", py: "pīngpāngqiú", pos: "danh từ", vi: "bóng bàn", en: "table tennis", hv: "bình bàng cầu", image: img("w-pingpangqiu"), ex: [["我们去打乒乓球吧。", "Mình đi đánh bóng bàn đi."]] },
+          { zh: "队", py: "duì", pos: "danh từ", vi: "đội", en: "team", hv: "đội", image: img("w-dui"), ex: [["他是我们队的。", "Anh ấy là người đội tôi."]] },
+          { zh: "项", py: "xiàng", pos: "lượng từ", vi: "hạng mục, (lượng từ cho môn, việc)", en: "item", hv: "hạng", image: img("w-xiang"), ex: [["他参加了两项比赛。", "Anh ấy tham gia hai môn thi."]] },
+          { zh: "赢得", py: "yíngdé", pos: "động từ", vi: "giành được", en: "win", hv: "doanh đắc", image: img("w-yingde"), ex: [["她赢得了比赛。", "Cô ấy đã giành phần thắng."]] },
+          { zh: "叫作", py: "jiàozuò", pos: "động từ", vi: "gọi là", en: "be called", hv: "khiếu tác", image: img("w-jiaozuo"), ex: [["这种花叫作玫瑰。", "Loại hoa này gọi là hoa hồng."]] },
+          { zh: "梦", py: "mèng", pos: "danh từ, động từ", vi: "giấc mơ", en: "dream", hv: "mộng", image: img("w-meng"), ex: [["我昨天做了一个梦。", "Hôm qua tôi nằm mơ."]] },
+          { zh: "不断", py: "búduàn", pos: "phó từ, động từ", vi: "không ngừng", en: "unceasingly", hv: "bất đoạn", image: img("w-buduan"), ex: [["他的水平不断提高。", "Trình độ của anh ấy không ngừng nâng cao."]] },
+          { zh: "队员", py: "duìyuán", pos: "danh từ", vi: "thành viên đội", en: "team member", hv: "đội viên", image: img("w-duiyuan"), ex: [["新队员今天来了。", "Thành viên mới của đội hôm nay đến rồi."]] },
+          { zh: "训练", py: "xùnliàn", pos: "động từ", vi: "huấn luyện, tập luyện", en: "train", hv: "huấn luyện", image: img("w-xunlian"), ex: [["他们每天训练六个小时。", "Ngày nào họ cũng tập sáu tiếng."]] },
+          { zh: "球队", py: "qiúduì", pos: "danh từ", vi: "đội bóng", en: "ball team", hv: "cầu đội", image: img("w-qiudui"), ex: [["这支球队很年轻。", "Đội bóng này rất trẻ."]] },
+          { zh: "球迷", py: "qiúmí", pos: "danh từ", vi: "người hâm mộ bóng", en: "ball game fan", hv: "cầu mê", image: img("w-qiumi"), ex: [["球迷们高兴得跳了起来。", "Các cổ động viên vui đến nhảy cẫng lên."]] },
+          { zh: "梦想", py: "mèngxiǎng", pos: "danh từ, động từ", vi: "ước mơ", en: "dream; dream of", hv: "mộng tưởng", image: img("w-mengxiang"), ex: [["我的梦想是当医生。", "Ước mơ của tôi là làm bác sĩ."]] },
+          { zh: "大赛", py: "dàsài", pos: "danh từ", vi: "giải đấu lớn", en: "important event", hv: "đại tái", image: img("w-dasai"), ex: [["她第一次参加大赛。", "Đây là lần đầu cô ấy dự giải lớn."]] },
+          { zh: "赢", py: "yíng", pos: "động từ", vi: "thắng", en: "win", hv: "doanh", image: img("w-ying"), ex: [["昨天我们赢了。", "Hôm qua chúng tôi thắng."]] },
+          { zh: "连", py: "lián", pos: "giới từ", vi: "ngay cả", en: "even", hv: "liên", image: img("w-lian"), ex: [["连爷爷都会用手机。", "Ngay cả ông cũng biết dùng điện thoại."]] },
+        ],
+        grammar: [
+          { title: "连……都 / 也……，更……: ngay cả … huống chi", formula: ["连 + ví dụ xa nhất","都 / 也 + động từ","，(ai) 更……"], image: img("w-lian"),
+            vi: "Lấy ví dụ khó tin nhất ra trước, những cái còn lại càng hiển nhiên.",
+            arrows: [
+              { from: "他没洗脸，也没吃早饭。", to: "他连脸都没来得及洗，更没有时间吃早饭了。", why: "Rửa mặt còn không kịp, nói gì ăn sáng." },
+              { from: "老师说的话我听不懂，广播也听不懂。", to: "我连老师说的话也听不懂，听广播就更难了。", why: "Vế sau dùng 更." },
+              { from: "连老人坚持打球。", to: "连老人都坚持打球。", why: "Có 连 thì phải có 都 hoặc 也.", fix: true },
+            ],
+            ex: [["连一些年龄比较大的老人都坚持打球，年轻人更是把它作为一种日常锻炼的方式。","Ngay cả một số cụ già cũng kiên trì chơi bóng, người trẻ lại càng xem đó là cách tập hằng ngày."]],
+          },
+        ],
+        fill: [
+          ["随着___的发展，人们的生活方式发生了很大的变化。","科学","Cùng với sự phát triển của khoa học, lối sống của mọi người thay đổi rất nhiều."],
+          ["昨天我在回家的路上___了一家新开的咖啡店。","路过","Hôm qua trên đường về tôi đi ngang một quán cà phê mới mở."],
+          ["我吃完晚饭后都会去___，已经坚持两年多了。","健身","Ăn tối xong tôi đều đi tập, đã kiên trì hơn hai năm rồi."],
+          ["明天我要去一___上海，咱们下周再约时间见面吧。","趟","Mai tôi phải đi Thượng Hải một chuyến, tuần sau mình hẹn gặp nhé."],
+          ["他的___是当一名医生。","梦想","Ước mơ của cậu ấy là làm bác sĩ."],
+        ],
+        look: [
+          { image: img("look-1"), zh: "她___了比赛，妈妈非常高兴。", a: "赢得", vi: "Cô bé thắng cuộc thi, mẹ rất vui." },
+          { image: img("look-2"), zh: "孩子跑步时___了，医生在帮她。", a: "受伤", vi: "Em bé bị thương khi chạy, bác sĩ đang giúp." },
+          { image: img("look-3"), zh: "___们高兴得叫了起来。", a: "球迷", vi: "Các cổ động viên vui đến reo lên." },
+          { image: img("look-4"), zh: "教练___他坚持下去。", a: "鼓励", vi: "Huấn luyện viên động viên anh ấy kiên trì." },
+        ],
+        pairTitle: "Phỏng vấn thói quen tập luyện",
+        pair: [["你有锻炼的习惯吗？","Bạn có thói quen tập luyện không?"],["有，我一周去两趟健身房。","Có, mỗi tuần mình đến phòng tập hai lần."],["为什么喜欢去健身房？","Sao bạn thích đến phòng tập?"],["设备全，教练也很专业，动作讲得很清楚。","Thiết bị đầy đủ, huấn luyện viên chuyên nghiệp, giảng động tác rất rõ."],["连你都这么忙还能坚持，我更应该运动了！","Bận như bạn mà còn kiên trì được, mình càng phải vận động!"]],
+        strokes: ["赢","球"],
+      },
+    ],
+
+    walk: {
+      intro: "Sáu chặng của người mới đi tập. Mỗi câu đúng sáng một đoạn vòng.", got: "Sáng rồi!",
+      stops: [
+        { time: "Tan làm", vi: "Chị đồng nghiệp muốn đưa về. Từ chối lịch sự.", a: "您走您的吧，我去一趟健身房。", o: ["您走你的吧，我去健身房一趟的。","您的走吧，我去一趟健身房。"] },
+        { time: "Trên xe buýt", vi: "Than cả đi cả về mất nửa tiếng.", a: "一来一回得半个小时。", o: ["一来回一得半个小时。","来一回一得半个小时。"] },
+        { time: "Phòng tập", vi: "Khen huấn luyện viên giảng động tác rõ.", a: "教练动作讲得很清楚。", o: ["教练动作讲很得清楚。","教练讲动作很得清楚。"] },
+        { time: "Sau một tháng", vi: "Kể: huấn luyện viên khen tôi tiến bộ nhiều.", a: "教练表扬我取得了很大的进步。", o: ["教练表扬我的取得了很大进步。","教练取得了很大的进步表扬我。"] },
+        { time: "Công viên", vi: "Ngạc nhiên: ngay cả cụ già cũng chơi bóng bàn.", a: "连老人都打乒乓球。", o: ["老人连都打乒乓球。","连老人打都乒乓球。"] },
+        { time: "Sân thi đấu", vi: "Báo tin đội mình thắng.", a: "我们队赢了！", o: ["我们赢队了！","赢了我们队！"] },
+      ],
+      all: "Vòng đã khép kín. Một ngày thật khoẻ!", some: "Mới sáng {n} đoạn. Thử lại để khép kín vòng nhé.",
+    },
+
+    cando: [
+      ["Từ chối khéo, để người khác đi trước.","您走您的吧。"],
+      ["Nói về hai chiều đi về, hỏi đáp.","一来一回得半个小时。"],
+      ["Kể ai được khen vì việc gì.","教练表扬他取得了进步。"],
+      ["Đưa ví dụ khó tin nhất.","连老人都坚持打球。"],
+      ["Khuyên bạn tập đúng cách.","锻炼要科学，否则容易受伤。"],
+    ],
+
+    questions: [
+      { id: "q1", l: 1, mode: "mc", q: "Các bạn cứ chơi đi, hôm nay tôi muốn ở nhà nghỉ.", a: "你们玩你们的吧，我今天想在家休息。", o: ["你们玩你的吧，我今天想在家休息。","你们的玩吧，我今天想在家休息。"] },
+      { id: "q2", l: 1, mode: "listen", say: "单位旁边新开了一家健身房。", q: "Nghe. Cạnh cơ quan mới mở cái gì?", a: "phòng tập", o: ["quán cà phê","siêu thị"] },
+      { id: "q3", l: 1, mode: "order", q: "Lát nữa tôi còn phải ghé phòng tập một chuyến.", a: ["我一会儿","还要去","一趟","健身房。"] },
+      { id: "q4", l: 1, mode: "mc", q: "我最近吃得太多，___增加了不少。", a: "体重", o: ["会员","路过"] },
+      { id: "q5", l: 1, mode: "tone", say: "健身", q: "Nghe và chọn pinyin đúng.", a: "jiànshēn", o: ["jiánshēn","jiànshén"] },
+      { id: "q6", l: 1, mode: "tf", q: "王一雪开车送杨同乐回家了。", a: "Sai", why: "杨同乐要去健身房。" },
+      { id: "q7", l: 1, mode: "mc", q: "我办了一张___卡，可以打折。", a: "会员", o: ["健身房","趟"] },
+      { id: "q8", l: 2, mode: "mc", q: "Hai căn phòng này một to một nhỏ.", a: "这两个房间一大一小。", o: ["这两个房间大一小一。","这两个房间一个大小。"] },
+      { id: "q9", l: 2, mode: "listen", say: "我带了饼干和酸奶。", q: "Nghe. Người này mang gì?", a: "bánh quy và sữa chua", o: ["nước ép và hoa quả","cơm và canh"] },
+      { id: "q10", l: 2, mode: "order", q: "Cả đi cả về mất nửa tiếng.", a: ["一来","一回","得","半个小时。"] },
+      { id: "q11", l: 2, mode: "mc", q: "锻炼要科学，否则容易___。", a: "受伤", o: ["动作","教练"] },
+      { id: "q12", l: 2, mode: "tone", say: "酸奶", q: "Nghe và chọn pinyin đúng.", a: "suānnǎi", o: ["suánnǎi","suānnài"] },
+      { id: "q13", l: 2, mode: "tf", q: "杨同乐觉得教练很专业。", a: "Đúng" },
+      { id: "q14", l: 2, mode: "mc", q: "早上我一般喝一杯___。", a: "果汁", o: ["饼干","科学"] },
+      { id: "q15", l: 3, mode: "mc", q: "Giám đốc phê bình anh ấy không hoàn thành công việc đúng hạn.", a: "经理批评他没有按时完成工作。", o: ["经理批评他的没有按时完成工作。","经理没有按时完成工作批评他。"] },
+      { id: "q16", l: 3, mode: "listen", say: "他仅仅用了一个月就有了很大的进步。", q: "Nghe. Mất bao lâu thì tiến bộ?", a: "một tháng", o: ["một năm","một tuần"] },
+      { id: "q17", l: 3, mode: "order", q: "Cô giáo khen tôi học hành tiến bộ.", a: ["老师","表扬我","取得了","进步。"] },
+      { id: "q18", l: 3, mode: "mc", q: "这家健身房___很全，可以锻炼全身。", a: "设备", o: ["操场","鼓励"] },
+      { id: "q19", l: 3, mode: "tone", say: "鼓励", q: "Nghe và chọn pinyin đúng.", a: "gǔlì", o: ["gùlì","gǔlí"] },
+      { id: "q20", l: 3, mode: "tf", q: "杨同乐喜欢在操场跑步。", a: "Sai", why: "他愿意去健身房健身。" },
+      { id: "q21", l: 3, mode: "mc", q: "早睡早起对身体有很多___。", a: "好处", o: ["其中","表扬"] },
+      { id: "q22", l: 4, mode: "mc", q: "Ngay cả ông cũng biết đánh bóng bàn.", a: "连爷爷都会打乒乓球。", o: ["爷爷连都会打乒乓球。","连爷爷会打乒乓球。"] },
+      { id: "q23", l: 4, mode: "listen", say: "昨天的比赛，我们球队最后赢了。", q: "Nghe. Trận đấu hôm qua thế nào?", a: "đội mình thắng", o: ["đội mình thua","trận đấu bị hoãn"] },
+      { id: "q24", l: 4, mode: "order", q: "Bóng bàn là một trong những môn phổ biến nhất.", a: ["乒乓球是","最常见的","运动","之一。"] },
+      { id: "q25", l: 4, mode: "mc", q: "队员们每天都要进行严格的___。", a: "训练", o: ["球迷","梦"] },
+      { id: "q26", l: 4, mode: "tone", say: "乒乓球", q: "Nghe và chọn pinyin đúng.", a: "pīngpāngqiú", o: ["píngpāngqiú","pīngpángqiú"] },
+      { id: "q27", l: 4, mode: "tf", q: "在中国，只有运动员打乒乓球。", a: "Sai", why: "普通人也特别喜欢打。" },
+      { id: "q28", l: 4, mode: "mc", q: "公司给我们的任务___增加，我们越来越忙。", a: "不断", o: ["赢得","叫作"] },
+    ],
+
+    /* six parts of the ring: name, sentence, Vietnamese */
+    ring: [["操场", "他连下雨都去操场跑步。", "Anh ấy trời mưa cũng ra sân chạy."], ["健身房", "教练表扬他取得了很大的进步。", "Huấn luyện viên khen anh ấy tiến bộ nhiều."], ["乒乓球", "两个人一来一回，打得很高兴。", "Hai người đánh qua đánh lại, rất vui."], ["酸奶", "她每天喝一杯酸奶，觉得对身体有好处。", "Ngày nào cô ấy cũng uống sữa chua, thấy tốt cho sức khoẻ."], ["体重", "仅仅一个月，他的体重就下来了。", "Chỉ một tháng, cân nặng của anh ấy đã giảm."], ["动作", "动作要准确，否则容易受伤。", "Động tác phải chính xác, không thì dễ chấn thương."]],
+    yours: [["我开车送您吧！", "走", "您走您的吧，我去健身房。", "Chị cứ đi đi, em đến phòng tập."], ["我等你一起吃饭。", "吃", "你吃你的吧，我还不饿。", "Bạn cứ ăn đi, tôi chưa đói."], ["要不要我帮你？", "忙", "你忙你的吧，我自己就能完成。", "Bạn cứ làm việc của bạn, tôi tự xong được."]],
+    two: [["来 + 回", "一来一回", "Cả đi cả về."], ["问 + 答", "一问一答", "Một người hỏi, một người đáp."], ["大 + 小", "一大一小", "Một to một nhỏ."], ["前 + 后", "一前一后", "Người trước người sau."]],
+    praise: [["他每天坚持训练。", "教练", "表扬", "教练表扬他每天坚持训练。", "Huấn luyện viên khen cậu ấy ngày nào cũng kiên trì tập."], ["他没有按时完成工作。", "经理", "批评", "经理批评他没有按时完成工作。", "Giám đốc phê bình anh ấy không xong việc đúng hạn."], ["她打扫了房间。", "妈妈", "表扬", "妈妈表扬她打扫了房间。", "Mẹ khen cô bé dọn phòng."]],
+    even: [["爷爷打乒乓球。", "连爷爷都打乒乓球，", "年轻人更喜欢打了。", "Ông còn chơi bóng bàn, người trẻ lại càng thích."], ["他没洗脸。", "他连脸都没洗，", "更没有时间吃早饭了。", "Mặt còn chưa rửa, nói gì ăn sáng."], ["受伤以后，他走不了路。", "他连走路都困难，", "跑步就更难了。", "Đi còn khó, chạy lại càng khó."]],
+  };
+  const U = window.PCA_UNIT;
+  /* the watch: n parts of the ring are lit, the icon in the middle is part i (null = heart) */
+  const ICON = [
+    '<path d="M-46 8c14-2 20-14 24-26 8 10 18 16 34 18 22 3 36 8 36 22v6h-94z" fill="#fff"/><path d="M-46 28h94" stroke="#ff3f81" stroke-width="9" stroke-linecap="round"/><path d="M-14-4l8-7M-2 2l7-8" stroke="#0f2a22" stroke-width="5" stroke-linecap="round"/>',
+    '<path d="M-26 0h52" stroke="#fff" stroke-width="12"/><path d="M-32-24v48M32-24v48" stroke="#c4f135" stroke-width="15" stroke-linecap="round"/><path d="M-48-13v26M48-13v26" stroke="#c4f135" stroke-width="11" stroke-linecap="round"/>',
+    '<g transform="rotate(-38)"><circle cy="-12" r="29" fill="#ff3f81"/><path d="M0 20v26" stroke="#ffcf9c" stroke-width="13" stroke-linecap="round"/><path d="M-22 8h44" stroke="#fff" stroke-width="6"/></g><circle cx="38" cy="26" r="10" fill="#fff"/>',
+    '<path d="M-28-26h56l-7 62h-42z" fill="#fff"/><path d="M-34-28h68" stroke="#19b7c9" stroke-width="10" stroke-linecap="round"/><path d="M-26-4h52l-3 20h-46z" fill="#19b7c9"/><path d="M10-34l12-22" stroke="#ff3f81" stroke-width="7" stroke-linecap="round"/>',
+    '<rect x="-42" y="-36" width="84" height="76" rx="16" fill="#fff"/><path d="M-22-6a22 22 0 0 1 44 0z" fill="#19b7c9"/><path d="M0-8l9-14" stroke="#0f2a22" stroke-width="6" stroke-linecap="round"/>',
+    '<circle cy="-34" r="13" fill="#fff"/><path d="M0-18v28M-36-22L0-10l36-12M0 10l-24 34M0 10l24 34" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'];
+  U.watch = (lit, i) => { const arc = (k) => { const p = (a) => { const r = (a - 90) * Math.PI / 180; return (200 + 148 * Math.cos(r)).toFixed(1) + " " + (200 + 148 * Math.sin(r)).toFixed(1); }; return `<path class="seg ${lit.includes(k) ? "is-lit" : ""}" d="M${p(k * 60 + 8)}A148 148 0 0 1 ${p(k * 60 + 52)}" fill="none" stroke-width="30" stroke-linecap="round"/>`; };
+    return `<svg class="watch" viewBox="0 0 400 400" aria-hidden="true"><rect x="385" y="168" width="22" height="64" rx="9" fill="#0f2a22"/><circle cx="200" cy="200" r="194" fill="#0f2a22"/><circle cx="200" cy="200" r="184" fill="#071812"/>${[0, 1, 2, 3, 4, 5].map(arc).join("")}<g transform="translate(200 200) scale(1.450)">${i == null ? '<path class="heart" d="M0 36C-30 14-42 0-42-15c0-14 10-23 21-23 9 0 16 5 21 13 5-8 12-13 21-13 11 0 21 9 21 23C42 0 30 14 0 36z" fill="#ff3f81"/>' : ICON[i]}</g></svg>`; };
+  U.extraSay = [...U.ring.map((r) => r[1]), ...U.yours.flatMap((r) => [r[0], r[2]]), ...U.two.map((r) => r[1]), ...U.praise.flatMap((r) => [r[0], r[3]]), ...U.even.flatMap((r) => [r[0], r[1] + r[2]]), "今天你运动了吗？", "用不用我送你？", "太浪费时间了！", "进步真大！", "我们赢了！", "运动让我更健康！", "坚持锻炼，身体越来越好！"];
+})();
