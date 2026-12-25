@@ -106,7 +106,8 @@ window.PCA_LIBRARY = [
   { id: "hsk4a", book: "HSK 4A", bookZh: "新HSK教程 4上", lessons: [
     { n: 1, zh: "我们来中国学习了", py: "wǒ men lái Zhōng guó xué xí le", vi: "Chúng tôi đến Trung Quốc học rồi", href: "reviews/hsk4-lesson1-little-city/", id: "hsk4-lesson1-little-city", total: 28, color: "#c4502f",
       about: "Bất cứ, nếu … thì, một mặt … mặt khác. Khuôn viên như một thành phố nhỏ: chạm vào toà nhà, đèn sáng lên và câu 要是 chỉ đường." },
-    { n: 2, zh: "租到了合适的房子", py: "zū dào le hé shì de fáng zi", vi: "Thuê được căn nhà vừa ý" },
+    { n: 2, zh: "租到了合适的房子", py: "zū dào le hé shì de fáng zi", vi: "Thuê được căn nhà vừa ý", href: "reviews/hsk4-lesson2-floor-plan/", id: "hsk4-lesson2-floor-plan", total: 28, color: "#f2bd1d",
+      about: "Cứ bảo tôi là được, có điều, do … nên. Mặt bằng căn nhà cho thuê: chạm vào một phòng, đồ đạc hiện màu và có câu tả phòng ấy." },
     { n: 3, zh: "手机扫一下", py: "shǒu jī sǎo yí xià", vi: "Quét điện thoại một cái" },
     { n: 4, zh: "很高兴能帮到你", py: "hěn gāo xìng néng bāng dào nǐ", vi: "Rất vui vì giúp được bạn" },
     { n: 5, zh: "“不怕辣”和“怕不辣”", py: "bú pà là hé pà bú là", vi: "“Không sợ cay” và “sợ không cay”" },
