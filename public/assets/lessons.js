@@ -226,6 +226,8 @@ window.PCA_LIBRARY = [
       about: "Ôn cả sách YCT 3." },
   ] },
   { id: "yct4", book: "YCT 4", bookZh: "YCT标准教程 4", lessons: [
+    { n: 3, zh: "早上八点半就开门。", py: "zǎo shang bā diǎn bàn jiù kāi mén", vi: "Tám rưỡi sáng đã mở cửa rồi.", href: "reviews/yct4-lesson3-gift-shop/", id: "yct4-lesson3-gift-shop", total: 24, color: "#c8502c",
+      about: "Hỏi cửa hàng mấy giờ mở cửa, đóng cửa, nói việc xảy ra sớm với 就, nói bán hết với 卖完了, tìm cặp ngược nghĩa 开 关, 买 卖. Trang làm theo cửa hàng quà tặng: đồng hồ mở và đóng cửa, lật thẻ ngược nghĩa, kể về cửa hàng trong tranh và truyện khỉ con không đóng được cửa." },
     { n: 4, zh: "我感冒了。", py: "wǒ gǎn mào le", vi: "Tớ bị cảm rồi.", href: "reviews/yct4-lesson4-cold/", id: "yct4-lesson4-cold", total: 24, color: "#3b5bdb",
       about: "Nói bị cảm, bị ốm với 感冒了, 生病了, hỏi 你哪儿不舒服, kể đã ăn uống một chút với 吃了一点儿……. Trang làm theo một ngày nghỉ ốm: phòng chờ của Bác sĩ Gà Trống, khay đồ ăn cho bạn ốm, bài hát 早上好 và truyện cáo giả ốm." },
     { n: 7, zh: "你们每天怎么去学校？", py: "nǐ men měi tiān zěn me qù xué xiào", vi: "Mỗi ngày các bạn đi học bằng gì?", href: "reviews/yct4-lesson7-bus-route/", id: "yct4-lesson7-bus-route", total: 24, color: "#0f6b5c",

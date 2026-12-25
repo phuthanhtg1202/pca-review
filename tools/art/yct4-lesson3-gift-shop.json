@@ -1,0 +1,451 @@
+{
+ "unit": "yct4-lesson3-gift-shop",
+ "title": "YCT 4, Bài 3: 早上八点半就开门。",
+ "paper": "#f8dcc4",
+ "ink": "#4a1f12",
+ "style": "Bright children's picture-book illustration of a sunny street with little shops, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by shopfront red-orange #c8502c and deep brown #4a1f12, cream #fff1e4, awning teal #2f9e8f and sunny yellow #f4b740, with natural skin tones. For children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tờ giấy ghi tên bài nằm bên phải, nên đặt nhân vật ở giữa và bên trái.",
+  "p-shop-open và p-shop-closed vẽ cùng một mặt tiền, cùng góc nhìn, để khi đổi giờ chỉ thấy cửa mở hay đóng. Phần giữa phía trên để trống vì tấm biển 开门, 关门 hiện lên ở đó.",
+  "p-sayshop: góc trên bên trái và mặt quầy hơi lệch phải để trống, vì bảng giờ mở cửa 7:00 – 16:30 và đồng hồ 12:30 hiện lên ở đó.",
+  "Khỉ con giống nhau ở scene-4, o-lai, o-qu và sáu ảnh truyện: tạo story-1 trước rồi dùng làm ảnh tham chiếu.",
+  "o-kai và o-guan là cùng một cổng, w-kai và w-guan là cùng một cô gái và cùng một cánh cửa."
+ ],
+ "cast": {
+  "HOUZI": "the little monkey (light brown fur, round friendly face, curly tail, purple T-shirt, white shorts, blue sneakers)",
+  "DIANYUAN": "the salesman (a young man with short brown hair, friendly smile, white shirt and a green apron)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Minh Minh và Nguyệt Nguyệt trước cửa hàng quà tặng, đồng hồ trên cửa chỉ tám rưỡi",
+   "use": "Màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A small gift shop on a sunny street corner with a teal-and-white striped awning and an open glass door; a round clock above the door shows half past eight with hands only. {YCTMING} points happily at the shop and {YUEYUE} smiles beside him. Both children in the left and middle; the right third is the shop window with mugs and toys."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh cầm cốc nước chỉ sang dãy cửa hàng, Nguyệt Nguyệt trả lời",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMING}, holding a drink with a straw, points across a quiet street at a row of little shops; {YUEYUE} with a small yellow backpack answers him. A pedestrian crossing and a round blue street sign on the left. Both children in the left half; the right side is only shop fronts and sky."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt ở quầy, chú bán hàng chỉ lên kệ cốc hình con vật",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "Inside a cosy gift shop: {YUEYUE} stands at the counter; {DIANYUAN} points to a shelf of animal mugs, one mug has cat ears and whiskers. Balloons by the door. Both in the left and middle; the right side is the door and balloons."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh đứng giữa hai cánh cổng đỏ, một cánh mở, một cánh đóng",
+   "use": "Mở đầu phần 3",
+   "p": "{XINGXING} stands between two big red wooden gates, pushing one side open and pulling the other side closed, curious and happy. On the left half; the bottom quarter is only stone floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Khỉ con ngồi ở cửa ăn hoa quả, quả bóng bên cạnh",
+   "use": "Mở đầu phần 4",
+   "p": "{HOUZI} sits in the doorway of a yellow wooden door at noon eating a piece of fruit; a football lies beside him on the grass. On the left half; the right side is only lawn and sky."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh và Nguyệt Nguyệt làm bài ở bàn nhỏ trong cửa hàng",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTMING} and {YUEYUE} do a blank worksheet at a little table in a corner of the gift shop; a mug and a pencil on the table. Both in the left half; the right side is a plain wall."
+  },
+  {
+   "n": "w-kai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái mở cửa bước vào",
+   "use": "Thẻ từ mới",
+   "p": "A young woman in a beige coat opens a door from outside and steps in with a smile."
+  },
+  {
+   "n": "w-guan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái kéo vali, đóng cửa lại",
+   "use": "Thẻ từ mới",
+   "p": "The same young woman in a beige coat, with a suitcase, closes the same door behind her."
+  },
+  {
+   "n": "w-men",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cánh cửa gỗ màu cam",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A single orange-brown wooden front door with two small glass windows, on a plain cream wall."
+  },
+  {
+   "n": "w-zhongwu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời giữa trưa, hai bạn ăn cơm hộp",
+   "use": "Thẻ từ mới",
+   "p": "The sun high in a blue sky at noon over a school yard; two children eat from lunch boxes on a bench, short shadows under them."
+  },
+  {
+   "n": "w-jiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Minh Minh đã dậy từ sáng sớm, ngoài trời còn tối",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING}, already dressed, stretches happily beside his bed at dawn; outside the window the sky is still dark blue with a little moon and the first pink light."
+  },
+  {
+   "n": "w-beizi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái cốc màu đỏ cam",
+   "use": "Thẻ từ mới",
+   "p": "A red-orange mug on a plain wooden table."
+  },
+  {
+   "n": "w-mai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú bán hàng đưa cốc cho bạn nhỏ, bạn nhỏ đưa tiền",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{DIANYUAN} behind a counter hands a mug to a child, who gives him a coin."
+  },
+  {
+   "n": "w-wan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Kệ cốc trống trơn, chú bán hàng nhún vai",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An empty shop shelf with only small blank price tags left; {DIANYUAN} shrugs with a friendly smile beside it."
+  },
+  {
+   "n": "w-menkou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trước cửa nhà có thảm chùi chân và đôi giày",
+   "use": "Thẻ từ mới phần 4",
+   "p": "The doorway of a little house with a doormat and a pair of small shoes in front of it."
+  },
+  {
+   "n": "w-tizuqiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Minh Minh đá bóng trên bãi cỏ",
+   "use": "Thẻ từ mới phần 4",
+   "p": "{YCTMING} kicks a football on green grass."
+  },
+  {
+   "n": "w-guanbushang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cánh cửa không đóng được vì kẹt con gấu bông",
+   "use": "Thẻ từ mới phần 4",
+   "p": "A child's hand pushes a door that will not shut, because a teddy bear's paw is stuck in the gap."
+  },
+  {
+   "n": "game-touch",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô giáo đọc từ, các bạn chạy lên chạm thẻ hình trên bảng",
+   "use": "Trò chơi cả lớp phần 1",
+   "p": "{YCTTEACHER} says a word and two children rush to touch big picture cards on a board (a door, a mug, a midday sun), the class laughs and cheers."
+  },
+  {
+   "n": "p-shop-open",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa hàng quà tặng đang mở cửa, đèn sáng",
+   "use": "Đồng hồ cửa hàng: lúc mở cửa",
+   "p": "Front view of a small gift shop with a teal-and-white striped awning: the glass door stands wide open, the lights are on inside, mugs and toys on the shelves, a blank wooden sign hangs on the door. Straight-on view, the shop fills the frame, daylight. Keep the top middle of the picture plain awning."
+  },
+  {
+   "n": "p-shop-closed",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cùng cửa hàng đã đóng cửa, đèn tắt",
+   "use": "Đồng hồ cửa hàng: lúc đóng cửa",
+   "p": "The same gift shop front from exactly the same straight-on view: the glass door is shut, the lights are off, a blind is half down, the blank wooden sign hangs on the door. Late afternoon light. Keep the top middle of the picture plain awning."
+  },
+  {
+   "n": "o-kai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cổng gỗ đỏ mở toang",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "A big red Chinese wooden gate standing wide open, a sunny courtyard behind it."
+  },
+  {
+   "n": "o-guan",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cùng cổng gỗ đỏ đóng kín",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "The same big red Chinese wooden gate, closed."
+  },
+  {
+   "n": "o-mai-buy",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn trai đưa tiền mua đồ chơi",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "A boy pays with a coin at a shop counter and happily takes a toy car."
+  },
+  {
+   "n": "o-mai-sell",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bác bán hàng rong đưa khoai nướng cho khách",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "A cheerful street seller at a little cart hands a roasted sweet potato to a customer."
+  },
+  {
+   "n": "o-ku",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn gái khóc",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "A little girl cries with big round tears."
+  },
+  {
+   "n": "o-xiao",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ông cụ cười thật to",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "A round cheerful grandpa laughs heartily with his eyes closed."
+  },
+  {
+   "n": "o-lai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Khỉ con cưỡi mây bay đến",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "{HOUZI} rides a small white cloud and flies towards us, waving."
+  },
+  {
+   "n": "o-qu",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Khỉ con cưỡi mây bay đi",
+   "use": "Trò tìm cặp ngược nghĩa",
+   "p": "{HOUZI} rides a small white cloud and flies away from us, seen from behind."
+  },
+  {
+   "n": "p-sayshop",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô bán hàng sau quầy, kệ có táo, chuối, lê, bút chì, cặp sách, sách",
+   "use": "Kể về cửa hàng trong tranh",
+   "p": "Inside a small shop: a smiling shop assistant (a young woman with her hair tied back, white shirt, green apron) looks at her phone behind a counter with a till; a mug on the counter; on the right a wooden shelf with apples, bananas, pears, pencils, schoolbags and books; a box of umbrellas on the left. Leave a plain empty patch of wall at the upper left and a plain empty patch on the counter front a little right of the middle."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khỉ con ngồi ở cửa ăn hoa quả, vứt vỏ ra sau",
+   "use": "Truyện ngắn, hình 1",
+   "p": "At noon {HOUZI} sits in the doorway of a yellow wooden door eating a piece of fruit; without looking he tosses a small peel behind him; a football beside him."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khỉ con kẹp bóng, kéo tay nắm đóng cửa",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{HOUZI} holds a football under one arm and pulls the handle of the yellow door to close it."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa không đóng được, khỉ con ngạc nhiên",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{HOUZI} pushes the yellow door hard but a gap stays open; he frowns, puzzled."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khỉ con cúi xuống, thấy vỏ hoa quả kẹt dưới cửa",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{HOUZI} bends down and finds a small fruit peel stuck at the bottom of the door."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khỉ con bỏ vỏ vào thùng rác",
+   "use": "Truyện ngắn, hình 5",
+   "p": "{HOUZI} drops the fruit peel into a wire wastebasket."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa đóng rồi, khỉ con ôm bóng chạy đi",
+   "use": "Truyện ngắn, hình 6",
+   "p": "The yellow door is shut; {HOUZI} runs off happily with his football."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa kính treo tấm biển đang mở cửa",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A glass shop door with a blank sign hanging on it, the door open, a cheerful shop inside."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cô gái chạy trên đường chạy",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two young women run on a red running track."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người ngồi sofa xem tivi",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two people sit on a sofa watching television, seen from behind."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa hàng hoa quả nhiều màu",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A fruit shop full of colourful fruit and vegetables in boxes."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ đang ngủ say",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A child sleeps peacefully in bed under a soft blanket."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái cốc màu cam",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An orange mug, plain background."
+  },
+  {
+   "n": "test-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quyển sách mở",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An open book with blank pages fanning, plain background."
+  },
+  {
+   "n": "test-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa gỗ của ngôi nhà",
+   "use": "Bài kiểm tra trong sách",
+   "p": "The wooden front door of a house, closed."
+  }
+ ]
+}
