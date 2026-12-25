@@ -122,7 +122,8 @@ window.PCA_LIBRARY = [
       about: "Dù … cũng …, nếu không thì …, so với …, có … có …. Một thanh kéo từ 加班 sang 放松: tranh đổi dần từ căng thẳng đến thư thái." },
     { n: 9, zh: "遇见你，刚刚好", py: "yù jiàn nǐ, gāng gāng hǎo", vi: "Gặp được em, thật đúng lúc", href: "reviews/hsk4-lesson9-two-halves/", id: "hsk4-lesson9-two-halves", total: 28, color: "#b3204f",
       about: "Một bức tranh tách làm đôi: chọn một lần gặp gỡ, hai nửa trượt lại và khớp vào nhau. 不……也……, 尽管……但是……, 此, 从来." },
-    { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc" },
+    { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc", href: "reviews/hsk4-lesson10-north-south/", id: "hsk4-lesson10-north-south", total: 28, color: "#12406b",
+      about: "Một ngày mùa đông, năm thành phố: bấm 往北走, bức tranh trượt lên phía bắc và lạnh thêm mười độ. 说什么也得……, 有的是, 而, 再次." },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",
