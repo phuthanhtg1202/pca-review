@@ -1,6 +1,6 @@
-# Picture prompts: Nhân vật chung của sách HSK 1, 2 và 3
+# Picture prompts: Nhân vật chung của sách HSK 1, 2, 3 và 4A
 
-25 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+27 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
@@ -205,4 +205,20 @@ Chú Lý, bố Lý Văn. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
 
 ```text
 Head-and-shoulders portrait of Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt), calm friendly smile, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-teacher.webp` (600 × 600)
+
+Cô giáo ở văn phòng học viện. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Teacher Zhao (a Chinese woman of 40, office staff of a college, hair in a low bun, white blouse, grey cardigan), welcoming smile, plain soft pale blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-landlord.webp` (600 × 600)
+
+Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2. Dùng cho: Ảnh đại diện trong bài khóa HSK 3.
+
+```text
+Head-and-shoulders portrait of Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers), friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

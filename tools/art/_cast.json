@@ -1,6 +1,6 @@
 {
  "unit": "_cast",
- "title": "Nhân vật chung của sách HSK 1, 2 và 3",
+ "title": "Nhân vật chung của sách HSK 1, 2, 3 và 4A",
  "paper": "#e9e4f2",
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
@@ -33,7 +33,9 @@
   "LI": "Teacher Li (a Chinese woman about 35, shoulder-length black hair, grey short-sleeved knit top)",
   "COLLEAGUE": "Yixue's colleague (a Chinese woman about 30, short bob of black hair, blue bucket hat, light denim shirt)",
   "AUNTZHANG": "Aunt Zhang (Li Wen's mother, a Chinese woman of 55, short black permed hair, round glasses, red knit sweater)",
-  "UNCLELI": "Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt)"
+  "UNCLELI": "Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt)",
+  "TEACHER": "Teacher Zhao (a Chinese woman of 40, office staff of a college, hair in a low bun, white blouse, grey cardigan)",
+  "LANDLORD": "Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers)"
  },
  "art": [
   {
@@ -285,6 +287,26 @@
    "vi": "Chú Lý, bố Lý Văn",
    "use": "Ảnh đại diện trong bài khóa HSK 3",
    "p": "Head-and-shoulders portrait of {UNCLELI}, calm friendly smile, plain soft apricot background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-teacher",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô giáo ở văn phòng học viện",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {TEACHER}, welcoming smile, plain soft pale blue background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-landlord",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2",
+   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "p": "Head-and-shoulders portrait of {LANDLORD}, friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle."
   }
  ]
 }

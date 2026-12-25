@@ -1,0 +1,502 @@
+{
+ "unit": "hsk4-lesson1-little-city",
+ "title": "HSK 4A, Bài 1: 我们来中国学习了",
+ "paper": "#d6e8f0",
+ "ink": "#1c2a38",
+ "style": "Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trường như thành phố nhỏ",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{JIAYUE}, {TIAN} and {ANNI} stand with suitcases at the gate of a large brick campus that looks like a small city, seen from slightly above."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nộp giấy tờ",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{TEACHER} takes papers from {JIAYUE} across an office desk, {TIAN} stands beside, bookshelves behind."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đi dạo trong trường",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{TIAN} points far ahead, {JIAYUE} walks beside with a backpack, brick buildings and big trees around."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhóm bạn nhiều nước",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "Six students from different countries sit close around one laptop under a tree on campus and laugh."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nghĩ về ngành học",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{ANNI} rests her chin on a hand in a library, a teacher, a doctor and an office tower float in a thought cloud."
+  },
+  {
+   "n": "w-renhe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bất kỳ ai",
+   "use": "Từ 任何, ngữ pháp",
+   "p": "A wide open gate, people of all ages and countries walk in."
+  },
+  {
+   "n": "w-qianzheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thị thực",
+   "use": "Từ 签证",
+   "p": "An open blank passport with a round coloured stamp mark, a hand presses a stamp."
+  },
+  {
+   "n": "w-tongzhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có thông báo mới",
+   "use": "Từ 通知",
+   "p": "Students crowd at a notice board with blank papers."
+  },
+  {
+   "n": "w-cailiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hồ sơ",
+   "use": "Từ 材料",
+   "p": "A thick stack of blank papers with clips on a desk."
+  },
+  {
+   "n": "w-ruxue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhập học",
+   "use": "Từ 入学",
+   "p": "New students with backpacks walk through a brick campus gate."
+  },
+  {
+   "n": "w-zhengjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giấy tờ",
+   "use": "Từ 证件",
+   "p": "A blank passport, a card and a folder side by side."
+  },
+  {
+   "n": "w-zheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thẻ sinh viên",
+   "use": "Từ 证",
+   "p": "A young man holds up a blank card on a cord and smiles."
+  },
+  {
+   "n": "w-yaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếu trời mưa",
+   "use": "Từ 要是, ngữ pháp",
+   "p": "A girl at a door looks at one dark cloud, umbrella in hand."
+  },
+  {
+   "n": "w-shenqing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nộp đơn",
+   "use": "Từ 申请",
+   "p": "A hand fills in a blank form with a pen."
+  },
+  {
+   "n": "w-jiangxuejin",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học bổng",
+   "use": "Từ 奖学金",
+   "p": "A student on a stage receives a big blank envelope, people clap."
+  },
+  {
+   "n": "w-yali",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Áp lực",
+   "use": "Từ 压力",
+   "p": "A man carries a giant stack of paper on his back up a stair."
+  },
+  {
+   "n": "w-shitang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà ăn",
+   "use": "Từ 食堂",
+   "p": "Students with trays line up at a bright canteen counter."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một ngọn núi",
+   "use": "Từ 座",
+   "p": "One tall mountain, one bridge and one tower on the horizon."
+  },
+  {
+   "n": "w-biaoxian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thể hiện tốt",
+   "use": "Từ 表现",
+   "p": "A student gives a talk in front of a class, the teacher nods."
+  },
+  {
+   "n": "w-huode",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giành giải nhất",
+   "use": "Từ 获得",
+   "p": "A girl lifts a golden cup over her head."
+  },
+  {
+   "n": "w-jianqing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giảm nhẹ",
+   "use": "Từ 减轻",
+   "p": "A friend lifts half the books off another student's arms."
+  },
+  {
+   "n": "w-jingji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kinh tế",
+   "use": "Từ 经济",
+   "p": "Ships, cranes and shops at a busy river port."
+  },
+  {
+   "n": "w-jiayou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cố lên!",
+   "use": "Từ 加油",
+   "p": "Friends with raised arms cheer at a running track."
+  },
+  {
+   "n": "w-suizhe",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời càng nóng",
+   "use": "Từ 随着, ngữ pháp",
+   "p": "A pool in three steps: spring empty, early summer few people, high summer full."
+  },
+  {
+   "n": "w-zhuanye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuyên ngành nào?",
+   "use": "Từ 专业",
+   "p": "A student faces four doors: a stethoscope, a globe, a paintbrush and a bridge on them."
+  },
+  {
+   "n": "w-huodong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoạt động ở trường",
+   "use": "Từ 活动",
+   "p": "Students play tug of war and drums on a campus lawn."
+  },
+  {
+   "n": "w-shiying",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quen dần rồi",
+   "use": "Từ 适应",
+   "p": "A foreign student eats noodles with chopsticks easily among friends."
+  },
+  {
+   "n": "w-kecheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoá học",
+   "use": "Từ 课程",
+   "p": "A lecturer draws shapes on a big board, a full hall listens."
+  },
+  {
+   "n": "w-benke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bậc đại học",
+   "use": "Từ 本科",
+   "p": "Four stone steps lead up to a university door, a student on the first."
+  },
+  {
+   "n": "w-shuoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thạc sĩ",
+   "use": "Từ 硕士",
+   "p": "A young woman in a blue graduation gown holds a rolled paper."
+  },
+  {
+   "n": "w-yanjiusheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học cao học",
+   "use": "Từ 研究生",
+   "p": "A student among tall piles of books at a library desk late at night."
+  },
+  {
+   "n": "w-boshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiến sĩ",
+   "use": "Từ 博士",
+   "p": "A man in a black and red doctoral gown looks at the sky."
+  },
+  {
+   "n": "w-yanjiu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nghiên cứu",
+   "use": "Từ 研究",
+   "p": "A researcher bends over a microscope in a white lab."
+  },
+  {
+   "n": "w-tongguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thi đỗ rồi",
+   "use": "Từ 通过",
+   "p": "A student jumps with joy in front of a blank result board."
+  },
+  {
+   "n": "w-jiaoliu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trao đổi",
+   "use": "Từ 交流",
+   "p": "Two students talk with hands, empty speech bubbles cross between them."
+  },
+  {
+   "n": "w-jianglai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sau này",
+   "use": "Từ 将来",
+   "p": "A child looks through a telescope at a bright city far away."
+  },
+  {
+   "n": "w-guoji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quốc tế",
+   "use": "Từ 国际",
+   "p": "People from many countries sit around one long table with a globe."
+  },
+  {
+   "n": "w-fangmian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiều mặt",
+   "use": "Từ 方面, ngữ pháp",
+   "p": "A large cube turns, each side a different colour and picture."
+  },
+  {
+   "n": "w-zhishi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kiến thức",
+   "use": "Từ 知识",
+   "p": "Stars, plants and planets rise out of an open book."
+  },
+  {
+   "n": "w-dang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Muốn làm bác sĩ",
+   "use": "Từ 当",
+   "p": "A boy in a big white coat listens to a teddy bear's heart."
+  },
+  {
+   "n": "w-jiaoyu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giáo dục",
+   "use": "Từ 教育",
+   "p": "A mother and a child read together on the floor by a shelf."
+  },
+  {
+   "n": "w-chengwei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trở thành bạn tốt",
+   "use": "Từ 成为",
+   "p": "Two strangers on a bench, then the same two laughing arm in arm."
+  },
+  {
+   "n": "w-jiaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giáo viên",
+   "use": "Từ 教师",
+   "p": "A young woman teacher in front of a green board with a warm smile."
+  },
+  {
+   "n": "w-maoyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Buôn bán quốc tế",
+   "use": "Từ 贸易",
+   "p": "A container ship meets a truck in a port, two people shake hands."
+  },
+  {
+   "n": "w-ling",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Toà nhà kia",
+   "use": "Từ 另",
+   "p": "A person points from one building to the other one across a yard."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ký vào đơn",
+   "use": "Nhìn hình nói câu",
+   "p": "A hand in a dark sleeve writes on a blank form on a clipboard."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem bảng tin",
+   "use": "Nhìn hình nói câu",
+   "p": "A schoolboy reads papers on a notice board in a brick corridor."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quá nhiều việc",
+   "use": "Nhìn hình nói câu",
+   "p": "A man covers his face behind a tall pile of paper and a laptop."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trước bảng xanh",
+   "use": "Nhìn hình nói câu",
+   "p": "A student teacher writes shapes on a green board, small children look on."
+  }
+ ]
+}

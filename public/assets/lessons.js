@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, HSK 2, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -102,6 +102,19 @@ window.PCA_LIBRARY = [
       about: "Hướng về ai, chẳng phải … sao, chỉ có … mới. Ngã sáu màu cam: chọn một con đường, mũi tên lớn quay về hướng đó." },
     { n: 18, zh: "我学会了包饺子", py: "wǒ xué huì le bāo jiǎo zi", vi: "Tôi đã học được cách gói sủi cảo", href: "reviews/hsk3-lesson18-dumpling-table/", id: "hsk3-lesson18-dumpling-table", total: 28, color: "#cdbcf5",
       about: "Ước chừng bảy tám, vừa mới, chỉ cần … là. Bàn gói sủi cảo ngày Tết: chạm vào vỏ bánh, đếm khoảng mấy cái." },
+  ] },
+  { id: "hsk4a", book: "HSK 4A", bookZh: "新HSK教程 4上", lessons: [
+    { n: 1, zh: "我们来中国学习了", py: "wǒ men lái Zhōng guó xué xí le", vi: "Chúng tôi đến Trung Quốc học rồi", href: "reviews/hsk4-lesson1-little-city/", id: "hsk4-lesson1-little-city", total: 28, color: "#c4502f",
+      about: "Bất cứ, nếu … thì, một mặt … mặt khác. Khuôn viên như một thành phố nhỏ: chạm vào toà nhà, đèn sáng lên và câu 要是 chỉ đường." },
+    { n: 2, zh: "租到了合适的房子", py: "zū dào le hé shì de fáng zi", vi: "Thuê được căn nhà vừa ý" },
+    { n: 3, zh: "手机扫一下", py: "shǒu jī sǎo yí xià", vi: "Quét điện thoại một cái" },
+    { n: 4, zh: "很高兴能帮到你", py: "hěn gāo xìng néng bāng dào nǐ", vi: "Rất vui vì giúp được bạn" },
+    { n: 5, zh: "“不怕辣”和“怕不辣”", py: "bú pà là hé pà bú là", vi: "“Không sợ cay” và “sợ không cay”" },
+    { n: 6, zh: "我陪你去看病", py: "wǒ péi nǐ qù kàn bìng", vi: "Tôi đi khám bệnh cùng bạn" },
+    { n: 7, zh: "在工作中学习", py: "zài gōng zuò zhōng xué xí", vi: "Học trong công việc" },
+    { n: 8, zh: "该放松时就放松", py: "gāi fàng sōng shí jiù fàng sōng", vi: "Lúc nên thư giãn thì thư giãn" },
+    { n: 9, zh: "遇见你，刚刚好", py: "yù jiàn nǐ, gāng gāng hǎo", vi: "Gặp được em, thật đúng lúc" },
+    { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
     { n: 1, zh: "你好！", py: "nǐ hǎo", vi: "Xin chào!", href: "reviews/yct1-lesson1-hello/", id: "yct1-lesson1-hello", total: 24, color: "#d2413b",

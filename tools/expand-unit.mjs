@@ -9,6 +9,8 @@ const NEW = {
   colleague: { zh: "同事", vi: "Đồng nghiệp", image: "../_cast/assets/img/face-colleague.webp", voice: "zh-CN-XiaoxiaoNeural" },
   auntzhang: { zh: "张阿姨", vi: "Cô Trương", image: "../_cast/assets/img/face-auntzhang.webp", voice: "zh-CN-XiaoyiNeural" },
   uncleli: { zh: "李叔叔", vi: "Chú Lý", image: "../_cast/assets/img/face-uncleli.webp", voice: "zh-CN-YunjianNeural" },
+  teacher: { zh: "老师", vi: "Cô giáo", image: "../_cast/assets/img/face-teacher.webp", voice: "zh-CN-XiaoyiNeural" },
+  landlord: { zh: "房东", vi: "Chủ nhà", image: "../_cast/assets/img/face-landlord.webp", voice: "zh-CN-YunjianNeural" },
 };
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
 const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */

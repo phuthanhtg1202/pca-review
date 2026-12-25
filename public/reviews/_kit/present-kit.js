@@ -17,7 +17,8 @@
     const TAPS = []; const tap = (fn) => { const id = TAPS.push(fn) - 1; return (arg) => ` data-tap="${id}" data-arg="${esc(arg)}"`; };
     const add = (name, steps, draw, say) => { const s = { ch, name, steps, draw, say: say || (() => ""), on: null }; S.push(s); return s; };
     const core = () => K.words().filter((w) => !w.skip);
-    const wordsOf = () => (ch.big ? core() : ch.L.words);
+    let span = null; /* "words:listen:1-4", "wall::5-12": only these words of the text */
+    const wordsOf = () => { const W = ch.big ? core() : ch.L.words; return span ? W.slice(span[0] - 1, span[1]) : W; };
     const formula = (g) => `<p class="formula">${g.formula.map((x, i) => `${i ? `<i>${g.join || "+"}</i>` : ""}<span class="${K.HAN.test(x) ? "is-zh" : "is-slot"}">${rich(x)}</span>`).join("")}</p>`;
     const either = (t) => (K.HAN.test(t) ? rich(t) : py(t));
     const gsteps = (arg) => (arg ? [ch.L.grammar[+arg - 1]] : ch.L.grammar);
@@ -130,7 +131,7 @@
     };
     const FL = `<svg class="flower" viewBox="0 0 48 48" aria-hidden="true">${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="24" cy="12.5" rx="8.5" ry="10" transform="rotate(${a} 24 24)"/>`).join("")}<circle cx="24" cy="24" r="6.5"/></svg>`;
     const used = new Set(), score = [0, 0];
-    CH.forEach((c) => { ch = c; (o.flow[c.id] || []).forEach((x) => { const [k, a] = x.split(":"); const fn = (o.kinds || {})[k] || KIND[k]; if (!fn) throw new Error(`present: no slide kind "${k}"`); fn(a, { add, tap, choose, ch, K }); }); });
+    CH.forEach((c) => { ch = c; (o.flow[c.id] || []).forEach((x) => { const [k, a, r] = x.split(":"); span = r ? r.split("-").map(Number) : null; const fn = (o.kinds || {})[k] || KIND[k]; if (!fn) throw new Error(`present: no slide kind "${k}"`); fn(a, { add, tap, choose, ch, K }); }); });
     const firstOf = CH.map((c) => S.findIndex((s) => s.ch === c));
 
     /* ---------- drawing ---------- */

@@ -34,3 +34,4 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 @media (max-width: 860px) { .top { padding-top: 34px; } .list { grid-template-columns: 1fr; gap: 0; } .open { padding-bottom: 48px; } .pr li { grid-template-columns: 1fr; } .pr img { max-width: 220px; } }
 @media (max-width: 520px) { .list li { grid-template-columns: 38px 1fr; } .list .toneline { grid-column: 2; margin-top: 6px; } }
 .is-hsk3 { --red: #1d5fa8; --red-d: #144680; --wine: #0c2748; --ink: #0c1c33; --blush: #e2eefb; --blush-d: #bcd6f2; }
+.is-hsk4a { --red: #a8480f; --red-d: #7d3308; --wine: #3a1a08; --ink: #2b1408; --blush: #fdeee0; --blush-d: #f3cfae; }

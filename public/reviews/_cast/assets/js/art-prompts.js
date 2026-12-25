@@ -248,5 +248,25 @@ window.PCA_ART = [
 "vi": "Chú Lý, bố Lý Văn",
 "use": "Ảnh đại diện trong bài khóa HSK 3",
 "t": "Head-and-shoulders portrait of Uncle Li (Li Wen's father, a Chinese man of 57, short grey-black hair, dark plum cardigan over a white shirt), calm friendly smile, plain soft apricot background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-teacher",
+"s": [
+600,
+600
+],
+"vi": "Cô giáo ở văn phòng học viện",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Teacher Zhao (a Chinese woman of 40, office staff of a college, hair in a low bun, white blouse, grey cardigan), welcoming smile, plain soft pale blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-landlord",
+"s": [
+600,
+600
+],
+"vi": "Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2",
+"use": "Ảnh đại diện trong bài khóa HSK 3",
+"t": "Head-and-shoulders portrait of Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers), friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
