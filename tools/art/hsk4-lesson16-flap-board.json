@@ -1,0 +1,512 @@
+{
+ "unit": "hsk4-lesson16-flap-board",
+ "title": "HSK 4B, Bài 16: 计划赶不上变化",
+ "paper": "#fde3da",
+ "ink": "#17181c",
+ "style": "Retro travel-poster illustration with flat shapes and light paper grain, vermilion #f2542d, near-black #17181c, sunny yellow #ffd23f and white, long shadows, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đổi hướng",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A cheerful group under one big umbrella in front of a station, their train has left, one points to a funfair across the street."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chuyện trên ghế sô-pha",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{YIXUE} and {JIAYUE} sit on a sofa with tea, a closed suitcase stands by the wall."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Báo tin đổi giờ",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{TONGLE} leans on a desk with a sorry smile, {YIXUE} looks up from a laptop in surprise."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bài nói trong lớp",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{JIAYUE} speaks at the front of a class, one half of the room has neat planners, the other half doodles."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Công viên trước nhà",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A young couple with travel hats find a tiny lively park behind their own house."
+  },
+  {
+   "n": "w-benlai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vốn định đi",
+   "use": "Từ 本来",
+   "p": "A packed suitcase by the door, its owner back in pyjamas."
+  },
+  {
+   "n": "w-zhihao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đành đi bộ",
+   "use": "Từ 只好",
+   "p": "A man walks alone on a night road, the last bus drives off."
+  },
+  {
+   "n": "w-ganshang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chạy theo tàu",
+   "use": "Từ 赶上",
+   "p": "A woman with a bag runs along a platform beside a train."
+  },
+  {
+   "n": "w-lvxing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi xa",
+   "use": "Từ 旅行",
+   "p": "Two travellers with hats and rucksacks on a dusty road."
+  },
+  {
+   "n": "w-tuichi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoãn vì mưa",
+   "use": "Từ 推迟",
+   "p": "A football pitch under heavy rain, players wait under the roof."
+  },
+  {
+   "n": "w-quxiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lớp học trống",
+   "use": "Từ 取消",
+   "p": "An empty classroom, chairs on the desks."
+  },
+  {
+   "n": "w-kexi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiếc quá",
+   "use": "Từ 可惜",
+   "p": "An ice cream has fallen on the ground, a boy looks at the empty cone."
+  },
+  {
+   "n": "w-queshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngon thật",
+   "use": "Từ 确实",
+   "p": "A man tastes noodles and nods with wide eyes at the cook."
+  },
+  {
+   "n": "w-dengdao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi xuân đến",
+   "use": "Từ 等到",
+   "p": "A bare branch in snow, one pink bud on it."
+  },
+  {
+   "n": "w-zaochen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sáng sớm",
+   "use": "Từ 早晨",
+   "p": "A girl opens the curtains, golden light fills the room."
+  },
+  {
+   "n": "w-huran",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bỗng nhiên",
+   "use": "Từ 忽然",
+   "p": "A cat jumps out of a box, a man drops his cup."
+  },
+  {
+   "n": "w-zengjia",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tăng thêm",
+   "use": "Từ 增加",
+   "p": "Five stacks of coins, each higher than the last."
+  },
+  {
+   "n": "w-tiaozheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chỉnh lại",
+   "use": "Từ 调整",
+   "p": "A woman turns the wing mirror of a car a little."
+  },
+  {
+   "n": "w-cuowu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tìm lỗi",
+   "use": "Từ 错误",
+   "p": "A teacher circles a spot on a paper with a red pen."
+  },
+  {
+   "n": "w-bingqie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vừa thế vừa thế",
+   "use": "Từ 并且",
+   "p": "A waiter carries five plates and also juggles an apple."
+  },
+  {
+   "n": "w-lizi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đưa ví dụ",
+   "use": "Từ 例子",
+   "p": "A teacher shows one real leaf, pupils hold their own leaves."
+  },
+  {
+   "n": "w-guanjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chìa khoá",
+   "use": "Từ 关键",
+   "p": "One golden key among many grey keys on a wall."
+  },
+  {
+   "n": "w-xiangxi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vẽ tỉ mỉ",
+   "use": "Từ 详细",
+   "p": "A hand draws a very detailed town map with a fine pen."
+  },
+  {
+   "n": "w-shijianbiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thời gian biểu",
+   "use": "Từ 时间表",
+   "p": "A ring notebook open at a day planner with blank lines, a pen on it."
+  },
+  {
+   "n": "w-bawo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nắm chắc",
+   "use": "Từ 把握",
+   "p": "A rock climber grips a hold firmly and smiles."
+  },
+  {
+   "n": "w-xiangfan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trái ngược",
+   "use": "Từ 相反",
+   "p": "Two cats, one black on white, one white on black, back to back."
+  },
+  {
+   "n": "w-bufen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một phần",
+   "use": "Từ 部分",
+   "p": "A pizza with one slice pulled away."
+  },
+  {
+   "n": "w-qingsong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thư giãn",
+   "use": "Từ 轻松",
+   "p": "A man floats on an air mattress in a calm lake."
+  },
+  {
+   "n": "w-biaozhun",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đúng chuẩn",
+   "use": "Từ 标准",
+   "p": "A gymnast in a perfectly straight split, a judge nods."
+  },
+  {
+   "n": "w-yange",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thầy nghiêm",
+   "use": "Từ 严格",
+   "p": "A ballet teacher with crossed arms watches a row of dancers."
+  },
+  {
+   "n": "w-qude",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đạt được",
+   "use": "Từ 取得",
+   "p": "A girl on skis raises a silver cup."
+  },
+  {
+   "n": "w-shuobuding",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Biết đâu",
+   "use": "Từ 说不定",
+   "p": "A boy lifts one of three upside-down cups, eyebrows raised."
+  },
+  {
+   "n": "w-linghuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Linh hoạt",
+   "use": "Từ 灵活",
+   "p": "A monkey swings between branches with its tail."
+  },
+  {
+   "n": "w-yiqie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đủ mọi thứ",
+   "use": "Từ 一切",
+   "p": "A desk seen from above with ticket, camera, hat and map in perfect order."
+  },
+  {
+   "n": "w-que",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mệt mà không ngủ",
+   "use": "Từ 却",
+   "p": "A tired man lies in bed with wide open eyes, moon outside."
+  },
+  {
+   "n": "w-budebu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Buộc phải dừng",
+   "use": "Từ 不得不",
+   "p": "Tennis players run off a flooded court."
+  },
+  {
+   "n": "w-yue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hẹn nhau",
+   "use": "Từ 约",
+   "p": "Two friends meet under a street clock without numbers and wave."
+  },
+  {
+   "n": "w-bubian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bất tiện",
+   "use": "Từ 不便",
+   "p": "A woman carries a big box up many stairs, the lift is closed."
+  },
+  {
+   "n": "w-shiwang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thất vọng",
+   "use": "Từ 失望",
+   "p": "A woman covers her forehead with one hand, grey rain behind."
+  },
+  {
+   "n": "w-yexu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có lẽ",
+   "use": "Từ 也许",
+   "p": "One empty chair at a set table, a friend looks at the door."
+  },
+  {
+   "n": "w-guang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi dạo phố",
+   "use": "Từ 逛",
+   "p": "A couple strolls along shop windows with one small bag."
+  },
+  {
+   "n": "w-youqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thú vị",
+   "use": "Từ 有趣",
+   "p": "A mother and a child laugh over a picture book in bed."
+  },
+  {
+   "n": "w-guankan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xem phim",
+   "use": "Từ 观看",
+   "p": "A woman on a sofa watches a big screen in a dark room."
+  },
+  {
+   "n": "w-bu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bộ phim",
+   "use": "Từ 部",
+   "p": "A reel of film and a small clapperboard without writing."
+  },
+  {
+   "n": "w-wufa",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không qua được",
+   "use": "Từ 无法",
+   "p": "A big truck is stuck before a very low bridge."
+  },
+  {
+   "n": "w-jieshou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhận lấy",
+   "use": "Từ 接受",
+   "p": "Two hands take a small plant from two other hands."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trong trung tâm thương mại",
+   "use": "Nhìn hình nói câu",
+   "p": "A young couple walks past clothes racks, arms linked."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đọc truyện",
+   "use": "Nhìn hình nói câu",
+   "p": "A mother and a small child laugh at a story book on a bed."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có lỗi",
+   "use": "Nhìn hình nói câu",
+   "p": "A manager in shirt and tie raises a flat hand over a paper on the desk."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mưa trên sân",
+   "use": "Nhìn hình nói câu",
+   "p": "Heavy rain on a football pitch, two players wait on the bench."
+  }
+ ]
+}
