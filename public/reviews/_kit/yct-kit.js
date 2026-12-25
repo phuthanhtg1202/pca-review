@@ -34,9 +34,14 @@ window.PcaYct = (() => {
 
   const field = (name, cls, zhT, viT, note, body, extra = "") => `<section class="field ${cls}" data-part="${name}"><div class="wrap"><div class="h3"><h3><span lang="zh-CN">${zhT}</span> ${esc(viT)}</h3>${extra}</div>${note ? `<p class="lead">${rich(note)}</p>` : ""}${body}</div></section>`;
   const all = (label, attr) => `<button class="btn btn-a" type="button" ${attr}>${label}</button>`;
-  const sheet = (name, S, zhT, viT) => (!S ? "" : field(name, "on-pale ysheet", S.zh || zhT, S.vi || viT, S.note, `${S.bank ? `<ul class="yt-bank${S.bank[0][1] ? " is-pic" : ""}">${S.bank.map(([l, p, w, v]) => `<li>${p ? `<img src="${p}" alt="${esc(v || "")}">` : ""}<b>${l}</b>${w ? `<span>${rich(w)}${vi(v)}</span>` : ""}</li>`).join("")}</ul>` : ""}
-    <ol class="yt">${S.items.map((t, i) => `<li class="is-${t.kind}${t.image ? " has-pic" : ""}" data-i="${i}">${t.image ? `<img class="yt-pic" src="${t.image}" alt="">` : ""}<div class="yt-q"><p class="yt-n"><b>${i + 1}</b>${heard(t) ? `<button type="button" class="btn btn-m" data-hear>${SPK} Nghe</button>` : `<span>${ASK[t.kind]}</span>`}</p>
-      <p class="yt-text"${heard(t) ? " hidden" : ""}>${text(S, t)}</p><div class="yt-opts is-${t.kind}${t.pics ? " is-pic" : ""}">${choices(S, t).map((c) => `<button type="button" data-c="${c}">${face(S, t, c)}</button>`).join("")}</div><p class="fb" aria-live="polite"></p></div></li>`).join("")}</ol>`));
+  /* a bank entry with a picture and a word serves two tasks of the book's test: the pictures for what is heard, the words for what is read; its Vietnamese is then "picture · word" */
+  const both = (S) => !!S.bank && S.bank.some((x) => x[1] && x[2]), usesPic = (S, t) => t.kind === "pick" && !!S.bank[0][1] && !(both(S) && !heard(t));
+  const bankOf = (S, pic) => `<ul class="yt-bank${pic ? " is-pic" : ""}">${S.bank.map(([l, p, w, v]) => { const [pv, wv] = both(S) ? v.split(" · ") : [v, v]; return `<li>${pic ? `<img src="${p}" alt="${esc(pv || "")}">` : ""}<b>${l}</b>${pic ? "" : `<span>${rich(w)}${vi(wv)}</span>`}</li>`; }).join("")}</ul>`;
+  const item = (S, t, i) => `<li class="is-${t.kind}${t.image ? " has-pic" : ""}" data-i="${i}">${t.image ? `<img class="yt-pic" src="${t.image}" alt="">` : ""}<div class="yt-q"><p class="yt-n"><b>${i + 1}</b>${heard(t) ? `<button type="button" class="btn btn-m" data-hear>${SPK} Nghe</button>` : `<span>${ASK[t.kind]}</span>`}</p>
+      <p class="yt-text"${heard(t) ? " hidden" : ""}>${text(S, t)}</p><div class="yt-opts is-${t.kind}${t.pics ? " is-pic" : ""}">${choices(S, t).map((c) => `<button type="button" data-c="${c}">${face(S, t, c)}</button>`).join("")}</div><p class="fb" aria-live="polite"></p></div></li>`;
+  const sheet = (name, S, zhT, viT) => { if (!S) return ""; const G = []; /* each run of questions stands under the bank it uses */
+    S.items.forEach((t, i) => { const k = t.kind !== "pick" ? "" : usesPic(S, t) ? "pic" : "word", g = G[G.length - 1]; if (g && g.k === k) g.li += item(S, t, i); else G.push({ k, li: item(S, t, i) }); });
+    return field(name, "on-pale ysheet", S.zh || zhT, S.vi || viT, S.note, G.map((g) => `${g.k ? bankOf(S, g.k === "pic") : ""}<ol class="yt">${g.li}</ol>`).join("")); };
   const wireSheet = (key) => (sec, x) => { const S = x[key]; sec.addEventListener("click", (e) => { const li = e.target.closest(".yt > li"); if (!li) return; const t = S.items[+li.dataset.i], b = e.target.closest("[data-c]");
     if (e.target.closest("[data-hear]")) return K.say(talk(t.lines, put(S, t)));
     if (!b) return; const ok = b.dataset.c === t.a; if (!ok && !li.dataset.miss && choices(S, t).length > 2) { li.dataset.miss = 1; b.disabled = true; b.classList.add("is-wrong"); $(".fb", li).textContent = heard(t) ? "Chưa đúng. Nghe lại rồi thử nhé!" : "Chưa đúng. Đọc lại rồi thử nhé!"; if (heard(t)) K.say(talk(t.lines, put(S, t))); return; }
@@ -91,8 +96,8 @@ window.PcaYct = (() => {
     matchup: (a, c) => slides("match", a, c), test: (a, c) => slides("test", a, c),
   };
   function slides(key, arg, { choose, ch }) { const S = ch.L[key], [a, b] = (arg || "1-99").split("-").map(Number);
-    S.items.slice(a - 1, b || a).forEach((t, k) => { const i = a - 1 + k, L = talk(t.lines, put(S, t)), h = heard(t), pics = t.pics || (t.kind === "pick" && S.bank[0][1]), wide = t.kind === "abc" && !t.pics;
-      const show = (c) => (t.kind === "pick" ? ((x) => (x[1] ? `<img src="${x[1]}" alt=""><b>${c}</b>` : `<b>${c}</b>${rich(x[2])}`))(S.bank.find((x) => x[0] === c)) : face(S, t, c));
+    S.items.slice(a - 1, b || a).forEach((t, k) => { const i = a - 1 + k, L = talk(t.lines, put(S, t)), h = heard(t), pics = t.pics || usesPic(S, t), wide = t.kind === "abc" && !t.pics;
+      const show = (c) => (t.kind === "pick" ? ((x) => (pics ? `<img src="${x[1]}" alt=""><b>${c}</b>` : `<b>${c}</b>${rich(x[2])}`))(S.bank.find((x) => x[0] === c)) : face(S, t, c));
       choose(key === "test" ? `Bài kiểm tra ${i + 1}` : `Câu ${i + 1}`, `<span class="st-n">${i + 1}</span>${h ? `<span>${ASK[t.kind]}</span>` : `<span class="st-text">${text(S, t)}</span>`}`, choices(S, t), t.a, { img: t.image, first: h ? (L.length > 1 || L[0][1] ? L : L[0][0]) : null, html: show, cls: `is-sheet is-${t.kind}${pics ? " is-pics" : ""}${wide ? " is-wide" : ""}`, after: `${text(S, t, true)}${t.vi ? ` <span class="vi">${esc(t.vi)}</span>` : ""}`, say: L }); }); }
   function show(o) {
     const own = Object.fromEntries(Object.keys(W).map((n) => [n, (arg, { add, ch }) => { const t = titleOf(n, ch.L), s = add(t.vi, 1, () => `<article class="s-w s-w-${n}"><h2><span lang="zh-CN">${t.zh}</span> ${esc(t.vi)}</h2><div class="yw"></div></article>`); s.after = () => { const el = $("#pvStage .yw"); if (el) mount(n, el, ch.L, true); }; }]));
