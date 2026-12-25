@@ -1,0 +1,415 @@
+{
+ "unit": "yct3-lesson8-snow",
+ "title": "YCT 3, Bài 8: 下雪了。",
+ "paper": "#dbe8f6",
+ "ink": "#0e2a4f",
+ "style": "Bright children's picture-book illustration of a first snow day in winter, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by snow blue #1d5fa8 and night blue #0e2a4f, ice white #eef5fc, a yellow knitted hat #ffc93c and a red scarf #e2483d, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ở hero.webp, phần dưới bị chữ và quả cầu tuyết che, nên đặt các bạn ở nửa trên. Ở các ảnh scene, phần trái bị một dải chữ che, nên đặt nhân vật ở giữa và bên phải.",
+  "p-snow, p-rain, p-wind, p-sun là cùng một ngôi làng nhỏ trong quả cầu tuyết, chỉ khác thời tiết; vẽ bố cục tròn, mọi thứ ở giữa.",
+  "m-1 đến m-6 là sáu tranh của bài chọn từ (sách trang 40): vẽ mới, không chép tranh sách. story-1 đến story-4 là Bắc Kinh bốn mùa, không có người."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Sân trường phủ tuyết trắng, Tinh Tinh và Nguyệt Nguyệt chạy ra chơi, người tuyết nhỏ ở bên phải",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A quiet courtyard covered in fresh white snow on a soft blue morning, snowflakes falling. {XINGXING} in a yellow knitted hat and {YUEYUE} in a red scarf run out laughing with arms wide; a small half-built snowman stands on the right. Faces are in the upper half; the lower third is only smooth snow, because text covers it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai anh em đứng bên cửa sổ, em gái chỉ ra ngoài, anh trai giơ hai tay vui sướng",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "Inside a warm room by a big wooden window with snow on the roof tiles outside. {YUEYUE} points out at the falling snow; {XINGXING}, her older brother, raises both arms happily. Both in the centre and right; the left third is only the snowy window frame."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Em trai cầm vở bài tập, chị gái buộc dây giày định chạy bộ, ngoài cửa sổ mưa rơi",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "A cosy living room with a sofa and a rainy city window behind it. {YCTDIDI} holds an open exercise book and looks up pleading; {YCTJIEJIE} in sports clothes with earphones ties her running shoe, ready to go out. Both in the centre and right; the left third is only the rainy window."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Một cánh cửa nhà mở ra sân tuyết, một bạn trong nhà, một bạn ngoài sân vẫy gọi",
+   "use": "Mở đầu phần 3",
+   "p": "A front door open onto a snowy yard. One child stands inside the warm doorway; another child outside in the snow waves to call them out. Characters in the centre and right; the left third is only the house wall."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn nhỏ cùng đắp người tuyết có mũ đỏ, mũi dài, hai mắt to",
+   "use": "Mở đầu phần 4",
+   "p": "Children in a snowy courtyard build a big snowman together: one puts a red hat on it, one adds a long carrot nose, two big black eyes already in place; the others clap and laugh. Children in the centre and right; the left third is only snow and a bare tree."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt ngồi làm bài cạnh lò sưởi, ngoài cửa sổ tuyết rơi",
+   "use": "Mở đầu phần 5",
+   "p": "{YUEYUE} works on a blank worksheet at a small desk beside a warm heater, a mug of cocoa next to her, snow falling outside the window. The bottom quarter is only desk."
+  },
+  {
+   "n": "w-xiaxue",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tuyết rơi trên những cây thông",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Big soft snowflakes falling over a row of snowy pine trees, no people."
+  },
+  {
+   "n": "w-waimian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhỏ đứng ngoài trời, nhìn qua cửa sổ thấy căn phòng ấm bên trong",
+   "use": "Thẻ từ mới",
+   "p": "A child in a coat standing outside in a snowy garden, a lit window of a house behind; the idea of being outside."
+  },
+  {
+   "n": "w-chu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhỏ bước ra khỏi cửa nhà",
+   "use": "Thẻ từ mới, ô chọn câu",
+   "p": "A child stepping out through an open front door onto the doorstep, one foot outside."
+  },
+  {
+   "n": "w-ting",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ khum tay sau tai lắng nghe",
+   "use": "Thẻ từ mới",
+   "p": "A child cupping one hand behind an ear, listening carefully, eyes wide."
+  },
+  {
+   "n": "w-xiayu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ cầm ô đứng dưới mưa",
+   "use": "Thẻ từ mới",
+   "p": "A child holding a blue umbrella in falling rain, small puddles at the feet."
+  },
+  {
+   "n": "w-bie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ giơ tay ra hiệu dừng lại",
+   "use": "Thẻ từ mới",
+   "p": "A child holding up one open palm in a gentle stop gesture, a kind but firm face."
+  },
+  {
+   "n": "w-zuoye",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn học với vở bài tập, bút chì và một bạn đang viết",
+   "use": "Thẻ từ mới, ngữ pháp, ô chọn câu",
+   "p": "A child at a desk writing in an exercise book with a pencil, a pile of school books beside; pages blank."
+  },
+  {
+   "n": "w-guafeng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gió thổi bay lá và làm cong cây",
+   "use": "Thẻ từ mới",
+   "p": "Strong wind bending a willow tree, leaves and a red scarf blowing sideways, no faces."
+  },
+  {
+   "n": "w-xueren",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người tuyết đội mũ đỏ, mũi cà rốt",
+   "use": "Thẻ từ mới, ô chọn câu",
+   "p": "A friendly snowman with a red hat, a long carrot nose and two big round eyes, standing in snow."
+  },
+  {
+   "n": "p-run",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ chạy bộ trong công viên",
+   "use": "Ô chọn câu phần 2",
+   "p": "A child jogging along a park path in sports clothes, happy and energetic."
+  },
+  {
+   "n": "p-snow",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Một ngôi làng nhỏ phủ tuyết trong quả cầu",
+   "use": "Quả cầu tuyết: tuyết",
+   "p": "A tiny cosy village with two snowy houses and a pine tree, round composition for inside a snow globe, everything centred."
+  },
+  {
+   "n": "p-rain",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Ngôi làng nhỏ dưới trời mưa, mặt đất ướt",
+   "use": "Quả cầu tuyết: mưa",
+   "p": "The same tiny village with two houses and a pine tree under grey rain clouds, wet ground and puddles, round composition, everything centred."
+  },
+  {
+   "n": "p-wind",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Ngôi làng nhỏ có gió, cây nghiêng, lá bay",
+   "use": "Quả cầu tuyết: gió",
+   "p": "The same tiny village with two houses and a pine tree on a windy day, tree leaning, leaves flying, round composition, everything centred."
+  },
+  {
+   "n": "p-sun",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Ngôi làng nhỏ dưới nắng vàng, trời xanh",
+   "use": "Quả cầu tuyết: nắng",
+   "p": "The same tiny village with two houses and a pine tree under a bright smiling sun and blue sky, round composition, everything centred."
+  },
+  {
+   "n": "game-bank",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tờ giấy có nhiều chú heo đất, vài chú đã được tô màu",
+   "use": "Trò chơi tô heo đất",
+   "p": "A sheet of paper on a classroom desk showing eight outlined piggy banks in two rows, three of them coloured pink with crayons, crayons lying beside. The piggy banks are blank, no words."
+  },
+  {
+   "n": "m-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạy dưới nắng gắt, lau mồ hôi",
+   "use": "Chọn từ phần 3 (nóng)",
+   "p": "A girl in a vest and shorts running under a blazing sun, wiping sweat from her forehead."
+  },
+  {
+   "n": "m-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú chó con nằm bên trong chuồng gỗ",
+   "use": "Chọn từ phần 3 (bên trong)",
+   "p": "A puppy lying inside its wooden kennel, only its head at the door, a food bowl outside."
+  },
+  {
+   "n": "m-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đứng ngoài cửa, bạn kia đi ra về phía bạn ấy",
+   "use": "Chọn từ phần 3 (đi ra về phía người nói)",
+   "p": "A boy with a football stands outside the front door and points; another boy steps out of the door towards him."
+  },
+  {
+   "n": "m-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ quấn mũ len, khăn quàng, run vì lạnh",
+   "use": "Chọn từ phần 3 (lạnh)",
+   "p": "A child bundled in a knitted hat, scarf, mittens and boots, shivering in falling snow."
+  },
+  {
+   "n": "m-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú chó ngồi bên ngoài chuồng, gãi tai",
+   "use": "Chọn từ phần 3 (bên ngoài)",
+   "p": "A dog sitting outside its wooden kennel, scratching its ear, an empty cushion inside the kennel."
+  },
+  {
+   "n": "m-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai bị bạn khác đẩy ra ngoài cửa",
+   "use": "Chọn từ phần 3 (đi ra xa người nói)",
+   "p": "Indoors at a doorway, one boy gently pushes another boy out through the open door; the pushed boy looks surprised."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trời lạnh cóng, bạn mặc đồ thể thao định ra ngoài chạy bộ",
+   "use": "Thẻ nói câu phần 3",
+   "p": "A freezing snowy day; a child in thin running clothes stands at the door about to go jogging, a friend in a thick coat behind."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Căn phòng đông nghịt người, một bạn ngoài cửa vẫy gọi",
+   "use": "Thẻ nói câu phần 3",
+   "p": "A very crowded small room full of people; a child standing outside the door waves to a friend squeezed inside."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giữa trưa nắng gắt, bạn nhỏ đứng ở cửa nhìn ra sân",
+   "use": "Thẻ nói câu phần 3",
+   "p": "A blazing hot noon; a child at the door looks out at a sunny yard, a friend inside fanning themself."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tuyết rơi đầy sân, bạn nhỏ rủ cả nhà ra ngoài",
+   "use": "Thẻ nói câu phần 3",
+   "p": "Snow covers the yard; a child at the window turns to the family inside, excitedly pointing outside."
+  },
+  {
+   "n": "song-snowman",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn vỗ tay quanh người tuyết đội mũ đỏ trước cổng nhà",
+   "use": "Bài vè",
+   "p": "Children in winter coats clapping and laughing around a snowman with a red hat and a long nose, in front of a traditional courtyard gate with snow on its roof."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa xuân: hoa đào nở, gió thổi bên một ngôi đình cổ",
+   "use": "Truyện ngắn, hình 1 (tháng 4, có gió)",
+   "p": "Spring in a northern Chinese park: pink blossoms and willow branches blowing in the wind beside an old pavilion on a hill. No people."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa hè: mưa rơi trên hồ và ngôi tháp trắng",
+   "use": "Truyện ngắn, hình 2 (tháng 7, mưa)",
+   "p": "Summer rain over a green lake with a small white pagoda on an island and willow trees. No people."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa thu: núi lá đỏ, trời trong",
+   "use": "Truyện ngắn, hình 3 (tháng 10, không lạnh không nóng)",
+   "p": "Autumn hills covered in red and orange leaves under a clear sky, mild and pleasant. No people."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mùa đông: tuyết phủ một bức tường thành cổ trên núi",
+   "use": "Truyện ngắn, hình 4 (tháng 1, tuyết rơi)",
+   "p": "Winter snow on an old stone wall winding over mountains, snowflakes falling. No people."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ mặc áo mưa, cầm ô đứng ngoài trời mưa",
+   "use": "Bài kiểm tra trong sách (A)",
+   "p": "A child in a raincoat and rain boots holding an umbrella, standing outside in the rain."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn cùng làm bài tập ở bàn",
+   "use": "Bài kiểm tra trong sách (B)",
+   "p": "Two children sitting at a desk writing in exercise books together."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai bịt hai tai, nhắm mắt",
+   "use": "Bài kiểm tra trong sách (C)",
+   "p": "A boy covering both ears with his fingers and squeezing his eyes shut, not wanting to listen."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ đi trong tuyết dày về phía cửa nhà",
+   "use": "Bài kiểm tra trong sách (D)",
+   "p": "A child walking through deep snow back towards the red door of a house, snow falling heavily."
+  }
+ ]
+}

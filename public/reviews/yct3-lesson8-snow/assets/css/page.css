@@ -1,0 +1,10 @@
+/* landing: a snowy morning behind a frosted panel; the title on the left, the snow globe on the right */
+.landing { background: var(--deep); color: #fff; min-height: 100vh; min-height: 100svh; display: grid; align-items: end; } .land-pic { opacity: .9; }
+.land-in { width: 100%; padding: 120px max(16px, (100% - 1180px) / 2) 34px; display: grid; grid-template-columns: 1fr minmax(0, 1.05fr); gap: 24px 44px; align-items: end; background: linear-gradient(transparent, rgba(14,42,79,.78) 38%, var(--deep)); }
+.land-text { display: grid; gap: 14px; } .landing h1 { font-size: clamp(3rem, 7.4vw, 5.8rem); text-shadow: 0 3px 0 rgba(14,42,79,.5); } .land-text p { font-size: 1.15rem; max-width: 32em; } .landing .vi { color: #fff; } .landing .gl-say rt { color: var(--accent); }
+/* mittens on a washing line */
+.table { background: var(--deep); padding-top: 22px; gap: 14px; background-image: linear-gradient(#fff, #fff); background-size: 100% 3px; background-position: 0 12px; background-repeat: no-repeat; } .table a { position: relative; background: var(--main); border-radius: 18px 18px 30px 30px; min-height: 76px; border-top: 8px solid #fff; } .table a::before { content: ""; position: absolute; top: -18px; left: 50%; width: 8px; height: 16px; margin-left: -4px; border-radius: 3px; background: var(--accent); }
+.table a:nth-child(even) { background: var(--pop); } .table a:nth-child(3n) { background: #3c8bd6; } .table [aria-current] { background: var(--accent) !important; }
+.l-head { min-height: 420px; } .l-sign { border-radius: 26px; background: rgba(255,255,255,.94); box-shadow: 0 10px 0 rgba(14,42,79,.18); } .l-sign h2 { color: var(--main); }
+.bubbles img { border-radius: 50%; } .bubble, .yb-say { border-radius: 20px 20px 20px 6px; } .talk:not(.is-letter) .bubbles li:nth-child(even) .bubble { border-radius: 20px 20px 6px 20px; } .step { border-radius: 20px; border-left: 10px solid var(--main); } .btn, .yk { border-radius: 999px; }
+@media (max-width: 860px) { .land-in { grid-template-columns: minmax(0, 1fr); padding-top: 70px; } .l-head { min-height: 360px; } }
