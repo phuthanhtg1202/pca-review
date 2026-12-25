@@ -18,6 +18,7 @@ for u in R.iterdir():
     if not (j/"unit.js").exists(): continue
     s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PIX[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
     tpl=r'`\.\./_cast/assets/img/face-\$\{([^}]+)\}\.webp`'; every=s+(j/"page.js").read_text()+(j/"present.js").read_text(); loose=bool(re.search(tpl,every)); s=re.sub(tpl,r'PCA_FACES[\1]',s)
+    s=re.sub(r'src="assets/img/([\w-]+)\.webp"',r'src="${PCA_PIX["\1"]}"',s); s=re.sub(r'(?<!/)assets/img/([\w-]+)\$\{([^}]+)\}\.webp',r'${PCA_PIX[`\1${\2}`]}',s)  # picture slots inside templates
     faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s) or (loose and f'"{n[5:]}"' in every)}
     for x,e in (("audio.js","window.PCA_AUDIO = {};\n"),("strokes.js","window.PCA_STROKES = {};\n")):
         if not (j/x).exists(): (j/x).write_text(e)
