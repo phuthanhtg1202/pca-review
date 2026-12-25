@@ -1,0 +1,374 @@
+{
+ "unit": "yct3-lesson12-review",
+ "title": "YCT 3, Bài 12: 复习",
+ "paper": "#e6efc9",
+ "ink": "#24390a",
+ "style": "Bright children's picture-book illustration of a family picnic and a ring-bound diary, rounded simple shapes with soft coloured-pencil and gouache textures and clean friendly outlines, warm and cosy, original character design. Palette led by leaf green #4d7c0f, sunny yellow #f2b134, rose #c2495d, cream #f7f9e8, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Mười tám ảnh g-… là mười tám hình của sách trang 58, mỗi ảnh một thứ rõ ràng ở giữa, vẽ mới, không chép tranh sách.",
+  "diary-1 và diary-2 phải giống hệt nhau, chỉ khác đúng tám chỗ ghi trong prompt. Làm diary-1 trước rồi sửa từ nó ra diary-2."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nguyệt Nguyệt, Tinh Tinh và bố mẹ đi dã ngoại trên bãi cỏ, cạnh một cuốn nhật ký mở",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YUEYUE} and {XINGXING} sit on a picnic blanket on green grass by a lake with soft hills, {YCTMAMA} and {YCTBABA} behind them, a big open ring-bound diary with blank pages lies on the blanket. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bốn chiếc cặp hồ sơ màu tím, xanh, cam, xanh lá trên bàn",
+   "use": "Mở đầu và phần 1",
+   "p": "{YUEYUE} stands at a desk with four big blank paper folders in purple, light blue, orange and light green, a pile of small blank picture cards in her hands. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chiếc tủ gỗ mười hai ngăn kéo, Tinh Tinh mở một ngăn",
+   "use": "Mở đầu và phần 2",
+   "p": "{XINGXING} opens one drawer of an old Chinese wooden chest with twelve small drawers, brass ring handles and blank white labels. The bottom quarter is only wooden floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cuốn nhật ký mở hai trang, mỗi trang vẽ cảnh dã ngoại",
+   "use": "Mở đầu và phần 3",
+   "p": "An open ring-bound diary on a picnic blanket; both pages show small drawings of a family picnic under a big tree. A pencil and crayons beside it. The bottom quarter is only blanket."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ba bạn ngồi xem lại cuốn nhật ký cả năm",
+   "use": "Mở đầu và phần 4",
+   "p": "{YUEYUE}, {XINGXING} and {YCTMING} sit together on a bench and turn the pages of a thick diary full of blank stickers and little drawings. The bottom quarter is only grass."
+  },
+  {
+   "n": "w-fuxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ôn bài với chồng sách",
+   "use": "Thẻ từ mới",
+   "p": "{XINGXING} looks back through a stack of colourful schoolbooks with a happy face."
+  },
+  {
+   "n": "g-swim",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn đang bơi",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A child swimming in a blue pool, wearing goggles and a swim cap. One clear thing in the middle."
+  },
+  {
+   "n": "g-cake",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh ga-tô sinh nhật",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A round birthday cake with fruit on top and a blank cream plaque. One clear thing in the middle."
+  },
+  {
+   "n": "g-soccer",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn đá bóng",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "Two children running after a football on a school field. One clear thing in the middle."
+  },
+  {
+   "n": "g-rain",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trời mưa",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A grey cloud with rain falling onto a puddle, simple and clear. One clear thing in the middle."
+  },
+  {
+   "n": "g-smile",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái cười tươi",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A young woman laughing happily in the sunshine. One clear thing in the middle."
+  },
+  {
+   "n": "g-sing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái cầm micro hát",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A girl singing into a microphone with one arm up. One clear thing in the middle."
+  },
+  {
+   "n": "g-moon",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vầng trăng khuyết",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A smiling yellow crescent moon on a pale sky. One clear thing in the middle."
+  },
+  {
+   "n": "g-basketball",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn chơi bóng rổ",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "Children jumping for a basketball under a hoop, seen from above. One clear thing in the middle."
+  },
+  {
+   "n": "g-egg",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trứng gà",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A bowl with one cracked egg in the middle and whole eggs around it. One clear thing in the middle."
+  },
+  {
+   "n": "g-dance",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn múa ba lê",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "Three little girls in tutus dancing on a stage. One clear thing in the middle."
+  },
+  {
+   "n": "g-watermelon",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả dưa hấu",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A whole watermelon and a cut half showing red flesh and black seeds. One clear thing in the middle."
+  },
+  {
+   "n": "g-snow",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tuyết rơi",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A white cloud with snowflakes falling, simple and clear. One clear thing in the middle."
+  },
+  {
+   "n": "g-dumplings",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A plate of Chinese dumplings. One clear thing in the middle."
+  },
+  {
+   "n": "g-run",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạy bộ",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A girl running on a red running track. One clear thing in the middle."
+  },
+  {
+   "n": "g-noodles",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát mì",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A bowl of noodle soup with vegetables. One clear thing in the middle."
+  },
+  {
+   "n": "g-sun",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A smiling bright sun with rays. One clear thing in the middle."
+  },
+  {
+   "n": "g-happy",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cả nhà vui vẻ",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A happy family of mother, father and little girl laughing together outdoors. One clear thing in the middle."
+  },
+  {
+   "n": "g-cry",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em bé khóc",
+   "use": "Trò xếp vào bốn ngăn, thẻ từ",
+   "p": "A baby crying with tears. One clear thing in the middle."
+  },
+  {
+   "n": "card-sport",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn ở sân trường, cạnh bể bơi và sân bóng rổ",
+   "use": "Thẻ hỏi đáp phần 1",
+   "p": "{YUEYUE} asks {XINGXING} a question by a school pool with a basketball court behind."
+  },
+  {
+   "n": "card-snow",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhìn tuyết rơi qua cửa sổ",
+   "use": "Thẻ hỏi đáp phần 1",
+   "p": "{YUEYUE} points out of a window at falling snow, {XINGXING} cheers with both arms up."
+  },
+  {
+   "n": "card-cry",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn khóc vì mất gấu trúc bông",
+   "use": "Thẻ hỏi đáp phần 1",
+   "p": "{XINGXING} sits on his bed and cries; {YUEYUE} asks him gently. A thought bubble shows a toy panda."
+  },
+  {
+   "n": "card-food",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn bên bàn ăn có đĩa sủi cảo",
+   "use": "Thẻ hỏi đáp phần 1",
+   "p": "{YUEYUE} and {XINGXING} at a kitchen table with a plate of dumplings, {XINGXING} smiles with chopsticks ready."
+  },
+  {
+   "n": "game-clap",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cả lớp vỗ tay, một bạn đứng đoán",
+   "use": "Trò vỗ tay đoán từ",
+   "p": "A classroom: {YCTTEACHER} holds up a blank card behind {XINGXING}'s back while the other children clap their hands; {XINGXING} thinks hard."
+  },
+  {
+   "n": "w-ba",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ đưa kẹo cho em trai",
+   "use": "Ngữ pháp 把 … 给",
+   "p": "{YCTMAMA} hands a bag of sweets to {YCTDIDI} at the front door."
+  },
+  {
+   "n": "w-bie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai giơ tay bảo chị đừng ra ngoài chạy, ngoài trời mưa",
+   "use": "Ngữ pháp 别 và 让",
+   "p": "{XINGXING} holds up his hand to stop {YCTJIEJIE} in running clothes at the door; rain outside the window."
+  },
+  {
+   "n": "w-outside",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa mở ra bãi cỏ bên ngoài",
+   "use": "Thẻ từ mới phần 3",
+   "p": "An open front door showing a sunny garden and grass outside."
+  },
+  {
+   "n": "w-flower",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bó hoa",
+   "use": "Thẻ từ mới phần 3",
+   "p": "A bunch of pink flowers tied with a ribbon."
+  },
+  {
+   "n": "diary-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Trang nhật ký 一: buổi dã ngoại (mưa, đi chân đất, bố đưa dưa cho mẹ, bà hát, ông chạy, có bánh, có hoa, gấu trúc cười)",
+   "use": "Trò tìm chỗ khác nhau",
+   "p": "A picnic under a big tree by a lake with hills. Upper corner of the page: a small sun and a small rain cloud. {YUEYUE} paints at an easel, barefoot. {XINGXING} sits on the blanket. {YCTBABA} hands a slice of watermelon to {YCTMAMA}. Grandma sings with her mouth open, grandpa runs fast along the lake. A slice of cake on a plate, a bunch of flowers lies on the grass. A toy panda peeks from the bamboo, laughing."
+  },
+  {
+   "n": "diary-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Trang nhật ký 二: cùng cảnh, tám chỗ khác (tuyết, đi giày, bố đưa dưa cho Tinh Tinh, bà múa, ông đứng, hết bánh, không có hoa, gấu trúc khóc)",
+   "use": "Trò tìm chỗ khác nhau",
+   "p": "The same picnic under a big tree by a lake with hills. Upper corner of the page: a small sun and a small snowflake. {YUEYUE} paints at an easel, wearing shoes. {XINGXING} sits on the blanket. {YCTBABA} hands a slice of watermelon to {XINGXING}. Grandma dances with her arms up, grandpa stands still. An empty plate where the cake was, no flowers on the grass. A toy panda peeks from the bamboo, crying."
+  },
+  {
+   "n": "award",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn giơ cuốn nhật ký và cúp",
+   "use": "Giấy khen",
+   "p": "{YUEYUE}, {XINGXING} and {YCTMING} hold up a diary and a golden cup and jump under confetti, tall picture."
+  }
+ ]
+}
