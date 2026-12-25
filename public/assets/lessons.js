@@ -125,7 +125,8 @@ window.PCA_LIBRARY = [
   { id: "hsk4b", book: "HSK 4B", bookZh: "新HSK教程 4下", lessons: [
     { n: 11, zh: "活到老学到老", py: "huó dào lǎo xué dào lǎo", vi: "Còn sống là còn học", href: "reviews/hsk4-lesson11-piano-keys/", id: "hsk4-lesson11-piano-keys", total: 28, color: "#6d1f56",
       about: "Dù … cũng, có … thì cũng vẫn, không phải … mà là, tức là. Cây đàn piano, mỗi phím một tuổi: chạm phím nào, người ở tuổi ấy kể mình đang học gì." },
-    { n: 12, zh: "幸福的家庭", py: "xìng fú de jiā tíng", vi: "Gia đình hạnh phúc" },
+    { n: 12, zh: "幸福的家庭", py: "xìng fú de jiā tíng", vi: "Gia đình hạnh phúc", href: "reviews/hsk4-lesson12-clothesline/", id: "hsk4-lesson12-clothesline", total: 28, color: "#c9291f",
+      about: "不怎么, 不是不 / 不能不 / 不得不, 无论……都……, 为了……而……. Trang là một dây phơi quần áo: chạm vào món nào, món ấy đung đưa và kể chuyện của người mặc." },
     { n: 13, zh: "美好的日子", py: "měi hǎo de rì zi", vi: "Những ngày tươi đẹp" },
     { n: 14, zh: "合适才买", py: "hé shì cái mǎi", vi: "Hợp thì mới mua" },
     { n: 15, zh: "我去应聘了", py: "wǒ qù yìng pìn le", vi: "Tôi đi xin việc rồi" },
