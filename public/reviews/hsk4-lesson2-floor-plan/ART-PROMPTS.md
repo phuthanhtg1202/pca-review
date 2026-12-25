@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 2: 租到了合适的房子
 
-46 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -372,4 +372,36 @@ Cùng trồng cây. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Neighbours of all ages dig and plant young trees in a garden. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-woshi.webp` (1200 × 900)
+
+Phòng ngủ. Dùng cho: Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 房间.
+
+```text
+A small bright bedroom with a bed and an air conditioner on the wall above it. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-xishoujian.webp` (1200 × 900)
+
+Nhà vệ sinh. Dùng cho: Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 洗手间.
+
+```text
+A clean small bathroom with a washbasin and a mirror, an empty towel rail on the wall. Upright picture. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-huayuan.webp` (1200 × 900)
+
+Vườn hoa. Dùng cho: Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 花园.
+
+```text
+A quiet garden between apartment houses, flowers everywhere and a bench under a tree. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-menkou.webp` (1200 × 900)
+
+Cửa nhà. Dùng cho: Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 门口.
+
+```text
+The open front door of a flat seen from inside, a pair of shoes and a key in the lock. Upright picture. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
 ```

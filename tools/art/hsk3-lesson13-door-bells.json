@@ -370,6 +370,66 @@
    "vi": "Mời bạn ăn cơm",
    "use": "Nhìn hình nói câu",
    "p": "A woman at a set table waves to somebody at the door."
+  },
+  {
+   "n": "d-men0",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Uống trà, trò chuyện",
+   "use": "Sau cánh cửa: 我们一边喝茶，一边聊天儿",
+   "p": "Three friends drink tea at a low table and talk. Upright picture, seen as if through an open door."
+  },
+  {
+   "n": "d-men1",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Nấu cơm, nghe nhạc",
+   "use": "Sau cánh cửa: 妈妈一边做饭，一边听音乐",
+   "p": "A mother cooks at the stove with headphones on and moves to the music. Upright picture, seen as if through an open door."
+  },
+  {
+   "n": "d-men2",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Ăn bánh, xem tivi",
+   "use": "Sau cánh cửa: 弟弟一边吃蛋糕，一边看电视",
+   "p": "A small boy eats a piece of cake on the sofa and watches television. Upright picture, seen as if through an open door."
+  },
+  {
+   "n": "d-men3",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Vẽ tranh, hát",
+   "use": "Sau cánh cửa: 姐姐一边画画，一边唱歌",
+   "p": "A girl paints at an easel and sings with an open mouth. Upright picture, seen as if through an open door."
+  },
+  {
+   "n": "d-men4",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Chạy bộ, gọi điện",
+   "use": "Sau cánh cửa: 爸爸一边跑步，一边打电话",
+   "p": "A father runs on a treadmill at home and talks on the phone. Upright picture, seen as if through an open door."
+  },
+  {
+   "n": "d-men5",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Đọc sách, uống cà phê",
+   "use": "Sau cánh cửa: 奶奶一边看书，一边喝咖啡",
+   "p": "A grandmother reads a book in an armchair with a cup of coffee in her hand. Upright picture, seen as if through an open door."
   }
  ]
 }

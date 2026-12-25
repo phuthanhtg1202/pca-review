@@ -25,3 +25,4 @@ h1, h2, h3, h4 { font-weight: 700; }
   .pb-c { gap: 4px; } .cell svg, .is-in .cell svg { height: auto; min-height: 0; } .pb-c b { font-size: .860rem; white-space: nowrap; padding: 2px 0 5px; border-radius: 8px; } .pb-c small { display: none; }
   .l-head { padding: 12px 12px 18px; } .l-card { display: block; } .l-card img { height: 32vh; } .l-t { padding: 12px 16px 16px; border: 0; } .l-t h2 { font-size: 1.850rem; } .l-t p { font-size: 1rem; }
 }
+.bx { fill: #fff; stroke: var(--ink); stroke-width: 4; }

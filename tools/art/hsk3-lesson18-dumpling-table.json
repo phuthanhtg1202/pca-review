@@ -387,6 +387,26 @@
    "vi": "Bạn bè gặp nhau",
    "use": "Nhìn hình nói câu",
    "p": "Five friends hug at a cafe door in winter."
+  },
+  {
+   "n": "d-mianpi",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Vỏ bánh có nhân",
+   "use": "Gói sủi cảo",
+   "p": "One round flat dumpling wrapper with a spoon of meat and vegetable filling in the middle, seen from straight above on a floured table, the wrapper fills the picture."
+  },
+  {
+   "n": "d-jiaozi",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Một chiếc sủi cảo đã gói",
+   "use": "Gói sủi cảo và xửng hấp (dùng nhiều lần)",
+   "p": "One folded raw dumpling with neat pleats, seen from above in the centre, plain cream background, the dumpling fills most of the picture."
   }
  ]
 }

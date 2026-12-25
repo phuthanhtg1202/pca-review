@@ -490,6 +490,56 @@
    "vi": "Có bạn bên cạnh",
    "use": "Nhìn hình nói câu",
    "p": "Two friends sit side by side on hospital chairs, one holds the other's hand."
+  },
+  {
+   "n": "d-bing0",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Buổi sáng sốt cao",
+   "use": "Một ngày bị ốm: 早上 39.5",
+   "p": "Close view of the head and shoulders: {JIAYUE} lies in bed with very red cheeks and coughs into a hand. The face is in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-bing1",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Buổi trưa ở bệnh viện",
+   "use": "Một ngày bị ốm: 中午 39.1",
+   "p": "Close view of the head and shoulders: {JIAYUE} sits in a hospital waiting hall with a scarf, red cheeks and tired eyes. The face is in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-bing2",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Buổi chiều uống thuốc",
+   "use": "Một ngày bị ốm: 下午 38.6",
+   "p": "Close view of the head and shoulders: {JIAYUE} takes a pill with a glass of water at home, cheeks a little red. The face is in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-bing3",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Buổi tối ra mồ hôi",
+   "use": "Một ngày bị ốm: 晚上 37.8",
+   "p": "Close view of the head and shoulders: {JIAYUE} sleeps in bed, drops of sweat on the forehead, a calm face. The face is in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-bing4",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Hôm sau khoẻ rồi",
+   "use": "Một ngày bị ốm: 第二天 36.6",
+   "p": "Close view of the head and shoulders: {JIAYUE} sits up in bed in morning light, smiles and stretches the arms. The face is in the middle, everything important inside a circle."
   }
  ]
 }

@@ -358,5 +358,55 @@ window.PCA_ART = [
 "vi": "Không gọi được",
 "use": "Nhìn hình nói câu",
 "t": "A worried man holds a phone to his ear at a bus stop. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-pao",
+"s": [
+1000,
+1000
+],
+"vi": "Bé chạy về phía mẹ",
+"use": "Sáu con đường: 孩子向妈妈跑过去",
+"t": "A small child runs with open arms towards the mother, who kneels and waits. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-qingjia",
+"s": [
+1000,
+1000
+],
+"vi": "Xin cô giáo nghỉ",
+"use": "Sáu con đường: 我向老师请假",
+"t": "A student with a hand on the forehead gives a note to the teacher at her desk. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-xuexi",
+"s": [
+1000,
+1000
+],
+"vi": "Học hỏi bạn chăm chỉ",
+"use": "Sáu con đường: 向认真的人学习",
+"t": "A boy watches how a girl beside him writes carefully in her notebook, he copies her way of sitting. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-jie",
+"s": [
+1000,
+1000
+],
+"vi": "Mượn sách của bạn",
+"use": "Sáu con đường: 我向朋友借书",
+"t": "A girl gives a book from her shelf to a boy who holds out his hands. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
+},
+{
+"n": "d-kan",
+"s": [
+1000,
+1000
+],
+"vi": "Nhìn sang phải",
+"use": "Sáu con đường: 请大家向右边看",
+"t": "A guide points to the right with one arm, a small group turns their heads that way. The people are in the middle, everything important inside a circle. Bright poster illustration in flat gouache with long evening shadows, crossroads, staircases, arrows and wide skies. Palette led by tangerine #f47b20, deep brown #33180a, lemon #ffe45c, soft apricot #ffc48a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and screens stay blank."
 }
 ];

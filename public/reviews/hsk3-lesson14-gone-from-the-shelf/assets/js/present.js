@@ -5,7 +5,7 @@
    课文 4  the diary, a wall, blanks, pictures, talk in pairs
    复习    a quick look, situations, can-do */
 PcaPresent.start({
-  coverArt: () => '<i class="sp"></i><i class="sp"></i><i class="sp"></i>', me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我相信你！",
+  coverArt: () => '', me: "jiayue", endImage: "assets/img/hero.webp", endSay: "我相信你！",
   badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "书呢？", title: "Nhờ trả sách hộ", say: "书呢？" }, 2: { zh: "我的卡不见了！", title: "Thẻ thư viện đâu rồi?", say: "我的卡不见了！" }, 3: { zh: "我有些紧张……", title: "Dạ hội của trường", say: "我有些紧张……" }, 4: { zh: "新年快乐！", title: "Dạ hội năm mới", say: "新年快乐！" }, big: { zh: "我相信你！", title: "Ôn cả bài", sub: "Ôn cả bài 14", say: "我相信你！" } },
   plan: { 1: [["书被别人借走了", "Đồ vật bị ai làm gì"], ["先……，然后……", "Trước tiên … rồi …"], ["紧张什么啊", "An ủi bạn"], ["新年晚会", "Đọc nhật ký"]] },

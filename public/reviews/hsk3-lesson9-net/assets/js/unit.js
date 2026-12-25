@@ -5,8 +5,8 @@
     meta: {
       id: "hsk3-lesson9-net", course: "HSK 3", lesson: "Bài 9",
       title: "打不好没关系", titlePy: "dǎ bù hǎo méi guān xi", titleVi: "Chơi không giỏi cũng không sao",
-      hero: "打不好没关系！", line: "Sân đất nện, lưới ở giữa. Đặt 得 vào lưới thì bóng qua, đặt 不 thì bóng mắc lại.",
-      about: "为了……, 接得住/接不住, 越看越着急. Trang là sân bóng có lưới ở giữa: chọn 得 thì bóng bay qua, chọn 不 thì bóng mắc lưới. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      hero: "打不好没关系！", line: "Đặt 得 vào giữa thì làm được, đặt 不 vào giữa thì không được. Nhìn tranh mà nói.",
+      about: "为了……, 接得住/接不住, 越看越着急. Chọn 得 thì tranh làm được, chọn 不 thì tranh không được. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#c14f28", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: { concept: "a clay court seen from the side, the net stands in the middle of the word", navigation: "flip score cards on two rings", signature: "put 得 or 不 in the net: the ball flies over or drops", fonts: ["Protest Strike","LXGW WenKai GB","Andika"], palette: ["#c14f28","#d8ee3f","#33170f","#ffffff","#f4d9c6"] },
@@ -225,6 +225,6 @@
   const U = window.PCA_UNIT;
   U.shot = (i, ok) => { const s = U.shots[i]; return [`${s[2]}${s[0]}${ok ? "得" : "不"}${s[1]}。`, s[ok ? 3 : 4]]; };
   U.extraSay = [...U.shots.flatMap((_, i) => [U.shot(i, 1)[0], U.shot(i, 0)[0]]), "一起练球吧！", "打不好没关系！", "越看越着急！", "我最爱看奥运会！", "我们得分了！", "过得去吗？", "越练越好。", "越走越累。", "越吃越胖。", "雨越下越大。"];
-  /* the court from the side: 1200 x 420, net at x 600. classes move the ball */
-  U.court = () => `<svg class="ct" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0h1200v300H0z" fill="#d56a3f"/><path d="M0 300h1200v120H0z" fill="#a83f1c"/><path d="M0 300h1200v10H0zM0 372h1200v7H0z" fill="#fff"/><path d="M150 300l-70 79h12l72-79zM1050 300l70 79h-12l-72-79z" fill="#fff"/><g stroke="#fff" stroke-width="2.500" opacity=".75">${Array.from({ length: 5 }, (_, i) => `<path d="M${580 + i * 10} 150v170"/>`).join("")}${Array.from({ length: 17 }, (_, i) => `<path d="M578 ${152 + i * 10}h44"/>`).join("")}</g><path d="M574 138h52v16h-52z" fill="#fff"/><path d="M596 130h8v200h-8z" fill="#33170f"/></svg><i class="ball"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="28" fill="#d8ee3f"/><path d="M8 14q18 16 0 34M52 14q-18 16 0 34" fill="none" stroke="#fff" stroke-width="4"/></svg></i>`;
+  /* one picture for each verb: it works out on the left half, it does not on the right half */
+  U.court = (i = 0, ok = 1) => PCA_PIC(["d-jiezhu", "d-tijinqu", "d-dahao", "d-kandong", "d-tingjian", "d-zuowan"][i], 520, 420, { cls: "ct", n: 2, i: ok ? 0 : 1 });
 })();

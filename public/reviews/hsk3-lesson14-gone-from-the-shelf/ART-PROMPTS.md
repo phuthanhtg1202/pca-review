@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 14: 这本书被别人借走了
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,44 @@ Trước giờ diễn. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A girl pats a nervous friend's back behind a stage curtain. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
+```
+
+## `d-shuiguo.webp` (1000 × 1000)
+
+Đĩa hoa quả. Dùng cho: Đồ trên kệ ở trang mở đầu và trình chiếu.
+
+```text
+A bowl of fruit: apples, grapes and a banana, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
+```
+
+## `d-che.webp` (1000 × 1000)
+
+Chiếc xe đạp. Dùng cho: Đồ trên kệ ở trang mở đầu và trình chiếu.
+
+```text
+One bicycle seen from the side, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
+```
+
+## `d-kafei.webp` (1000 × 1000)
+
+Cốc cà phê. Dùng cho: Đồ trên kệ ở trang mở đầu và trình chiếu.
+
+```text
+One cup of hot coffee, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
+```
+
+## `d-xiangji.webp` (1000 × 1000)
+
+Máy ảnh. Dùng cho: Đồ trên kệ ở trang mở đầu và trình chiếu.
+
+```text
+One camera seen from the front, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
+```
+
+## `d-san.webp` (1000 × 1000)
+
+Cái ô. Dùng cho: Đồ trên kệ ở trang mở đầu và trình chiếu.
+
+```text
+One folded umbrella with a curved handle, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank.
 ```

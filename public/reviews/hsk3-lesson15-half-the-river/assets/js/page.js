@@ -9,7 +9,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-pl]"); if (!b) return; const i = +b.dataset.pl; bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); go(Y[i]); tell(U.view(U.places[i]), U.places[i][3]); K.say(U.view(U.places[i])); });
     put(.16); tell("你想去哪儿？", "Bạn muốn đi đâu?"); };
   const panel = `<div class="hr-s" aria-live="polite"></div>`;
-  const map = `<div class="hr-m" role="group" aria-label="Những nơi bên sông">${U.river(75)}<div class="wet">${U.river(75)}</div>${U.places.map((p, i) => `<button type="button" class="pl pl-${i % 2}" style="top:${Y[i] * 100}%" data-pl="${i}" aria-pressed="false">${U.spot(p[4])}<b>${zh(p[0])}</b></button>`).join("")}<span class="bo">${U.boat}</span></div>`;
+  const map = `<div class="hr-m" role="group" aria-label="Những nơi bên sông">${U.river(75)}<div class="wet">${U.river(75)}</div>${U.places.map((p, i) => `<button type="button" class="pl pl-${i % 2}" style="top:${Y[i] * 100}%" data-pl="${i}" aria-pressed="false">${U.spot(p[4])}<b>${zh(p[0])}</b></button>`).join("")}<span class="bo">${U.boat()}</span></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi bước qua sáu hòn đá sang bờ bên kia."] },

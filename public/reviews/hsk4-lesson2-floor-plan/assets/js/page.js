@@ -4,10 +4,10 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const SOFA = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const plan = (box) => { const f = $(".fp-m", box), bs = [...f.querySelectorAll("[data-room]")];
     const tell = (z, v) => { $(".fp-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
-    const go = (i) => { f.querySelector(`.r${i}`).classList.add("is-on"); bs.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); const r = U.rooms[i]; tell(r[1], r[2]); K.say(r[1]); };
-    f.addEventListener("click", (e) => { const b = e.target.closest("[data-room]"), g = e.target.closest(".rm"); if (b) go(+b.dataset.room); else if (g) go(+g.dataset.r); });
+    const go = (i) => { bs.forEach((b, k) => b.setAttribute("aria-pressed", k === i)); const r = U.rooms[i]; tell(r[1], r[2]); K.say(r[1]); };
+    f.addEventListener("click", (e) => { const b = e.target.closest("[data-room]"); if (b) go(+b.dataset.room); });
     tell("你想租什么样的房子？", "Bạn muốn thuê căn nhà như thế nào?"); };
-  const flat = `<div class="fp-m" role="group" aria-label="Các phòng trong nhà">${U.flat()}${U.rooms.map((r, i) => `<button type="button" data-room="${i}" aria-pressed="false" style="left:${U.plates[i][0]}%;top:${U.plates[i][1]}%">${zh(r[0])}</button>`).join("")}</div>`, panel = `<div class="fp-s" aria-live="polite"></div>`;
+  const flat = `<div class="fp-m" role="group" aria-label="Các phòng trong nhà">${U.rooms.map((r, i) => `${U.room(i, `button type="button" data-room="${i}" data-r="${i}" aria-pressed="false"`, "")}<b>${zh(r[0])}</b></button>`).join("")}</div>`, panel = `<div class="fp-s" aria-live="polite"></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi sắm đủ sáu món đồ cho căn nhà."] },

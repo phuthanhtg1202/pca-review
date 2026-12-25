@@ -481,6 +481,56 @@
    "vi": "Giờ cao điểm",
    "use": "Nhìn hình nói câu",
    "p": "A crowded metro train with people who hold the handles."
+  },
+  {
+   "n": "d-shoupiao",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Quầy vé tàu điện",
+   "use": "Sáu ga ở trang mở đầu: 售票处",
+   "p": "A traveller at a metro ticket machine holds up a phone and looks for a signal. Everything important inside a circle in the middle."
+  },
+  {
+   "n": "d-luren",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Người qua đường giúp",
+   "use": "Sáu ga ở trang mở đầu: 路人",
+   "p": "A passer-by points the way for a traveller with a suitcase, both smile. Everything important inside a circle in the middle."
+  },
+  {
+   "n": "d-linju",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Hàng xóm giúp nhau",
+   "use": "Sáu ga ở trang mở đầu: 邻居家",
+   "p": "A neighbour hands a full plate of food over at an open flat door. Everything important inside a circle in the middle."
+  },
+  {
+   "n": "d-yusan",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Giá ô miễn phí",
+   "use": "Sáu ga ở trang mở đầu: 雨伞架",
+   "p": "A rack full of colourful umbrellas at a metro exit, rain outside, a hand takes one. Everything important inside a circle in the middle."
+  },
+  {
+   "n": "d-zaocan",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Xe đồ ăn sáng",
+   "use": "Sáu ga ở trang mở đầu: 早餐车",
+   "p": "A small breakfast cart with steaming baozi in bamboo baskets, a seller in an apron. Everything important inside a circle in the middle."
   }
  ]
 }

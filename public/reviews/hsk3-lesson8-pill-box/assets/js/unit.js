@@ -240,9 +240,7 @@
   const U = window.PCA_UNIT;
   U.dose = (p, l, on) => (on ? [`${U.pills[p][0]}${U.lids[l][0]}吃。`, `${U.pills[p][1]} uống ${U.lids[l][1]}.`] : [`${U.lids[l][0]}不吃${U.pills[p][0]}。`, `${U.lids[l][1][0].toUpperCase() + U.lids[l][1].slice(1)} không uống ${U.pills[p][1].toLowerCase()}.`]);
   U.extraSay = [...U.pills.flatMap((_, p) => U.lids.flatMap((_, l) => [U.dose(p, l, 1)[0], U.dose(p, l, 0)[0]])), "别胖下去了！", "你怎么了？", "别担心！", "睡前吃！", "好好休息！", "什么时候吃？", "多长时间了？", "他们结婚三年了。", "他来中国半年了。", "她回家两个月了。", "爷爷住院五天了。"];
-  /* one medicine: round tablet, capsule, oval */
-  U.pill = (i, x, y, k, r) => { const [, , a, b] = U.pills[i], ink = "#143642"; return `<g transform="translate(${x} ${y}) rotate(${r || 0}) scale(${k || 1})" stroke="${ink}" stroke-width="3">${[`<circle r="24" fill="${a}"/><path d="M-13-13L13 13" stroke="${b}" stroke-width="5"/>`, `<rect x="-36" y="-17" width="72" height="34" rx="17" fill="${a}"/><path d="M0-17h19a17 17 0 010 34H0z" fill="${b}"/>`, `<ellipse rx="33" ry="20" fill="${a}"/><path d="M0-20v40" stroke="${b}" stroke-width="5"/>`][i]}</g>`; };
-  U.pillIcon = (i) => `<svg viewBox="-42 -30 84 60" aria-hidden="true">${U.pill(i, 0, 0, 1)}</svg>`;
-  /* one compartment, 200 x 330: hinge at the top, lid opens upwards */
-  U.cell = (l, has) => `<svg viewBox="0 26 200 306" aria-hidden="true"><path d="M8 120h184v178q0 24-24 24H32q-24 0-24-24z" fill="#fff" stroke="#143642" stroke-width="4"/><path d="M22 134h156v158q0 16-16 16H38q-16 0-16-16z" fill="#c5dcd3"/><path d="M22 134h156v22H22z" fill="#143642" opacity=".14"/>${has.map((on, i) => (on ? U.pill(i, [66, 118, 96][i], [196, 226, 274][i], 1.150, [0, -22, 12][i]) : "")).join("")}<g class="lid"><path d="M8 120h184v178q0 24-24 24H32q-24 0-24-24z" fill="${U.lids[l][2]}" stroke="#143642" stroke-width="4"/><path d="M30 142h140v24H30z" fill="#fff" opacity=".28"/><path d="M70 300h60v30H70z" fill="${U.lids[l][2]}" stroke="#143642" stroke-width="4"/></g></svg>`;
+  U.pillIcon = (i) => PCA_PIC(`d-yao${i}`, 84, 60);
+  /* one compartment, 200 x 330: a plain box with a coloured lid that opens upwards */
+  U.cell = (l, has) => `<svg viewBox="0 26 200 306" aria-hidden="true"><rect class="bx" x="4" y="122" width="192" height="206" rx="16"/>${has.map((on, i) => (on ? PCA_AT(`d-yao${i}`, [12, 104, 56][i], [132, 132, 230][i], 84, 84, 16) : "")).join("")}<g class="lid"><rect x="4" y="122" width="192" height="206" rx="16" fill="${U.lids[l][2]}"/></g></svg>`;
 })();

@@ -25,3 +25,4 @@ h1, h2, h3, h4 { font-weight: 700; }
   .l-head > img { height: 48vh; } .l-tag { position: relative; right: auto; bottom: auto; margin: -50px 12px 0; width: auto; padding: 24px 22px 20px 48px; } .ws { grid-template-columns: 1fr; } .ws > .ws-list { order: 0; gap: 6px; } .ws-list button { margin: 0; } .tl { grid-template-columns: 1fr; gap: 22px; } .cash:not(.c5, .c1) { width: 92px; height: 50px; }
 }
 .tb { box-shadow: 0 0 0 2px var(--deep); }
+.awn, .mk .awn { height: 18px; background: var(--accent); }

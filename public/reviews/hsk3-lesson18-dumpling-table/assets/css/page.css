@@ -24,3 +24,5 @@ h1, h2, h3, h4 { font-weight: 400; }
   .l-head { grid-template-columns: 1fr; gap: 10px; padding: 14px 14px 0; } .l-t { padding: 0; } .l-t h2 { font-size: 2.100rem; } .l-t p { font-size: 1rem; margin-top: 2px; } .l-p { padding: 10px 10px 8px; } .l-p img { height: 30vh; }
 }
 .dz-t { top: 0; right: 14px; height: 84%; } .is-in .dz-t { right: 24px; height: 92%; } @media (max-width: 860px) { .dz-t, .is-in .dz-t { height: 290px; right: 0; } }
+.st-r { fill: #c98a4e; } .st-b { fill: #f4e3c2; } .dz-d { display: grid; } .dz-d span { grid-area: 1 / 1; display: block; } .dz-d .pic { width: 100%; border-radius: 50%; } .dz-b { opacity: 0; transition: opacity .35s; } .is-fold .dz-b { opacity: 1; }
+.dz-d .pic { overflow: hidden; clip-path: circle(50%); }

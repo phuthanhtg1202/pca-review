@@ -358,5 +358,25 @@ window.PCA_ART = [
 "vi": "Cô gái tóc dài áo trắng",
 "use": "Nhìn hình nói câu",
 "t": "A girl with long hair and a white shirt stands in a crowd and waves. Bold cut-paper collage illustration: crisp layered paper shapes, tiny paper-edge shadows, matte texture, large simple forms, lively original characters. Palette led by chartreuse #c6e34f, navy #23305e, coral #ff6a4d and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, screens, tags and papers stay blank."
+},
+{
+"n": "d-duan",
+"s": [
+1600,
+900
+],
+"vi": "Bốn người tóc ngắn, áo đen, trắng, đỏ, xanh lá",
+"use": "Đám đông ở sân bay: trang cắt theo từng người",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a person with short hair in a black top, whole body, a man with a suitcase; a person with short hair in a white top, whole body, a woman with a backpack; a person with short hair in a red top, whole body, a boy with a cap in his hand; a person with short hair in a green top, whole body, an old man. One plain light background behind all of them. All four stand and look at us, heads and feet inside the picture. Bold cut-paper collage illustration: crisp layered paper shapes, tiny paper-edge shadows, matte texture, large simple forms, lively original characters. Palette led by chartreuse #c6e34f, navy #23305e, coral #ff6a4d and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, screens, tags and papers stay blank."
+},
+{
+"n": "d-chang",
+"s": [
+1600,
+900
+],
+"vi": "Bốn người tóc dài, áo đen, trắng, đỏ, xanh lá",
+"use": "Đám đông ở sân bay: trang cắt theo từng người",
+"t": "One wide picture with four things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into four equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a person with long hair in a black top, whole body, a young woman with a suitcase; a person with long hair in a white top, whole body, a girl with a book; a person with long hair in a red top, whole body, a woman with a handbag; a person with long hair in a green top, whole body, a young man with a guitar case. One plain light background behind all of them. All four stand and look at us, heads and feet inside the picture. Bold cut-paper collage illustration: crisp layered paper shapes, tiny paper-edge shadows, matte texture, large simple forms, lively original characters. Palette led by chartreuse #c6e34f, navy #23305e, coral #ff6a4d and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, screens, tags and papers stay blank."
 }
 ];

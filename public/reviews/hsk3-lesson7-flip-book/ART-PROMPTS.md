@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 7: 那条裙子比短裤更好看
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+46 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,84 @@ Trong bếp. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A mother stands at the kitchen counter chopping, a girl sits on a patterned sofa with a cup of milk. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-xigua.webp` (1600 × 750)
+
+Nửa trên: ăn dưa hấu. Dùng cho: Nửa trên của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She bites into a big slice of watermelon with both hands. Plain light mint background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-dianshi.webp` (1600 × 750)
+
+Nửa trên: xem tivi. Dùng cho: Nửa trên của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She holds a remote control and laughs at a television at the edge of the picture. Plain light mint background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-niunai.webp` (1600 × 750)
+
+Nửa trên: uống sữa. Dùng cho: Nửa trên của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She drinks a glass of milk. Plain light mint background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-dianhua.webp` (1600 × 750)
+
+Nửa trên: gọi điện. Dùng cho: Nửa trên của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She talks on a phone at her ear. Plain light mint background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-yinyue.webp` (1600 × 750)
+
+Nửa trên: nghe nhạc. Dùng cho: Nửa trên của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the upper half of the body, from the head to the waist, the waist is cut by the bottom edge of the picture. She listens to music with headphones and closed eyes. Plain light mint background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-zhan.webp` (1600 × 650)
+
+Nửa dưới: đứng. Dùng cho: Nửa dưới của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She stands with both feet on the floor. Plain cream background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-zuo.webp` (1600 × 650)
+
+Nửa dưới: ngồi. Dùng cho: Nửa dưới của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She sits on a chair, knees bent. Plain cream background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-zou.webp` (1600 × 650)
+
+Nửa dưới: đi. Dùng cho: Nửa dưới của cuốn sách lật.
+
+```text
+The same girl, short black hair, yellow T-shirt and red skirt, exactly in the centre: only the lower half of the body, from the waist to the feet, the waist is cut by the top edge of the picture. She walks, one leg in front. Plain cream background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-che1.webp` (1200 × 900)
+
+Xe đạp đỏ. Dùng cho: So giá hai chiếc xe.
+
+```text
+A new red bicycle, seen from the side, plain light background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
+```
+
+## `d-che2.webp` (1200 × 900)
+
+Xe đạp xanh. Dùng cho: So giá hai chiếc xe.
+
+```text
+A mint green bicycle with a basket, seen from the side, plain light background. Cheerful cut-paper illustration with crisp simple shapes, flat bright colour and tiny paper shadows, playful proportions, like a children's mix-and-match book. Palette led by lemon yellow #ffd42e, watermelon red #d4243d, deep leaf green #0f4d38 and mint #8fd3b0, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; price cards, screens and signs stay blank.
 ```

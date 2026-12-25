@@ -6,7 +6,7 @@
       id: "hsk4-lesson7-stack-up", course: "HSK 4A", lesson: "Bài 7",
       title: "在工作中学习", titlePy: "zài gōng zuò zhōng xué xí", titleVi: "Học ngay trong công việc",
       hero: "先把基础打好！", line: "Xây từng tầng: nền tảng trước, cơ hội sau.",
-      about: "在……方面, 既然……就……, 拿……来说, 使. Trang là công trường: chạm vào từng khối, cần cẩu đặt khối ấy lên, người thợ đứng cao dần. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "在……方面, 既然……就……, 拿……来说, 使. Trang là một toà tháp sáu khối: chạm vào từng khối, tháp cao dần lên. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#ff6a13", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: { concept: "a building site, a crane stacks six blocks of working life", navigation: "steps that climb from left to right, you stand on the orange one", signature: "tap a block, the crane lowers it, the tower grows and the worker stands higher", fonts: ["Montagu Slab","LXGW WenKai GB","Andika"], palette: ["#e6ecef","#0d3b47","#ff6a13","#9fd6e8","#ffffff"] },
@@ -245,8 +245,6 @@
   const U = window.PCA_UNIT;
   U.makeSay = (t) => `${t[0]}使${t[2]}。`;
   U.extraSay = [...U.blocks6.map((r) => r[1]), ...U.since.flatMap((r) => [r[0].replace("，……", "，"), r[1], r[2]]), ...U.makes.map(U.makeSay), ...U.debate.map((r) => r[0]), "换工作，还是继续做？", "你想先学什么？", "打扰您一下！", "提前准备好！", "谈成了！", "打好基础！", "先把基础打好！"];
-  const D = "#0d3b47", G = `stroke="${D}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"`, C = ["#0d6f80", "#ff6a13", "#9fd6e8", "#ffffff", "#ff6a13", "#9fd6e8"], T = ["#fff", "#0d3b47", D, D, D, D];
-  /* the site: tower crane at the right, blocks stand on the ground line at y 640 */
-  U.site = () => { const mast = Array.from({ length: 10 }, (_, i) => `<path d="M650 ${640 - i * 58}l44-58M694 ${640 - i * 58}l-44-58" />`).join("");
-    return `<svg class="st7" viewBox="0 0 800 680" aria-hidden="true"><g fill="#d3dee3"><path d="M30 640V430h74v210zM120 640V500h60v140zM510 640V470h84v170zM720 640V540h60v100z"/></g><g fill="none" stroke="#ff6a13" stroke-width="7"><path d="M650 640V62M694 640V62"/>${mast}<path d="M130 62H780M210 62L672 14 760 62" /></g><path d="M628 62h88v46h-88z" fill="#fff" ${G}/><path d="M738 66h40v52h-40z" fill="${D}"/><path d="M0 643h800" stroke="${D}" stroke-width="9"/><clipPath id="ck7"><path d="M0 62h800v620H0z"/></clipPath><g clip-path="url(#ck7)"><g class="hook"><path d="M320 -500V104" stroke="${D}" stroke-width="5"/><path d="M320 104v14a12 12 0 1 1-12 12" fill="none" ${G}/></g></g><path d="M298 58h44v16h-44z" fill="${D}"/>${U.blocks6.map((b, i) => { const y = 640 - (i + 1) * 74, x = 190 + [0, 10, -8, 6, -6, 4][i]; return `<g class="bk" data-b="${i}"><rect x="${x}" y="${y}" width="260" height="72" rx="6" fill="${C[i]}" ${G}/><text x="${x + 130}" y="${y + 53}" text-anchor="middle" font-size="50" fill="${T[i]}">${b[0]}</text></g>`; }).join("")}<g class="man"><g transform="translate(320 640)"><path d="M-14 0v-30h28V0M-22-30c0-26 8-34 22-34s22 8 22 34z" fill="${D}" ${G}/><circle cx="0" cy="-80" r="17" fill="#ffd9bf" ${G}/><path d="M-22-84a22 20 0 0 1 44 0z" fill="#ff6a13" ${G}/><path d="M22-50l20-22" fill="none" ${G}/></g></g></svg>`; };
+  /* six blocks on the ground line at y 676: each is a picture and its word */
+  U.site = () => `<svg class="st7" viewBox="0 0 800 680" aria-hidden="true">${U.blocks6.map((b, i) => { const y = 676 - (i + 1) * 110, x = 130 + [0, 14, -12, 8, -8, 6][i]; return `<g class="bk" data-b="${i}"><rect class="k${i % 2}" x="${x}" y="${y}" width="540" height="104" rx="10"/>${PCA_AT(["w-jichu", "w-renwu", "w-kunnan", "w-jingyan", "w-nengli", "d-jihui"][i], x + 6, y + 6, 190, 92, 6)}<text x="${x + 368}" y="${y + 72}" text-anchor="middle" font-size="60">${b[0]}</text></g>`; }).join("")}<rect class="gd" y="674" width="800" height="6"/></svg>`;
 })();

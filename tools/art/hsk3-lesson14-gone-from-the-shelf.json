@@ -367,6 +367,56 @@
    "vi": "Trước giờ diễn",
    "use": "Nhìn hình nói câu",
    "p": "A girl pats a nervous friend's back behind a stage curtain."
+  },
+  {
+   "n": "d-shuiguo",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Đĩa hoa quả",
+   "use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+   "p": "A bowl of fruit: apples, grapes and a banana, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-che",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Chiếc xe đạp",
+   "use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+   "p": "One bicycle seen from the side, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-kafei",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Cốc cà phê",
+   "use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+   "p": "One cup of hot coffee, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-xiangji",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Máy ảnh",
+   "use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+   "p": "One camera seen from the front, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-san",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Cái ô",
+   "use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+   "p": "One folded umbrella with a curved handle, plain light background, it fills the picture."
   }
  ]
 }

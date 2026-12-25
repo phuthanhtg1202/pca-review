@@ -370,6 +370,56 @@
    "vi": "Không gọi được",
    "use": "Nhìn hình nói câu",
    "p": "A worried man holds a phone to his ear at a bus stop."
+  },
+  {
+   "n": "d-pao",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Bé chạy về phía mẹ",
+   "use": "Sáu con đường: 孩子向妈妈跑过去",
+   "p": "A small child runs with open arms towards the mother, who kneels and waits. The people are in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-qingjia",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Xin cô giáo nghỉ",
+   "use": "Sáu con đường: 我向老师请假",
+   "p": "A student with a hand on the forehead gives a note to the teacher at her desk. The people are in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-xuexi",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Học hỏi bạn chăm chỉ",
+   "use": "Sáu con đường: 向认真的人学习",
+   "p": "A boy watches how a girl beside him writes carefully in her notebook, he copies her way of sitting. The people are in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-jie",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Mượn sách của bạn",
+   "use": "Sáu con đường: 我向朋友借书",
+   "p": "A girl gives a book from her shelf to a boy who holds out his hands. The people are in the middle, everything important inside a circle."
+  },
+  {
+   "n": "d-kan",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Nhìn sang phải",
+   "use": "Sáu con đường: 请大家向右边看",
+   "p": "A guide points to the right with one arm, a small group turns their heads that way. The people are in the middle, everything important inside a circle."
   }
  ]
 }

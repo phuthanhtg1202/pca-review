@@ -488,5 +488,55 @@ window.PCA_ART = [
 "vi": "Trước bảng xanh",
 "use": "Nhìn hình nói câu",
 "t": "A student teacher writes shapes on a green board, small children look on. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-tushuguan",
+"s": [
+1200,
+900
+],
+"vi": "Thư viện trường",
+"use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 图书馆",
+"t": "A large brick university library with tall lit windows and wide steps, seen from outside. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-tiyuguan",
+"s": [
+1200,
+900
+],
+"vi": "Nhà thi đấu",
+"use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 体育馆",
+"t": "A modern university sports hall with a curved roof, students with sports bags walk to the door. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-bangongshi",
+"s": [
+1200,
+900
+],
+"vi": "Toà văn phòng",
+"use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 办公室",
+"t": "A tall white university office building with a glass door, seen from outside. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-chaoshi",
+"s": [
+1200,
+900
+],
+"vi": "Siêu thị trong trường",
+"use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 超市",
+"t": "A small campus supermarket with full shelves behind the glass front, a student leaves with a bag. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "d-jiaoshi",
+"s": [
+1200,
+900
+],
+"vi": "Phòng học",
+"use": "Sáu toà nhà ở trang mở đầu và trình chiếu: 教室",
+"t": "A bright university classroom with rows of desks and a blackboard without writing, students sit down. Clean isometric-flavoured editorial illustration, flat matte shapes with crisp shadows, brick university buildings, paths and young adults from many countries. Palette led by brick #c4502f, pale blue #d6e8f0, ink #1c2a38, window yellow #ffd451 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

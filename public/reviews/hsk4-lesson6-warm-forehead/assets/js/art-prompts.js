@@ -478,5 +478,55 @@ window.PCA_ART = [
 "vi": "Có bạn bên cạnh",
 "use": "Nhìn hình nói câu",
 "t": "Two friends sit side by side on hospital chairs, one holds the other's hand. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
+},
+{
+"n": "d-bing0",
+"s": [
+1000,
+1000
+],
+"vi": "Buổi sáng sốt cao",
+"use": "Một ngày bị ốm: 早上 39.5",
+"t": "Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) lies in bed with very red cheeks and coughs into a hand. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
+},
+{
+"n": "d-bing1",
+"s": [
+1000,
+1000
+],
+"vi": "Buổi trưa ở bệnh viện",
+"use": "Một ngày bị ốm: 中午 39.1",
+"t": "Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sits in a hospital waiting hall with a scarf, red cheeks and tired eyes. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
+},
+{
+"n": "d-bing2",
+"s": [
+1000,
+1000
+],
+"vi": "Buổi chiều uống thuốc",
+"use": "Một ngày bị ốm: 下午 38.6",
+"t": "Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) takes a pill with a glass of water at home, cheeks a little red. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
+},
+{
+"n": "d-bing3",
+"s": [
+1000,
+1000
+],
+"vi": "Buổi tối ra mồ hôi",
+"use": "Một ngày bị ốm: 晚上 37.8",
+"t": "Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sleeps in bed, drops of sweat on the forehead, a calm face. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
+},
+{
+"n": "d-bing4",
+"s": [
+1000,
+1000
+],
+"vi": "Hôm sau khoẻ rồi",
+"use": "Một ngày bị ốm: 第二天 36.6",
+"t": "Close view of the head and shoulders: Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) sits up in bed in morning light, smiles and stretches the arms. The face is in the middle, everything important inside a circle. Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank."
 }
 ];

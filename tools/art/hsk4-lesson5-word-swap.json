@@ -477,6 +477,46 @@
    "vi": "Mời ông bà ngồi",
    "use": "Nhìn hình nói câu",
    "p": "A young man pulls out a chair for an old woman at a round table opposite the door."
+  },
+  {
+   "n": "d-la1",
+   "s": [
+    1600,
+    930
+   ],
+   "vi": "Ăn cay được",
+   "use": "Ba mức cay ở trang mở đầu và trình chiếu: 不怕辣",
+   "p": "{JIAYUE} smiles and eats a dish with a few red chilli slices."
+  },
+  {
+   "n": "d-la2",
+   "s": [
+    1600,
+    930
+   ],
+   "vi": "Cay cỡ nào cũng được",
+   "use": "Ba mức cay ở trang mở đầu và trình chiếu: 辣不怕",
+   "p": "{JIAYUE} takes a big bite from a dish covered in red chillies, cheeks red, thumb up."
+  },
+  {
+   "n": "d-la3",
+   "s": [
+    1600,
+    930
+   ],
+   "vi": "Chỉ sợ không cay",
+   "use": "Ba mức cay ở trang mở đầu và trình chiếu: 怕不辣",
+   "p": "{JIAYUE} pours even more chillies over a bowl that is already full of red chillies, eyes shining."
+  },
+  {
+   "n": "d-canzhuo",
+   "s": [
+    1000,
+    1000
+   ],
+   "vi": "Bàn tròn nhìn từ trên",
+   "use": "Trình chiếu: ngồi ở đâu",
+   "p": "A round dinner table with many Chinese dishes, seen from straight above, the table fills the whole picture, no people and no chairs."
   }
  ]
 }

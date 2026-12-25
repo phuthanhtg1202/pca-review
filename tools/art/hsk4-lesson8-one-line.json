@@ -1,0 +1,472 @@
+{
+ "unit": "hsk4-lesson8-one-line",
+ "title": "HSK 4A, Bài 8: 该放松时就放松",
+ "paper": "#e3f1e6",
+ "ink": "#0c3a30",
+ "style": "Loose continuous-line drawing with flat patches of colour, one lively dark line, lots of open air, mountains, trees and happy tired people. Palette led by jade #16735d, soft cream #fff4c9, coral #ff8a5c, deep green #0c3a30 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and signs stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Lên tới đỉnh rồi",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{ANNI} and {JIAYUE} in sun hats stretch their arms on top of the Great Wall, green mountains roll into the distance."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Cuộc gọi tối thứ Sáu",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{ANNI} at a desk full of books and {JIAYUE} on a sofa talk on the phone, a thought cloud with the Great Wall floats between them."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đi bộ trong rừng",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIWEN} and {TONGLE} with backpacks walk on a path between tall trees and talk."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nhẹ cả người",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{TONGLE} jumps with a colourful umbrella on a green hill under a wide blue sky."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bữa trưa ở nhà vườn",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A farm family serves dishes at a wooden table under a grape trellis, city guests laugh, hills behind."
+  },
+  {
+   "n": "w-buguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bận mấy cũng tập",
+   "use": "Từ 不管, ngữ pháp",
+   "p": "A man in a suit does stretches next to a desk with high piles of paper."
+  },
+  {
+   "n": "w-fangsong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thư giãn",
+   "use": "Từ 放松",
+   "p": "A woman lies in a hammock with headphones and closed eyes."
+  },
+  {
+   "n": "w-jinzhang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hồi hộp",
+   "use": "Từ 紧张",
+   "p": "A student grips a pencil with both hands and bites his lip."
+  },
+  {
+   "n": "w-zhuyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ý hay đấy!",
+   "use": "Từ 主意",
+   "p": "A girl raises one finger with sparkling eyes, her friends clap."
+  },
+  {
+   "n": "w-ya",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ồ, tuyết rơi rồi!",
+   "use": "Từ 呀",
+   "p": "A child presses both hands to a window, snow falls outside."
+  },
+  {
+   "n": "w-jiaoqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngoại ô",
+   "use": "Từ 郊区",
+   "p": "A small house with a garden, the city skyline far behind."
+  },
+  {
+   "n": "w-youwan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi chơi công viên",
+   "use": "Từ 游玩",
+   "p": "Families fly kites and row boats in a big park."
+  },
+  {
+   "n": "w-waichu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nóng quá, đừng ra ngoài",
+   "use": "Từ 外出",
+   "p": "A very hot empty street, a cat lies flat in the shade."
+  },
+  {
+   "n": "w-dai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đeo kính",
+   "use": "Từ 戴",
+   "p": "A man puts on round glasses and smiles."
+  },
+  {
+   "n": "w-maozi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cái mũ",
+   "use": "Từ 帽子",
+   "p": "A straw hat and a blue cap hang on two hooks."
+  },
+  {
+   "n": "w-fouze",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếu không sẽ muộn",
+   "use": "Từ 否则, ngữ pháp",
+   "p": "A mother with a schoolbag pulls a boy to the door, a bus waits outside."
+  },
+  {
+   "n": "w-jiaban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm thêm giờ",
+   "use": "Từ 加班",
+   "p": "One lit window with a man at a computer in a dark office tower."
+  },
+  {
+   "n": "w-aoye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đừng thức khuya",
+   "use": "Từ 熬夜",
+   "p": "A tired girl in front of a bright laptop, the moon high outside, an owl on the sill."
+  },
+  {
+   "n": "w-zhide",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đáng đọc",
+   "use": "Từ 值得",
+   "p": "A woman hugs a finished book on a bench."
+  },
+  {
+   "n": "w-xiangmu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dự án",
+   "use": "Từ 项目",
+   "p": "A team around a table with a model of a bridge."
+  },
+  {
+   "n": "w-shiqu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đừng để mất",
+   "use": "Từ 失去, Từ 市区",
+   "p": "A balloon slips out of a child's hand and flies up."
+  },
+  {
+   "n": "w-zanting",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tạm dừng",
+   "use": "Từ 暂停",
+   "p": "A referee makes a T with both hands on a basketball court."
+  },
+  {
+   "n": "w-zhihou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sau giờ học",
+   "use": "Từ 之后",
+   "p": "Pupils stream out of a school gate, one waves to a friend."
+  },
+  {
+   "n": "w-fengjing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phong cảnh trên núi",
+   "use": "Từ 风景",
+   "p": "Layers of blue mountains with a river in between, seen from a peak."
+  },
+  {
+   "n": "w-xiangbi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cao hơn nhiều",
+   "use": "Từ 相比, ngữ pháp",
+   "p": "A boy stands against a door frame, last year's mark is far below his head."
+  },
+  {
+   "n": "w-xiaolv",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hiệu suất cao",
+   "use": "Từ 效率",
+   "p": "A fresh girl finishes a pile of exercise books at sunrise."
+  },
+  {
+   "n": "w-tixing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhắc tôi nhé",
+   "use": "Từ 提醒",
+   "p": "A woman points at a passport on a table, a man at the door turns back."
+  },
+  {
+   "n": "w-yinci",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vì thế không đến",
+   "use": "Từ 因此",
+   "p": "An empty chair at a lively party table, a phone shows a man in bed."
+  },
+  {
+   "n": "w-xiajiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiệt độ giảm",
+   "use": "Từ 下降",
+   "p": "Yellow leaves fall, people put on coats and scarves."
+  },
+  {
+   "n": "w-yu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Học cùng bạn",
+   "use": "Từ 与",
+   "p": "Two students share one big book in a library."
+  },
+  {
+   "n": "w-daziran",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thiên nhiên",
+   "use": "Từ 大自然",
+   "p": "Children look at a frog by a stream in the woods."
+  },
+  {
+   "n": "w-meili",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thành phố xinh đẹp",
+   "use": "Từ 美丽",
+   "p": "A city with a river, bridges and blossoming trees in evening light."
+  },
+  {
+   "n": "w-jingse",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cảnh mùa thu",
+   "use": "Từ 景色",
+   "p": "A lake with red and golden trees and their mirror image."
+  },
+  {
+   "n": "w-canguan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tham quan",
+   "use": "Từ 参观, ngữ pháp",
+   "p": "A group with a guide looks up at a large red palace gate."
+  },
+  {
+   "n": "w-chengzuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi tàu cao tốc",
+   "use": "Từ 乘坐",
+   "p": "A woman with a cup of coffee looks out of the window of a fast train."
+  },
+  {
+   "n": "w-jiaotong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giao thông",
+   "use": "Từ 交通",
+   "p": "A big crossing with cars, buses and bicycles, seen from above."
+  },
+  {
+   "n": "w-jingdian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Điểm tham quan",
+   "use": "Từ 景点",
+   "p": "A plain picture map with a wall, a temple, a lake and a palace."
+  },
+  {
+   "n": "w-shoudu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thủ đô Hà Nội",
+   "use": "Từ 首都",
+   "p": "A small tower on an island in a green city lake with a red bridge."
+  },
+  {
+   "n": "w-yanqian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trước mắt là con sông",
+   "use": "Từ 眼前",
+   "p": "A hiker seen from behind stands in front of a wide river."
+  },
+  {
+   "n": "w-meijing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chụp cảnh đẹp",
+   "use": "Từ 美景",
+   "p": "A row of people hold up phones to a pink sunset over the sea."
+  },
+  {
+   "n": "w-shifen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hết sức vui",
+   "use": "Từ 十分",
+   "p": "A man dances down the street with an open coat."
+  },
+  {
+   "n": "w-shijishang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thật ra không khó",
+   "use": "Từ 实际上",
+   "p": "A proud boy presents a simple bowl of tomato and egg."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thành phố và công viên",
+   "use": "Nhìn hình nói câu",
+   "p": "A city skyline behind a wide green park with a pond."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hồ và hoa",
+   "use": "Nhìn hình nói câu",
+   "p": "A calm lake between green hills with pink blossoms at the shore."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngã tư giờ tan tầm",
+   "use": "Nhìn hình nói câu",
+   "p": "A crossing full of cars from above in evening light."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ra ngoài nhớ đội mũ",
+   "use": "Nhìn hình nói câu",
+   "p": "A mother puts a sun hat on a small girl at the front door."
+  }
+ ]
+}

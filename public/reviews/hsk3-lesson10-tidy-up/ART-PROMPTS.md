@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 10: 你明天再把书还给我
 
-37 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+45 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -300,4 +300,68 @@ Cả lớp ngơ ngác. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A row of pupils with puzzled faces, one scratches his head. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-zhuozi.webp` (900 × 1200)
+
+Mặt bàn học trống. Dùng cho: Cất đồ: bốn nơi.
+
+```text
+An empty wooden study desk by a window, nothing on it. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-yizi.webp` (900 × 1200)
+
+Cái ghế trống. Dùng cho: Cất đồ: bốn nơi.
+
+```text
+An empty wooden chair in a study room. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-shubao.webp` (900 × 1200)
+
+Cặp sách mở. Dùng cho: Cất đồ: bốn nơi.
+
+```text
+An open empty school bag stands on the floor, seen from the front. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-laoshi.webp` (900 × 1200)
+
+Cô giáo chìa tay. Dùng cho: Cất đồ: bốn nơi.
+
+```text
+A friendly woman teacher holds out both open hands to take something. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-wu0.webp` (800 × 800)
+
+Quyển vở. Dùng cho: Cất đồ: đồ vật.
+
+```text
+One notebook with a blank cover alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-wu1.webp` (800 × 800)
+
+Điện thoại. Dùng cho: Cất đồ: đồ vật.
+
+```text
+One mobile phone with a blank screen alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-wu2.webp` (800 × 800)
+
+Cây bút. Dùng cho: Cất đồ: đồ vật.
+
+```text
+One pen alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
+```
+
+## `d-wu3.webp` (800 × 800)
+
+Cái mũ. Dùng cho: Cất đồ: đồ vật.
+
+```text
+One cap alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles.
 ```

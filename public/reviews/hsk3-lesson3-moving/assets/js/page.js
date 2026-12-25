@@ -7,7 +7,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
       $(".mv-t", box).style.setProperty("--i", at); $(".mv-t", box).innerHTML = U.truck(at); $(".mv-t", box).classList.toggle("is-go", !!say);
       $(".mv-d", box).innerHTML = U.days.map((d, i) => `<button type="button" data-day="${i}" aria-pressed="${i === at}"><b>${zh(d[0])}</b><span>${d[1]}</span></button>`).join(""); if (say) K.say(w.zh); };
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-day]"); if (!b) return; at = +b.dataset.day; draw(true); $(`[data-day="${at}"]`, box).focus({ preventScroll: true }); }); draw(); };
-  const scene = `<div class="mv-r"><div class="mv-h">${U.home}</div><div class="mv-t"></div></div><div class="mv-d" role="group" aria-label="Ngày chuyển nhà"></div>`;
+  const scene = `<div class="mv-r"><div class="mv-h">${U.home()}</div><div class="mv-t"></div></div><div class="mv-d" role="group" aria-label="Ngày chuyển nhà"></div>`;
   const label = `<div class="mv-l"><p class="q">${zh("你们什么时候搬家？")}</p><div class="mv-s" aria-live="polite"></div></div>`;
   return {
     names: {
@@ -19,7 +19,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     landing: () => `<div class="mv"><div class="mv-a"><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p><div class="row"><a class="${btn.m}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div>${label}${scene}</div>`,
     start: (root) => road($(".mv", root)),
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
-    head: ({ img, title, text }) => `<header class="l-head"><div class="l-b"><i></i><i></i><img src="${img}" alt=""></div><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
+    head: ({ img, title, text }) => `<header class="l-head"><div class="l-b"><img src="${img}" alt=""></div><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
     order: { 1: ["words", "talk", "grammar", "strokes", "practice"], 2: ["talk", "words", "grammar", "strokes", "practice"], 3: ["talk", "grammar", "road", "words", "strokes", "practice"], 4: ["talk", "words", "fill", "look", "pair", "strokes", "practice"] },
     parts: { road: () => `<section class="field" data-part="road"><div class="mv is-in">${label}${scene}</div></section>` },
     wire: { road: (s) => road($(".mv", s)) },

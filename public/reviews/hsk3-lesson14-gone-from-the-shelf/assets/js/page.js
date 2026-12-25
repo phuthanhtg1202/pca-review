@@ -18,7 +18,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     landing: () => `<div class="gs"><div class="gs-a"><h1>${rich(M.title)}</h1><p>${esc(M.line)}</p><div class="row"><a class="${btn.m}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></div></div>${scene}</div>`,
     start: (root) => shelf($(".gs", root)),
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
-    head: ({ img, title, text }) => `<header class="l-head"><div class="bk"><i></i><i></i><i></i><img src="${img}" alt=""><i></i><i></i></div><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
+    head: ({ img, title, text }) => `<header class="l-head"><div class="bk"><img src="${img}" alt=""></div><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
     order: { 1: ["talk", "words", "grammar", "shelf", "strokes", "practice"], 2: ["words", "talk", "grammar", "strokes", "practice"], 3: ["talk", "grammar", "words", "strokes", "practice"], 4: ["talk", "words", "fill", "look", "pair", "strokes", "practice"] },
     parts: { shelf: () => `<section class="field" data-part="shelf"><div class="gs is-in">${scene}</div></section>` },
     wire: { shelf: (s) => shelf($(".gs", s)) },

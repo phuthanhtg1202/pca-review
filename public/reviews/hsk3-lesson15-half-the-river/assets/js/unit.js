@@ -223,19 +223,9 @@
   const U = window.PCA_UNIT;
   U.view = (p) => `在${p[1]}看来，${p[2]}。`; U.bySay = (t) => `我根据${t[0]}${t[1]}。`; U.twiceSay = (t) => `${t[1]}${t[1]}地${t[0]}。`;
   U.extraSay = [...U.places.map(U.view), ...U.by.map(U.bySay), ...U.twice.map(U.twiceSay), "你想去哪儿？", "小区真不错！", "我是半个南京人！", "这是什么河？", "我最喜欢的地方", "在我看来，你学得很好！"];
-  /* the river: x in percent at height y (0 to 1), and the shape of the water */
-  U.rx = (y) => 50 + 9 * Math.sin(y * 9.4);
-  U.river = (w) => { const pts = []; for (let i = -1; i <= 41; i++) pts.push([U.rx(i / 40) * 10, i * 25]); return `<svg class="rv" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M${pts.map((p) => `${(p[0] - w).toFixed(1)} ${p[1]}`).join("L")}L${pts.reverse().map((p) => `${(p[0] + w).toFixed(1)} ${p[1]}`).join("L")}z"/></svg>`; };
-  /* six places, 140 x 110, ground at y = 108 */
-  const G = "#1f6b4a", L = "#3f9d63", B = "#d4502a", W = "#ffffff", N = "#35506b", Y = "#f2b632", T = "#8a5a35";
-  const tr = (x, s) => `<path d="M${x - 4 * s} 108V${108 - 40 * s}h${8 * s}V108z" fill="${T}"/><circle cx="${x}" cy="${108 - 56 * s}" r="${27 * s}" fill="${G}"/><circle cx="${x + 15 * s}" cy="${108 - 42 * s}" r="${18 * s}" fill="${L}"/>`;
-  const I = {
-    grass: `<path d="M4 108q8-34 66-34t66 34z" fill="${L}"/><path d="M30 80l6-14 5 14M88 78l6-16 6 17" stroke="${G}" stroke-width="5" fill="none"/><circle cx="66" cy="62" r="13" fill="${B}"/><path d="M55 56q11 8 22 0" stroke="${W}" stroke-width="4" fill="none"/>`,
-    roof: `<path d="M14 58h112v50H14z" fill="${W}"/><path d="M2 60q18-4 26-24h84q8 20 26 24z" fill="${N}"/><path d="M40 36q8-3 12-14h36q4 11 12 14z" fill="${N}"/><path d="M58 74h24v34H58z" fill="${B}"/><path d="M24 72h22v18H24zM94 72h22v18H94z" fill="${Y}"/><circle cx="50" cy="66" r="5" fill="${B}"/><circle cx="90" cy="66" r="5" fill="${B}"/>`,
-    home: `<path d="M12 30h48v78H12zM66 12h44v96H66z" fill="${W}"/><path d="M66 12h44v9H66zM12 30h48v9H12z" fill="${B}"/><path d="M20 48h12v12H20zM40 48h12v12H40zM20 70h12v12H20zM40 70h12v12H40zM74 30h11v12H74zM92 30h11v12H92zM74 52h11v12H74zM92 52h11v12H92zM74 74h11v12H74zM92 74h11v12H92z" fill="${N}"/>${tr(119, .62)}`,
-    tree: `${tr(44, 1.25)}<path d="M84 92h48v7H84zM90 99h6v9h-6zM120 99h6v9h-6zM84 78h48v7H84z" fill="${B}"/>`,
-    tower: `<path d="M44 108V84h52v24zM50 84V62h40v22zM55 62V42h30v20z" fill="${W}"/><path d="M34 86l10-10h52l10 10zM40 64l10-10h40l10 10zM46 44l12-14h24l12 14z" fill="${B}"/><path d="M68 30V8h4v22z" fill="${Y}"/><path d="M62 94h16v14H62z" fill="${N}"/>${tr(118, .55)}`,
-    uni: `<path d="M8 62h124v46H8z" fill="${W}"/><path d="M36 62L70 34l34 28z" fill="${B}"/><path d="M46 66h7v42h-7zM66 66h8v42h-8zM88 66h7v42h-7z" fill="${Y}"/><path d="M16 72h18v14H16zM106 72h18v14h-18z" fill="${N}"/><path d="M70 34V10h26l-7 7 7 7H74" fill="${G}"/>` };
-  U.spot = (k) => `<svg class="sp-i" viewBox="0 0 140 110" aria-hidden="true">${I[k]}</svg>`;
-  U.boat = `<svg viewBox="0 0 80 70" aria-hidden="true"><path d="M4 46h72q-6 20-20 20H24Q10 66 4 46z" fill="${T}"/><path d="M4 46h72l-2 7H6z" fill="${B}"/><path d="M40 4v42M44 8q24 12 26 34H44z" fill="${W}" stroke="${T}" stroke-width="3"/><path d="M36 14q-16 12-18 28h18z" fill="${W}"/></svg>`;
+  /* the river is a plain straight track; the boat stops beside each place */
+  U.rx = () => 50;
+  U.river = (w) => `<svg class="rv" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><rect x="${500 - w / 2}" width="${w}" height="1000"/></svg>`;
+  U.spot = (k) => PCA_PIC({ grass: "w-caodi", roof: "d-laojie", home: "scene-1", tree: "w-he", tower: "w-jingdian", uni: "d-daxue" }[k], 140, 100, { cls: "sp-i" });
+  U.boat = () => PCA_PIC("d-chuan", 80, 80);
 })();

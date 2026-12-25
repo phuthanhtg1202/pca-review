@@ -468,5 +468,45 @@ window.PCA_ART = [
 "vi": "Mời ông bà ngồi",
 "use": "Nhìn hình nói câu",
 "t": "A young man pulls out a chair for an old woman at a round table opposite the door. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank."
+},
+{
+"n": "d-la1",
+"s": [
+1600,
+930
+],
+"vi": "Ăn cay được",
+"use": "Ba mức cay ở trang mở đầu và trình chiếu: 不怕辣",
+"t": "Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) smiles and eats a dish with a few red chilli slices. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank."
+},
+{
+"n": "d-la2",
+"s": [
+1600,
+930
+],
+"vi": "Cay cỡ nào cũng được",
+"use": "Ba mức cay ở trang mở đầu và trình chiếu: 辣不怕",
+"t": "Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) takes a big bite from a dish covered in red chillies, cheeks red, thumb up. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank."
+},
+{
+"n": "d-la3",
+"s": [
+1600,
+930
+],
+"vi": "Chỉ sợ không cay",
+"use": "Ba mức cay ở trang mở đầu và trình chiếu: 怕不辣",
+"t": "Jiayue (a French woman about 20, short wavy blond hair, pale-blue denim shirt) pours even more chillies over a bowl that is already full of red chillies, eyes shining. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank."
+},
+{
+"n": "d-canzhuo",
+"s": [
+1000,
+1000
+],
+"vi": "Bàn tròn nhìn từ trên",
+"use": "Trình chiếu: ngồi ở đâu",
+"t": "A round dinner table with many Chinese dishes, seen from straight above, the table fills the whole picture, no people and no chairs. Appetising hand-painted food illustration, thick juicy brush strokes, steam, shiny oil and warm faces around the table. Palette led by leaf green #c8ea9a, chilli red #d9201a, dark maroon #3c0b10, stem green #3f8f3a, white and golden broth, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus and screens stay blank."
 }
 ];

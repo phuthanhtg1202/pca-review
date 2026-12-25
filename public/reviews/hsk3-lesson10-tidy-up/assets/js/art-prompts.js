@@ -368,5 +368,85 @@ window.PCA_ART = [
 "vi": "Cả lớp ngơ ngác",
 "use": "Nhìn hình nói câu",
 "t": "A row of pupils with puzzled faces, one scratches his head. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-zhuozi",
+"s": [
+900,
+1200
+],
+"vi": "Mặt bàn học trống",
+"use": "Cất đồ: bốn nơi",
+"t": "An empty wooden study desk by a window, nothing on it. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-yizi",
+"s": [
+900,
+1200
+],
+"vi": "Cái ghế trống",
+"use": "Cất đồ: bốn nơi",
+"t": "An empty wooden chair in a study room. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-shubao",
+"s": [
+900,
+1200
+],
+"vi": "Cặp sách mở",
+"use": "Cất đồ: bốn nơi",
+"t": "An open empty school bag stands on the floor, seen from the front. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-laoshi",
+"s": [
+900,
+1200
+],
+"vi": "Cô giáo chìa tay",
+"use": "Cất đồ: bốn nơi",
+"t": "A friendly woman teacher holds out both open hands to take something. Upright picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-wu0",
+"s": [
+800,
+800
+],
+"vi": "Quyển vở",
+"use": "Cất đồ: đồ vật",
+"t": "One notebook with a blank cover alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-wu1",
+"s": [
+800,
+800
+],
+"vi": "Điện thoại",
+"use": "Cất đồ: đồ vật",
+"t": "One mobile phone with a blank screen alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-wu2",
+"s": [
+800,
+800
+],
+"vi": "Cây bút",
+"use": "Cất đồ: đồ vật",
+"t": "One pen alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
+},
+{
+"n": "d-wu3",
+"s": [
+800,
+800
+],
+"vi": "Cái mũ",
+"use": "Cất đồ: đồ vật",
+"t": "One cap alone, plain light background, it fills the picture. Cosy gouache children's-book illustration, chunky brush strokes, slightly wobbly outlines, classroom light from a side window. Palette led by candy pink #ffc4cf, chalkboard green #21463d, pencil orange #ff7d1f and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, blackboards and papers stay blank or carry simple squiggles."
 }
 ];

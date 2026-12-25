@@ -25,3 +25,4 @@ h1, h2, h3, h4 { font-weight: 700; }
   .yr-k { grid-template-columns: 1fr; gap: 6px; } .yr-k div { gap: 6px; } .yr-k button { font-size: 1.260rem; min-height: 56px; padding-inline: 2px; white-space: nowrap; }
   .l-p img { height: 40vh; } .l-t { margin-top: -34px; padding: 26px 18px 16px; clip-path: ellipse(95% 100% at 50% 100%); } .l-t h2 { font-size: 1.900rem; } .l-t p { font-size: 1rem; }
 }
+.tr { border-radius: 0; }

@@ -348,5 +348,85 @@ window.PCA_ART = [
 "vi": "Mèo con đói",
 "use": "Nhìn hình nói câu",
 "t": "A kitten with a wide open mouth looks up at an empty bowl. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong0",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: ăn trúc, ngủ",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda eats a bamboo stick; the same giant panda sleeps on its side. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong1",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: trèo lên, nhảy xuống",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda climbs up a tree trunk; the same giant panda jumps down from a log. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong2",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: há miệng, nhìn bạn",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda opens its mouth wide; the same giant panda looks straight at us, mouth closed. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong3",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: chơi bóng, uống nước",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda plays with a red ball; the same giant panda drinks water from a bowl. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong4",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: đứng lên, nằm xuống",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda stands up on its back legs; the same giant panda lies flat on its back. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-xiong5",
+"s": [
+1600,
+900
+],
+"vi": "Gấu trúc: cười, khóc",
+"use": "Gấu trúc ở trang mở đầu và trình chiếu: trang cắt đôi",
+"t": "One wide picture with two things standing in one straight row along the middle, all the same height, evenly spaced: the picture is cut into two equal upright parts, so each thing sits alone in the centre of its own part and nothing crosses into the next one. From left to right: a giant panda laughs; the same giant panda cries, tears on its cheeks. One plain light background behind all of them. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-erduo",
+"s": [
+1000,
+1000
+],
+"vi": "Đôi tai gấu trúc",
+"use": "Trình chiếu: tên các phần",
+"t": "Close-up of the two round black ears of a giant panda, seen from behind and above, the ears fill the picture. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
+},
+{
+"n": "d-yanjing",
+"s": [
+1000,
+1000
+],
+"vi": "Đôi mắt gấu trúc",
+"use": "Trình chiếu: tên các phần",
+"t": "Close-up of the two eyes of a giant panda with their black patches, nothing else in the picture. Playful zoo illustration in ink and gouache with big round shapes, clean cool-white backgrounds and fresh bamboo. Palette led by ink black #20262b, white, mist #dfeaec, bamboo green #7db53c and berry pink #f0567a, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs stay blank."
 }
 ];

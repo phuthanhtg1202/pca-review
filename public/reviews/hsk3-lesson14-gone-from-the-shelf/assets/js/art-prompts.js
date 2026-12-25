@@ -358,5 +358,55 @@ window.PCA_ART = [
 "vi": "Trước giờ diễn",
 "use": "Nhìn hình nói câu",
 "t": "A girl pats a nervous friend's back behind a stage curtain. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
+},
+{
+"n": "d-shuiguo",
+"s": [
+1000,
+1000
+],
+"vi": "Đĩa hoa quả",
+"use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+"t": "A bowl of fruit: apples, grapes and a banana, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
+},
+{
+"n": "d-che",
+"s": [
+1000,
+1000
+],
+"vi": "Chiếc xe đạp",
+"use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+"t": "One bicycle seen from the side, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
+},
+{
+"n": "d-kafei",
+"s": [
+1000,
+1000
+],
+"vi": "Cốc cà phê",
+"use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+"t": "One cup of hot coffee, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
+},
+{
+"n": "d-xiangji",
+"s": [
+1000,
+1000
+],
+"vi": "Máy ảnh",
+"use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+"t": "One camera seen from the front, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
+},
+{
+"n": "d-san",
+"s": [
+1000,
+1000
+],
+"vi": "Cái ô",
+"use": "Đồ trên kệ ở trang mở đầu và trình chiếu",
+"t": "One folded umbrella with a curved handle, plain light background, it fills the picture. Cosy library illustration in coloured pencil and gouache with soft lamplight, tall shelves, paper cards and round reading lamps. Palette led by wine #74203f, peach #ffc9a3, stamp blue #2f55d4 and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; books, cards and screens stay blank."
 }
 ];

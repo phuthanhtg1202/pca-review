@@ -5,7 +5,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const roads = (box) => { const f = $(".sx-f", box), bs = [...f.querySelectorAll("[data-road]")], aw = $(".sx-w", f), svg = $(".sx-l", f); let on = -1, angs = [];
     const draw = () => { const r = f.getBoundingClientRect(), a = aw.getBoundingClientRect(); if (!r.width) return; const px = aw.offsetLeft, py = aw.offsetTop; svg.setAttribute("viewBox", `0 0 ${r.width} ${r.height}`); const w = Math.min(76, r.width * .1);
       angs = bs.map((b) => { const x = b.offsetLeft + b.offsetWidth / 2, y = b.offsetTop + b.offsetHeight * .42; return [x, y, Math.atan2(x - px, py - y) * 180 / Math.PI]; });
-      svg.innerHTML = angs.map(([x, y], i) => `<path d="M${px} ${py}L${x} ${y}" stroke="${i === on ? "#ffe45c" : "#ffc48a"}" stroke-width="${w}" stroke-linecap="round"/>`).join("") + angs.map(([x, y]) => `<path d="M${px} ${py}L${x} ${y}" stroke="#fff" stroke-width="5" stroke-dasharray="18 20"/>`).join(""); };
+      svg.innerHTML = angs.map(([x, y], i) => `<path d="M${px} ${py}L${x} ${y}" stroke="${i === on ? "#ffe45c" : "#ffc48a"}" stroke-width="${w}" stroke-linecap="round"/>`).join(""); };
     const tell = (z, v) => { $(".sx-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-road]"); if (!b) return; on = +b.dataset.road; bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); aw.style.rotate = `${angs[on][2]}deg`; tell(U.roads[on][1], U.roads[on][2]); K.say(U.roads[on][1]); });
     tell("你想向哪边走？", "Bạn muốn đi hướng nào?"); draw(); new ResizeObserver(draw).observe(f); };

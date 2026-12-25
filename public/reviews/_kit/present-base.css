@@ -1,5 +1,5 @@
 /* pictures in frames (PCA_PIC, PCA_PICS in pca-kit.js) */
-.pic, .pics { display: block; border-radius: var(--pic-r, 12px); overflow: hidden; background: var(--pale-d); } .pics { background: none; }
+.pic, .pics { display: block; border-radius: var(--pic-r, 12px); overflow: hidden; }
 /* PCA presentation: sizes in vh so a slide reads the same from the back of any room. Colours are variables. */
 :root { --main: #d23b41; --main-d: #ab262d; --deep: #5c1220; --ink: #2a1216; --pale: #fde7e3; --pale-d: #f6cdc6; --accent: #ffce3a; --soft: #6d4a4e; --grid: color-mix(in srgb, var(--main) 38%, #fff); --ok: #137a3d; --ok-pale: #dff3e4;
   --t1: #1a5fd0; --t2: #137a3d; --t3: #b04d00; --t4: #9a1f94; --t5: #676069; --display: "Dela Gothic One", "Arial Black", sans-serif; --read: "Andika", "Segoe UI", sans-serif; --kai: "PCA Kai", "LXGW WenKai GB", "Kaiti SC", KaiTi, serif; --u: min(1vh, .5625vw, (100vh - 120px) / 87); }

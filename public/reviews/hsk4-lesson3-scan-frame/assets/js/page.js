@@ -9,7 +9,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     f.addEventListener("click", (e) => { const b = e.target.closest("[data-thing]"); if (!b) return; at = +b.dataset.thing; bs.forEach((x) => x.setAttribute("aria-pressed", x === b)); put(b); q.classList.remove("is-scan"); void q.offsetWidth; q.classList.add("is-scan"); const r = U.things[at]; tell(r[1], r[2]); K.say(r[1]); });
     new ResizeObserver(() => put(bs[at])).observe(f); put(bs[0]);
     tell("手机扫一下！", "Chạm vào một món đồ để quét nhé!"); };
-  const desk = `<div class="sf-t" role="group" aria-label="Sáu món đồ trên bàn">${U.things.map((r, i) => `<button type="button" data-thing="${i}" aria-pressed="false"><svg viewBox="0 0 260 220" aria-hidden="true">${U.thing[i]}</svg><b>${zh(r[0])}</b></button>`).join("")}${U.frame}</div>`, panel = `<div class="sf-s" aria-live="polite"></div>`;
+  const desk = `<div class="sf-t" role="group" aria-label="Sáu món đồ trên bàn">${U.things.map((r, i) => `<button type="button" data-thing="${i}" aria-pressed="false">${U.thing(i)}<b>${zh(r[0])}</b></button>`).join("")}${U.frame}</div>`, panel = `<div class="sf-s" aria-live="polite"></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi quét đủ sáu mã."] },

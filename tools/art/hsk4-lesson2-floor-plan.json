@@ -470,6 +470,46 @@
    "vi": "Cùng trồng cây",
    "use": "Nhìn hình nói câu",
    "p": "Neighbours of all ages dig and plant young trees in a garden."
+  },
+  {
+   "n": "d-woshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phòng ngủ",
+   "use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 房间",
+   "p": "A small bright bedroom with a bed and an air conditioner on the wall above it."
+  },
+  {
+   "n": "d-xishoujian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhà vệ sinh",
+   "use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 洗手间",
+   "p": "A clean small bathroom with a washbasin and a mirror, an empty towel rail on the wall. Upright picture."
+  },
+  {
+   "n": "d-huayuan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vườn hoa",
+   "use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 花园",
+   "p": "A quiet garden between apartment houses, flowers everywhere and a bench under a tree."
+  },
+  {
+   "n": "d-menkou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa nhà",
+   "use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 门口",
+   "p": "The open front door of a flat seen from inside, a pair of shoes and a key in the lock. Upright picture."
   }
  ]
 }

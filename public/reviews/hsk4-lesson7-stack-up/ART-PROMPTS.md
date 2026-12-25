@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 7: 在工作中学习
 
-48 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+49 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -388,4 +388,12 @@ Trên đường công tác. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A man with a suitcase looks at a train from the platform at dawn. Crisp flat illustration of modern city offices, simple solid shapes, long clean shadows, confident friendly people at work. Palette led by pale grey #e6ecef, petrol #0d3b47, construction orange #ff6a13, sky #9fd6e8 and white, natural skin tones. No text, letters, Chinese characters, numbers, charts with labels, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `d-jihui.webp` (1200 × 900)
+
+Cơ hội mới. Dùng cho: Khối cuối ở trang mở đầu: 机会.
+
+```text
+Wang Yixue (a Chinese woman about 35, shoulder-length straight black hair, small pearl earrings, pale-pink blouse, navy trousers) shakes hands with a smiling manager at an open office door, bright light behind them. Crisp flat illustration of modern city offices, simple solid shapes, long clean shadows, confident friendly people at work. Palette led by pale grey #e6ecef, petrol #0d3b47, construction orange #ff6a13, sky #9fd6e8 and white, natural skin tones. No text, letters, Chinese characters, numbers, charts with labels, logos or watermarks anywhere; papers and screens stay blank.
 ```

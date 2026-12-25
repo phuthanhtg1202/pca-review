@@ -328,5 +328,35 @@ window.PCA_ART = [
 "vi": "Ngồi bên sông",
 "use": "Nhìn hình nói câu",
 "t": "Two friends sit on a river bank and watch ducks. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank."
+},
+{
+"n": "d-laojie",
+"s": [
+1200,
+900
+],
+"vi": "Phố cổ",
+"use": "Bản đồ bên sông: 老街",
+"t": "An old Chinese street with grey tiled roofs, red lanterns and small shops. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank."
+},
+{
+"n": "d-daxue",
+"s": [
+1200,
+900
+],
+"vi": "Trường đại học",
+"use": "Bản đồ bên sông: 大学",
+"t": "A university gate with wide steps, trees and students with bags. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank."
+},
+{
+"n": "d-chuan",
+"s": [
+800,
+800
+],
+"vi": "Con thuyền",
+"use": "Bản đồ bên sông",
+"t": "A small wooden boat on calm water seen from slightly above, the boat in the middle, only water around it. Sunny city-and-river illustration in gouache with soft paper grain, plane trees, old grey roofs, stone bridges and a wide golden river. Palette led by plane-tree green #1f6b4a, river gold #f2b632, pale grass #bfe0b4, brick #d4502a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs and maps stay blank."
 }
 ];

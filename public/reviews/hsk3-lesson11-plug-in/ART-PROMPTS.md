@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 11: 看来我没办法解决这个问题
 
-36 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+41 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -292,4 +292,44 @@ Phơi áo trắng. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A boy proudly hangs a very white shirt on a line. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-kan0.webp` (1200 × 900)
+
+Mây đen sắp mưa. Dùng cho: Màn hình ở trang mở đầu và trình chiếu: 外面天阴得很.
+
+```text
+Dark clouds over a city street, a woman looks up and opens her umbrella. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-kan1.webp` (1200 × 900)
+
+Thang máy hỏng. Dùng cho: Màn hình ở trang mở đầu và trình chiếu: 电梯坏了.
+
+```text
+Two colleagues stand in front of a broken lift with a barrier and look at the staircase beside it. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-kan2.webp` (1200 × 900)
+
+Không nghe máy. Dùng cho: Màn hình ở trang mở đầu và trình chiếu: 他一直没接电话.
+
+```text
+A phone rings on a desk while a busy man types on a computer between piles of paper. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-kan3.webp` (1200 × 900)
+
+Không có tiếng. Dùng cho: Màn hình ở trang mở đầu và trình chiếu: 听不见声音.
+
+```text
+A woman with headphones looks puzzled at a laptop, an unplugged cable lies beside it. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
+```
+
+## `d-kan4.webp` (1200 × 900)
+
+Phòng họp vắng. Dùng cho: Màn hình ở trang mở đầu và trình chiếu: 好几个同事没来.
+
+```text
+A meeting room with a long table and many empty chairs, one man sits there alone. Clean mid-century office illustration, flat colour shapes with fine texture, long furniture lines, playful cables curling through the scene. Palette led by turquoise #2fbdb0, aubergine #2d1b3d, signal coral #ff5a4f and pale lamp yellow #fff4c2, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank.
 ```

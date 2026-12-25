@@ -25,3 +25,5 @@ h1, h2, h3, h4 { font-weight: 700; }
   .hl-c { min-height: 0; grid-template-columns: repeat(8, 1fr); height: 196px; } .man, .hl.is-in .man { height: calc(166px * var(--k)); max-width: none; margin-inline: -14px; }
   .l-head { padding: 0 0 4px; } .l-head img { height: 34vh; } .l-t { position: relative; left: auto; top: auto; width: auto; margin: 0 12px; border-radius: 0 0 8px 8px; padding: 14px 18px 16px; gap: 4px; } .l-t::before { display: none; } .l-t h2 { font-size: 1.900rem; } .l-t p { font-size: 1rem; } .l-head::after { bottom: auto; height: 34vh; }
 }
+.man { --k: 1; --pic-r: 10px; margin-inline: 3px; max-width: 100%; } .hl-c .man, .hl.is-in .man { height: auto; width: 100%; max-height: 330px; }
+@media (max-width: 860px) { .hl-c { display: grid; grid-template-columns: repeat(4, 1fr); height: auto; } .hl-c .pp { height: auto; } .hl-c .man { width: 62%; } .pp.is-back { transform: none; } .pp.is-it { transform: none; } }

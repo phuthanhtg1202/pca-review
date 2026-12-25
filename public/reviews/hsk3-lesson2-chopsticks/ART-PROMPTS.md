@@ -1,6 +1,6 @@
 # Picture prompts: HSK 3, Bài 2: 你们想吃什么就点什么
 
-37 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+42 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -301,4 +301,44 @@ Tự nấu trong bếp. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A woman in an apron cuts vegetables in a bright white kitchen. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
+```
+
+## `d-jiaozi.webp` (1200 × 900)
+
+Đĩa sủi cảo bốc khói. Dùng cho: Bàn ăn: 饺子.
+
+```text
+A plate of steaming boiled dumplings on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
+```
+
+## `d-jirou.webp` (1200 × 900)
+
+Cơm gà. Dùng cho: Bàn ăn: 鸡肉饭.
+
+```text
+A bowl of rice with sliced chicken and greens on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
+```
+
+## `d-miantiao.webp` (1200 × 900)
+
+Bát mì. Dùng cho: Bàn ăn: 面条儿.
+
+```text
+A big bowl of noodles with an egg on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
+```
+
+## `d-lvcha.webp` (1200 × 900)
+
+Chén trà xanh. Dùng cho: Bàn ăn: 绿茶.
+
+```text
+A glass of hot green tea with leaves on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
+```
+
+## `d-shuiguo.webp` (1200 × 900)
+
+Đĩa trái cây đầy. Dùng cho: Bàn ăn: 水果.
+
+```text
+A big plate piled with cut fruit on a table, seen from slightly above, the dish fills the picture, a pair of chopsticks beside it. Painted like modern Chinese blue-and-white porcelain with food in full colour: cobalt brush lines and soft cobalt washes on white, small loose brush textures, warm appetising dishes, lively original characters with natural skin tones. Palette led by cobalt #2342b5, white, orange #ff8a2b and fresh green. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; menus, screens, signs and packets stay blank.
 ```

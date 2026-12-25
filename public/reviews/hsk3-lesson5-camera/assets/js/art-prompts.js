@@ -358,5 +358,55 @@ window.PCA_ART = [
 "vi": "Bố con leo núi",
 "use": "Nhìn hình nói câu",
 "t": "A father and child with backpacks climb to a rocky top. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
+},
+{
+"n": "d-gou",
+"s": [
+1200,
+900
+],
+"vi": "Chó con chạy từ núi xuống",
+"use": "Máy ảnh ở trang mở đầu: 山上跑下来一只小狗",
+"t": "A small dog runs down a green hill path towards the viewer, ears flying. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
+},
+{
+"n": "d-liangren",
+"s": [
+1200,
+900
+],
+"vi": "Hai người đi qua phía sau",
+"use": "Máy ảnh ở trang mở đầu: 后边走过去两个人",
+"t": "A girl poses for a photo in a park; behind her two people walk past. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
+},
+{
+"n": "d-niao",
+"s": [
+1200,
+900
+],
+"vi": "Chim bay đến cây",
+"use": "Máy ảnh ở trang mở đầu: 树上飞来了几只鸟",
+"t": "Several birds fly to a big tree and land on its branches. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
+},
+{
+"n": "d-louti",
+"s": [
+1200,
+900
+],
+"vi": "Mấy người từ trên lầu xuống",
+"use": "Máy ảnh ở trang mở đầu: 楼上下来了几个人",
+"t": "Four people come down an outdoor staircase from the upper floor of a building. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
+},
+{
+"n": "d-che",
+"s": [
+1200,
+900
+],
+"vi": "Nhiều xe chạy tới",
+"use": "Máy ảnh ở trang mở đầu: 前面开过来很多车",
+"t": "Many cars drive along a street towards the viewer, seen from the pavement ahead. Risograph-style print illustration: two or three overlapping ink colours with visible grain and slight misregistration, bold flat silhouettes, bright and joyful. Inks are violet #4a1f7a, coral #ff6f52 and sun yellow #ffd23f on white paper, natural skin tones kept. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens, tickets and signs stay blank."
 }
 ];

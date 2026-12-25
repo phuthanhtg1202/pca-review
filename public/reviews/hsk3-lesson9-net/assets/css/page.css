@@ -27,3 +27,6 @@ h1, h2, h3, h4 { font-weight: 400; }
   .nt-k { gap: 8px; } .nt-y button { flex: 1; justify-content: center; min-height: 54px; font-size: 1.600rem; } .nt-o { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; } .nt-o button { font-size: 1.300rem; min-height: 52px; }
   .l-head { padding-bottom: 18px; } .l-head img { height: 36vh; } .l-t { margin: -40px 14px 0; max-width: none; } .l-t h2 { font-size: 1.900rem; padding: 8px 18px; } .l-t p { font-size: 1rem; padding: 8px 18px 12px; }
 }
+.nt-c { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 30px; background: var(--main); padding: 14px max(26px, calc(50vw - 680px)); } .nt-c .nt-w { position: static; } .nt-p { order: 2; height: 100%; } .ct { position: static; width: auto; height: 100%; max-height: 360px; } @media (max-width: 860px) { .nt-c { gap: 8px; padding: 8px 14px; } .ct { height: 190px; } }
+@media (max-width: 860px) { .nt-c, .is-in .nt-c { grid-template-columns: minmax(0, 1fr); height: auto; justify-items: center; } .nt-w { font-size: 3rem; } .ct { height: 180px; } }
+@media (max-width: 860px) { .nt-w { grid-template-columns: 1fr 84px 1fr; width: 100%; } }

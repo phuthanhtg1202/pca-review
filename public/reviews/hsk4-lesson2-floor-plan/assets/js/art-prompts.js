@@ -458,5 +458,45 @@ window.PCA_ART = [
 "vi": "Cùng trồng cây",
 "use": "Nhìn hình nói câu",
 "t": "Neighbours of all ages dig and plant young trees in a garden. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-woshi",
+"s": [
+1200,
+900
+],
+"vi": "Phòng ngủ",
+"use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 房间",
+"t": "A small bright bedroom with a bed and an air conditioner on the wall above it. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-xishoujian",
+"s": [
+1200,
+900
+],
+"vi": "Nhà vệ sinh",
+"use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 洗手间",
+"t": "A clean small bathroom with a washbasin and a mirror, an empty towel rail on the wall. Upright picture. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-huayuan",
+"s": [
+1200,
+900
+],
+"vi": "Vườn hoa",
+"use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 花园",
+"t": "A quiet garden between apartment houses, flowers everywhere and a bench under a tree. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
+},
+{
+"n": "d-menkou",
+"s": [
+1200,
+900
+],
+"vi": "Cửa nhà",
+"use": "Bản vẽ căn nhà ở trang mở đầu và trình chiếu: 门口",
+"t": "The open front door of a flat seen from inside, a pair of shoes and a key in the lock. Upright picture. Friendly interior illustration, flat gouache shapes, tidy rooms with daylight from big windows, soft paper grain. Palette led by mustard #f2bd1d, forest green #123c33, coral #ee6a50, pale mint #cfe8dc and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; screens and papers stay blank."
 }
 ];

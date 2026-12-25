@@ -12,3 +12,4 @@ li.is-b:not(.is-hid) .bub { background: var(--pale-d); color: var(--ink); } li.i
 .flower .o { fill: #e8b04a; } .flower .l { fill: #fff; } .flower .t { fill: var(--red); }
 .s-door { padding-top: 0 !important; padding-left: 1vw !important; grid-template-columns: 36vw minmax(0, 1fr); gap: 4vw; } .s-door .dr { overflow: hidden; box-sizing: border-box; padding: 6vh 0 0 6vw; }
 .s-if .is-on :is(rt, .zh, ruby), .s-mv .o :is(rt, .zh, ruby) { color: var(--ink) !important; }
+.dr-in { padding: 0; grid-template-rows: 1fr; overflow: hidden; } .dr-in .pic { width: 100%; height: 100%; border-radius: 0; } .dr-d::after { display: none; }

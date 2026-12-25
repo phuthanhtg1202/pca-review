@@ -1,10 +1,9 @@
-/* HSK 4 Lesson 7: a building site. Tap a block: the crane sets it on the tower and the worker stands higher */
+/* HSK 4 Lesson 7: a building site. Tap a block: it drops onto the tower, with every block below it */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
   const HAT = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const site = (box) => { const bs = [...box.querySelectorAll("[data-k]")], bl = [...box.querySelectorAll(".bk")];
-    const go = (i, quiet) => { const n = i + 1; bl.forEach((g, k) => g.classList.toggle("is-in", k <= i)); bs.forEach((b, k) => { b.setAttribute("aria-pressed", k === i); b.classList.toggle("is-in", k <= i); });
-      $(".man", box).style.transform = `translateY(${-n * 74}px)`; $(".hook", box).style.transform = `translateY(${Math.max(0, 386 - n * 74)}px)`;
+    const go = (i, quiet) => { bl.forEach((g, k) => g.classList.toggle("is-in", k <= i)); bs.forEach((b, k) => { b.setAttribute("aria-pressed", k === i); b.classList.toggle("is-in", k <= i); });
       if (quiet) return; const r = U.blocks6[i]; $(".cr-s", box).innerHTML = `<button type="button" data-say="${esc(r[1])}">${zh(r[1])}</button><p>${esc(r[2])}</p>`; K.say(r[1]); };
     bs.forEach((b, k) => { b.onclick = () => go(k); }); bl.forEach((g, k) => { g.onclick = () => go(k); }); go(-1, true); $(".cr-s", box).innerHTML = `<button type="button" data-say="你想先学什么？">${zh("你想先学什么？")}</button><p>Bạn muốn học gì trước? Chạm vào một khối.</p>`; };
   const pic = `<div class="cr-p">${U.site()}</div>`, side = `<div class="cr-s" aria-live="polite"></div><div class="cr-k" role="group" aria-label="Sáu khối từ dưới lên">${U.blocks6.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false">${zh(r[0])}</button>`).join("")}</div>`;

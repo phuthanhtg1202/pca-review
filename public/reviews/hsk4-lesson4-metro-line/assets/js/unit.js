@@ -247,14 +247,7 @@
   /* the metro map: one red line past six stations */
   U.dots = [[96, 470], [286, 470], [410, 300], [410, 116], [650, 116], [820, 360]];
   U.line = "M20 470H270Q320 470 345 440L390 385Q410 360 410 330V156Q410 116 450 116H640Q690 116 712 156L796 312Q820 356 820 400V590";
-  const D = "#1a1f4d", G = `stroke="${D}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`;
-  const ICON = [
-    `<g ${G}><rect x="-34" y="-46" width="68" height="92" rx="8" fill="#fff"/><rect x="-24" y="-36" width="48" height="30" fill="#ffc21a"/><path d="M-20 10h40M-20 24h24" fill="none"/></g>`,
-    `<g ${G}><path d="M-40 10c0-26 14-30 26-24l14 8 14-8c12-6 26-2 26 24" fill="#fff"/><path d="M-38 12l30 26q8 8 16 0l30-26" fill="#ff9a9f"/></g>`,
-    `<g ${G}><path d="M-34-10h68l-6 52h-56z" fill="#ffc21a"/><path d="M-16-10v-12a16 16 0 0 1 32 0v12" fill="none"/></g>`,
-    `<g ${G}><path d="M-44 0a44 38 0 0 1 88 0q-15-12-29 0-15-12-30 0-14-12-29 0z" fill="#e8323c"/><path d="M0-6v44a10 10 0 0 1-20 0" fill="none"/></g>`,
-    `<g ${G}><path d="M-42 26q-2-46 42-46t42 46z" fill="#fff"/><path d="M0-20q-6 10-18 14M0-20q0 12 0 18M0-20q6 10 18 14" fill="none"/><path d="M-10-34q-6-8 0-16M10-34q-6-8 0-16" fill="none"/></g>`,
-    `<g ${G}><path d="M0 44V6M0 26q-16 0-18-14M0 30q16 0 18-14" fill="none"/><circle cx="-14" cy="-20" r="13" fill="#ffc21a"/><circle cx="14" cy="-20" r="13" fill="#ffc21a"/><circle cx="0" cy="-6" r="13" fill="#ffc21a"/><circle cx="0" cy="-34" r="13" fill="#ffc21a"/><circle cx="0" cy="-20" r="9" fill="#e8323c"/></g>`];
+  const ICON = ["d-shoupiao", "d-luren", "d-linju", "d-yusan", "d-zaocan", "w-xianhua"];
   U.iconAt = [[96, 372], [286, 384], [510, 300], [306, 116], [650, 214], [716, 420]];
-  U.map = (on) => `<svg class="mm" viewBox="0 0 900 600" aria-hidden="true"><path d="M20 210H200Q240 210 262 240L560 560" class="l2"/><path d="M880 190H560Q520 190 500 220L300 590" class="l3"/><path d="${U.line}" class="l1"/>${U.dots.map(([x, y], i) => `<g class="st${on === i ? " is-on" : ""}" data-s="${i}"><circle cx="${x}" cy="${y}" r="20"/><g transform="translate(${U.iconAt[i][0]} ${U.iconAt[i][1]})">${ICON[i]}</g></g>`).join("")}<g class="tr"><rect x="-30" y="-19" width="60" height="38" rx="14" fill="#fff" ${G}/><rect x="-19" y="-9" width="14" height="13" rx="3" fill="${D}"/><rect x="5" y="-9" width="14" height="13" rx="3" fill="${D}"/><path d="M-22 12h44" stroke="#e8323c" stroke-width="5"/></g></svg>`;
+  U.map = (on) => `<svg class="mm" viewBox="0 0 900 600" aria-hidden="true"><path d="M20 210H200Q240 210 262 240L560 560" class="l2"/><path d="M880 190H560Q520 190 500 220L300 590" class="l3"/><path d="${U.line}" class="l1"/>${U.dots.map(([x, y], i) => `<g class="st${on === i ? " is-on" : ""}" data-s="${i}"><circle cx="${x}" cy="${y}" r="20"/><circle class="ph" cx="${U.iconAt[i][0]}" cy="${U.iconAt[i][1]}" r="66"/>${PCA_AT(ICON[i], U.iconAt[i][0] - 60, U.iconAt[i][1] - 60, 120, 120, "50%")}</g>`).join("")}<g class="tr"><rect x="-30" y="-17" width="60" height="34" rx="17"/></g></svg>`;
 })();

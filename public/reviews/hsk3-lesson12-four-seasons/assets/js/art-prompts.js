@@ -348,5 +348,35 @@ window.PCA_ART = [
 "vi": "Cây phong đỏ",
 "use": "Nhìn hình nói câu",
 "t": "A single red maple stands by a dark lake. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "d-yu",
+"s": [
+1600,
+900
+],
+"vi": "Đổ mưa",
+"use": "Trời đổi: 下起雨来了",
+"t": "Heavy rain starts over a park with a big tree, people run with bags over their heads. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "d-xue",
+"s": [
+1600,
+900
+],
+"vi": "Tuyết rơi",
+"use": "Trời đổi: 下起雪来了",
+"t": "Snow starts to fall over a park with a big bare tree, children hold out their hands. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "d-qing",
+"s": [
+1600,
+900
+],
+"vi": "Trời đẹp lên",
+"use": "Trời đổi: 天气好起来了",
+"t": "The sun breaks through the clouds over a wet park with a big tree, a rainbow behind. Lyrical seasonal picture-book illustration, layered paper-cut shapes with soft shadows, wide skies and small people. Palette led by sky blue #7cc4ea, indigo #2a2f5b, persimmon #ff8a3c, blossom pink #ff9cc2 and leaf green #5cb368, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

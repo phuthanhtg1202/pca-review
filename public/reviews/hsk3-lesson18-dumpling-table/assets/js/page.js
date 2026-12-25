@@ -2,7 +2,7 @@
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
   const DUMP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
-  const DOUGH = `<svg viewBox="0 0 400 400" aria-hidden="true"><g fill="#fffaf0"><path d="M12 200h376a188 188 0 0 1-376 0z"/><path d="M12 200a188 188 0 0 0 376 0" fill="none" stroke="#2d1a52" stroke-width="7"/></g><path d="M118 268q-6-38 34-44 50-16 98 0 40 8 34 44-10 42-84 42t-82-42z" fill="#e58a7a"/><path d="M152 250l24 10M196 240l12 22M238 256l24-8M170 286l24-4M216 282l26 6" stroke="#3f8f3a" stroke-width="11" stroke-linecap="round"/><g class="up"><path d="M10 202h380v-2a190 190 0 0 0-380 0z" fill="#fffaf0"/><path d="M12 202a188 188 0 0 1 376 0" fill="none" stroke="#2d1a52" stroke-width="7"/></g></svg>`;
+  const DOUGH = `<span class="dz-a">${PCA_PIC("d-mianpi", 400, 400)}</span><span class="dz-b">${PCA_PIC("d-jiaozi", 400, 400)}</span>`;
   const table = (box) => { let n = 0, t = 0; const st = $(".dz-t", box), d = $(".dz-d", box);
     const tell = (z, v) => { $(".dz-s", box).innerHTML = `<button type="button" data-say="${z}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const land = () => { t = 0; d.classList.remove("is-fold"); n = n > 8 ? 1 : n + 1; st.innerHTML = U.steam(n); const r = U.tray[n - 1]; tell(r[1], r[2]); K.say(r[1]); };

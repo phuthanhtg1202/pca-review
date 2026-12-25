@@ -30,3 +30,4 @@ h1, h2, h3, h4 { font-weight: 800; }
   .l-head { grid-template-columns: 1fr; gap: 0; } .l-p { order: 2; } .l-p img { height: 34vh; width: calc(100% - 9px); } .l-t { padding: 14px 14px 12px; } .l-t h2 { font-size: 1.800rem; } .l-t p { font-size: 1rem; margin-top: 2px; }
 }
 .rd b { white-space: nowrap; } @media (min-width: 1081px) { .sx-g { display: grid; grid-template-columns: 1fr auto 1fr; } .sx-g a:first-child { justify-self: end; } .sx-g a:last-child { justify-self: start; } }
+.sg { border-radius: 50%; } .rd i { padding: 5px; }

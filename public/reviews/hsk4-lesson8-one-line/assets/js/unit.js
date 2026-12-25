@@ -1,0 +1,251 @@
+/* HSK 4A Lesson 8, 该放松时就放松. All content of the review page and the presentation. Source: 新HSK教程 4上, pages 83–94. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  window.PCA_UNIT = {
+    meta: {
+      id: "hsk4-lesson8-one-line", course: "HSK 4A", lesson: "Bài 8",
+      title: "该放松时就放松", titlePy: "gāi fàng sōng shí jiù fàng sōng", titleVi: "Lúc cần thư giãn thì thư giãn",
+      hero: "该放松时就放松！", line: "Từ một mớ rối bời đến một buổi leo Trường Thành.",
+      about: "不管……都……, ……否则……, 跟……相比, 有A有B. Trang có một thanh kéo từ 加班 sang 放松, tranh đổi dần từ căng thẳng đến thư thái. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      theme: "#16735d", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
+    },
+    design: { concept: "one single line, a tangle when you are tense, mountains and the Great Wall when you relax", navigation: "a thread that runs under the tabs and makes a little hill where you are", signature: "slide from tense to relaxed, the tangle unties itself into a landscape", fonts: ["Mynerve","LXGW WenKai GB","Andika"], palette: ["#16735d","#fff4c9","#ff8a5c","#0c3a30","#ffffff"] },
+    hero: { image: img("hero"), focus: "50% 45%" },
+
+    lexicon: {
+      /* earlier lessons */ "松": "sōng", "否": "fǒu", "失": "shī", "丽": "lì", "首": "shǒu", "课文": "kè wén", "心": "xīn", "你们": "nǐ men", "大家": "dà jiā", "老师": "lǎo shī", "同学": "tóng xué", "再见": "zài jiàn", "小语": "Xiǎo yǔ", "王一飞": "Wáng Yī fēi", "王": "Wáng", "李": "Lǐ", "白": "Bái", "好": "hǎo", "们": "men", "你": "nǐ", "不": "bù", "妈": "mā", "麻": "má", "马": "mǎ", "我": "wǒ", "放": "fàng", "吃": "chī", "大": "dà", "家": "jiā", "学": "xué", "生": "shēng", "老": "lǎo", "师": "shī", "气": "qì", "同": "tóng", "再": "zài", "小": "xiǎo", "语": "yǔ", "什么": "shén me", "不是": "bú shì", "陈天中": "Chén Tiān zhōng", "天": "tiān", "白家月": "Bái Jiā yuè", "李文": "Lǐ Wén", "安妮": "Ān nī", "文": "Wén", "是": "shì", "很": "hěn", "也": "yě", "一": "yī", "请": "qǐng", "妈妈": "mā ma", "王一雪": "Wáng Yī xuě", "人": "rén", "的": "de", "这": "zhè", "哪": "nǎ", "吗": "ma", "太": "tài", "想": "xiǎng", "十": "shí", "孩子": "hái zi", "一个": "yí gè", "复习": "fù xí", "刘明": "Liú Míng", "杨同乐": "Yáng Tóng lè", "有": "yǒu", "个": "gè", "没": "méi", "多": "duō", "两": "liǎng", "本": "běn", "书": "shū", "五": "wǔ", "今天": "jīn tiān", "喜欢": "xǐ huan", "今": "jīn", "会": "huì", "菜": "cài", "新": "xīn", "真": "zhēn", "去": "qù", "些": "xiē", "手机": "shǒu jī", "哪儿": "nǎ r", "怎么": "zěn me", "刘小雪": "Liú Xiǎo xuě", "刘小明": "Liú Xiǎo míng", "机": "jī", "手": "shǒu", "明": "míng", "看": "kàn", "点": "diǎn", "课": "kè", "吧": "ba", "在": "zài", "电": "diàn", "影": "yǐng", "前": "qián", "能": "néng", "胡医生": "Hú yī shēng", "作": "zuò", "那": "nà", "玩": "wán", "这儿": "zhè r", "售货员": "shòu huò yuán", "苹果": "píng guǒ", "衣服": "yī fu", "怎么样": "zěn me yàng", "穿": "chuān", "女": "nǚ", "男": "nán", "分": "fēn", "好看": "hǎo kàn", "不太": "bú tài", "好吃": "hǎo chī", "这本": "zhè běn", "这个": "zhè ge", "水": "shuǐ", "衣": "yī", "果": "guǒ", "中": "zhōng", "还是": "hái shì", "朋友": "péng you", "我们": "wǒ men", "他": "tā", "还": "hái", "忙": "máng", "和": "hé", "呢": "ne", "做": "zuò", "饭": "fàn", "他们": "tā men", "坐": "zuò", "上课": "shàng kè", "里": "li", "后": "hòu", "上": "shàng", "到": "dào", "吃饭": "chī fàn", "学习": "xué xí", "朋友们": "péng you men", "电视": "diàn shì", "看电视": "kàn diàn shì", "友": "yǒu", "朋": "péng", "时候": "shí hou", "知道": "zhī dào", "找": "zhǎo", "开车": "kāi chē", "车": "chē", "睡觉": "shuì jiào", "睡": "shuì", "对": "duì", "说": "shuō", "要": "yào", "不要": "bú yào", "学生们": "xué shēng men", "孩子们": "hái zi men", "觉": "jiào", "开": "kāi", "知": "zhī", "高": "gāo", "杨": "Yáng", "工作": "gōng zuò", "休息": "xiū xi", "上班": "shàng bān", "同乐": "Tóng lè", "班": "bān", "下": "xià", "外": "wài", "工": "gōng", "天气": "tiān qì", "这里": "zhè lǐ", "下雨": "xià yǔ", "雨": "yǔ", "了": "le", "觉得": "jué de", "下雪": "xià xuě", "雪": "xuě", "来": "lái", "公司": "gōng sī", "生病": "shēng bìng", "病": "bìng", "药": "yào", "回": "huí", "喝": "hē", "热": "rè", "看看": "kàn kan", "不太好": "bú tài hǎo", "没来": "méi lái", "高兴": "gāo xìng", "可以": "kě yǐ", "可": "kě", "以": "yǐ", "家月": "Jiā yuè", "王老师": "Wáng lǎo shī", "四": "sì", "月": "yuè", "服务员": "fú wù yuán", "给": "gěi", "太多了": "tài duō le", "天中": "Tiān zhōng", "中国": "Zhōng guó", "国": "guó", "很忙": "hěn máng", "明天": "míng tiān", "年": "nián", "都": "dōu", "听": "tīng", "早": "zǎo", "上学": "shàng xué", "晚": "wǎn", "下班": "xià bān", "下午": "xià wǔ", "很多": "hěn duō", "同学们": "tóng xué men", "爱": "ài", "去年": "qù nián", "北京": "Běi jīng", "小时": "xiǎo shí", "家人": "jiā rén", "时间": "shí jiān", "接": "jiē", "住": "zhù", "出去": "chū qù", "早上": "zǎo shang", "北": "běi", "京": "jīng", "时": "shí", "点儿": "diǎn r", "认识": "rèn shi", "名": "míng", "加": "jiā", "减": "jiǎn", "完": "wán", "越南": "Yuè nán", "护照": "hù zhào", "照片": "zhào piàn", "现在": "xiàn zài", "分钟": "fēn zhōng", "下课": "xià kè", "家里": "jiā li", "钟": "zhōng", "只": "zhī", "第": "dì", "第一": "dì yī", "游": "yóu", "间": "jiān", "就": "jiù", "让": "ràng", "次": "cì", "第一次": "dì yī cì", "是的": "shì de", "过": "guò", "教": "jiào", "但": "dàn", "啊": "a", "走": "zǒu", "起": "qǐ", "样": "yàng", "自己": "zì jǐ", "试": "shì", "更": "gèng", "快": "kuài", "刘爷爷": "Liú yé ye", "地": "de", "比": "bǐ", "但是": "dàn shì", "门": "mén", "支": "zhī", "考试": "kǎo shì", "题": "tí", "考": "kǎo", "就要": "jiù yào", "笑": "xiào", "好好": "hǎo hǎo", "开始": "kāi shǐ", "学会": "xué huì", "身": "shēn", "别": "bié", "休": "xiū", "息": "xi", "色": "sè", "商场": "shāng chǎng", "条": "tiáo", "所以": "suǒ yǐ", "跟": "gēn", "服": "fú", "步": "bù", "跑": "pǎo", "运动": "yùn dòng", "跑步": "pǎo bù", "那么": "nà me", "近": "jìn", "上海": "Shàng hǎi", "经常": "jīng cháng", "动": "dòng", "着": "zhe", "慢": "màn", "进": "jìn", "身体": "shēn tǐ", "最": "zuì", "最近": "zuì jìn", "一会儿": "yí huì r", "回去": "huí qù", "很快": "hěn kuài", "儿": "ér", "情": "qíng", "出": "chū", "红": "hóng", "绿": "lǜ", "等": "děng", "乐": "lè", "记": "jì", "晴": "qíng", "晴天": "qíng tiān", "正": "zhèng", "楼": "lóu", "多了": "duō le", "一次": "yí cì", "记得": "jì de", "河内": "Hé nèi", "看书": "kàn shū", "是个": "shì gè", "累": "lèi", "小李": "Xiǎo Lǐ", "孩": "hái", "下来": "xià lái", "上去": "shàng qù", "这样": "zhè yàng", "真是": "zhēn shì", "忘": "wàng", "忘了": "wàng le", "长": "cháng", "两年": "liǎng nián", "张": "zhāng", "出门": "chū mén", "一条": "yì tiáo", "不到": "bú dào", "的时候": "de shí hou", "公交车": "gōng jiāo chē", "出来": "chū lái", "太多": "tài duō", "发": "fā", "真好": "zhēn hǎo", "一到": "yí dào", "周": "zhōu", "照": "zhào", "子": "zi", "年轻人": "nián qīng rén", "应该": "yīng gāi", "年轻": "nián qīng", "发现": "fā xiàn", "带": "dài", "遇": "yù", "方": "fāng", "又": "yòu", "还有": "hái yǒu", "咱们": "zán men", "特别": "tè bié", "平": "píng", "越来越": "yuè lái yuè", "以前": "yǐ qián", "越": "yuè", "游戏": "yóu xì", "什": "shén", "么": "me", "复": "fù", "习": "xí", "戏": "xì", "业": "yè", "你的": "nǐ de", "兴": "xìng", "常": "cháng", "认": "rèn", "识": "shi", "到了": "dào le", "为了": "wèi le", "比赛": "bǐ sài", "影响": "yǐng xiǎng", "片": "piàn", "把": "bǎ", "不难": "bù nán", "作业": "zuò yè", "历史": "lì shǐ", "难": "nán", "遇到": "yù dào", "法": "fǎ", "市": "shì", "行": "xíng", "用": "yòng", "箱": "xiāng", "今天下午": "jīn tiān xià wǔ", "下周": "xià zhōu", "自": "zì", "海": "hǎi", "一样": "yí yàng", "总是": "zǒng shì", "铁": "tiě", "决": "jué", "很好": "hěn hǎo", "现": "xiàn", "苹": "píng", "喜": "xǐ", "欢": "huān", "司": "sī", "汉": "hàn", "看来": "kàn lái", "为": "wèi", "或者": "huò zhě", "解决": "jiě jué", "同事": "tóng shì", "城市": "chéng shì", "生活": "shēng huó", "或": "huò", "园": "yuán", "春": "chūn", "秋": "qiū", "亮": "liàng", "冰": "bīng", "在家": "zài jiā", "体": "tǐ", "公园": "gōng yuán", "风": "fēng", "春天": "chūn tiān", "秋天": "qiū tiān", "十分钟": "shí fēn zhōng", "地方": "dì fang", "伞": "sǎn", "变": "biàn", "单": "dān", "简": "jiǎn", "简单": "jiǎn dān", "冰箱": "bīng xiāng", "爬": "pá", "山": "shān", "音乐": "yīn yuè", "后来": "hòu lái", "听音乐": "tīng yīn yuè", "合适": "hé shì", "参": "cān", "参加": "cān jiā", "有名": "yǒu míng", "有人": "yǒu rén", "那么多": "nà me duō", "放进": "fàng jìn", "今晚": "jīn wǎn", "爬山": "pá shān", "邻居": "lín jū", "文化": "wén huà", "然": "rán", "视": "shì", "马上": "mǎ shàng", "相": "xiàng", "安": "ān", "安静": "ān jìng", "紧": "jǐn", "静": "jìng", "目": "mù", "南": "nán", "解": "jiě", "经": "jīng", "方便": "fāng biàn", "区": "qū", "座": "zuò", "可以说": "kě yǐ shuō", "段": "duàn", "平时": "píng shí", "了解": "liǎo jiě", "河": "hé", "如果": "rú guǒ", "眼": "yǎn", "五个": "wǔ gè", "大人": "dà ren", "是啊": "shì a", "周末": "zhōu mò", "意": "yì", "活": "huó", "易": "yì", "总": "zǒng", "做出": "zuò chū", "难题": "nán tí", "健康": "jiàn kāng", "早睡": "zǎo shuì", "到处": "dào chù", "比如": "bǐ rú", "容易": "róng yì", "坚": "jiān", "更好": "gèng hǎo", "四五个": "sì wǔ gè", "小文": "Xiǎo wén", "李叔叔": "Lǐ shū shu", "张阿姨": "Zhāng ā yí", "出发": "chū fā", "只要": "zhǐ yào", "坚持": "jiān chí", "灯": "dēng", "别忘了": "bié wàng le", "山上": "shān shàng", "不来": "bù lái", "高铁": "gāo tiě", "商": "shāng", "受到": "shòu dào", "压": "yā", "程": "chéng", "究": "jiū", "护": "hù", "更多": "gèng duō", "住在": "zhù zài", "越来越多": "yuè lái yuè duō", "一座": "yí zuò", "研究": "yán jiū", "直": "zhí", "于": "yú", "处": "chù", "太大": "tài dà", "现金": "xiàn jīn", "说出": "shuō chū", "想出": "xiǎng chū", "正好": "zhèng hǎo", "直接": "zhí jiē", "支付": "zhī fù", "改变": "gǎi biàn", "管": "guǎn", "感": "gǎn", "愉": "yú", "热闹": "rè nao", "不了": "bu liǎo", "得了": "de liǎo", "提": "tí", "好好休息": "hǎo hǎo xiū xi", "停": "tíng", "交": "jiāo", "心情": "xīn qíng", "愉快": "yú kuài", "按": "àn", "道": "dào", "够": "gòu", "付": "fù", "历": "lì", "温": "wēn", "拍": "pāi", "赶": "gǎn", "赶快": "gǎn kuài", "护士": "hù shi", "有什么": "yǒu shén me", "偶尔": "ǒu ěr", "降": "jiàng", "按时": "àn shí", "出了": "chū le", "出汗": "chū hàn", "汗": "hàn", "醒": "xǐng", "感觉": "gǎn jué", "结果": "jié guǒ", "通": "tōng", "者": "zhě", "困": "kùn", "改": "gǎi", "想法": "xiǎng fǎ", "困难": "kùn nan", "实际": "shí jì", "积累": "jī lěi", "经验": "jīng yàn", "美": "měi",
+      "一副": "yí fù", "眼镜": "yǎn jìng", "由于": "yóu yú", "麻烦": "má fan", "该": "gāi", "放松放松": "fàng sōng fàng song", "放松时": "fàng sōng shí", "呀": "yā", "去哪儿": "qù nǎr", "好呢": "hǎo ne", "都行": "dōu xíng", "不管": "bù guǎn", "郊区": "jiāo qū", "游玩": "yóu wán", "爬长城": "pá Cháng chéng", "长城": "Cháng chéng", "故宫": "Gù gōng", "不到长城非好汉": "bú dào Cháng chéng fēi hǎo hàn", "好主意": "hǎo zhǔ yi", "主意": "zhǔ yi", "大晴天": "dà qíng tiān", "外出": "wài chū", "戴": "dài", "帽子": "mào zi", "紧张": "jǐn zhāng", "多大": "duō dà", "同乐哥": "Tóng lè gē", "挺": "tǐng", "多学多干": "duō xué duō gàn", "干": "gàn", "项目": "xiàng mù", "加班": "jiā bān", "熬夜": "áo yè", "亮起": "liàng qǐ", "红灯": "hóng dēng", "否则": "fǒu zé", "失去": "shī qù", "值得": "zhí dé", "不值得": "bù zhí dé", "暂停": "zàn tíng", "之后": "zhī hòu", "做得": "zuò de", "风景": "fēng jǐng", "好山好水": "hǎo shān hǎo shuǐ", "起不来": "qǐ bu lái", "吃不完": "chī bu wán", "坏": "huài", "效率": "xiào lǜ", "下降": "xià jiàng", "不够": "bú gòu", "相比": "xiāng bǐ", "因此": "yīn cǐ", "提醒": "tí xǐng", "减轻": "jiǎn qīng", "多多": "duō duō", "与": "yǔ", "大自然": "dà zì rán", "美丽": "měi lì", "景色": "jǐng sè", "安安静静地": "ān ān jìng jìng de", "认识到": "rèn shi dào", "研究生": "yán jiū shēng", "读": "dú", "首都": "shǒu dū", "市区": "shì qū", "眼前": "yǎn qián", "美景": "měi jǐng", "参观": "cān guān", "景点": "jǐng diǎn", "交通": "jiāo tōng", "乘坐": "chéng zuò", "十分": "shí fēn", "实际上": "shí jì shang", "农家乐": "nóng jiā lè", "走走": "zǒu zou", "有山有水": "yǒu shān yǒu shuǐ", "有大有小": "yǒu dà yǒu xiǎo", "有男有女": "yǒu nán yǒu nǚ", "有红有绿": "yǒu hóng yǒu lǜ", "有说有笑": "yǒu shuō yǒu xiào", "四五个小时": "sì wǔ gè xiǎo shí", "出汗多": "chū hàn duō", "雨伞": "yǔ sǎn", "一般": "yì bān", "不戴": "bú dài", "停水": "tíng shuǐ", "接点儿": "jiē diǎn r", "做不了": "zuò bu liǎo", "睡不着": "shuì bu zháo", "早点儿": "zǎo diǎn r", "不早": "bù zǎo", "逛商场": "guàng shāng chǎng", "得": "de", "一直": "yì zhí", "迟到": "chí dào", "看看书": "kàn kan shū", "吃药": "chī yào", "看上去": "kàn shang qu", "压力": "yā lì", "一段": "yí duàn", "一起": "yì qǐ", "有点儿": "yǒu diǎn r", "十点": "shí diǎn", "这么": "zhè me", "多忙": "duō máng", "就行": "jiù xíng", "哪里": "nǎ lǐ", "那里": "nà lǐ", "放松": "fàng sōng",
+    },
+
+    cast: {
+      anni: { zh: "安妮", vi: "Annie", image: "../_cast/assets/img/face-anni.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      jiayue: { zh: "白家月", vi: "Bạch Gia Nguyệt", image: "../_cast/assets/img/face-jiayue.webp", voice: "zh-CN-XiaoyiNeural" },
+      liwen: { zh: "李文", vi: "Lý Văn", image: "../_cast/assets/img/face-liwen.webp", voice: "zh-CN-YunxiNeural" },
+      tongle: { zh: "杨同乐", vi: "Dương Đồng Lạc", image: "../_cast/assets/img/face-tongle.webp", voice: "zh-CN-YunxiNeural" },
+      xiaoyu: { zh: "小语", vi: "Tiểu Ngữ", image: "../_cast/assets/img/face-xiaoyu.webp", voice: "zh-CN-XiaoyiNeural" },
+    },
+
+    lessons: [
+      {
+        id: "1", time: "课文 1", zh: "出去放松放松", tone: "chū qù fàng sōng fàng song", title: "Ra ngoài thư giãn", say: "不管去哪儿，能放松的地方都行。", map: "出去放松放松", app: "Tối thứ Sáu",
+        place: "Tối thứ Sáu, Annie gọi điện cho Bạch Gia Nguyệt.", image: img("scene-1"), book: "Sách trang 84 và 85",
+        dialogue: [
+          ["anni", "家月，最近学习太紧张了，咱们明天出去放松放松吧。", "Gia Nguyệt, dạo này học căng quá, mai bọn mình ra ngoài thư giãn chút đi."],
+          ["jiayue", "呀，正好我也想出去呢。咱们去哪儿好呢？", "Ồ, đúng lúc mình cũng muốn ra ngoài. Mình đi đâu thì hay nhỉ?"],
+          ["anni", "不管去哪儿，能放松的地方都行。", "Đi đâu cũng được, miễn là chỗ thư giãn được."],
+          ["jiayue", "郊区怎么样？", "Ngoại ô thì sao?"],
+          ["anni", "天中说，下周王老师要带咱们去郊区游玩呢。", "Thiên Trung bảo tuần sau cô Vương đưa bọn mình đi ngoại ô chơi đấy."],
+          ["jiayue", "是吗？那咱们明天去爬长城吧，不是说“不到长城非好汉”吗？", "Thế à? Vậy mai mình đi leo Trường Thành đi, chẳng phải có câu \"chưa đến Trường Thành chưa phải hảo hán\" sao?"],
+          ["anni", "好主意！不过明天是个大晴天，外出记得戴帽子。", "Ý hay đấy! Nhưng mai trời nắng to, ra ngoài nhớ đội mũ."],
+        ],
+        words: [
+          { zh: "不管", py: "bùguǎn", pos: "liên từ", vi: "dù, bất kể", en: "no matter", hv: "bất quản", image: img("w-buguan"), ex: [["不管多忙，他都运动。", "Dù bận đến mấy anh ấy cũng tập thể dục."]] },
+          { zh: "放松", py: "fàngsōng", pos: "động từ", vi: "thư giãn, thả lỏng", en: "relax", hv: "phóng tùng", image: img("w-fangsong"), ex: [["听音乐能放松心情。", "Nghe nhạc giúp thư giãn đầu óc."]] },
+          { zh: "紧张", py: "jǐnzhāng", pos: "tính từ", vi: "căng thẳng, hồi hộp", en: "tense; nervous", hv: "khẩn trương", image: img("w-jinzhang"), ex: [["考试以前我很紧张。", "Trước khi thi tôi rất hồi hộp."]] },
+          { zh: "主意", py: "zhǔyi", pos: "danh từ", vi: "ý kiến, chủ ý", en: "idea", hv: "chủ ý", image: img("w-zhuyi"), ex: [["这是个好主意！", "Đây là ý hay đấy!"]] },
+          { zh: "呀", py: "yā", pos: "thán từ", vi: "ồ, ôi", en: "wow", hv: "nha", image: img("w-ya"), ex: [["呀，下雪了！", "Ồ, tuyết rơi rồi!"]] },
+          { zh: "郊区", py: "jiāoqū", pos: "danh từ", vi: "ngoại ô", en: "suburbs", hv: "giao khu", image: img("w-jiaoqu"), ex: [["他家住在郊区。", "Nhà cậu ấy ở ngoại ô."]] },
+          { zh: "游玩", py: "yóuwán", pos: "động từ", vi: "đi chơi, dạo chơi", en: "go sightseeing", hv: "du ngoạn", image: img("w-youwan"), ex: [["周末很多人去公园游玩。", "Cuối tuần nhiều người đi chơi công viên."]] },
+          { zh: "外出", py: "wàichū", pos: "động từ", vi: "ra ngoài", en: "go out", hv: "ngoại xuất", image: img("w-waichu"), ex: [["今天太热，不要外出。", "Hôm nay nóng quá, đừng ra ngoài."]] },
+          { zh: "戴", py: "dài", pos: "động từ", vi: "đeo, đội", en: "wear; put on", hv: "đới", image: img("w-dai"), ex: [["他戴着一副眼镜。", "Anh ấy đeo một cặp kính."]] },
+          { zh: "帽子", py: "màozi", pos: "danh từ", vi: "cái mũ", en: "cap; hat", hv: "mạo tử", image: img("w-maozi"), ex: [["这个帽子真好看。", "Cái mũ này đẹp thật."]] },
+        ],
+        grammar: [
+          { title: "不管……，都 / 也……: dù … cũng …", formula: ["不管 + từ hỏi / A 还是 B", "(người) 都 / 也 + kết quả"], image: img("w-buguan"),
+            vi: "Điều kiện thay đổi thế nào thì kết quả vẫn vậy. Sau 不管 phải là một điều chưa chắc: 哪儿, 多, 什么, 还是.",
+            arrows: [
+              { from: "去哪儿都行。能放松就行。", to: "不管去哪儿，能放松的地方都行。", why: "Dùng từ hỏi 哪儿." },
+              { from: "困难很大。我们也要坚持。", to: "不管遇到多大困难，我们也要坚持。", why: "多大: lớn đến mấy." },
+              { from: "不管很忙，他都运动。", to: "不管多忙，他都运动。", why: "Dùng 多, không dùng 很.", fix: true },
+            ],
+            ex: [["不管有什么想法，你都要说出来，让我们知道。", "Dù có suy nghĩ gì, bạn cũng phải nói ra để chúng tôi biết."]],
+          },
+        ],
+        strokes: ["紧", "松"],
+      },
+      {
+        id: "2", time: "课文 2", zh: "身体亮起了红灯", tone: "shēn tǐ liàng qǐ le hóng dēng", title: "Đèn đỏ của cơ thể", say: "还是别给自己太大压力，否则，失去健康就不值得了。", map: "身体亮起了红灯", app: "Ngoại ô",
+        place: "Cuối tuần, Lý Văn, Dương Đồng Lạc và mọi người đi chơi ngoại ô.", image: img("scene-2"), book: "Sách trang 86 và 87",
+        dialogue: [
+          ["liwen", "同乐哥，你们平时工作忙吗？", "Anh Đồng Lạc, bình thường công việc của các anh có bận không?"],
+          ["tongle", "挺忙的。以前我总觉得年轻时要多学多干，所以参加了公司里的很多项目，经常加班、熬夜，身体也亮起了红灯。", "Khá bận. Trước đây anh cứ nghĩ lúc trẻ phải học nhiều làm nhiều, nên tham gia rất nhiều dự án của công ty, hay làm thêm giờ, thức khuya, cơ thể cũng báo đèn đỏ."],
+          ["liwen", "还是别给自己太大压力，否则，失去健康就不值得了。", "Đừng tạo áp lực quá lớn cho mình, nếu không, mất sức khoẻ thì không đáng."],
+          ["tongle", "是啊，后来我就不接那么多项目了。我发现暂停下来、好好休息之后，我能把工作做得更快更好。", "Đúng vậy, về sau anh không nhận nhiều dự án thế nữa. Anh phát hiện sau khi tạm dừng, nghỉ ngơi tử tế, anh làm việc nhanh hơn và tốt hơn."],
+          ["liwen", "对，该工作时就工作，该放松时就要放松。", "Đúng, lúc cần làm thì làm, lúc cần thư giãn thì phải thư giãn."],
+          ["tongle", "是的，现在我周末常来郊区，在好山好水好风景中放松自己。", "Ừ, giờ cuối tuần anh hay ra ngoại ô, thư giãn giữa núi đẹp nước đẹp phong cảnh đẹp."],
+        ],
+        words: [
+          { zh: "否则", py: "fǒuzé", pos: "liên từ", vi: "nếu không thì", en: "otherwise", hv: "phủ tắc", image: img("w-fouze"), ex: [["快走吧，否则要迟到了。", "Đi nhanh lên, nếu không sẽ muộn mất."]] },
+          { zh: "加班", py: "jiābān", pos: "động từ", vi: "làm thêm giờ", en: "work overtime", hv: "gia ban", image: img("w-jiaban"), ex: [["他今天又加班了。", "Hôm nay anh ấy lại làm thêm giờ."]] },
+          { zh: "熬夜", py: "áoyè", pos: "động từ", vi: "thức khuya", en: "stay up late", hv: "ngao dạ", image: img("w-aoye"), ex: [["别熬夜了，早点儿睡吧。", "Đừng thức khuya nữa, ngủ sớm đi."]] },
+          { zh: "值得", py: "zhídé", pos: "động từ", vi: "đáng, xứng đáng", en: "be worth", hv: "trị đắc", image: img("w-zhide"), ex: [["这本书值得一看。", "Cuốn sách này đáng đọc."]] },
+          { zh: "项目", py: "xiàngmù", pos: "danh từ", vi: "dự án, hạng mục", en: "project", hv: "hạng mục", image: img("w-xiangmu"), ex: [["这个项目做了两年。", "Dự án này làm hai năm rồi."]] },
+          { zh: "失去", py: "shīqù", pos: "động từ", vi: "mất", en: "lose", hv: "thất khứ", image: img("w-shiqu"), ex: [["不要失去健康。", "Đừng để mất sức khoẻ."]] },
+          { zh: "暂停", py: "zàntíng", pos: "động từ", vi: "tạm dừng", en: "suspend", hv: "tạm đình", image: img("w-zanting"), ex: [["比赛暂停十分钟。", "Trận đấu tạm dừng mười phút."]] },
+          { zh: "之后", py: "zhīhòu", pos: "danh từ", vi: "sau, sau khi", en: "after", hv: "chi hậu", image: img("w-zhihou"), ex: [["下课之后我去找你。", "Sau giờ học tôi đến tìm bạn."]] },
+          { zh: "风景", py: "fēngjǐng", pos: "danh từ", vi: "phong cảnh", en: "scenery", hv: "phong cảnh", image: img("w-fengjing"), ex: [["山上的风景很美。", "Phong cảnh trên núi rất đẹp."]] },
+        ],
+        grammar: [
+          { title: "……，否则……: …, nếu không thì …", formula: ["lời khuyên / yêu cầu", "否则 + hậu quả"], image: img("w-fouze"),
+            vi: "Không làm theo vế trước thì xảy ra vế sau.",
+            arrows: [
+              { from: "早点儿睡吧。不早睡，明天起不来。", to: "今晚早点儿睡吧，否则明天早上起不来。", why: "否则 = 如果不这样." },
+              { from: "吃不完的菜要放进冰箱。不放会坏。", to: "吃不完的菜要放进冰箱，否则很容易坏。", why: "Hậu quả đứng sau 否则." },
+              { from: "否则早点儿睡，明天起不来。", to: "早点儿睡，否则明天起不来。", why: "否则 mở đầu vế hai.", fix: true },
+            ],
+            ex: [["还是别给自己太大压力，否则，失去健康就不值得了。", "Đừng tạo áp lực quá lớn cho mình, nếu không, mất sức khoẻ thì không đáng."]],
+          },
+        ],
+        strokes: ["否", "失"],
+      },
+      {
+        id: "3", time: "课文 3", zh: "学会放松", tone: "xué huì fàng sōng", title: "Học cách thư giãn", say: "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。", map: "学会放松", app: "Trời xanh",
+        place: "Bài đọc về Dương Đồng Lạc và cách anh thư giãn.", image: img("scene-3"), book: "Sách trang 87 đến 89", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu", "以前杨同乐总觉得自己年轻，就应该多学多干、积累经验。很多年轻人和他想法一样。", "Trước đây Dương Đồng Lạc cứ nghĩ mình còn trẻ thì nên học nhiều làm nhiều, tích luỹ kinh nghiệm. Nhiều người trẻ cũng nghĩ như anh."],
+          ["xiaoyu", "但是，由于工作紧张，他们经常加班、熬夜，休息不够，结果工作效率下降，健康也受到了影响。", "Nhưng vì công việc căng, họ hay làm thêm giờ, thức khuya, nghỉ không đủ, kết quả là hiệu suất giảm, sức khoẻ cũng bị ảnh hưởng."],
+          ["xiaoyu", "现在越来越多的人认识到，跟一直加班相比，休息好了再工作，效率更高。因此，很多人开始做出改变，提醒自己减轻压力、多多放松。", "Giờ ngày càng nhiều người nhận ra, so với làm thêm giờ mãi, nghỉ khoẻ rồi mới làm thì hiệu suất cao hơn. Vì thế nhiều người bắt đầu thay đổi, nhắc mình giảm áp lực, thư giãn nhiều hơn."],
+          ["xiaoyu", "比如，杨同乐周末时或者与朋友们去郊区游玩，在大自然美丽的景色中好好放松自己；或者就在家里安安静静地看看书。", "Ví dụ cuối tuần Dương Đồng Lạc hoặc cùng bạn bè ra ngoại ô chơi, thư giãn giữa cảnh đẹp thiên nhiên; hoặc ở nhà yên tĩnh đọc sách."],
+          ["xiaoyu", "休息好了，再回去上班时，心情愉快，工作效率也更高。", "Nghỉ khoẻ rồi quay lại đi làm thì tâm trạng vui vẻ, hiệu suất công việc cũng cao hơn."],
+        ],
+        words: [
+          { zh: "相比", py: "xiāngbǐ", pos: "động từ", vi: "so với", en: "compare", hv: "tương bỉ", image: img("w-xiangbi"), ex: [["跟去年相比，他高了很多。", "So với năm ngoái, cậu ấy cao hơn nhiều."]] },
+          { zh: "效率", py: "xiàolǜ", pos: "danh từ", vi: "hiệu suất", en: "efficiency", hv: "hiệu suất", image: img("w-xiaolv"), ex: [["早上学习效率高。", "Học buổi sáng hiệu suất cao."]] },
+          { zh: "提醒", py: "tíxǐng", pos: "động từ", vi: "nhắc", en: "remind", hv: "đề tỉnh", image: img("w-tixing"), ex: [["请提醒我带护照。", "Nhắc tôi mang hộ chiếu nhé."]] },
+          { zh: "因此", py: "yīncǐ", pos: "liên từ", vi: "vì thế, do đó", en: "therefore", hv: "nhân thử", image: img("w-yinci"), ex: [["他生病了，因此没来。", "Anh ấy ốm, vì thế không đến."]] },
+          { zh: "下降", py: "xiàjiàng", pos: "động từ", vi: "giảm xuống", en: "decline; fall", hv: "hạ giáng", image: img("w-xiajiang"), ex: [["气温下降了。", "Nhiệt độ giảm rồi."]] },
+          { zh: "与", py: "yǔ", pos: "giới từ, liên từ", vi: "với, và", en: "with; and", hv: "dữ", image: img("w-yu"), ex: [["我与同学一起学习。", "Tôi học cùng với bạn."]] },
+          { zh: "大自然", py: "dàzìrán", pos: "danh từ", vi: "thiên nhiên", en: "nature", hv: "đại tự nhiên", image: img("w-daziran"), ex: [["孩子们喜欢大自然。", "Bọn trẻ thích thiên nhiên."]] },
+          { zh: "美丽", py: "měilì", pos: "tính từ", vi: "đẹp", en: "beautiful", hv: "mỹ lệ", image: img("w-meili"), ex: [["这是一座美丽的城市。", "Đây là một thành phố xinh đẹp."]] },
+          { zh: "景色", py: "jǐngsè", pos: "danh từ", vi: "cảnh sắc", en: "scenery", hv: "cảnh sắc", image: img("w-jingse"), ex: [["秋天的景色真美。", "Cảnh mùa thu đẹp thật."]] },
+        ],
+        grammar: [
+          { title: "跟……相比: so với …", formula: ["跟 + điều đem so", "相比", "nhận xét"], image: img("w-xiangbi"),
+            vi: "Đặt hai điều cạnh nhau rồi nói điều nào hơn. Văn viết dùng 与.",
+            arrows: [
+              { from: "用现金不太方便。手机支付更方便。", to: "跟用现金相比，手机支付更方便些。", why: "更 đi với vế được chọn." },
+              { from: "我不太想读研究生。我更想工作。", to: "跟读研究生相比，我更想直接工作。", why: "So hai việc." },
+              { from: "相比跟一直加班，休息好了效率更高。", to: "跟一直加班相比，休息好了效率更高。", why: "相比 đứng sau.", fix: true },
+            ],
+            ex: [["跟一直加班相比，休息好了再工作，效率更高。", "So với làm thêm giờ mãi, nghỉ khoẻ rồi mới làm thì hiệu suất cao hơn."]],
+          },
+        ],
+        chain: { frame: "跟___相比，我更喜欢去爬山。", vi: "So với …, tôi thích đi leo núi hơn.", title: "So với việc gì?", items: [["看电视", "So với xem ti vi, tôi thích đi leo núi hơn."], ["逛商场", "So với đi trung tâm thương mại, tôi thích đi leo núi hơn."], ["在家睡觉", "So với ngủ ở nhà, tôi thích đi leo núi hơn."]] },
+        strokes: ["醒", "丽"],
+      },
+      {
+        id: "4", time: "课文 4", zh: "去哪儿放松好", tone: "qù nǎr fàng sōng hǎo", title: "Đi đâu cho thư thái?", say: "郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。", map: "去哪儿放松好", app: "Cuối tuần",
+        place: "Bài đọc về những nơi người Bắc Kinh đi chơi cuối tuần.", image: img("scene-4"), book: "Sách trang 89 đến 91", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu", "一到周末，很多人都喜欢外出游玩。你一般去哪里呢？", "Cứ đến cuối tuần là nhiều người thích ra ngoài chơi. Bạn thường đi đâu?"],
+          ["xiaoyu", "我生活在中国的首都——北京。在北京，周末的时候，有人会在市区公园走走，看看眼前的美景；", "Tôi sống ở thủ đô Trung Quốc, Bắc Kinh. Ở Bắc Kinh, cuối tuần có người đi dạo công viên trong nội thành, ngắm cảnh đẹp trước mắt;"],
+          ["xiaoyu", "有人喜欢去参观长城、故宫等有名的景点，放松心情的同时，也能了解历史文化。", "có người thích đi tham quan các điểm nổi tiếng như Trường Thành, Cố Cung, vừa thư giãn vừa hiểu thêm lịch sử văn hoá."],
+          ["xiaoyu", "北京交通很方便，所以我和家人更爱乘坐公交车去郊区，偶尔也会自己开车。郊区有山有水，还有很多农家乐，吃、玩、住都十分方便。", "Giao thông Bắc Kinh rất tiện nên tôi và người nhà thích đi xe buýt ra ngoại ô hơn, thỉnh thoảng cũng tự lái xe. Ngoại ô có núi có sông, còn có nhiều nhà vườn, ăn, chơi, ở đều rất tiện."],
+          ["xiaoyu", "在我看来，不管去哪里玩，实际上都是为了放松。也可以说，只要能放松，去哪儿都合适。", "Theo tôi, dù đi đâu chơi, thật ra đều là để thư giãn. Cũng có thể nói, chỉ cần thư giãn được thì đi đâu cũng hợp."],
+        ],
+        words: [
+          { zh: "参观", py: "cānguān", pos: "động từ", vi: "tham quan", en: "visit", hv: "tham quan", image: img("w-canguan"), ex: [["我们明天参观故宫。", "Ngày mai chúng tôi tham quan Cố Cung."]] },
+          { zh: "乘坐", py: "chéngzuò", pos: "động từ", vi: "đi (xe, tàu)", en: "take; ride", hv: "thừa toạ", image: img("w-chengzuo"), ex: [["乘坐高铁去上海很快。", "Đi tàu cao tốc đến Thượng Hải rất nhanh."]] },
+          { zh: "交通", py: "jiāotōng", pos: "danh từ", vi: "giao thông", en: "traffic", hv: "giao thông", image: img("w-jiaotong"), ex: [["这里的交通很方便。", "Giao thông ở đây rất tiện."]] },
+          { zh: "景点", py: "jǐngdiǎn", pos: "danh từ", vi: "điểm tham quan", en: "scenic site", hv: "cảnh điểm", image: img("w-jingdian"), ex: [["北京有很多景点。", "Bắc Kinh có nhiều điểm tham quan."]] },
+          { zh: "首都", py: "shǒudū", pos: "danh từ", vi: "thủ đô", en: "capital", hv: "thủ đô", image: img("w-shoudu"), ex: [["河内是越南的首都。", "Hà Nội là thủ đô của Việt Nam."]] },
+          { zh: "市区", py: "shìqū", pos: "danh từ", vi: "nội thành", en: "urban district", hv: "thị khu", image: img("w-shiqu"), ex: [["他在市区上班。", "Anh ấy đi làm ở nội thành."]] },
+          { zh: "眼前", py: "yǎnqián", pos: "danh từ", vi: "trước mắt", en: "before one's eyes", hv: "nhãn tiền", image: img("w-yanqian"), ex: [["眼前是一条大河。", "Trước mắt là một con sông lớn."]] },
+          { zh: "美景", py: "měijǐng", pos: "danh từ", vi: "cảnh đẹp", en: "beautiful scenery", hv: "mỹ cảnh", image: img("w-meijing"), ex: [["大家都在拍美景。", "Mọi người đều đang chụp cảnh đẹp."]] },
+          { zh: "十分", py: "shífēn", pos: "phó từ", vi: "rất, hết sức", en: "very", hv: "thập phần", image: img("w-shifen"), ex: [["他今天十分高兴。", "Hôm nay anh ấy hết sức vui."]] },
+          { zh: "实际上", py: "shíjìshang", pos: "phó từ", vi: "thật ra, trên thực tế", en: "actually", hv: "thực tế thượng", image: img("w-shijishang"), ex: [["这个菜实际上不难做。", "Món này thật ra không khó nấu."]] },
+        ],
+        grammar: [
+          { title: "有A有B: có … có …", formula: ["有", "A", "有", "B"], image: img("w-canguan"),
+            vi: "A và B thường là từ một chữ, cùng loại hoặc trái nghĩa nhau.",
+            arrows: [
+              { from: "郊区有山，也有水。", to: "郊区有山有水。", why: "Cảnh có cả núi cả sông." },
+              { from: "苹果有大的，也有小的。", to: "苹果有大有小，有红有绿。", why: "Đủ cỡ, đủ màu." },
+              { from: "郊区有山水有。", to: "郊区有山有水。", why: "Hai chữ 有 đều đứng trước.", fix: true },
+            ],
+            ex: [["春天，公园里到处都是人，有男有女，有大人有孩子，特别热闹。", "Mùa xuân, công viên chỗ nào cũng là người, có nam có nữ, có người lớn có trẻ con, đặc biệt náo nhiệt."]],
+          },
+        ],
+        fill: [
+          ["下雨天妈妈总是___我，出门时别忘了带雨伞。", "提醒", "Ngày mưa mẹ luôn nhắc tôi ra ngoài đừng quên mang ô."],
+          ["他今天是第一次参加比赛，所以十分___。", "紧张", "Hôm nay là lần đầu anh ấy thi đấu nên hết sức hồi hộp."],
+          ["小文想出了一个好___，这个难题马上就解决了。", "主意", "Tiểu Văn nghĩ ra một ý hay, bài toán khó này được giải quyết ngay."],
+          ["今天下午要停水，赶快多接点儿水，___做不了饭了。", "否则", "Chiều nay cắt nước, mau hứng thêm nước, nếu không thì không nấu cơm được."],
+          ["感觉这段时间你的工作效率___了。", "下降", "Cảm giác dạo này hiệu suất làm việc của bạn giảm rồi."],
+        ],
+        look: [
+          { image: img("look-1"), zh: "___有很多高楼，也有很大的公园。", a: "市区", vi: "Nội thành có nhiều nhà cao tầng, cũng có công viên rất lớn." },
+          { image: img("look-2"), zh: "这里的___真美，我想在这儿坐一会儿。", a: "景色", vi: "Cảnh ở đây đẹp thật, tôi muốn ngồi đây một lát." },
+          { image: img("look-3"), zh: "现在是下班时间，___有点儿慢。", a: "交通", vi: "Bây giờ là giờ tan tầm, giao thông hơi chậm." },
+          { image: img("look-4"), zh: "天气这么好，出门记得戴___。", a: "帽子", vi: "Trời đẹp thế này, ra ngoài nhớ đội mũ." },
+        ],
+        pairTitle: "Rủ bạn đi chơi cuối tuần",
+        pair: [["最近太紧张了，周末出去玩儿吧？", "Dạo này căng thẳng quá, cuối tuần ra ngoài chơi nhé?"], ["好主意！去市区还是郊区？", "Ý hay! Đi nội thành hay ngoại ô?"], ["跟市区相比，我更喜欢郊区，有山有水。", "So với nội thành, mình thích ngoại ô hơn, có núi có sông."], ["行，不管去哪儿，能放松就好。", "Được, đi đâu cũng được, thư giãn được là tốt rồi."], ["早点儿出发吧，否则人太多了。", "Xuất phát sớm nhé, nếu không thì đông người lắm."]],
+        strokes: ["参", "首"],
+      },
+    ],
+
+    walk: {
+      intro: "Đầu óc đang rối. Mỗi câu đúng gỡ được một nút thắt.", got: "Nhẹ cả người!",
+      stops: [
+        { time: "Tối thứ Sáu", vi: "Rủ bạn mai ra ngoài thư giãn.", a: "咱们明天出去放松放松吧。", o: ["咱们明天放松出去放松吧。","明天放松咱们吧出去。"] },
+        { time: "Trên điện thoại", vi: "Nói đi đâu cũng được.", a: "不管去哪儿都行。", o: ["不管去哪儿行都。","去哪儿不管行都。"] },
+        { time: "Trước cửa", vi: "Giục bạn đi nhanh kẻo muộn.", a: "快走吧，否则要迟到了。", o: ["否则快走吧，要迟到了。","快走吧，要否则迟到了。"] },
+        { time: "Trên xe buýt", vi: "Nói giao thông ở đây rất tiện.", a: "这里的交通很方便。", o: ["这里很方便的交通。","交通的这里很方便。"] },
+        { time: "Chân núi", vi: "So với xem ti vi, mình thích leo núi hơn.", a: "跟看电视相比，我更喜欢爬山。", o: ["相比跟看电视，我更喜欢爬山。","跟看电视，我相比更喜欢爬山。"] },
+        { time: "Trên đỉnh", vi: "Khen nơi này có núi có sông.", a: "这里有山有水，真美！", o: ["这里有山水有，真美！","这里山有水有，真美！"] },
+      ],
+      all: "Gỡ hết sáu nút rồi. Giờ thì đi chơi thôi!", some: "Mới gỡ {n} nút. Đi thêm một vòng cho đủ sáu nhé.",
+    },
+
+    cando: [
+      ["Nói thế nào cũng vậy.", "不管多忙，我都运动。"],
+      ["Khuyên và nói hậu quả.", "早点儿睡吧，否则起不来。"],
+      ["So sánh hai điều.", "跟去年相比，他高了很多。"],
+      ["Tả một nơi đẹp.", "郊区有山有水，十分美丽。"],
+      ["Rủ bạn đi thư giãn.", "咱们出去放松放松吧。"],
+    ],
+
+    questions: [
+      { id: "q1", l: 1, mode: "mc", q: "Dù bận đến mấy anh ấy cũng tập thể dục.", a: "不管多忙，他都运动。", o: ["不管很忙，他都运动。","他不管都运动，多忙。"] },
+      { id: "q2", l: 1, mode: "listen", say: "明天是个大晴天，外出记得戴帽子。", q: "Nghe. Ngày mai ra ngoài nhớ gì?", a: "đội mũ", o: ["mang ô","mang nước"] },
+      { id: "q3", l: 1, mode: "order", q: "Trước khi thi tôi rất hồi hộp.", a: ["考试以前","我","很","紧张。"] },
+      { id: "q4", l: 1, mode: "mc", q: "听音乐能___心情。", a: "放松", o: ["外出","游玩"] },
+      { id: "q5", l: 1, mode: "tone", say: "紧张", q: "Nghe và chọn pinyin đúng.", a: "jǐnzhāng", o: ["jīnzhǎng","jǐnzhǎng"] },
+      { id: "q6", l: 1, mode: "tf", q: "安妮和白家月明天要去爬长城。", a: "Đúng" },
+      { id: "q7", l: 1, mode: "mc", q: "去爬长城？真是个好___！", a: "主意", o: ["帽子","郊区"] },
+      { id: "q8", l: 2, mode: "mc", q: "Đi nhanh lên, nếu không sẽ muộn mất.", a: "快走吧，否则要迟到了。", o: ["否则快走吧，要迟到了。","快走吧，要迟到了否则。"] },
+      { id: "q9", l: 2, mode: "listen", say: "他以前经常加班、熬夜，身体不太好。", q: "Nghe. Trước đây anh ấy hay làm gì?", a: "làm thêm giờ, thức khuya", o: ["đi du lịch","tập thể dục"] },
+      { id: "q10", l: 2, mode: "order", q: "Cuốn sách này đáng đọc.", a: ["这本书","值得","一看。"] },
+      { id: "q11", l: 2, mode: "mc", q: "山上的___很美，我拍了很多照片。", a: "风景", o: ["项目","之后"] },
+      { id: "q12", l: 2, mode: "tone", say: "加班", q: "Nghe và chọn pinyin đúng.", a: "jiābān", o: ["jiǎbān","jiābàn"] },
+      { id: "q13", l: 2, mode: "tf", q: "杨同乐现在比以前接更多的项目。", a: "Sai", why: "后来他就不接那么多项目了。" },
+      { id: "q14", l: 2, mode: "mc", q: "比赛___十分钟，大家喝点儿水吧。", a: "暂停", o: ["失去","加班"] },
+      { id: "q15", l: 3, mode: "mc", q: "So với năm ngoái, cậu ấy cao hơn nhiều.", a: "跟去年相比，他高了很多。", o: ["相比跟去年，他高了很多。","跟去年，他相比高了很多。"] },
+      { id: "q16", l: 3, mode: "listen", say: "气温下降了，出门多穿点儿衣服。", q: "Nghe. Thời tiết thế nào?", a: "lạnh đi", o: ["nóng lên","có mưa"] },
+      { id: "q17", l: 3, mode: "order", q: "Học buổi sáng hiệu suất cao.", a: ["早上","学习","效率","高。"] },
+      { id: "q18", l: 3, mode: "mc", q: "他生病了，___没来上课。", a: "因此", o: ["否则","不管"] },
+      { id: "q19", l: 3, mode: "tone", say: "美丽", q: "Nghe và chọn pinyin đúng.", a: "měilì", o: ["méilì","měilí"] },
+      { id: "q20", l: 3, mode: "tf", q: "一直加班，工作效率会更高。", a: "Sai", why: "休息好了再工作，效率更高。" },
+      { id: "q21", l: 3, mode: "mc", q: "明天早上请___我带护照。", a: "提醒", o: ["下降","相比"] },
+      { id: "q22", l: 4, mode: "mc", q: "Ngoại ô có núi có sông.", a: "郊区有山有水。", o: ["郊区有山水有。","郊区山有水有。"] },
+      { id: "q23", l: 4, mode: "listen", say: "我和家人更爱乘坐公交车去郊区。", q: "Nghe. Họ thích đi ngoại ô bằng gì?", a: "xe buýt", o: ["xe đạp","tàu cao tốc"] },
+      { id: "q24", l: 4, mode: "order", q: "Ngày mai chúng tôi tham quan Cố Cung.", a: ["我们","明天","参观","故宫。"] },
+      { id: "q25", l: 4, mode: "mc", q: "北京是中国的___。", a: "首都", o: ["市区","景点"] },
+      { id: "q26", l: 4, mode: "tone", say: "交通", q: "Nghe và chọn pinyin đúng.", a: "jiāotōng", o: ["jiàotōng","jiāotǒng"] },
+      { id: "q27", l: 4, mode: "tf", q: "在北京，周末大家只去长城。", a: "Sai", why: "有人去公园，有人去长城、故宫，也有人去郊区。" },
+      { id: "q28", l: 4, mode: "mc", q: "大家都觉得难，___这个题很简单。", a: "实际上", o: ["眼前","十分"] },
+    ],
+
+    /* from tense to relaxed: label, sentence, Vietnamese */
+    ease: [["加班", "经常加班、熬夜，太紧张了。", "Hay làm thêm giờ, thức khuya, căng quá."], ["暂停", "暂停下来，好好休息。", "Dừng lại một chút, nghỉ cho tử tế."], ["外出", "周末跟朋友外出游玩。", "Cuối tuần ra ngoài chơi với bạn."], ["爬山", "这里有山有水，风景真美！", "Ở đây có núi có sông, phong cảnh đẹp thật!"], ["放松", "该放松时就放松！", "Lúc cần thư giãn thì thư giãn!"]],
+    anys: [["多忙", "我都按时吃饭", "Dù bận đến mấy tôi cũng ăn đúng giờ."], ["天气怎么样", "我都去跑步", "Dù thời tiết thế nào tôi cũng đi chạy."], ["去哪儿", "能放松就行", "Đi đâu cũng được, thư giãn được là ổn."]],
+    elses: [["早点儿睡吧，否则……", "明天起不来。", "明天起得早。"], ["快把菜放进冰箱，否则……", "菜会坏。", "菜很好吃。"], ["出门带雨伞吧，否则……", "下雨就麻烦了。", "天气会很好。"]],
+    boths: [["山", "水", "郊区有山有水。", "Ngoại ô có núi có sông."], ["大", "小", "苹果有大有小。", "Táo có quả to quả nhỏ."], ["男", "女", "公园里有男有女。", "Trong công viên có nam có nữ."], ["说", "笑", "大家有说有笑。", "Mọi người vừa nói vừa cười."]],
+  };
+  const U = window.PCA_UNIT;
+  U.anySay = (t) => `不管${t[0]}，${t[1]}。`;
+  U.extraSay = [...U.ease.map((r) => r[1]), ...U.anys.map(U.anySay), ...U.anys.map((t) => `不管${t[0]}`), ...U.elses.flatMap((r) => [r[0].replace("，否则……", "，否则"), r[1], r[2]]), ...U.boths.map((r) => r[2]), "出去玩吧！", "别熬夜了！", "学会放松！", "去哪儿好呢？", "该放松时就放松！"];
+  /* from tense to relaxed: one picture for each step */
+  U.easePics = ["w-jiaban", "w-zanting", "w-youwan", "w-fengjing", "w-fangsong"];
+})();

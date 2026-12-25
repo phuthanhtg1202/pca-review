@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4A, Bài 3: 手机扫一下
 
-49 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+52 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -396,4 +396,28 @@ Xe giao hàng. Dùng cho: Nhìn hình nói câu.
 
 ```text
 Two couriers pass parcels to each other out of a van. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank.
+```
+
+## `d-kafei.webp` (1200 × 900)
+
+Cốc cà phê và mã quét. Dùng cho: Đồ trên bàn ở trang mở đầu: 咖啡.
+
+```text
+A paper cup of coffee on a café counter beside a small stand with a square pattern code, seen close, no readable text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank.
+```
+
+## `d-ditu.webp` (1200 × 900)
+
+Bản đồ trên điện thoại. Dùng cho: Đồ trên bàn ở trang mở đầu: 地图.
+
+```text
+A phone lies on a table and shows a simple city map with one route line and a pin, no text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank.
+```
+
+## `d-chepiao.webp` (1200 × 900)
+
+Hai tấm vé tàu. Dùng cho: Đồ trên bàn ở trang mở đầu: 车票.
+
+```text
+Two train tickets lie on a table, seen from above, all print blurred, no readable text. Bright graphic illustration with bold simplified shapes, crisp edges and small pops of light, everyday city life with phones. Palette led by mint #8fe8c4, deep violet #22146b, hot pink #ff4d86, pale yellow #fff3a6 and white, natural skin tones. No text, letters, Chinese characters, numbers, codes, app icons, logos or watermarks anywhere; every screen, card and ticket stays blank.
 ```

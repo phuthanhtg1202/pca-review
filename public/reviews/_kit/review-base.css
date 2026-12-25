@@ -1,5 +1,5 @@
 /* pictures in frames (PCA_PIC, PCA_PICS in pca-kit.js) */
-.pic, .pics { display: block; border-radius: var(--pic-r, 12px); overflow: hidden; background: var(--pale-d); } .pics { background: none; }
+.pic, .pics { display: block; border-radius: var(--pic-r, 12px); overflow: hidden; }
 /* PCA review page: the shared shapes. A unit's page.css sets the colours and restyles what makes it itself.
    main/deep/pale/accent are the unit's colours; t1–t4 are only ever used for the four tones, so a colour on a syllable always means its pitch. */
 :root {

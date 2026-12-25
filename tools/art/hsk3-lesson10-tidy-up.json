@@ -380,6 +380,86 @@
    "vi": "Cả lớp ngơ ngác",
    "use": "Nhìn hình nói câu",
    "p": "A row of pupils with puzzled faces, one scratches his head."
+  },
+  {
+   "n": "d-zhuozi",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Mặt bàn học trống",
+   "use": "Cất đồ: bốn nơi",
+   "p": "An empty wooden study desk by a window, nothing on it. Upright picture."
+  },
+  {
+   "n": "d-yizi",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Cái ghế trống",
+   "use": "Cất đồ: bốn nơi",
+   "p": "An empty wooden chair in a study room. Upright picture."
+  },
+  {
+   "n": "d-shubao",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Cặp sách mở",
+   "use": "Cất đồ: bốn nơi",
+   "p": "An open empty school bag stands on the floor, seen from the front. Upright picture."
+  },
+  {
+   "n": "d-laoshi",
+   "s": [
+    900,
+    1200
+   ],
+   "vi": "Cô giáo chìa tay",
+   "use": "Cất đồ: bốn nơi",
+   "p": "A friendly woman teacher holds out both open hands to take something. Upright picture."
+  },
+  {
+   "n": "d-wu0",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Quyển vở",
+   "use": "Cất đồ: đồ vật",
+   "p": "One notebook with a blank cover alone, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-wu1",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Điện thoại",
+   "use": "Cất đồ: đồ vật",
+   "p": "One mobile phone with a blank screen alone, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-wu2",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Cây bút",
+   "use": "Cất đồ: đồ vật",
+   "p": "One pen alone, plain light background, it fills the picture."
+  },
+  {
+   "n": "d-wu3",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Cái mũ",
+   "use": "Cất đồ: đồ vật",
+   "p": "One cap alone, plain light background, it fills the picture."
   }
  ]
 }

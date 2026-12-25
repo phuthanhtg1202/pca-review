@@ -2,14 +2,14 @@
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
   const BALL = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
-  const net = (box) => { let i = 0, ok = 1; $(".nt-c", box).insertAdjacentHTML("afterbegin", U.court());
+  const net = (box) => { let i = 0, ok = 1; $(".nt-c", box).insertAdjacentHTML("afterbegin", `<div class="nt-p"></div>`);
     $(".nt-o", box).innerHTML = U.shots.map((s, n) => `<button type="button" data-shot="${n}">${zh(s[0] + s[1])}</button>`).join("");
-    const ball = $(".ball", box), draw = (say) => { const m = U.shot(i, ok), s = U.shots[i]; $(".nt-s", box).innerHTML = `<button type="button" data-say="${m[0]}">${zh(m[0])}</button><p>${esc(m[1])}</p>`;
+    const draw = (say) => { const m = U.shot(i, ok), s = U.shots[i]; $(".nt-s", box).innerHTML = `<button type="button" data-say="${m[0]}">${zh(m[0])}</button><p>${esc(m[1])}</p>`;
       $(".nt-w", box).innerHTML = `<span>${zh(s[0])}</span><b class="${ok ? "is-ok" : ""}">${ok ? "得" : "不"}</b><span>${zh(s[1])}</span>`;
       box.querySelectorAll("[data-shot]").forEach((b, n) => b.setAttribute("aria-pressed", n === i)); box.querySelectorAll("[data-ok]").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.ok === ok));
-      ball.className = "ball"; void ball.offsetWidth; ball.classList.add(ok ? "is-over" : "is-net"); if (say) { ball.classList.add("is-go"); K.say(m[0]); } };
+      $(".nt-p", box).innerHTML = U.court(i, ok); if (say) K.say(m[0]); };
     box.addEventListener("click", (e) => { const a = e.target.closest("[data-shot]"), b = e.target.closest("[data-ok]"); if (a) i = +a.dataset.shot; if (b) ok = +b.dataset.ok; if (a || b) draw(true); }); draw(); };
-  const scene = `<div class="nt-s" aria-live="polite"></div><div class="nt-c"><div class="nt-w" aria-hidden="true"></div></div><div class="nt-k"><div class="nt-y" role="group" aria-label="Qua lưới hay không"><button type="button" data-ok="1">${zh("得")}<small>được</small></button><button type="button" data-ok="0">${zh("不")}<small>không được</small></button></div><div class="nt-o" role="group" aria-label="Chọn động từ"></div></div>`;
+  const scene = `<div class="nt-s" aria-live="polite"></div><div class="nt-c"><div class="nt-w" aria-hidden="true"></div></div><div class="nt-k"><div class="nt-y" role="group" aria-label="Được hay không"><button type="button" data-ok="1">${zh("得")}<small>được</small></button><button type="button" data-ok="0">${zh("不")}<small>không được</small></button></div><div class="nt-o" role="group" aria-label="Chọn động từ"></div></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi ghi đủ sáu điểm ở hội thao."] },

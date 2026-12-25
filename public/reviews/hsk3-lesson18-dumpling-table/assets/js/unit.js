@@ -241,9 +241,7 @@
   U.aslongSay = (t) => `只要${t[0]}，${t[1]}就${t[2]}。`;
   U.sinceSay = (t) => `从${t[0]}起，${t[1]}`;
   U.extraSay = [...U.tray.map((r) => r[1]), ...U.just.map(U.justSay), ...U.aslong.map(U.aslongSay), ...U.since.map(U.sinceSay), "我们一起包饺子吧！", "大概几个？", "怎样过节？", "过年好！", "时间过得真快！", "一直坚持！", "我学会了包饺子！"];
-  /* one folded dumpling, 120 x 76 */
-  U.dump = (x = 0, y = 0, s = 1, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M-56 26Q-60-8-34-26-14-38 0-38T34-26Q60-8 56 26 52 38 0 38T-56 26z" fill="#fffaf0" stroke="#2d1a52" stroke-width="4" stroke-linejoin="round"/><path d="M-40-20q8 8 8 20M-22-32q7 10 7 24M0-37v26M22-32q-7 10-7 24M40-20q-8 8-8 20" stroke="#cbb08a" stroke-width="4" fill="none" stroke-linecap="round"/></g>`;
-  /* the steamer seen from above, n dumplings inside, 640 x 640 */
-  const P = [[320, 320], [320, 168], [452, 244], [452, 396], [320, 472], [188, 396], [188, 244], [500, 142], [140, 142]];
-  U.steam = (n, cls = "") => `<svg class="st ${cls}" viewBox="0 0 640 640" aria-hidden="true"><circle cx="320" cy="320" r="312" fill="#dba765" stroke="#2d1a52" stroke-width="7"/><circle cx="320" cy="320" r="274" fill="#f6dfb4" stroke="#a8763a" stroke-width="6"/><path d="M108 146h424M58 234h524M46 320h548M58 406h524M108 494h424" stroke="#e6c388" stroke-width="9"/>${P.slice(0, n).map(([x, y], i) => U.dump(i > 6 ? x + (i === 7 ? -28 : 28) : x, i > 6 ? y - 4 : y, 1.080, [0, -8, 10, -6, 6, 12, -10, 34, -34][i])).join("")}</svg>`;
+  /* n dumplings in a round steamer, 640 x 640; the same picture for each dumpling */
+  const P = [[320, 320], [320, 150], [467, 235], [467, 405], [320, 490], [173, 405], [173, 235], [535, 115], [105, 115]];
+  U.steam = (n, cls = "") => `<svg class="st ${cls}" viewBox="0 0 640 640" aria-hidden="true"><circle class="st-r" cx="320" cy="320" r="312"/><circle class="st-b" cx="320" cy="320" r="288"/>${P.slice(0, n).map(([x, y], i) => PCA_AT("d-jiaozi", (i === 7 ? 477 : i === 8 ? 163 : x) - 74, (i > 6 ? 118 : y) - 74, 148, 148, "50%")).join("")}</svg>`;
 })();

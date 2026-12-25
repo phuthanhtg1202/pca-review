@@ -357,6 +357,36 @@
    "vi": "Cây phong đỏ",
    "use": "Nhìn hình nói câu",
    "p": "A single red maple stands by a dark lake."
+  },
+  {
+   "n": "d-yu",
+   "s": [
+    1600,
+    900
+   ],
+   "vi": "Đổ mưa",
+   "use": "Trời đổi: 下起雨来了",
+   "p": "Heavy rain starts over a park with a big tree, people run with bags over their heads."
+  },
+  {
+   "n": "d-xue",
+   "s": [
+    1600,
+    900
+   ],
+   "vi": "Tuyết rơi",
+   "use": "Trời đổi: 下起雪来了",
+   "p": "Snow starts to fall over a park with a big bare tree, children hold out their hands."
+  },
+  {
+   "n": "d-qing",
+   "s": [
+    1600,
+    900
+   ],
+   "vi": "Trời đẹp lên",
+   "use": "Trời đổi: 天气好起来了",
+   "p": "The sun breaks through the clouds over a wet park with a big tree, a rainbow behind."
   }
  ]
 }
