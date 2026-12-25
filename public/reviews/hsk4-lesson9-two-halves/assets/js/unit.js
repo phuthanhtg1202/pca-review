@@ -1,0 +1,253 @@
+/* HSK 4A Lesson 9, 遇见你，刚刚好. All content of the review page and the presentation. Source: 新HSK教程 4上, pages 95–106. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  window.PCA_UNIT = {
+    meta: {
+      id: "hsk4-lesson9-two-halves", course: "HSK 4A", lesson: "Bài 9",
+      title: "遇见你，刚刚好", titlePy: "yù jiàn nǐ, gāng gāng hǎo", titleVi: "Gặp được bạn, thật vừa vặn",
+      hero: "遇见你，刚刚好！", line: "Hai nửa bức tranh đang ở xa nhau. Chọn một lần gặp gỡ để ghép lại.",
+      about: "不……也……, 尽管……但是……, 此, 从来. Trang có một bức tranh bị tách làm đôi: chọn một lần gặp gỡ, hai nửa trượt lại và khớp vào nhau. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      theme: "#b3204f", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
+    },
+    design: { concept: "one picture in two halves, apart at first, a perfect fit when two people meet", navigation: "tabs in two colours that meet in the middle", signature: "choose a meeting, the two halves slide together and lock", fonts: ["Charm","LXGW WenKai GB","Andika"], palette: ["#b3204f","#f7849e","#ffc24b","#3a0d2b","#ffffff"] },
+    hero: { image: img("hero"), focus: "50% 45%" },
+
+    lexicon: {
+      /* earlier lessons */ "幸": "xìng", "理": "lǐ", "旅": "lǚ", "妹": "mèi", "场": "chǎng", "拼": "pīn", "谢谢": "xiè xie", "课文": "kè wén", "心": "xīn", "你们": "nǐ men", "大家": "dà jiā", "老师": "lǎo shī", "同学": "tóng xué", "再见": "zài jiàn", "小语": "Xiǎo yǔ", "王一飞": "Wáng Yī fēi", "王": "Wáng", "李": "Lǐ", "白": "Bái", "好": "hǎo", "们": "men", "你": "nǐ", "不": "bù", "妈": "mā", "我": "wǒ", "放": "fàng", "吃": "chī", "大": "dà", "家": "jiā", "学": "xué", "生": "shēng", "老": "lǎo", "师": "shī", "谢": "xiè", "气": "qì", "同": "tóng", "见": "jiàn", "小": "xiǎo", "语": "yǔ", "什么": "shén me", "陈天中": "Chén Tiān zhōng", "天": "tiān", "白家月": "Bái Jiā yuè", "李文": "Lǐ Wén", "安妮": "Ān nī", "文": "Wén", "是": "shì", "很": "hěn", "也": "yě", "一": "yī", "妈妈": "mā ma", "王一雪": "Wáng Yī xuě", "人": "rén", "的": "de", "这": "zhè", "哪": "nǎ", "她": "tā", "想": "xiǎng", "十": "shí", "孩子": "hái zi", "一个": "yí gè", "两个": "liǎng gè", "复习": "fù xí", "刘明": "Liú Míng", "杨同乐": "Yáng Tóng lè", "有": "yǒu", "个": "gè", "没": "méi", "多": "duō", "两": "liǎng", "三": "sān", "今天": "jīn tiān", "喜欢": "xǐ huan", "不喜欢": "bù xǐ huan", "今": "jīn", "会": "huì", "新": "xīn", "真": "zhēn", "去": "qù", "非常": "fēi cháng", "怎么": "zěn me", "好的": "hǎo de", "刘小雪": "Liú Xiǎo xuě", "刘小明": "Liú Xiǎo míng", "机": "jī", "明": "míng", "看": "kàn", "点": "diǎn", "课": "kè", "在": "zài", "电": "diàn", "影": "yǐng", "前": "qián", "能": "néng", "胡医生": "Hú yī shēng", "不能": "bù néng", "作": "zuò", "一家": "yì jiā", "那": "nà", "边": "biān", "售货员": "shòu huò yuán", "块": "kuài", "水果": "shuǐ guǒ", "件": "jiàn", "这件": "zhè jiàn", "女": "nǚ", "男": "nán", "电影": "diàn yǐng", "这个": "zhè ge", "水": "shuǐ", "果": "guǒ", "中": "zhōng", "还是": "hái shì", "朋友": "péng you", "我们": "wǒ men", "中文": "Zhōng wén", "他": "tā", "还": "hái", "和": "hé", "爸爸": "bà ba", "没有": "méi yǒu", "呢": "ne", "做": "zuò", "饭": "fàn", "超市": "chāo shì", "他们": "tā men", "坐": "zuò", "上课": "shàng kè", "里": "li", "后": "hòu", "上": "shàng", "到": "dào", "读": "dú", "友": "yǒu", "朋": "péng", "学中文": "xué Zhōng wén", "时候": "shí hou", "知道": "zhī dào", "找": "zhǎo", "车": "chē", "大学": "dà xué", "睡": "shuì", "那里": "nà lǐ", "昨天": "zuó tiān", "问": "wèn", "对": "duì", "说": "shuō", "要": "yào", "不去": "bú qù", "学生们": "xué shēng men", "觉": "jiào", "开": "kāi", "知": "zhī", "杨": "Yáng", "工作": "gōng zuò", "休息": "xiū xi", "日": "rì", "下": "xià", "漂亮": "piào liang", "工": "gōng", "下雨": "xià yǔ", "雨": "yǔ", "了": "le", "雪": "xuě", "来": "lái", "公司": "gōng sī", "回": "huí", "可": "kě", "以": "yǐ", "打": "dǎ", "家月": "Jiā yuè", "月": "yuè", "晚饭": "wǎn fàn", "问题": "wèn tí", "服务员": "fú wù yuán", "给": "gěi", "年": "nián", "都": "dōu", "说话": "shuō huà", "话": "huà", "早": "zǎo", "晚": "wǎn", "很多": "hěn duō", "同学们": "tóng xué men", "爱": "ài", "男朋友": "nán péng you", "女朋友": "nǚ péng you", "飞机": "fēi jī", "家人": "jiā rén", "时间": "shí jiān", "接": "jiē", "住": "zhù", "早上": "zǎo shang", "晚上": "wǎn shang", "飞": "fēi", "时": "shí", "点儿": "diǎn r", "认识": "rèn shi", "加": "jiā", "完": "wán", "事": "shì", "只": "zhī", "第": "dì", "第一": "dì yī", "游": "yóu", "帮": "bāng", "介": "jiè", "就": "jiù", "让": "ràng", "次": "cì", "第一次": "dì yī cì", "旅游": "lǚ yóu", "已经": "yǐ jīng", "懂": "dǒng", "是的": "shì de", "过": "guò", "教": "jiào", "但": "dàn", "啊": "a", "走": "zǒu", "起": "qǐ", "样": "yàng", "自己": "zì jǐ", "拿": "ná", "更": "gèng", "面": "miàn", "快": "kuài", "刘爷爷": "Liú yé ye", "爸": "bà", "生日": "shēng rì", "篮球": "lán qiú", "打篮球": "dǎ lán qiú", "踢": "tī", "球": "qiú", "比": "bǐ", "但是": "dàn shì", "路": "lù", "支": "zhī", "错": "cuò", "题": "tí", "考": "kǎo", "考得": "kǎo de", "这次": "zhè cì", "还没": "hái méi", "开始": "kāi shǐ", "不错": "bú cuò", "这件事": "zhè jiàn shì", "别": "bié", "休": "xiū", "息": "xi", "这么": "zhè me", "送": "sòng", "看完": "kàn wán", "色": "sè", "条": "tiáo", "所以": "suǒ yǐ", "步": "bù", "从": "cóng", "跑": "pǎo", "跑步": "pǎo bù", "近": "jìn", "上海": "Shàng hǎi", "动": "dòng", "着": "zhe", "慢": "màn", "进": "jìn", "最": "zuì", "最好": "zuì hǎo", "没去": "méi qù", "找到": "zhǎo dào", "儿": "ér", "情": "qíng", "出": "chū", "每": "měi", "每天": "měi tiān", "乐": "lè", "画": "huà", "画画": "huà huà", "记": "jì", "虽然": "suī rán", "正": "zhèng", "站": "zhàn", "快乐": "kuài lè", "是个": "shì gè", "累": "lèi", "漂": "piào", "妻": "qī", "夫": "fu", "花": "huā", "希望": "xī wàng", "可能": "kě néng", "小李": "Xiǎo Lǐ", "孩": "hái", "远": "yuǎn", "下去": "xià qù", "起来": "qǐ lái", "站起来": "zhàn qǐ lái", "位": "wèi", "这位": "zhè wèi", "真是": "zhēn shì", "为什么": "wèi shén me", "长": "cháng", "张": "zhāng", "三次": "sān cì", "做完": "zuò wán", "这条": "zhè tiáo", "没去过": "méi qù guo", "见了": "jiàn le", "来晚": "lái wǎn", "颜": "yán", "颜色": "yán sè", "过生日": "guò shēng rì", "一家人": "yì jiā rén", "真好": "zhēn hǎo", "爱好": "ài hào", "来晚了": "lái wǎn le", "饭馆": "fàn guǎn", "照": "zhào", "子": "zi", "很长": "hěn cháng", "一雪": "Yī xuě", "重要": "zhòng yào", "应该": "yīng gāi", "带": "dài", "帮助": "bāng zhù", "遇": "yù", "方": "fāng", "又": "yòu", "还有": "hái yǒu", "咱们": "zán men", "兴趣": "xìng qù", "特别": "tè bié", "越来越": "yuè lái yuè", "越": "yuè", "游戏": "yóu xì", "什": "shén", "么": "me", "刘": "Liú", "复": "fù", "习": "xí", "戏": "xì", "业": "yè", "我的": "wǒ de", "你的": "nǐ de", "校": "xiào", "姐": "jiě", "兴": "xìng", "常": "cháng", "成": "chéng", "认": "rèn", "识": "shi", "到了": "dào le", "比赛": "bǐ sài", "成绩": "chéng jì", "把": "bǎ", "还给": "huán gěi", "作业": "zuò yè", "差": "chà", "市": "shì", "行": "xíng", "看到": "kàn dào", "才": "cái", "自": "zì", "海": "hǎi", "一样": "yí yàng", "很好": "hěn hǎo", "现": "xiàn", "喜": "xǐ", "欢": "huān", "司": "sī", "昨": "zuó", "查": "chá", "看来": "kàn lái", "早点儿": "zǎo diǎn r", "为": "wèi", "同事": "tóng shì", "城市": "chéng shì", "园": "yuán", "关": "guān", "需要": "xū yào", "该": "gāi", "亮": "liàng", "注": "zhù", "下了": "xià le", "变": "biàn", "图": "tú", "担": "dān", "担心": "dān xīn", "参": "cān", "参加": "cān jiā", "的话": "de huà", "邻居": "lín jū", "地图": "dì tú", "然": "rán", "信": "xìn", "表": "biǎo", "相": "xiàng", "必": "bì", "必须": "bì xū", "极": "jí", "紧": "jǐn", "校园": "xiào yuán", "紧张": "jǐn zhāng", "俩": "liǎ", "一个人": "yí gè rén", "最后": "zuì hòu", "解": "jiě", "经": "jīng", "久": "jiǔ", "爸妈": "bà mā", "段": "duàn", "可是": "kě shì", "聊": "liáo", "河": "hé", "员": "yuán", "双": "shuāng", "如果": "rú guǒ", "爸爸妈妈": "bà ba mā ma", "看着": "kàn zhe", "是啊": "shì a", "照顾": "zhào gù", "其实": "qí shí", "活": "huó", "件事": "jiàn shì", "他人": "tā rén", "聪明": "cōng míng", "回答": "huí dá", "父母": "fù mǔ", "好朋友": "hǎo péng you", "李叔叔": "Lǐ shū shu", "张阿姨": "Zhāng ā yí", "见面": "jiàn miàn", "刚": "gāng", "完成": "wán chéng", "第一个": "dì yī gè", "饿": "è", "海边": "hǎi biān", "过了": "guò le", "这块": "zhè kuài", "香蕉": "xiāng jiāo", "只是": "zhǐ shì", "任": "rèn", "程": "chéng", "材料": "cái liào", "表现": "biǎo xiàn", "活动": "huó dòng", "直": "zhí", "于": "yú", "道": "dào", "护士": "hù shi", "香": "xiāng", "蕉": "jiāo", "嗯": "ǹg", "不过": "bú guò", "并": "bìng", "房东": "fáng dōng", "感": "gǎn", "普通": "pǔ tōng", "不认识": "bú rèn shi", "说出": "shuō chū", "正好": "zhèng hǎo", "直接": "zhí jiē", "管": "guǎn", "于是": "yú shì", "个人": "gè rén", "馆": "guǎn", "重": "zhòng", "也没有": "yě méi yǒu", "停车": "tíng chē", "停": "tíng", "交": "jiāo", "方式": "fāng shì", "算": "suàn", "之间": "zhī jiān", "尊": "zūn", "熟": "shú", "光": "guāng", "出了": "chū le", "性": "xìng", "通": "tōng", "产": "chǎn", "困": "kùn", "进入": "jìn rù", "能力": "néng lì", "丽": "lì", "美": "měi", "我很好": "wǒ hěn hǎo", "象": "xiàng", "画画儿": "huà huà r",
+      "遇见": "yù jiàn", "刚刚好": "gāng gāng hǎo", "刚刚": "gāng gāng", "生日快乐": "shēng rì kuài lè", "好漂亮": "hǎo piào liang", "拿起来": "ná qǐ lái", "拿起": "ná qǐ", "看了看": "kàn le kan", "放下": "fàng xià", "记住": "jì zhù", "好感动": "hǎo gǎn dòng", "不说": "bù shuō", "不问": "bú wèn", "不吃": "bù chī", "不看": "bú kàn", "不查": "bù chá", "不复习": "bú fù xí", "不休息": "bù xiū xi", "细心": "xì xīn", "不久": "bù jiǔ", "与": "yǔ", "耐心": "nài xīn", "当": "dàng", "聊天儿": "liáo tiān r", "错过": "cuò guò", "对的人": "duì de rén", "哪能": "nǎ néng", "终于": "zhōng yú", "结婚": "jié hūn", "介绍人": "jiè shào rén", "介绍": "jiè shào", "了解": "liǎo jiě", "责任感": "zé rèn gǎn", "走下去": "zǒu xià qù", "遇到": "yù dào", "后边": "hòu bian", "相信": "xiāng xìn", "刚来": "gāng lái", "后来": "hòu lái", "出差": "chū chāi", "出了次差": "chū le cì chāi", "熟悉": "shú xī", "熟悉了起来": "shú xī le qǐ lái", "妹妹": "mèi mei", "聊得来": "liáo de lái", "夫妻": "fū qī", "变得": "biàn de", "更加": "gèng jiā", "通过": "tōng guò", "感情": "gǎn qíng", "走到了一起": "zǒu dào le yì qǐ", "在我看来": "zài wǒ kàn lái", "并不": "bìng bù", "合适": "hé shì", "一段": "yí duàn", "关注": "guān zhù", "家庭": "jiā tíng", "才能": "cái néng", "越过越好": "yuè guò yuè hǎo", "日子": "rì zi", "从来都": "cóng lái dōu", "从来没": "cóng lái méi", "从来不": "cóng lái bù", "不是": "bú shì", "尊重": "zūn zhòng", "此次": "cǐ cì", "此人": "cǐ rén", "此事": "cǐ shì", "此时": "cǐ shí", "从此": "cóng cǐ", "这份": "zhè fèn", "份": "fèn", "会一直": "huì yì zhí", "一直": "yì zhí", "觉得": "jué de", "觉着": "jué zhe", "得": "de", "睡前": "shuì qián", "故事": "gù shi", "女儿": "nǚ ér", "任务": "rèn wu", "永远": "yǒng yuǎn", "地": "de", "坐上": "zuò shàng", "晚了": "wǎn le", "没见": "méi jiàn", "见过": "jiàn guo", "吃过": "chī guo", "迟到过": "chí dào guo", "生气": "shēng qì", "生过气": "shēng guo qì", "去过": "qù guo", "球员": "qiú yuán", "踢得": "tī de", "好久": "hǎo jiǔ", "一次": "yí cì", "一份": "yí fèn", "一块": "yí kuài", "不错过": "bú cuò guò", "不同": "bù tóng", "不重要": "bú zhòng yào", "一见面": "yí jiàn miàn", "开心": "kāi xīn", "都行": "dōu xíng", "迟到": "chí dào", "一定": "yí dìng", "一起": "yì qǐ", "一飞": "Yī fēi", "同乐": "Tóng lè", "不饿": "bú è", "不困": "bú kùn", "不放弃": "bú fàng qì", "是不是": "shì bu shì", "说到做到": "shuō dào zuò dào", "幸福地": "xìng fú de", "耐心地": "nài xīn de", "慢慢": "màn màn", "美丽": "měi lì", "长大": "zhǎng dà", "不变": "bú biàn", "上次": "shàng cì", "当时": "dāng shí", "吗": "ma", "感动": "gǎn dòng", "浪漫": "làng màn", "幸运": "xìng yùn", "祝": "zhù", "巧克力": "qiǎo kè lì", "幽默": "yōu mò", "吸引": "xī yǐn", "尽管": "jǐn guǎn", "性格": "xìng gé", "理解": "lǐ jiě", "幸福": "xìng fú", "共同": "gòng tóng", "责任": "zé rèn", "相互": "xiāng hù", "支持": "zhī chí", "印象": "yìn xiàng", "负责": "fù zé", "友情": "yǒu qíng", "实在": "shí zài", "阳光": "yáng guāng", "积极": "jī jí", "此": "cǐ", "产生": "chǎn shēng", "爱情": "ài qíng", "间": "jiān", "美好": "měi hǎo", "尤其": "yóu qí", "从来": "cóng lái", "人生": "rén shēng", "精彩": "jīng cǎi", "深": "shēn", "经营": "jīng yíng", "对方": "duì fāng", "感受": "gǎn shòu",
+    },
+
+    cast: {
+      liwen: { zh: "李文", vi: "Lý Văn", image: "../_cast/assets/img/face-liwen.webp", voice: "zh-CN-YunxiNeural" },
+      jiayue: { zh: "白家月", vi: "Bạch Gia Nguyệt", image: "../_cast/assets/img/face-jiayue.webp", voice: "zh-CN-XiaoyiNeural" },
+      yixue: { zh: "王一雪", vi: "Vương Nhất Tuyết", image: "../_cast/assets/img/face-yixue.webp", voice: "zh-CN-XiaoyiNeural" },
+      liuming: { zh: "刘明", vi: "Lưu Minh", image: "../_cast/assets/img/face-liuming.webp", voice: "zh-CN-YunyangNeural" },
+      xiaoyu: { zh: "小语", vi: "Tiểu Ngữ", image: "../_cast/assets/img/face-xiaoyu.webp", voice: "zh-CN-XiaoyiNeural" },
+    },
+
+    lessons: [
+      {
+        id: "1", time: "课文 1", zh: "给家月过生日", tone: "gěi Jiā yuè guò shēng rì", title: "Sinh nhật của Gia Nguyệt", say: "我不说你也懂我在想什么。", map: "给家月过生日", app: "Bữa tối",
+        place: "Trong nhà hàng, Lý Văn mừng sinh nhật Bạch Gia Nguyệt.", image: img("scene-1"), book: "Sách trang 96 và 97",
+        dialogue: [
+          ["liwen", "家月，给你的，祝你生日快乐！", "Gia Nguyệt, tặng em này, chúc em sinh nhật vui vẻ!"],
+          ["jiayue", "啊，好漂亮的花！还有巧克力！你怎么知道我喜欢这个巧克力？", "A, hoa đẹp quá! Còn có cả sô cô la! Sao anh biết em thích loại sô cô la này?"],
+          ["liwen", "上次咱们去超市，看你拿起来看了看又放下了，我就记住了。", "Lần trước mình đi siêu thị, thấy em cầm lên ngắm rồi lại đặt xuống, anh nhớ luôn."],
+          ["jiayue", "好感动！我不说你也懂我在想什么，你真是细心又浪漫。", "Cảm động quá! Em không nói anh cũng hiểu em đang nghĩ gì, anh vừa tinh ý vừa lãng mạn."],
+          ["jiayue", "其实刚认识不久，你的幽默与耐心就很吸引我，不过我当时也只把你当普通朋友。如果你没有一直找我聊天儿，我们可能就错过了。", "Thật ra mới quen chưa lâu, sự hài hước và kiên nhẫn của anh đã cuốn hút em, có điều lúc đó em chỉ coi anh là bạn bình thường. Nếu anh không tìm em nói chuyện suốt thì có lẽ mình đã lỡ nhau rồi."],
+          ["liwen", "我终于遇见了对的人，哪能错过呢？", "Cuối cùng anh cũng gặp đúng người, sao lỡ được?"],
+          ["jiayue", "遇见你，我也觉得很幸运。", "Gặp được anh, em cũng thấy rất may mắn."],
+        ],
+        words: [
+          { zh: "感动", py: "gǎndòng", pos: "tính từ, động từ", vi: "cảm động", en: "moved; move", hv: "cảm động", image: img("w-gandong"), ex: [["看完这个电影，我很感动。", "Xem xong phim này tôi rất cảm động."]] },
+          { zh: "浪漫", py: "làngmàn", pos: "tính từ", vi: "lãng mạn", en: "romantic", hv: "lãng mạn", image: img("w-langman"), ex: [["海边的晚上真浪漫。", "Buổi tối ở bờ biển thật lãng mạn."]] },
+          { zh: "错过", py: "cuòguò", pos: "động từ", vi: "bỏ lỡ", en: "miss", hv: "thác quá", image: img("w-cuoguo"), ex: [["我错过了飞机。", "Tôi bị lỡ chuyến bay."]] },
+          { zh: "幸运", py: "xìngyùn", pos: "tính từ, danh từ", vi: "may mắn", en: "fortunate; good fortune", hv: "hạnh vận", image: img("w-xingyun"), ex: [["认识你们，我真幸运。", "Quen được các bạn, tôi thật may mắn."]] },
+          { zh: "祝", py: "zhù", pos: "động từ", vi: "chúc", en: "wish", hv: "chúc", image: img("w-zhu"), ex: [["祝你生日快乐！", "Chúc bạn sinh nhật vui vẻ!"]] },
+          { zh: "巧克力", py: "qiǎokèlì", pos: "danh từ", vi: "sô cô la", en: "chocolate", hv: "xảo khắc lực", image: img("w-qiaokeli"), ex: [["这块巧克力是给你的。", "Miếng sô cô la này là cho bạn."]] },
+          { zh: "幽默", py: "yōumò", pos: "tính từ", vi: "hài hước", en: "humorous", hv: "u mặc", image: img("w-youmo"), ex: [["他很幽默，大家都喜欢他。", "Anh ấy rất hài hước, ai cũng thích anh ấy."]] },
+          { zh: "耐心", py: "nàixīn", pos: "tính từ, danh từ", vi: "kiên nhẫn", en: "patient; patience", hv: "nại tâm", image: img("w-naixin"), ex: [["老师很耐心地教我们。", "Cô giáo dạy chúng tôi rất kiên nhẫn."]] },
+          { zh: "吸引", py: "xīyǐn", pos: "động từ", vi: "thu hút", en: "attract", hv: "hấp dẫn", image: img("w-xiyin"), ex: [["这次活动吸引了很多人。", "Hoạt động lần này thu hút rất nhiều người."]] },
+          { zh: "当时", py: "dāngshí", pos: "danh từ", vi: "lúc đó, khi ấy", en: "that time", hv: "đương thời", image: img("w-dangshi"), ex: [["当时我还很小。", "Lúc đó tôi còn rất nhỏ."]] },
+        ],
+        grammar: [
+          { title: "不……也……: không … cũng …", formula: ["(người) 不 + động từ", "(người) 也 + kết quả"], image: img("w-gandong"),
+            vi: "Dù không làm việc ở vế trước, kết quả vẫn chắc chắn như vậy. Hay dùng khi nói chuyện.",
+            arrows: [
+              { from: "他没复习。他还是考得很好。", to: "他不复习也能考出好成绩。", why: "不 trước, 也 sau." },
+              { from: "你别问。我知道他为什么生气。", to: "不问我也知道他为什么生气。", why: "Có thể bỏ chủ ngữ ở vế đầu." },
+              { from: "我不说也你懂。", to: "我不说你也懂。", why: "也 đứng sau chủ ngữ, trước động từ.", fix: true },
+            ],
+            ex: [["我不说你也懂我在想什么。", "Em không nói anh cũng hiểu em đang nghĩ gì."]],
+          },
+        ],
+        strokes: ["祝", "幸"],
+      },
+      {
+        id: "2", time: "课文 2", zh: "聊聊一飞和同乐", tone: "liáo liáo Yī fēi hé Tóng lè", title: "Đôi vợ chồng mới", say: "他们尽管性格不同，但是有很多共同爱好。", map: "聊聊一飞和同乐", app: "Ở nhà",
+        place: "Ở nhà, Vương Nhất Tuyết và Lưu Minh nói về cuộc hôn nhân của Vương Nhất Phi và Dương Đồng Lạc.", image: img("scene-2"), book: "Sách trang 98 và 99",
+        dialogue: [
+          ["yixue", "看到一飞和同乐结婚后这么幸福，我这个介绍人也特别开心。", "Thấy Nhất Phi và Đồng Lạc cưới nhau rồi hạnh phúc thế này, người mai mối là em cũng vui lắm."],
+          ["liuming", "是啊，同乐是你的好朋友，一飞是你妹妹，你都很了解。", "Đúng vậy, Đồng Lạc là bạn thân của em, Nhất Phi là em gái em, em hiểu rõ cả hai."],
+          ["yixue", "嗯，他们尽管性格不同，但是有很多共同爱好。特别是同乐人好，性格也好，很有责任感。", "Ừ, tuy tính cách khác nhau nhưng họ có nhiều sở thích chung. Nhất là Đồng Lạc, người tốt, tính cũng tốt, rất có trách nhiệm."],
+          ["liuming", "是的，一飞也算在对的时间遇到了对的人。后边的路还很长，希望他们能一直相互理解、相互支持。", "Phải, Nhất Phi cũng coi như gặp đúng người vào đúng lúc. Đường phía trước còn dài, mong họ luôn thấu hiểu nhau, ủng hộ nhau."],
+          ["yixue", "我了解同乐，更了解一飞，相信他们会一直走下去的。", "Em hiểu Đồng Lạc, càng hiểu Nhất Phi, tin là họ sẽ cùng nhau đi mãi."],
+          ["liuming", "祝他们越来越幸福。", "Chúc họ ngày càng hạnh phúc."],
+        ],
+        words: [
+          { zh: "尽管", py: "jǐnguǎn", pos: "liên từ", vi: "mặc dù, tuy", en: "though", hv: "tận quản", image: img("w-jinguan"), ex: [["尽管下雨，但是我们还是去了。", "Mặc dù trời mưa nhưng chúng tôi vẫn đi."]] },
+          { zh: "性格", py: "xìnggé", pos: "danh từ", vi: "tính cách", en: "character", hv: "tính cách", image: img("w-xingge"), ex: [["她性格很好，朋友很多。", "Tính cô ấy rất tốt, có nhiều bạn."]] },
+          { zh: "理解", py: "lǐjiě", pos: "động từ", vi: "hiểu, thấu hiểu", en: "understand", hv: "lý giải", image: img("w-lijie"), ex: [["谢谢你理解我。", "Cảm ơn bạn đã hiểu tôi."]] },
+          { zh: "幸福", py: "xìngfú", pos: "tính từ, danh từ", vi: "hạnh phúc", en: "happy; happiness", hv: "hạnh phúc", image: img("w-xingfu"), ex: [["他们一家人很幸福。", "Gia đình họ rất hạnh phúc."]] },
+          { zh: "共同", py: "gòngtóng", pos: "tính từ", vi: "chung, cùng", en: "common", hv: "cộng đồng", image: img("w-gongtong"), ex: [["我们的共同爱好是打篮球。", "Sở thích chung của chúng tôi là chơi bóng rổ."]] },
+          { zh: "责任", py: "zérèn", pos: "danh từ", vi: "trách nhiệm", en: "responsibility", hv: "trách nhiệm", image: img("w-zeren"), ex: [["照顾孩子是父母的责任。", "Chăm sóc con là trách nhiệm của bố mẹ."]] },
+          { zh: "相互", py: "xiānghù", pos: "phó từ", vi: "lẫn nhau", en: "each other; mutually", hv: "tương hỗ", image: img("w-xianghu"), ex: [["同学之间要相互帮助。", "Bạn học phải giúp đỡ lẫn nhau."]] },
+          { zh: "支持", py: "zhīchí", pos: "động từ", vi: "ủng hộ", en: "support", hv: "chi trì", image: img("w-zhichi"), ex: [["爸爸妈妈支持我学中文。", "Bố mẹ ủng hộ tôi học tiếng Trung."]] },
+        ],
+        grammar: [
+          { title: "尽管……，但是 / 可是……: mặc dù … nhưng …", formula: ["尽管 + tình huống", "但是 / 可是 + điều ngược lại"], image: img("w-jinguan"),
+            vi: "Giống 虽然……但是…… Vế sau nói kết quả ngược với điều ta nghĩ.",
+            arrows: [
+              { from: "时间很紧张。他们还是完成了任务。", to: "尽管时间紧张，但是他们还是完成了任务。", why: "Thêm 还是 cho rõ ý vẫn." },
+              { from: "她已经很累了。她还给女儿读故事。", to: "尽管她已经很累了，可是还是很耐心地给女儿读故事。", why: "Dùng 可是 cũng được." },
+              { from: "尽管他们性格不同，所以有很多共同爱好。", to: "他们尽管性格不同，但是有很多共同爱好。", why: "Đi với 但是, không đi với 所以.", fix: true },
+            ],
+            ex: [["他们尽管性格不同，但是有很多共同爱好。", "Tuy tính cách khác nhau nhưng họ có nhiều sở thích chung."]],
+          },
+        ],
+        strokes: ["理", "解"],
+      },
+      {
+        id: "3", time: "课文 3", zh: "杨同乐的双份幸运", tone: "Yáng Tóng lè de shuāng fèn xìng yùn", title: "May mắn nhân đôi", say: "此次出差，让两人熟悉了起来，从此成了好朋友。", map: "杨同乐的双份幸运", app: "Công ty",
+        place: "Bài đọc về Dương Đồng Lạc, một tình bạn và một tình yêu.", image: img("scene-3"), book: "Sách trang 99 đến 101", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu", "王一雪比杨同乐更早进入公司。杨同乐刚来不久，王一雪对他印象就非常好：人很实在，性格阳光，工作负责，表现积极……", "Vương Nhất Tuyết vào công ty sớm hơn Dương Đồng Lạc. Đồng Lạc mới đến chưa lâu, Nhất Tuyết đã có ấn tượng rất tốt: người thật thà, tính tươi sáng, làm việc có trách nhiệm, hăng hái…"],
+          ["xiaoyu", "后来他们一起出了次差，此次出差，让两人熟悉了起来，从此成了好朋友。", "Sau đó họ cùng đi công tác một lần, chuyến công tác này khiến hai người thân quen hơn, từ đó thành bạn tốt."],
+          ["xiaoyu", "一次聊天儿时，王一雪了解到杨同乐还没女朋友，正好自己的妹妹王一飞也没有男朋友，于是王一雪就把王一飞介绍给了他。", "Một lần trò chuyện, Nhất Tuyết biết Đồng Lạc chưa có bạn gái, đúng lúc em gái mình là Nhất Phi cũng chưa có bạn trai, thế là chị giới thiệu Nhất Phi cho anh."],
+          ["xiaoyu", "杨同乐和王一飞认识后，很聊得来，两人之间慢慢产生了爱情，最后成了夫妻。", "Đồng Lạc và Nhất Phi quen nhau, nói chuyện rất hợp, giữa hai người dần nảy sinh tình yêu, cuối cùng thành vợ chồng."],
+          ["xiaoyu", "杨同乐说自己很幸运，和王一雪这份同事间的友情，给他带来了美好的爱情。", "Đồng Lạc nói mình rất may mắn, tình bạn đồng nghiệp với Nhất Tuyết đã mang đến cho anh một tình yêu đẹp."],
+        ],
+        words: [
+          { zh: "印象", py: "yìnxiàng", pos: "danh từ", vi: "ấn tượng", en: "impression", hv: "ấn tượng", image: img("w-yinxiang"), ex: [["我对这个城市的印象很好。", "Tôi có ấn tượng rất tốt về thành phố này."]] },
+          { zh: "负责", py: "fùzé", pos: "tính từ, động từ", vi: "có trách nhiệm, phụ trách", en: "responsible; be responsible for", hv: "phụ trách", image: img("w-fuze"), ex: [["这件事我来负责。", "Việc này để tôi phụ trách."]] },
+          { zh: "从此", py: "cóngcǐ", pos: "phó từ", vi: "từ đó, từ nay", en: "from then on", hv: "tòng thử", image: img("w-congci"), ex: [["从此，他每天早上跑步。", "Từ đó, sáng nào anh ấy cũng chạy bộ."]] },
+          { zh: "友情", py: "yǒuqíng", pos: "danh từ", vi: "tình bạn", en: "friendship", hv: "hữu tình", image: img("w-youqing"), ex: [["他们的友情很深。", "Tình bạn của họ rất sâu đậm."]] },
+          { zh: "实在", py: "shízài", pos: "tính từ, phó từ", vi: "thật thà; thực sự", en: "honest; really", hv: "thực tại", image: img("w-shizai"), ex: [["他人很实在，说到做到。", "Anh ấy rất thật thà, nói được làm được."]] },
+          { zh: "阳光", py: "yángguāng", pos: "tính từ, danh từ", vi: "tươi sáng; ánh nắng", en: "sunny; sunshine", hv: "dương quang", image: img("w-yangguang"), ex: [["今天的阳光真好。", "Nắng hôm nay đẹp thật."]] },
+          { zh: "积极", py: "jījí", pos: "tính từ", vi: "tích cực, hăng hái", en: "active", hv: "tích cực", image: img("w-jiji"), ex: [["他上课很积极。", "Trong giờ học cậu ấy rất hăng hái."]] },
+          { zh: "此", py: "cǐ", pos: "đại từ", vi: "này", en: "this", hv: "thử", image: img("w-ci"), ex: [["此路不能停车。", "Đường này không được đỗ xe."]] },
+          { zh: "产生", py: "chǎnshēng", pos: "động từ", vi: "nảy sinh, sinh ra", en: "arise; produce", hv: "sản sinh", image: img("w-chansheng"), ex: [["她对画画儿产生了兴趣。", "Cô bé nảy sinh hứng thú với vẽ tranh."]] },
+          { zh: "爱情", py: "àiqíng", pos: "danh từ", vi: "tình yêu", en: "love", hv: "ái tình", image: img("w-aiqing"), ex: [["这是一个爱情故事。", "Đây là một câu chuyện tình yêu."]] },
+          { zh: "间", py: "jiān", pos: "danh từ", vi: "giữa", en: "space between", hv: "gian", image: img("w-jian"), ex: [["朋友间要说真话。", "Giữa bạn bè phải nói thật."]] },
+          { zh: "美好", py: "měihǎo", pos: "tính từ", vi: "tốt đẹp", en: "good; fine", hv: "mỹ hảo", image: img("w-meihao"), ex: [["这是一次美好的旅行。", "Đây là một chuyến đi tốt đẹp."]] },
+        ],
+        grammar: [
+          { title: "此 = 这 / 这个", formula: ["此 + danh từ", "此人, 此次, 此事, 此时"], image: img("w-congci"),
+            vi: "Chữ của văn viết và nơi trang trọng. Lúc nói chuyện bình thường ta dùng 这.",
+            arrows: [
+              { from: "这次出差让两人熟悉了起来。", to: "此次出差让两人熟悉了起来。", why: "这次 thành 此次." },
+              { from: "这个人很聪明，也有能力。", to: "此人聪明、有能力。", why: "这个人 thành 此人, bỏ 个." },
+              { from: "此个材料很重要。", to: "此材料很重要，必须直接交给他。", why: "Sau 此 không có 个.", fix: true },
+            ],
+            ex: [["此次出差，让两人熟悉了起来，从此成了好朋友。", "Chuyến công tác này khiến hai người thân quen hơn, từ đó thành bạn tốt."]],
+          },
+        ],
+        strokes: ["友", "情"],
+      },
+      {
+        id: "4", time: "课文 4", zh: "爱更需要经营", tone: "ài gèng xū yào jīng yíng", title: "Yêu thì phải vun đắp", say: "爱，从来都是相互尊重、理解与支持，不是吗？", map: "爱更需要经营", app: "Gặp gỡ",
+        place: "Bài đọc về hai cuộc gặp gỡ và chuyện sau đó.", image: img("scene-4"), book: "Sách trang 102 và 103", letter: "bài đọc",
+        dialogue: [
+          ["xiaoyu", "李文在校园里遇见白家月，从此，他们的人生变得更加精彩；", "Lý Văn gặp Bạch Gia Nguyệt trong sân trường, từ đó cuộc đời của họ thêm tươi đẹp;"],
+          ["xiaoyu", "王一飞和杨同乐通过王一雪介绍认识后，感情越来越深，最后两人幸福地走到了一起。", "Vương Nhất Phi và Dương Đồng Lạc quen nhau qua lời giới thiệu của Vương Nhất Tuyết, tình cảm ngày càng sâu, cuối cùng hạnh phúc về chung một nhà."],
+          ["xiaoyu", "在我看来，遇见爱情的方式并不重要，重要的是在合适的时间遇到了合适的人。遇见你，刚刚好。", "Theo tôi, gặp tình yêu bằng cách nào không quan trọng, quan trọng là gặp đúng người vào đúng lúc. Gặp được bạn, thật vừa vặn."],
+          ["xiaoyu", "不过美好的遇见只是爱的开始，爱更需要经营。在一段感情中，两个人要多关注对方的感受，", "Nhưng cuộc gặp đẹp chỉ là khởi đầu của tình yêu, yêu còn cần vun đắp. Trong một mối tình, hai người phải để ý nhiều hơn đến cảm nhận của nhau,"],
+          ["xiaoyu", "尤其是结婚后，更要共同经营好家庭，日子才能越过越好。爱，从来都是相互尊重、理解与支持，不是吗？", "nhất là sau khi cưới, càng phải cùng nhau vun đắp gia đình thì cuộc sống mới ngày càng tốt. Yêu từ trước đến nay luôn là tôn trọng, thấu hiểu và ủng hộ nhau, chẳng phải sao?"],
+        ],
+        words: [
+          { zh: "感情", py: "gǎnqíng", pos: "danh từ", vi: "tình cảm", en: "affection; love", hv: "cảm tình", image: img("w-ganqing"), ex: [["我们姐妹俩感情很好。", "Tình cảm hai chị em tôi rất tốt."]] },
+          { zh: "尤其", py: "yóuqí", pos: "phó từ", vi: "nhất là, đặc biệt là", en: "especially", hv: "vưu kỳ", image: img("w-youqi"), ex: [["我喜欢吃水果，尤其是香蕉。", "Tôi thích ăn hoa quả, nhất là chuối."]] },
+          { zh: "日子", py: "rìzi", pos: "danh từ", vi: "ngày tháng, cuộc sống; ngày", en: "life; day", hv: "nhật tử", image: img("w-rizi"), ex: [["今天是个重要的日子。", "Hôm nay là một ngày quan trọng."]] },
+          { zh: "从来", py: "cónglái", pos: "phó từ", vi: "từ trước đến nay, chưa bao giờ", en: "always; ever", hv: "tòng lai", image: img("w-conglai"), ex: [["他从来不迟到。", "Anh ấy chưa bao giờ đến muộn."]] },
+          { zh: "人生", py: "rénshēng", pos: "danh từ", vi: "cuộc đời", en: "life", hv: "nhân sinh", image: img("w-rensheng"), ex: [["人生的路很长。", "Đường đời rất dài."]] },
+          { zh: "精彩", py: "jīngcǎi", pos: "tính từ", vi: "đặc sắc, hay", en: "wonderful", hv: "tinh thái", image: img("w-jingcai"), ex: [["昨天的比赛很精彩。", "Trận đấu hôm qua rất hay."]] },
+          { zh: "深", py: "shēn", pos: "tính từ", vi: "sâu, sâu đậm", en: "intimate; deep", hv: "thâm", image: img("w-shen"), ex: [["这条河很深。", "Con sông này rất sâu."]] },
+          { zh: "经营", py: "jīngyíng", pos: "động từ", vi: "vun đắp, kinh doanh", en: "plan and manage", hv: "kinh doanh", image: img("w-jingying"), ex: [["他们一起经营一家小饭馆。", "Họ cùng nhau kinh doanh một quán ăn nhỏ."]] },
+          { zh: "对方", py: "duìfāng", pos: "danh từ", vi: "đối phương, người kia", en: "other party", hv: "đối phương", image: img("w-duifang"), ex: [["说话时要看着对方。", "Khi nói chuyện phải nhìn người kia."]] },
+          { zh: "感受", py: "gǎnshòu", pos: "danh từ, động từ", vi: "cảm nhận", en: "feeling; feel", hv: "cảm thụ", image: img("w-ganshou"), ex: [["你应该说出自己的感受。", "Bạn nên nói ra cảm nhận của mình."]] },
+        ],
+        grammar: [
+          { title: "从来: từ trước đến nay", formula: ["从来 + 不 + động từ", "从来 + 没 + động từ + 过", "从来 + 都 + câu khẳng định"], image: img("w-conglai"),
+            vi: "Từ quá khứ đến giờ luôn như vậy. Hay dùng trong câu phủ định.",
+            arrows: [
+              { from: "他一次也没迟到。", to: "他从来不迟到。", why: "从来不: thói quen." },
+              { from: "这个颜色的花，我第一次见。", to: "我从来没见过这个颜色的花。", why: "从来没……过: chưa từng." },
+              { from: "我从来不去过那里。", to: "我从来没去过那里。", why: "Có 过 thì dùng 没.", fix: true },
+            ],
+            ex: [["我从来不喜欢一个人旅游。", "Tôi chưa bao giờ thích đi du lịch một mình."]],
+          },
+        ],
+        chain: { frame: "我从来没___过。", vi: "Tôi chưa bao giờ …", title: "Chưa từng làm gì?", items: [["迟到", "Tôi chưa bao giờ đến muộn."], ["去上海", "Tôi chưa từng đi Thượng Hải."], ["吃巧克力", "Tôi chưa từng ăn sô cô la."]] },
+        fill: [
+          ["这次比赛___了很多同学参加，大家都表现得非常积极。", "吸引", "Cuộc thi lần này thu hút nhiều bạn tham gia, ai cũng rất hăng hái."],
+          ["我特别喜欢吃水果，___喜欢吃香蕉。", "尤其", "Tôi rất thích ăn hoa quả, nhất là chuối."],
+          ["人要对自己说过的话___，说到就一定要做到。", "负责", "Con người phải có trách nhiệm với lời mình nói, đã nói là phải làm."],
+          ["这位新同事做事积极，___也很好，大家都很喜欢她。", "性格", "Đồng nghiệp mới này làm việc hăng hái, tính cũng tốt, ai cũng quý cô ấy."],
+          ["他们夫妻两人的___一直特别好。", "感情", "Tình cảm hai vợ chồng họ trước giờ rất tốt."],
+        ],
+        look: [
+          { image: img("look-1"), zh: "这场比赛真___，大家都站起来了。", a: "精彩", vi: "Trận đấu này hay thật, mọi người đứng cả dậy." },
+          { image: img("look-2"), zh: "我们的___已经十年了。", a: "友情", vi: "Tình bạn của chúng tôi đã mười năm rồi." },
+          { image: img("look-3"), zh: "他来晚了，___了飞机。", a: "错过", vi: "Anh ấy đến muộn, lỡ mất chuyến bay." },
+          { image: img("look-4"), zh: "她很___，一个人做完了这个大拼图。", a: "耐心", vi: "Cô ấy rất kiên nhẫn, một mình ghép xong bức tranh lớn này." },
+        ],
+        pairTitle: "Kể về một người bạn",
+        pair: [["你和你最好的朋友是怎么认识的？", "Bạn và người bạn thân nhất quen nhau thế nào?"], ["我们是上大学时认识的。", "Chúng tôi quen nhau hồi đại học."], ["你们性格一样吗？", "Tính hai bạn có giống nhau không?"], ["尽管性格不同，但是我们有很多共同爱好。", "Tuy tính khác nhau nhưng chúng tôi có nhiều sở thích chung."], ["你们从来没生过气吗？", "Hai bạn chưa bao giờ giận nhau à?"]],
+        strokes: ["从", "来"],
+      },
+    ],
+
+    walk: {
+      intro: "Hai người bạn đang ở hai đầu con đường. Mỗi câu đúng, họ lại gần nhau một bước.", got: "Gần hơn rồi!",
+      stops: [
+        { time: "Nhà hàng", vi: "Chúc bạn sinh nhật vui vẻ.", a: "祝你生日快乐！", o: ["你祝生日快乐！","生日快乐祝你的！"] },
+        { time: "Bó hoa", vi: "Không nói mà bạn vẫn hiểu.", a: "我不说你也懂。", o: ["我不说也你懂。","我也不说你懂。"] },
+        { time: "Buổi tối ở nhà", vi: "Tuy tính khác nhau nhưng có nhiều sở thích chung.", a: "尽管性格不同，但是我们有很多共同爱好。", o: ["尽管性格不同，所以我们有很多共同爱好。","但是性格不同，尽管我们有很多共同爱好。"] },
+        { time: "Công ty", vi: "Nói bạn có ấn tượng tốt về anh ấy.", a: "我对他的印象很好。", o: ["我的印象对他很好。","对他我很好的印象。"] },
+        { time: "Cuối tuần", vi: "Nói bạn chưa từng đến đó.", a: "我从来没去过那里。", o: ["我从来不去过那里。","我没从来去过那里。"] },
+        { time: "Trên sân trường", vi: "Nói gặp được bạn thật may mắn.", a: "遇见你，我很幸运。", o: ["我很幸运你遇见。","遇见很幸运我你。"] },
+      ],
+      all: "Gặp nhau rồi, thật vừa vặn!", some: "Mới gần được {n} bước. Đi thêm một vòng để hai người gặp nhau nhé.",
+    },
+
+    cando: [
+      ["Chúc mừng sinh nhật.", "祝你生日快乐！"],
+      ["Nói không cần nói cũng hiểu.", "我不说你也懂。"],
+      ["Nói về hai người khác tính.", "尽管性格不同，但是有很多共同爱好。"],
+      ["Nói về ấn tượng đầu tiên.", "我对他的印象非常好。"],
+      ["Nói điều chưa từng làm.", "我从来没去过那里。"],
+    ],
+
+    questions: [
+      { id: "q1", l: 1, mode: "mc", q: "Tôi không nói bạn cũng hiểu.", a: "我不说你也懂。", o: ["我不说也你懂。","我也不说你懂。"] },
+      { id: "q2", l: 1, mode: "listen", say: "上次去超市，看你拿起来又放下了，我就记住了。", q: "Nghe. Anh ấy nhớ chuyện gì ở đâu?", a: "ở siêu thị", o: ["ở trường học","ở sân bay"] },
+      { id: "q3", l: 1, mode: "order", q: "Quen được các bạn, tôi thật may mắn.", a: ["认识","你们，","我","真","幸运。"] },
+      { id: "q4", l: 1, mode: "mc", q: "他来晚了，___了飞机。", a: "错过", o: ["吸引","感动"] },
+      { id: "q5", l: 1, mode: "tone", say: "浪漫", q: "Nghe và chọn pinyin đúng.", a: "làngmàn", o: ["lángmàn","lāngmǎn"] },
+      { id: "q6", l: 1, mode: "tf", q: "白家月过生日时，李文送了花和巧克力。", a: "Đúng" },
+      { id: "q7", l: 1, mode: "mc", q: "老师很___地教我们，说了三次也不生气。", a: "耐心", o: ["当时","浪漫"] },
+      { id: "q8", l: 2, mode: "mc", q: "Mặc dù trời mưa nhưng chúng tôi vẫn đi.", a: "尽管下雨，但是我们还是去了。", o: ["尽管下雨，所以我们还是去了。","但是下雨，尽管我们还是去了。"] },
+      { id: "q9", l: 2, mode: "listen", say: "他们性格不同，但是都喜欢打篮球。", q: "Nghe. Hai người giống nhau ở điểm nào?", a: "sở thích", o: ["tính cách","công việc"] },
+      { id: "q10", l: 2, mode: "order", q: "Bố mẹ ủng hộ tôi học tiếng Trung.", a: ["爸爸妈妈","支持","我","学","中文。"] },
+      { id: "q11", l: 2, mode: "mc", q: "照顾孩子是父母的___。", a: "责任", o: ["性格","理解"] },
+      { id: "q12", l: 2, mode: "tone", say: "幸福", q: "Nghe và chọn pinyin đúng.", a: "xìngfú", o: ["xīngfú","xìngfù"] },
+      { id: "q13", l: 2, mode: "tf", q: "刘明是王一飞和杨同乐的介绍人。", a: "Sai", why: "王一雪是介绍人。" },
+      { id: "q14", l: 2, mode: "mc", q: "同学之间要___帮助。", a: "相互", o: ["尽管","幸福"] },
+      { id: "q15", l: 3, mode: "mc", q: "Chuyến công tác này rất quan trọng. (văn viết)", a: "此次出差很重要。", o: ["此个出差很重要。","出差此次很重要。"] },
+      { id: "q16", l: 3, mode: "listen", say: "他们一起出了次差，从此成了好朋友。", q: "Nghe. Họ thân nhau nhờ chuyện gì?", a: "đi công tác cùng nhau", o: ["học cùng trường","ở cùng khu nhà"] },
+      { id: "q17", l: 3, mode: "order", q: "Tôi có ấn tượng rất tốt về thành phố này.", a: ["我","对","这个城市","的","印象","很好。"] },
+      { id: "q18", l: 3, mode: "mc", q: "这件事我来___，你别担心。", a: "负责", o: ["产生","积极"] },
+      { id: "q19", l: 3, mode: "tone", say: "友情", q: "Nghe và chọn pinyin đúng.", a: "yǒuqíng", o: ["yóuqǐng","yòuqíng"] },
+      { id: "q20", l: 3, mode: "tf", q: "杨同乐比王一雪更早进入公司。", a: "Sai", why: "王一雪比杨同乐更早进入公司。" },
+      { id: "q21", l: 3, mode: "mc", q: "他上课很___，每次都第一个回答问题。", a: "积极", o: ["美好","从此"] },
+      { id: "q22", l: 4, mode: "mc", q: "Tôi chưa từng đi đến đó.", a: "我从来没去过那里。", o: ["我从来不去过那里。","我没从来去过那里。"] },
+      { id: "q23", l: 4, mode: "listen", say: "我喜欢吃水果，尤其是香蕉。", q: "Nghe. Người này thích ăn gì nhất?", a: "chuối", o: ["táo","dưa hấu"] },
+      { id: "q24", l: 4, mode: "order", q: "Trận đấu hôm qua rất hay.", a: ["昨天","的","比赛","很","精彩。"] },
+      { id: "q25", l: 4, mode: "mc", q: "说话时要看着___，这是尊重。", a: "对方", o: ["日子","人生"] },
+      { id: "q26", l: 4, mode: "tone", say: "从来", q: "Nghe và chọn pinyin đúng.", a: "cónglái", o: ["cōnglái","cóngláo"] },
+      { id: "q27", l: 4, mode: "tf", q: "美好的遇见只是爱的开始，爱更需要经营。", a: "Đúng" },
+      { id: "q28", l: 4, mode: "mc", q: "我们姐妹俩___很好，什么都一起做。", a: "感情", o: ["经营","尤其"] },
+    ],
+
+    /* five meetings, each one picture in two halves: name, sentence, Vietnamese */
+    meets: [["校园", "李文在校园里遇见了白家月。", "Lý Văn gặp Bạch Gia Nguyệt trong sân trường."], ["出差", "此次出差，让同事成了好朋友。", "Chuyến công tác này biến đồng nghiệp thành bạn tốt."], ["介绍", "王一雪把妹妹介绍给了杨同乐。", "Vương Nhất Tuyết giới thiệu em gái cho Dương Đồng Lạc."], ["生日", "祝你生日快乐！好浪漫！", "Chúc em sinh nhật vui vẻ! Lãng mạn quá!"], ["家庭", "共同经营好家庭，日子越过越好。", "Cùng nhau vun đắp gia đình, cuộc sống ngày càng tốt."]],
+    stills: [["我不说", "你也懂", "Tôi không nói bạn cũng hiểu."], ["不问", "我也知道", "Không hỏi tôi cũng biết."], ["不看地图", "他也能找到", "Không xem bản đồ anh ấy cũng tìm được."], ["不吃晚饭", "我也不饿", "Không ăn tối tôi cũng không đói."]],
+    thoughs: [["尽管已经很累了，……", "但是她还是很耐心。", "所以她早点儿睡了。"], ["尽管很久没见了，……", "但是我们还是聊得来。", "所以我们不认识了。"], ["尽管来晚了，……", "但是我们最后还是坐上了飞机。", "所以我们错过了飞机。"]],
+    cis: [["这次活动", "此次活动", "hoạt động lần này"], ["这个人", "此人", "người này"], ["这件事", "此事", "việc này"], ["这个时候", "此时", "lúc này"]],
+  };
+  const U = window.PCA_UNIT;
+  U.stillSay = (t) => `${t[0]}${t[1]}。`;
+  U.extraSay = [...U.meets.map((r) => r[1]), ...U.stills.map(U.stillSay), ...U.stills.map((t) => t[0]), ...U.thoughs.flatMap((r) => [r[0].replace("，……", ""), r[1], r[2]]), ...U.cis.flatMap((r) => [r[0], r[1]]), "你怎么知道？", "祝他们幸福！", "他人真好！", "遇见你真好！", "遇见你，刚刚好！"];
+  /* one wide picture for each meeting: k = 0 its left half, k = 1 its right half */
+  U.half = (i, k) => PCA_PIC(`d-yu${i}`, 480, 540, { cls: "hf", n: 2, i: k });
+})();

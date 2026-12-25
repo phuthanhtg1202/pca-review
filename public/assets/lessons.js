@@ -120,7 +120,8 @@ window.PCA_LIBRARY = [
       about: "Về mặt …, đã … thì …, lấy … mà nói, khiến …. Toà tháp sáu khối: chạm vào từng khối, tháp cao dần lên." },
     { n: 8, zh: "该放松时就放松", py: "gāi fàng sōng shí jiù fàng sōng", vi: "Lúc nên thư giãn thì thư giãn", href: "reviews/hsk4-lesson8-one-line/", id: "hsk4-lesson8-one-line", total: 28, color: "#16735d",
       about: "Dù … cũng …, nếu không thì …, so với …, có … có …. Một thanh kéo từ 加班 sang 放松: tranh đổi dần từ căng thẳng đến thư thái." },
-    { n: 9, zh: "遇见你，刚刚好", py: "yù jiàn nǐ, gāng gāng hǎo", vi: "Gặp được em, thật đúng lúc" },
+    { n: 9, zh: "遇见你，刚刚好", py: "yù jiàn nǐ, gāng gāng hǎo", vi: "Gặp được em, thật đúng lúc", href: "reviews/hsk4-lesson9-two-halves/", id: "hsk4-lesson9-two-halves", total: 28, color: "#b3204f",
+      about: "Một bức tranh tách làm đôi: chọn một lần gặp gỡ, hai nửa trượt lại và khớp vào nhau. 不……也……, 尽管……但是……, 此, 从来." },
     { n: 10, zh: "南方不懂北方的冷", py: "nán fāng bù dǒng běi fāng de lěng", vi: "Miền Nam không hiểu cái lạnh miền Bắc" },
   ] },
   { id: "yct1", book: "YCT 1", bookZh: "YCT标准教程 1", lessons: [
