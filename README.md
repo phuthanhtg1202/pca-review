@@ -2,10 +2,10 @@
 
 Chinese review pages for the books HSK 1, HSK 2 and HSK 3 (新HSK教程 1, 2, 3) and the children's book YCT 1 (YCT标准教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
 
-- `public/index.html`, `public/assets/lessons.js`: the library page and its list of lessons: 15 each for HSK 1 and HSK 2, 18 for HSK 3, 12 for YCT 1. Give a lesson an `href` to open it.
+- `public/index.html`, `public/assets/lessons.js`: the library page and its list of lessons: 15 each for HSK 1 and HSK 2, 18 for HSK 3, 10 for HSK 4A, 12 for YCT 1. Give a lesson an `href` to open it.
 - `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `review-kit.js` with `review-base.css` (the review page), `present-kit.js` with `present-base.css` (the class presentation), `art-page.js`, `fonts/`, `hanzi-writer`.
 - `public/reviews/_cast/`: the faces of the people in the books, used by every lesson, with their own prompt page. Make these pictures first. YCT 1 adds 星星 (`face-xingxing`), 月月 (`face-yueyue`) and the children's teacher (`face-yct-teacher`).
-- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`, `hsk2-lesson1-roast-duck/` to `hsk2-lesson15-suitcase/`, `hsk3-lesson1-arrivals/` and on, and `yct1-lesson1-hello/` to `yct1-lesson12-review/`: one folder per lesson. A YCT lesson sets `course: "YCT 1"` in `meta`, so its back link opens the YCT 1 shelf. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
+- `public/reviews/hsk1-lesson1-first-day/` to `hsk1-lesson15-airport/`, `hsk2-lesson1-roast-duck/` to `hsk2-lesson15-suitcase/`, `hsk3-lesson1-arrivals/` to `hsk3-lesson18-dumpling-table/`, `hsk4-lesson1-little-city/` to `hsk4-lesson10-north-south/`, and `yct1-lesson1-hello/` to `yct1-lesson12-review/`: one folder per lesson. A YCT lesson sets `course: "YCT 1"` in `meta`, so its back link opens the YCT 1 shelf. `index.html` review page, `present.html` class presentation, `art-prompts.html` picture prompts with copy buttons (also in `ART-PROMPTS.md`).
   - `assets/js/unit.js` all content; `page.js` and `page.css` the look of the review page; `present.js` and `present.css` the order and look of the slides.
 - `tools/art/<lesson>.json`: the picture list and prompts of each lesson.
 
@@ -19,7 +19,7 @@ One book lesson is taught in one class session, so keep a presentation to about 
 
 ## Pictures
 
-Most pictures are still blank placeholders. HSK 1 lesson 1 uses public domain and CC0 photos, listed in its `PICTURE-CREDITS.md`. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
+Every illustration is a picture file made from a prompt; nothing is drawn in code. Most pictures are still blank placeholders. HSK 1 lesson 1 uses public domain and CC0 photos, listed in its `PICTURE-CREDITS.md`. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
 
 ## After changing the text
 
