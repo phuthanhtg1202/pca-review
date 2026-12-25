@@ -200,8 +200,8 @@ window.PCA_LIBRARY = [
       about: "Ôn cả sách qua lễ hội cuối khóa: bảng bingo chín hình của sách, điền năm từ 真, 了, 比, 不, 没有, hỏi đáp theo tranh, bài đọc chú mèo Tiểu Hoàng tìm tranh sai, vòng ôn 11 bài đã học và giấy khen in được." },
   ] },
   { id: "yct3", book: "YCT 3", bookZh: "YCT标准教程 3", lessons: [
-    { n: 1, zh: "我三年级。", py: "wǒ sān nián jí", vi: "Tớ học lớp ba.", id: "yct3-lesson1-third-grade", total: 24, color: "#0a78a8",
-      about: "Hỏi và nói mình học lớp mấy với 几年级, nói cả hai đều có với 都 và còn có thêm với 还, gọi tên nam và nữ, làm thẻ tên đặt trên bàn." },
+    { n: 1, zh: "我三年级。", py: "wǒ sān nián jí", vi: "Tớ học lớp ba.", href: "reviews/yct3-lesson1-third-grade/", id: "yct3-lesson1-third-grade", total: 24, color: "#0a78a8",
+      about: "Làm quen lại sau YCT 2, hỏi và nói học lớp mấy với 几年级, nói đều có với 都, kể thêm một người với 还有, gọi thầy giáo 男老师 và cô giáo 女老师. Trang làm theo ngày đầu năm học: sáu cửa lớp, trò nghe và chạm hình, thẻ tên đặt trên bàn và bài vè các khối lớp." },
     { n: 2, zh: "你喜欢什么运动？", py: "nǐ xǐ huan shén me yùn dòng", vi: "Bạn thích môn thể thao nào?", id: "yct3-lesson2-sports", total: 24, color: "#d2412f",
       about: "Hỏi bạn thích môn thể thao nào, rủ chơi cùng với 一起, khen 太好了 và hát bài vè bóng rổ, bóng đá." },
     { n: 3, zh: "我在画画儿呢。", py: "wǒ zài huà huàr ne", vi: "Tớ đang vẽ tranh.", id: "yct3-lesson3-drawing", total: 24, color: "#7a3fb5",
