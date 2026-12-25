@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 12: 幸福的家庭
 
-52 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+58 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -420,4 +420,52 @@ Tự treo áo. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A small boy on a stool hangs his jacket on a hook. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-1.webp` (1000 × 1200)
+
+Áo len của mẹ. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+A soft red woollen sweater with a white zigzag hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-2.webp` (1000 × 1200)
+
+Mũ của ông. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+An olive green sun hat with a butter yellow band hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-3.webp` (1000 × 1200)
+
+Quần của bố. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+A pair of blue trousers hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-4.webp` (1000 × 1200)
+
+Váy của Tiểu Tuyết. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+A butter yellow skirt with red dots hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-5.webp` (1000 × 1200)
+
+Tất của Tiểu Minh. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+A pair of white socks with green stripes hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `line-6.webp` (1000 × 1200)
+
+Áo khoác bà may. Dùng cho: Trang mở đầu, dây phơi.
+
+```text
+A purple winter coat with big yellow buttons hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

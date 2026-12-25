@@ -478,5 +478,75 @@ window.PCA_ART = [
 "vi": "Đẩy xe ra",
 "use": "Nhìn hình nói câu",
 "t": "A man pushes a trolley towards a bright doorway of a shop. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-0",
+"s": [
+1080,
+1000
+],
+"vi": "Máy in chưa có gì",
+"use": "Trang mở đầu, máy in 3D",
+"t": "An open-frame desktop 3D printer with a dark frame, a white nozzle and a coral spool, the plate is empty, front view, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-1",
+"s": [
+1080,
+1000
+],
+"vi": "Xe đạp chung",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A small coral bicycle stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-2",
+"s": [
+1080,
+1000
+],
+"vi": "Mã QR",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A white square tile with a raised pattern of small dark random squares stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-3",
+"s": [
+1080,
+1000
+],
+"vi": "Phim ngắn",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A dark toy smartphone with a big coral play triangle on a yellow screen stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-4",
+"s": [
+1080,
+1000
+],
+"vi": "Kính AI",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A pair of thick coral smart glasses stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-5",
+"s": [
+1080,
+1000
+],
+"vi": "Bưu kiện",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A yellow parcel box with coral tape stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "print-6",
+"s": [
+1080,
+1000
+],
+"vi": "Mèo con",
+"use": "Trang mở đầu, máy in 3D",
+"t": "A white toy cat with one coral ear and a coral collar stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

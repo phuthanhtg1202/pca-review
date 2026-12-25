@@ -498,5 +498,65 @@ window.PCA_ART = [
 "vi": "Bàn học ở nhà",
 "use": "Nhìn hình nói câu",
 "t": "A young woman studies at a kitchen table full of open blank books, headphones on. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-1",
+"s": [
+900,
+1200
+],
+"vi": "Sáu tuổi, tập piano",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "A six-year-old boy in a marigold jumper sits on a piano stool with a red school bag beside him, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-2",
+"s": [
+900,
+1200
+],
+"vi": "Mười tám tuổi, vào đại học",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "An eighteen-year-old student in a blue shirt and graduation cap stands with books under one arm, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-3",
+"s": [
+900,
+1200
+],
+"vi": "Ba mươi tuổi, tự học trên mạng",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "A thirty-year-old man in an ivory shirt sits cross-legged with an open laptop on his knees and headphones on, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-4",
+"s": [
+900,
+1200
+],
+"vi": "Bốn mươi lăm tuổi, lại đi học",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "A forty-five-year-old woman in a green cardigan stands with a yellow folder and a pen, eager smile, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-5",
+"s": [
+900,
+1200
+],
+"vi": "Sáu mươi tuổi, đại học người cao tuổi",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "A sixty-year-old woman with short grey hair, glasses and a peach coat stands with an exercise book, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "age-6",
+"s": [
+900,
+1200
+],
+"vi": "Bảy mươi tám tuổi, biết làm trang web",
+"use": "Trang mở đầu, khối phím đàn",
+"t": "Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt) stands tall, one hand on a walking stick and a tablet in the other, proud smile, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

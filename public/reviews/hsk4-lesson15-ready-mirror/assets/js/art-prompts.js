@@ -458,5 +458,75 @@ window.PCA_ART = [
 "vi": "Tóc dài quá",
 "use": "Nhìn hình nói câu",
 "t": "A young man with hair over his eyes looks into a shop window. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-0",
+"s": [
+1000,
+1600
+],
+"vi": "Trước khi chuẩn bị",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) the evening before an interview: messy hair, wrinkled orange T-shirt, worried look. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-1",
+"s": [
+1000,
+1600
+],
+"vi": "Lau gương",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in an orange T-shirt wipes the mirror glass with a cloth, one clear shining patch. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-2",
+"s": [
+1000,
+1600
+],
+"vi": "Cắt tóc",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) touches freshly cut neat hair and looks pleased. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-3",
+"s": [
+1000,
+1600
+],
+"vi": "Thử đồ",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) tries on a navy suit jacket with a red tie and pulls the sleeve straight. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-4",
+"s": [
+1000,
+1600
+],
+"vi": "Lau giày",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit bends down and polishes a brown leather shoe. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-5",
+"s": [
+1000,
+1600
+],
+"vi": "Xem hồ sơ",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit reads a sheet of blank paper from a folder. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "job-6",
+"s": [
+1000,
+1600
+],
+"vi": "Tập tự giới thiệu",
+"use": "Trang mở đầu, tấm gương",
+"t": "Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit speaks to the mirror with an open hand and a confident smile. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

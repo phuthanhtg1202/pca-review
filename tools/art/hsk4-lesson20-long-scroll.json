@@ -1,0 +1,572 @@
+{
+ "unit": "hsk4-lesson20-long-scroll",
+ "title": "HSK 4B, Bài 20: 看不完也读不完",
+ "paper": "#fdf4d7",
+ "ink": "#17263f",
+ "style": "Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Vạn dặm đường",
+   "use": "Phần ôn tập, slide kết",
+   "p": "A giant open book whose pages turn into blue-green mountains, a road runs out of it and four young travellers walk on it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trên tàu",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{ANNI} and {JIAYUE} sit in a fast train by the window, {TIAN} stands in the aisle and chats, green hills rush past."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Ở sân bay",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIWEN}, {JIAYUE}, {ANNI} and {TIAN} wait at a gate with books in hand, a plane behind the tall glass."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Lên kế hoạch",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{JIAYUE}, {ANNI} and {TIAN} bend over a big blank map with red pins, a small red envelope on the table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tết Té nước",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "{ANNI}, {JIAYUE} and {TIAN} laugh in splashing water in front of a golden stupa with palm trees."
+  },
+  {
+   "n": "w-duche",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tắc đường",
+   "use": "Từ 堵车",
+   "p": "Long rows of cars at dusk with red tail lights, nobody moves."
+  },
+  {
+   "n": "w-cheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi tàu xe",
+   "use": "Từ 乘",
+   "p": "A hand holds a strap in a bright metro car."
+  },
+  {
+   "n": "w-nandao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chẳng lẽ?",
+   "use": "Từ 难道",
+   "p": "A man opens an empty fridge and turns around with wide eyes to a guilty dog."
+  },
+  {
+   "n": "w-wu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không còn chỗ",
+   "use": "Từ 无",
+   "p": "A man stands in a train aisle, all seats around him are taken."
+  },
+  {
+   "n": "w-dongche",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tàu cao tốc",
+   "use": "Từ 动车",
+   "p": "A white bullet train rushes past green hills."
+  },
+  {
+   "n": "w-chesu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tốc độ xe",
+   "use": "Từ 车速",
+   "p": "A round dial with a needle far to the right, the road is a blur."
+  },
+  {
+   "n": "w-lie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đoàn tàu",
+   "use": "Từ 列",
+   "p": "A long train on a high stone bridge seen from far away."
+  },
+  {
+   "n": "w-wancan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bữa tối",
+   "use": "Từ 晚餐",
+   "p": "A set table with rice, soup and fish under a warm lamp."
+  },
+  {
+   "n": "w-ye",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đêm",
+   "use": "Từ 夜",
+   "p": "A big moon over sleeping rooftops, one window is lit."
+  },
+  {
+   "n": "w-daba",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe khách",
+   "use": "Từ 大巴",
+   "p": "A big white coach on a coast road."
+  },
+  {
+   "n": "w-anjian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kiểm tra an ninh",
+   "use": "Từ 安检",
+   "p": "A tray with shoes, a belt and a laptop slides into a scanner."
+  },
+  {
+   "n": "w-dengji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lên máy bay",
+   "use": "Từ 登机",
+   "p": "People climb the stairs to a plane in morning sun."
+  },
+  {
+   "n": "w-xiaoshuo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiểu thuyết",
+   "use": "Từ 小说",
+   "p": "A thick open novel, a tiny ship sails out of its pages."
+  },
+  {
+   "n": "w-hangban",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuyến bay",
+   "use": "Từ 航班",
+   "p": "A plane takes off over a control tower."
+  },
+  {
+   "n": "w-zhiji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Làm thủ tục",
+   "use": "Từ 值机",
+   "p": "A suitcase on the belt beside an airport counter, a clerk smiles."
+  },
+  {
+   "n": "w-lvke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hành khách",
+   "use": "Từ 旅客",
+   "p": "A man in a cap with a suitcase and a backpack looks up in a station hall."
+  },
+  {
+   "n": "w-pai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tấm thẻ",
+   "use": "Từ 牌",
+   "p": "A hand holds a passport with a blank boarding card in it."
+  },
+  {
+   "n": "w-kao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dựa vào",
+   "use": "Từ 靠",
+   "p": "A bicycle leans against a yellow wall."
+  },
+  {
+   "n": "w-chuanghu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cửa sổ",
+   "use": "Từ 窗户",
+   "p": "A white window in a stone wall with climbing roses."
+  },
+  {
+   "n": "w-zhuanji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nối chuyến",
+   "use": "Từ 转机",
+   "p": "A globe with two short dotted flight arcs that meet in the middle."
+  },
+  {
+   "n": "w-congzhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từ đó",
+   "use": "Từ 从中",
+   "p": "A hand lifts one glowing pearl out of an open shell."
+  },
+  {
+   "n": "w-zongjie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tổng kết",
+   "use": "Từ 总结",
+   "p": "A woman ties many loose threads into one neat knot."
+  },
+  {
+   "n": "w-daolu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đường sá",
+   "use": "Từ 道路",
+   "p": "An empty road bends between dark green hills."
+  },
+  {
+   "n": "w-tedian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đặc điểm",
+   "use": "Từ 特点",
+   "p": "Five grey cats in a row, the last one has bright striped socks."
+  },
+  {
+   "n": "w-suoyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tất cả",
+   "use": "Từ 所有",
+   "p": "A whole class jumps at the same moment."
+  },
+  {
+   "n": "w-yijian",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ý kiến",
+   "use": "Từ 意见",
+   "p": "One hand is raised in a meeting, all heads turn."
+  },
+  {
+   "n": "w-xi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tỉ mỉ",
+   "use": "Từ 细",
+   "p": "A very thin brush paints one hair of a tiger."
+  },
+  {
+   "n": "w-fannao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phiền não",
+   "use": "Từ 烦恼",
+   "p": "A man holds his head, a scribbled cloud hangs over him."
+  },
+  {
+   "n": "w-baifenzhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Phần trăm",
+   "use": "Từ 百分之",
+   "p": "A round pie with one big slice pulled out."
+  },
+  {
+   "n": "w-jiesheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiết kiệm",
+   "use": "Từ 节省",
+   "p": "A hand drops a coin into a smiling clay pig."
+  },
+  {
+   "n": "w-dang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Coi như",
+   "use": "Từ 当",
+   "p": "A small boy rides a broom as if it were a horse."
+  },
+  {
+   "n": "w-hongbao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bao lì xì",
+   "use": "Từ 红包",
+   "p": "A fan of red envelopes with a gold flower pattern."
+  },
+  {
+   "n": "w-juan",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cuốn sách",
+   "use": "Từ 卷",
+   "p": "A bamboo slip scroll lies half unrolled on a table."
+  },
+  {
+   "n": "w-li",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dặm đường",
+   "use": "Từ 里",
+   "p": "An old milestone at the edge of a winding path, hills far away."
+  },
+  {
+   "n": "w-yaoshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nếu",
+   "use": "Từ 要是",
+   "p": "A girl looks out at grey clouds, an umbrella and sunglasses in her hands."
+  },
+  {
+   "n": "w-shaoshu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Số ít",
+   "use": "Từ 少数",
+   "p": "Nine white eggs and two brown ones in a tray."
+  },
+  {
+   "n": "w-minzu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dân tộc",
+   "use": "Từ 民族",
+   "p": "People in five kinds of bright festive clothes hold hands in a ring."
+  },
+  {
+   "n": "w-daoyou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hướng dẫn viên",
+   "use": "Từ 导游",
+   "p": "A young woman with a small flag leads a group past an old gate."
+  },
+  {
+   "n": "w-jieshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giải thích",
+   "use": "Từ 解释",
+   "p": "A teacher draws an apple cut in half for a puzzled boy."
+  },
+  {
+   "n": "w-po",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Té nước",
+   "use": "Từ 泼",
+   "p": "Laughing people throw silver bowls of water in hot sun."
+  },
+  {
+   "n": "w-liuli",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trôi chảy",
+   "use": "Từ 流利",
+   "p": "A stream of smooth ribbons flows from a speaking woman's mouth."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ở sân bay",
+   "use": "Nhìn hình nói câu",
+   "p": "A traveller with cap, backpack and suitcase among people in a bright airport hall."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lì xì",
+   "use": "Nhìn hình nói câu",
+   "p": "A grandfather hands a red envelope to a happy child."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xe khách",
+   "use": "Nhìn hình nói câu",
+   "p": "A white coach drives along a blue sea."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hướng dẫn viên",
+   "use": "Nhìn hình nói câu",
+   "p": "A tour guide with a small flag points along the Great Wall, a group listens."
+  },
+  {
+   "n": "place-1",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tàu cao tốc",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A white bullet train crosses green hills. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-2",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây Hồ về đêm",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "West Lake at night: a red pagoda, a small covered boat, a full moon on the water. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-3",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tô Châu",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A Suzhou garden: white walls, dark tiled roofs, a round moon gate and a humpback bridge. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-4",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Máy bay",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A white passenger plane flies above clouds and mountain tops. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-5",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây An",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "The Xi'an city wall with the Giant Wild Goose Pagoda behind it. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-6",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây Song Bản Nạp",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A golden stupa between palm trees, people splash water at a festival. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  }
+ ]
+}

@@ -518,5 +518,65 @@ window.PCA_ART = [
 "vi": "Gọi bạn",
 "use": "Nhìn hình nói câu",
 "t": "A young man on a hill calls with his hands round his mouth, a friend far below turns round. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-1",
+"s": [
+900,
+1500
+],
+"vi": "Giao thừa",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "Steaming dumplings, a big fish dish and bowls on a round table. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-2",
+"s": [
+900,
+1500
+],
+"vi": "Rằm tháng Giêng",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "Round lanterns with tassels hang in a row, a child looks up at them. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-3",
+"s": [
+900,
+1500
+],
+"vi": "Tết Đoan ngọ",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "A dragon boat with rowers races over waves. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-4",
+"s": [
+900,
+1500
+],
+"vi": "Tết thiếu nhi",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "A small boy looks up at a huge friendly bear. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-5",
+"s": [
+900,
+1500
+],
+"vi": "Trung thu",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "A rabbit sits under a huge full moon beside a plate of mooncakes. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "side-6",
+"s": [
+900,
+1500
+],
+"vi": "Quốc khánh",
+"use": "Trang mở đầu, đèn kéo quân",
+"t": "Fireworks and stars above mountains and a tiled tower. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

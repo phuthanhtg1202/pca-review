@@ -252,13 +252,6 @@
   const U = window.PCA_UNIT;
   U.plusSay = (t) => `${t[0]}，加上${t[1]}，${t[2]}。`;
   U.extraSay = [...U.goods.map((r) => r[2]), ...U.push.flatMap((r) => [r[0], r[1]]), ...U.steps.map((r) => r[1] + r[2]), ...U.plus.map(U.plusSay), ...U.calm.map((r) => r[0]), "冷静购物者", "不冷静购物者", "你想买什么？", "太多了！冷静一点儿！", "您要什么茶？", "全场五折！", "真会做生意！", "买不买？", "合适才买！", "合适的才是最好的！"];
-  /* things on the counter, each 200 × 180 */
-  const K = "#2b1320", G = `stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
-  U.thing = (i) => `<svg viewBox="0 0 200 180" aria-hidden="true">${[
-    `<path d="M46 44h108v122H46z" fill="#0b7a4b" ${G}/><path d="M38 22h124v26H38z" fill="#ffe45c" ${G}/><path d="M46 84h108v50H46z" fill="#fff" ${G}/><path d="M78 118q4-26 34-28 4 26-34 28zM112 126q16-6 22-24" fill="#6fc28f" ${G}/>`,
-    `<path d="M34 74h132v92H34z" fill="#e0a25e" ${G}/><path d="M34 74L12 44h72l16 30zM166 74l22-30h-72l-16 30z" fill="#f2c48b" ${G}/><path d="M86 74h28v34H86z" fill="#ffe45c" ${G}/>`,
-    `<path d="M22 72l44-14q16 26 44 26l58 26q18 8 16 28H22z" fill="#fff" ${G}/><path d="M16 134h172q2 24-20 24H34q-18 0-18-24z" fill="#ffe45c" ${G}/><path d="M80 78l-14 18M100 84l-14 18M120 92l-14 18" fill="none" ${G}/><path d="M24 104q30 14 50 26" fill="none" stroke="#0b7a4b" stroke-width="9" stroke-linecap="round"/>`,
-    `<path d="M44 52h112v114H44z" fill="#7a5cff" ${G}/><path d="M44 52l18-32h76l18 32z" fill="#a48fff" ${G}/><path d="M82 96q0-20 20-20t20 18q0 14-18 18v8" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/><circle cx="104" cy="142" r="8" fill="#fff"/>`,
-    `<path d="M72 18l28 14 28-14 48 30-14 62-22-4v62H60v-62l-22 4-14-62z" fill="#ff7a3d" ${G}/><path d="M100 32v134M72 18l28 40 28-40" fill="none" ${G}/><path d="M72 118h14M114 118h14" fill="none" ${G}/>`,
-    `<path d="M34 18h46v82l26 26q10 26-20 26-14 0-28-14l-24-26z" fill="#ffe45c" ${G}/><path d="M112 18h46v82l26 26q6 26-20 26-14 0-28-14l-24-26z" fill="#ffe45c" ${G}/><path d="M34 40h46M112 40h46M34 60h46M112 60h46" stroke="#0b7a4b" stroke-width="10"/>`][i]}</svg>`;
+  /* six pictures on the counter */
+  U.thing = (i) => `<img src="assets/img/goods-${i + 1}.webp" alt="">`;
 })();

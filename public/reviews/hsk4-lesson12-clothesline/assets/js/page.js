@@ -1,11 +1,11 @@
 /* HSK 4B Lesson 12: a clothesline against the sky, one garment for every person at home. Tap one: it swings and tells about its owner */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const PEG = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="t" d="M2 13q18 8 36 0" fill="none"/><path class="o" d="M13 4h6v32l-7-3zM21 4h6l1 29-7 3z"/></svg>';
+  const PEG = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const line = (box) => { const gs = [...box.querySelectorAll("[data-k]")], s = $(".cl-s", box), tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };
     gs.forEach((b, i) => { b.onclick = () => { gs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); const r = U.line6[i]; tell(r[1], r[2]); K.say(r[1]); }; });
     tell("这是谁的衣服？", "Đây là quần áo của ai? Chạm vào một món trên dây."); };
-  const rope = `<div class="cl-l" role="group" aria-label="Sáu món đồ trên dây phơi"><svg class="rope" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8Q500 78 1000 8" vector-effect="non-scaling-stroke"/></svg>${U.line6.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false">${U.garment(i)}<span>${zh(r[0])}</span></button>`).join("")}</div>`, say = `<div class="cl-s" aria-live="polite"></div>`;
+  const rope = `<div class="cl-l" role="group" aria-label="Sáu món đồ trên dây phơi"><i class="rope"></i>${U.line6.map((r, i) => `<button type="button" data-k="${i}" aria-pressed="false">${U.garment(i)}<span>${zh(r[0])}</span></button>`).join("")}</div>`, say = `<div class="cl-s" aria-live="polite"></div>`;
   return {
     names: {
       review: { time: "复习", zh: "复习", vi: "Ôn cả bài", head: ["", "Ôn cả bài", "Lật lại từ mới, rồi phơi đủ sáu chiếc cho cả nhà."] },

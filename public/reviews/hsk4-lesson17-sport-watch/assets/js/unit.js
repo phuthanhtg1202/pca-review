@@ -6,7 +6,7 @@
       id: "hsk4-lesson17-sport-watch", course: "HSK 4B", lesson: "Bài 17",
       title: "运动让我更健康", titlePy: "yùn dòng ràng wǒ gèng jiàn kāng", titleVi: "Vận động giúp tôi khoẻ hơn",
       hero: "坚持锻炼，身体越来越好！", line: "Sáu việc cho một ngày khoẻ. Làm xong việc nào, vòng sáng thêm một đoạn.",
-      about: "你走你的吧, 一A一B, 表扬 / 批评 + người + việc, 连……都……，……更……. Trang là một chiếc đồng hồ thể thao khổng lồ: chạm vào từng việc để khép kín vòng tròn. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "你走你的吧, 一A一B, 表扬 / 批评 + người + việc, 连……都……，……更……. Trang là một vòng tập luyện sáu đoạn: chạm vào từng việc để khép kín vòng tròn. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#c4f135", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: {"concept":"a giant sports watch on an electric lime page, its strap runs off the top and the bottom","navigation":"pills on a dark strap, the open one glows lime","signature":"each healthy act lights one part of the ring until the ring is closed","fonts":["Archivo","LXGW WenKai GB","Andika"],"palette":["#c4f135","#0f2a22","#ff3f81","#19b7c9","#ffffff"]},
@@ -247,15 +247,8 @@
     even: [["爷爷打乒乓球。", "连爷爷都打乒乓球，", "年轻人更喜欢打了。", "Ông còn chơi bóng bàn, người trẻ lại càng thích."], ["他没洗脸。", "他连脸都没洗，", "更没有时间吃早饭了。", "Mặt còn chưa rửa, nói gì ăn sáng."], ["受伤以后，他走不了路。", "他连走路都困难，", "跑步就更难了。", "Đi còn khó, chạy lại càng khó."]],
   };
   const U = window.PCA_UNIT;
-  /* the watch: n parts of the ring are lit, the icon in the middle is part i (null = heart) */
-  const ICON = [
-    '<path d="M-46 8c14-2 20-14 24-26 8 10 18 16 34 18 22 3 36 8 36 22v6h-94z" fill="#fff"/><path d="M-46 28h94" stroke="#ff3f81" stroke-width="9" stroke-linecap="round"/><path d="M-14-4l8-7M-2 2l7-8" stroke="#0f2a22" stroke-width="5" stroke-linecap="round"/>',
-    '<path d="M-26 0h52" stroke="#fff" stroke-width="12"/><path d="M-32-24v48M32-24v48" stroke="#c4f135" stroke-width="15" stroke-linecap="round"/><path d="M-48-13v26M48-13v26" stroke="#c4f135" stroke-width="11" stroke-linecap="round"/>',
-    '<g transform="rotate(-38)"><circle cy="-12" r="29" fill="#ff3f81"/><path d="M0 20v26" stroke="#ffcf9c" stroke-width="13" stroke-linecap="round"/><path d="M-22 8h44" stroke="#fff" stroke-width="6"/></g><circle cx="38" cy="26" r="10" fill="#fff"/>',
-    '<path d="M-28-26h56l-7 62h-42z" fill="#fff"/><path d="M-34-28h68" stroke="#19b7c9" stroke-width="10" stroke-linecap="round"/><path d="M-26-4h52l-3 20h-46z" fill="#19b7c9"/><path d="M10-34l12-22" stroke="#ff3f81" stroke-width="7" stroke-linecap="round"/>',
-    '<rect x="-42" y="-36" width="84" height="76" rx="16" fill="#fff"/><path d="M-22-6a22 22 0 0 1 44 0z" fill="#19b7c9"/><path d="M0-8l9-14" stroke="#0f2a22" stroke-width="6" stroke-linecap="round"/>',
-    '<circle cy="-34" r="13" fill="#fff"/><path d="M0-18v28M-36-22L0-10l36-12M0 10l-24 34M0 10l24 34" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'];
-  U.watch = (lit, i) => { const arc = (k) => { const p = (a) => { const r = (a - 90) * Math.PI / 180; return (200 + 148 * Math.cos(r)).toFixed(1) + " " + (200 + 148 * Math.sin(r)).toFixed(1); }; return `<path class="seg ${lit.includes(k) ? "is-lit" : ""}" d="M${p(k * 60 + 8)}A148 148 0 0 1 ${p(k * 60 + 52)}" fill="none" stroke-width="30" stroke-linecap="round"/>`; };
-    return `<svg class="watch" viewBox="0 0 400 400" aria-hidden="true"><rect x="385" y="168" width="22" height="64" rx="9" fill="#0f2a22"/><circle cx="200" cy="200" r="194" fill="#0f2a22"/><circle cx="200" cy="200" r="184" fill="#071812"/>${[0, 1, 2, 3, 4, 5].map(arc).join("")}<g transform="translate(200 200) scale(1.450)">${i == null ? '<path class="heart" d="M0 36C-30 14-42 0-42-15c0-14 10-23 21-23 9 0 16 5 21 13 5-8 12-13 21-13 11 0 21 9 21 23C42 0 30 14 0 36z" fill="#ff3f81"/>' : ICON[i]}</g></svg>`; };
+  /* a progress ring with six parts, list "lit" is done; the picture inside is part i (null = start) */
+  U.watch = (lit, i) => { const at = (a) => { const r = (a - 90) * Math.PI / 180; return (200 + 178 * Math.cos(r)).toFixed(1) + " " + (200 + 178 * Math.sin(r)).toFixed(1); };
+    return `<div class="watch"><svg viewBox="0 0 400 400" aria-hidden="true">${[0, 1, 2, 3, 4, 5].map((k) => `<path class="seg ${lit.includes(k) ? "is-lit" : ""}" d="M${at(k * 60 + 6)}A178 178 0 0 1 ${at(k * 60 + 54)}" fill="none" stroke-width="22" stroke-linecap="round"/>`).join("")}</svg><img src="assets/img/ring-${i == null ? 0 : i + 1}.webp" alt=""></div>`; };
   U.extraSay = [...U.ring.map((r) => r[1]), ...U.yours.flatMap((r) => [r[0], r[2]]), ...U.two.map((r) => r[1]), ...U.praise.flatMap((r) => [r[0], r[3]]), ...U.even.flatMap((r) => [r[0], r[1] + r[2]]), "今天你运动了吗？", "用不用我送你？", "太浪费时间了！", "进步真大！", "我们赢了！", "运动让我更健康！", "坚持锻炼，身体越来越好！"];
 })();

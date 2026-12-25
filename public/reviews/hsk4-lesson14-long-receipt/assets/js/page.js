@@ -1,7 +1,7 @@
 /* HSK 4B Lesson 14: a paper receipt on a pink counter. Tap a thing: the printer adds its line and the total goes up */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const SLIP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M8 3h24v34l-4-4-4 4-4-4-4 4-4-4-4 4z"/><path class="t" d="M13 12h14M13 19h14M13 26h8" fill="none"/></svg>';
+  const SLIP = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const till = (box) => { const bs = [...box.querySelectorAll("[data-k]")], list = $(".rl", box), sum = $(".rs", box), s = $(".rc-s", box), got = [];
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${zh(z)}</button><p>${esc(v)}</p>`; };
     const draw = (n) => { list.innerHTML = U.goods.map((_, i) => { const r = U.goods[got[i]]; return r ? `<li class="${i === got.length - 1 && n ? "is-new" : ""}">${zh(r[0])}<i></i><b>${r[1]}</b></li>` : "<li class=\"no\"><i></i></li>"; }).join(""); sum.innerHTML = `<span>Tổng cộng</span><b>¥${got.reduce((a, i) => a + U.goods[i][1], 0)}</b>`; $(".tear", box).hidden = !got.length; };
@@ -19,7 +19,7 @@ window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
     landing: () => `<div class="rc"><div class="rc-l">${goods}${say}</div>${slip(`<h1>${rich(M.title)}</h1><p class="ln">${esc(M.line)}</p>`)}<p class="row"><a class="${btn.m}" href="#lesson-1">Vào bài học</a><a class="${btn.line}" href="present.html">Trình chiếu trên lớp</a></p></div>`,
     start: (root) => till($(".rc", root)),
     nav: (p) => `<b lang="zh-CN">${p.zh}</b><span>${esc((lesson(p) || {}).app || p.vi)}</span>`,
-    head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p><i class="bar"></i></div></header>`,
+    head: ({ img, title, text }) => `<header class="l-head"><img src="${img}" alt=""><div class="l-t"><h2>${esc(title)}</h2><p>${rich(text)}</p></div></header>`,
     order: { 1: ["words", "talk", "till", "grammar", "strokes", "practice"], 2: ["talk", "words", "grammar", "strokes", "practice"], 3: ["words", "talk", "grammar", "strokes", "practice"], 4: ["talk", "words", "grammar", "fill", "look", "pair", "strokes", "practice"] },
     parts: { till: () => `<section class="field" data-part="till"><div class="rc is-in"><div class="rc-l">${goods}${say}</div>${slip("")}</div></section>` },
     wire: { till: (s) => till($(".rc", s)) },

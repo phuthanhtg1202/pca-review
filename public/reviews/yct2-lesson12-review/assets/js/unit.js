@@ -9,7 +9,7 @@
       id: "yct2-lesson12-review", course: "YCT 2", lesson: "Bài 12", kit: "yct", digits: true,
       title: "复习", titlePy: "fùxí", titleVi: "Ôn cả sách YCT 2", hero: "我们复习吧！", heroPy: "wǒ men fù xí ba",
       line: "Nghe từ, chạm đúng hình. Ba hình thẳng hàng là thắng!",
-      about: "Ôn cả sách qua lễ hội cuối khóa: bảng bingo chín hình của sách, điền sáu từ 真, 了, 比, 不, 没有, hỏi đáp theo tranh, bài đọc chú mèo Tiểu Hoàng tìm tranh sai, vòng ôn 11 bài đã học và giấy khen in được.",
+      about: "Ôn cả sách qua lễ hội cuối khóa: bảng bingo chín hình của sách, điền năm từ 真, 了, 比, 不, 没有, hỏi đáp theo tranh, bài đọc chú mèo Tiểu Hoàng tìm tranh sai, vòng ôn 11 bài đã học và giấy khen in được.",
       theme: "#b3261e", navLabel: "Cờ lễ hội", startLabel: "Vào lễ hội", home: "../../index.html",
     },
     design: { concept: "the fair at the end of the book", navigation: "a string of party flags", signature: "a bingo board with the nine pictures of the book", fonts: ["Shantell Sans", "LXGW WenKai GB", "Andika"], palette: ["#b3261e", "#4d0f1c", "#fff4e4", "#ffc93c", "#1b7f79"] },

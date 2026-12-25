@@ -6,7 +6,7 @@
       id: "hsk4-lesson18-tech-printer", course: "HSK 4B", lesson: "Bài 18",
       title: "科技改变生活", titlePy: "kē jì gǎi biàn shēng huó", titleVi: "Công nghệ thay đổi cuộc sống",
       hero: "科技让生活更方便！", line: "Chọn một món. Máy in 3D sẽ in ra từng lớp.",
-      about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, đầu in chạy và món đồ hiện dần từ dưới lên. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
+      about: "一大碗, 让 / 叫 (bị), 到底, 然而. Trang là một chiếc máy in 3D: chọn một công nghệ, hình món đồ hiện dần từ dưới lên. Có âm thanh, viết chữ, trò chơi và bản trình chiếu.",
       theme: "#10b9ad", navLabel: "Các phần của bài", startLabel: "Bắt đầu buổi học",
     },
     design: {"concept":"a room-high 3D printer on a turquoise wall with coral filament","navigation":"tabs on a white shelf, the open one is printed in coral layers","signature":"pick a technology and the nozzle prints it layer by layer","fonts":["Varela Round","LXGW WenKai GB","Andika"],"palette":["#10b9ad","#06282f","#ff5e4d","#e6faf7","#ffffff"]},
@@ -248,17 +248,7 @@
     talk: [["以前买东西要出门。", "Trước đây mua đồ phải ra ngoài."], ["现在在网上就能买。", "Giờ mua trên mạng được."], ["以前看医生要等很久。", "Trước đây khám bệnh phải đợi lâu."], ["现在可以先预约。", "Giờ có thể hẹn trước."]],
   };
   const U = window.PCA_UNIT;
-  /* the things the printer makes; every one stands on y = 0, 260 wide at most */
-  const c = "#ff5e4d", d = "#06282f", w = "#ffffff", y = "#ffd166", st = `stroke="${d}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"`;
-  const qr = () => { const on = "1110101111000100010011101110101010100111010111011001001110111"; let o = ""; for (let i = 0; i < 49; i++) if (on[i] === "1") o += `<rect x="${-77 + (i % 7) * 22}" y="${-187 + Math.floor(i / 7) * 22}" width="22" height="22" fill="${d}"/>`; return o; };
-  U.things = [
-    `<g fill="none" ${st}><circle cx="-78" cy="-50" r="46"/><circle cx="82" cy="-50" r="46"/><path d="M-78-50l32-74h84l-42 74zM-46-124L-4-50" stroke="${c}" stroke-width="13"/><path d="M82-50L48-150h26M-50-132l-8-20m-20 0h38"/></g><circle cx="-4" cy="-50" r="12" fill="${d}"/>`,
-    `<rect x="-100" y="-210" width="200" height="200" rx="18" fill="${w}" ${st}/>${qr()}<path d="M-60-8h120" ${st}/>`,
-    `<rect x="-66" y="-246" width="132" height="244" rx="22" fill="${d}"/><rect x="-54" y="-222" width="108" height="194" rx="8" fill="${y}"/><path d="M-22-160l52 32-52 32z" fill="${c}" ${st}/><path d="M-40-50h80" stroke="${w}" stroke-width="9" stroke-linecap="round"/>`,
-    `<g ${st}><path d="M-120-92l-6-66 40-12M120-92l6-66-40-12" fill="none"/><rect x="-124" y="-104" width="104" height="80" rx="28" fill="${c}"/><rect x="20" y="-104" width="104" height="80" rx="28" fill="${c}"/><path d="M-20-76q20-18 40 0" fill="none"/></g><path d="M-98-76l26 26M46-76l26 26" stroke="${w}" stroke-width="9" stroke-linecap="round"/><path d="M-124-6h248" stroke="${d}" stroke-width="7" stroke-linecap="round"/>`,
-    `<path d="M-104-150L0-190l104 40v116L0 0l-104-34z" fill="${y}" ${st}/><path d="M-104-150L0-114l104-36M0-114V0" fill="none" ${st}/><path d="M-54-170L52-132v44" fill="none" stroke="${c}" stroke-width="16"/>`,
-    `<g ${st}><path d="M74-24c54 2 54-66 22-84" fill="none"/><path d="M-70-6c-12-84 20-116 70-116s82 32 70 116z" fill="${w}"/><path d="M-62-196l8-54 36 26h36l36-26 8 54c4 46-24 74-62 74s-66-28-62-74z" fill="${w}"/></g><path d="M-62-196l8-54 36 26z" fill="${c}" ${st}/><circle cx="-24" cy="-178" r="7" fill="${d}"/><circle cx="24" cy="-178" r="7" fill="${d}"/><path d="M-10-158q10 10 20 0" fill="none" ${st}/><path d="M-46-116h92" stroke="${c}" stroke-width="14" stroke-linecap="round"/>`];
-  /* the printer: frame, spool, rail and nozzle, thing i on the plate (null = empty plate) */
-  U.printer = (i) => `<svg class="prn" viewBox="0 0 560 520" aria-hidden="true"><path d="M70 470V40h420v430" fill="none" stroke="#06282f" stroke-width="22" stroke-linejoin="round"/><rect x="30" y="462" width="500" height="42" rx="12" fill="#06282f"/><rect x="120" y="440" width="320" height="16" rx="6" fill="#ffffff"/><g class="spool"><circle cx="490" cy="70" r="46" fill="#ff5e4d"/><circle cx="490" cy="70" r="17" fill="#06282f"/><path d="M490 24v18M490 98v18M444 70h18M518 70h18" stroke="#06282f" stroke-width="6"/></g>${i == null ? "" : `<g transform="translate(280 438)"><g class="thing">${U.things[i]}</g></g>`}<g class="rail"><path d="M80 0h400" stroke="#06282f" stroke-width="12"/><g class="nozzle"><rect x="246" y="-26" width="68" height="46" rx="10" fill="#ffffff" stroke="#06282f" stroke-width="8"/><path d="M262 20h36l-12 24h-12z" fill="#ff5e4d" stroke="#06282f" stroke-width="7" stroke-linejoin="round"/></g></g></svg>`;
+  /* the printer: picture 0 is the empty machine, picture i + 1 the same machine with thing i, uncovered from the bottom up */
+  U.printer = (i) => `<div class="prn"><img src="assets/img/print-0.webp" alt="">${i == null ? "" : `<img class="thing" src="assets/img/print-${i + 1}.webp" alt="">`}</div>`;
   U.extraSay = [...U.print.map((r) => r[1]), ...U.size.flatMap((r) => [r[0], r[1]]), ...U.passive.flatMap((r) => [r[0], r[1]]), ...U.ask.flatMap((r) => [r[0], r[1]]), ...U.but.flatMap((r) => [r[0].replace("，……", "，"), r[1], r[2]]), ...U.talk.map((r) => r[0]), "你想打印什么？", "你们猜！", "快来点赞！", "到底怎么用？", "方便多了！", "科技改变生活！", "科技让生活更方便！"];
 })();

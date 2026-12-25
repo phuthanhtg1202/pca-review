@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 15: 我去应聘了
 
-46 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+53 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -372,4 +372,60 @@ Tóc dài quá. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young man with hair over his eyes looks into a shop window. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-0.webp` (1000 × 1600)
+
+Trước khi chuẩn bị. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) the evening before an interview: messy hair, wrinkled orange T-shirt, worried look. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-1.webp` (1000 × 1600)
+
+Lau gương. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in an orange T-shirt wipes the mirror glass with a cloth, one clear shining patch. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-2.webp` (1000 × 1600)
+
+Cắt tóc. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) touches freshly cut neat hair and looks pleased. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-3.webp` (1000 × 1600)
+
+Thử đồ. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) tries on a navy suit jacket with a red tie and pulls the sleeve straight. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-4.webp` (1000 × 1600)
+
+Lau giày. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit bends down and polishes a brown leather shoe. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-5.webp` (1000 × 1600)
+
+Xem hồ sơ. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit reads a sheet of blank paper from a folder. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `job-6.webp` (1000 × 1600)
+
+Tập tự giới thiệu. Dùng cho: Trang mở đầu, tấm gương.
+
+```text
+Li Wen (a Chinese man about 21, short black hair with a side fringe, blue denim jacket over a white T-shirt, black headphones around his neck) in a navy suit speaks to the mirror with an open hand and a confident smile. Seen as a reflection in a tall mirror, waist up or full body, face in the upper middle, plain pale blue room behind. Clean editorial illustration with crisp ink lines and flat colour, cobalt #2746d8, deep navy #101a4d, pale blue #eaf0ff and one orange accent #ff8a3d, long soft window light, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

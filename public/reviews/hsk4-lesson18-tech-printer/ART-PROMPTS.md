@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 18: 科技改变生活
 
-48 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+55 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -388,4 +388,60 @@ A woman signs a paper at a bank counter, the clerk helps. Friendly soft 3D-print
 
 ```text
 A man pushes a trolley towards a bright doorway of a shop. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-0.webp` (1080 × 1000)
+
+Máy in chưa có gì. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+An open-frame desktop 3D printer with a dark frame, a white nozzle and a coral spool, the plate is empty, front view, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-1.webp` (1080 × 1000)
+
+Xe đạp chung. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A small coral bicycle stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-2.webp` (1080 × 1000)
+
+Mã QR. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A white square tile with a raised pattern of small dark random squares stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-3.webp` (1080 × 1000)
+
+Phim ngắn. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A dark toy smartphone with a big coral play triangle on a yellow screen stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-4.webp` (1080 × 1000)
+
+Kính AI. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A pair of thick coral smart glasses stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-5.webp` (1080 × 1000)
+
+Bưu kiện. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A yellow parcel box with coral tape stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `print-6.webp` (1080 × 1000)
+
+Mèo con. Dùng cho: Trang mở đầu, máy in 3D.
+
+```text
+A white toy cat with one coral ear and a coral collar stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background. Friendly soft 3D-print look with rounded toy-like shapes and fine layer lines, turquoise #10b9ad, coral #ff5e4d, warm yellow #ffd166, ink #06282f and white, natural skin tones, clean studio light. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

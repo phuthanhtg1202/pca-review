@@ -498,5 +498,75 @@ window.PCA_ART = [
 "vi": "Cố lên",
 "use": "Nhìn hình nói câu",
 "t": "A coach claps beside a tired man who does one more push-up. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-0",
+"s": [
+1000,
+1000
+],
+"vi": "Sẵn sàng tập",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) in sports clothes ties a shoelace and looks up with a grin. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-1",
+"s": [
+1000,
+1000
+],
+"vi": "Sân vận động",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) runs on a red track in light rain. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-2",
+"s": [
+1000,
+1000
+],
+"vi": "Phòng tập",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) lifts dumbbells, a coach claps. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-3",
+"s": [
+1000,
+1000
+],
+"vi": "Bóng bàn",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "Two friends play a fast table tennis rally. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-4",
+"s": [
+1000,
+1000
+],
+"vi": "Sữa chua",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "A young woman in sportswear holds a glass of yoghurt with berries. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-5",
+"s": [
+1000,
+1000
+],
+"vi": "Cân nặng",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) stands on a scale and cheers, the dial is blank. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "ring-6",
+"s": [
+1000,
+1000
+],
+"vi": "Động tác",
+"use": "Trang mở đầu, vòng tập luyện",
+"t": "A coach gently corrects the arm position of a person in a yoga pose. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

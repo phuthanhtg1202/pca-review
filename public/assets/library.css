@@ -12,7 +12,7 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 .staff { stroke: var(--blush-d); stroke-width: 1; } .toneline { display: block; max-width: 100%; overflow: visible; }
 
 .top { background: var(--red); color: #fff; padding: 56px 0 26px; } .top h1 { font-size: clamp(2.4rem, 6.4vw, 4.8rem); } .top p { font-size: clamp(1.1rem, 2vw, 1.35rem); max-width: 56ch; margin-top: 14px; }
-.books { display: flex; gap: 12px; margin-top: 26px; } .books a { min-height: 56px; display: grid; place-items: center; padding: 0 26px; border-radius: 14px; border: 2px solid #fff; color: #fff; text-decoration: none; font: 400 1.35rem/1 var(--display); } .books a:hover { background: var(--red-d); } .books [aria-current] { background: var(--yellow); border-color: var(--yellow); color: var(--ink); } .books [aria-current]:hover { background: var(--yellow); } .books a:focus-visible { outline-color: #fff; }
+.books { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; } .books a { min-height: 56px; display: grid; place-items: center; padding: 0 26px; border-radius: 14px; border: 2px solid #fff; color: #fff; text-decoration: none; font: 400 1.35rem/1 var(--display); } .books a:hover { background: var(--red-d); } .books [aria-current] { background: var(--yellow); border-color: var(--yellow); color: var(--ink); } .books [aria-current]:hover { background: var(--yellow); } .books a:focus-visible { outline-color: #fff; }
 .is-hsk2 { --red: #c2410c; --red-d: #9a3209; --wine: #4a1c06; --ink: #2a150a; --blush: #fdeadb; --blush-d: #f5cfb2; }
 .is-yct1 { --red: #13806f; --red-d: #0d6357; --wine: #0b3a33; --ink: #10292a; --blush: #e2f3ef; --blush-d: #bde2da; }
 /* the bottom edge of the red is the pitch of the lesson title below it */
@@ -36,3 +36,4 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 .is-hsk3 { --red: #1d5fa8; --red-d: #144680; --wine: #0c2748; --ink: #0c1c33; --blush: #e2eefb; --blush-d: #bcd6f2; }
 .is-hsk4a { --red: #a8480f; --red-d: #7d3308; --wine: #3a1a08; --ink: #2b1408; --blush: #fdeee0; --blush-d: #f3cfae; }
 .is-hsk4b { --red: #6d1f56; --red-d: #4a123a; --wine: #2a0a22; --ink: #2a0a22; --blush: #f9e8f1; --blush-d: #e9c5da; }
+.is-yct2 { --red: #243b8f; --red-d: #1a2b6d; --wine: #101a45; --ink: #121a38; --blush: #e8ecfb; --blush-d: #c6d0f3; }

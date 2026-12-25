@@ -1,7 +1,7 @@
-/* HSK 4B Lesson 18: a room-high 3D printer. Pick a technology on the panel and the nozzle prints it layer by layer */
+/* HSK 4B Lesson 18: a room-high 3D printer. Pick a technology on the panel and its picture comes up layer by layer */
 window.PCA_PAGE = ({ K, U, esc, rich, zh, btn, $ }) => {
   const M = U.meta, lesson = (p) => U.lessons.find((l) => `lesson-${l.id}` === p.id);
-  const CUBE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M20 3l15 8v18l-15 8-15-8V11z"/><path class="t" d="M5 17l15 8 15-8M5 23l15 8 15-8" fill="none"/></svg>';
+  const CUBE = '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>';
   const lab = (box) => { const bs = [...box.querySelectorAll("[data-k]")], s = $(".pr-s", box), m = $(".pr-m", box);
     const tell = (z, v) => { s.innerHTML = `<button type="button" data-say="${esc(z)}">${rich(z)}</button><p>${esc(v)}</p>`; };
     bs.forEach((b, i) => { b.onclick = () => { m.innerHTML = U.printer(i); bs.forEach((x, k) => x.setAttribute("aria-pressed", k === i)); tell(U.print[i][1], U.print[i][2]); K.say(U.print[i][1]); }; });

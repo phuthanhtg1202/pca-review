@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 14: 合适才买
 
-50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+56 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -404,4 +404,52 @@ Gói quà. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A mother puts a small toy train into a blank gift box. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-1.webp` (1000 × 900)
+
+Trà. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+A green tea tin with a lemon yellow lid, a few tea leaves beside it. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-2.webp` (1000 × 900)
+
+Hộp quà. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+An open cardboard gift box. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-3.webp` (1000 × 900)
+
+Giày thể thao. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+A white and yellow running shoe, side view. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-4.webp` (1000 × 900)
+
+Hộp mù. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+A small purple mystery toy box with a closed lid and a sparkle. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-5.webp` (1000 × 900)
+
+Áo khoác. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+An orange zip jacket, front view. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `goods-6.webp` (1000 × 900)
+
+Tất. Dùng cho: Trang mở đầu, quầy hàng.
+
+```text
+A pair of yellow socks with green stripes. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

@@ -487,6 +487,76 @@
    "vi": "Đẩy xe ra",
    "use": "Nhìn hình nói câu",
    "p": "A man pushes a trolley towards a bright doorway of a shop."
+  },
+  {
+   "n": "print-0",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Máy in chưa có gì",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "An open-frame desktop 3D printer with a dark frame, a white nozzle and a coral spool, the plate is empty, front view, plain turquoise background."
+  },
+  {
+   "n": "print-1",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Xe đạp chung",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A small coral bicycle stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
+  },
+  {
+   "n": "print-2",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Mã QR",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A white square tile with a raised pattern of small dark random squares stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
+  },
+  {
+   "n": "print-3",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Phim ngắn",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A dark toy smartphone with a big coral play triangle on a yellow screen stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
+  },
+  {
+   "n": "print-4",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Kính AI",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A pair of thick coral smart glasses stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
+  },
+  {
+   "n": "print-5",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Bưu kiện",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A yellow parcel box with coral tape stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
+  },
+  {
+   "n": "print-6",
+   "s": [
+    1080,
+    1000
+   ],
+   "vi": "Mèo con",
+   "use": "Trang mở đầu, máy in 3D",
+   "p": "A white toy cat with one coral ear and a coral collar stands finished on the plate of the same open-frame 3D printer as in print-0, same camera, same coral spool, plain turquoise background."
   }
  ]
 }

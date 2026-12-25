@@ -6,7 +6,7 @@
    复习    a quick look, situations, can-do */
 PcaPresent.start({
   coverArt: () => '<i class="slip" aria-hidden="true"></i>', me: "anni", endImage: "assets/img/hero.webp", endSay: "合适的才是最好的！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M8 3h24v34l-4-4-4 4-4-4-4 4-4-4-4 4z"/><path class="t" d="M13 12h14M13 19h14M13 26h8" fill="none"/></svg>',
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "您要什么茶？", title: "Rốt cuộc nên mua trà nào?", say: "您要什么茶？" }, 2: { zh: "全场五折！", title: "Giày giảm giá một nửa", say: "全场五折！" }, 3: { zh: "真会做生意！", title: "Cửa tiệm của Từ Tiền", say: "真会做生意！" }, 4: { zh: "买不买？", title: "Bạn mua sắm có tỉnh táo?", say: "买不买？" }, big: { zh: "合适才买！", title: "Ôn cả bài", sub: "Ôn cả bài 14", say: "合适才买！" } },
   plan: { 1: [["究竟买哪种？", "Rốt cuộc mua loại nào?"], ["首先……，然后……", "Trước hết …, sau đó …"], ["东西好，加上便宜", "đồ tốt, cộng thêm rẻ"], ["对于这个建议，……", "Với đề nghị này, …"]] },
   warm: { 1: [["assets/img/w-hezi.webp", "盒子", "hộp"], ["assets/img/w-chaye.webp", "茶叶", "trà"], ["assets/img/w-jiangjia.webp", "降价", "hạ giá"], ["assets/img/w-waitao.webp", "外套", "áo khoác"], ["assets/img/w-zhuang.webp", "装", "đựng, xếp vào"], ["assets/img/w-baoqian.webp", "抱歉", "xin lỗi"]] },

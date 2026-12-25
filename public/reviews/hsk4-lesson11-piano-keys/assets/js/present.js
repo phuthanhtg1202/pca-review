@@ -5,8 +5,8 @@
    课文 4  the board, the reading, 就是说, blanks, pictures, good and bad of the net, a talk in pairs
    复习    a quick look, situations, can-do */
 PcaPresent.start({
-  coverArt: () => '<i class="keys" aria-hidden="true"></i>', me: "liwen", endImage: "assets/img/hero.webp", endSay: "活到老学到老！",
-  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" d="M14 6l21-4v7l-17 3.500v18.500a7 6 0 1 1-4-5.400z"/><path class="t" d="M31 9v15" fill="none"/><ellipse class="o" cx="27" cy="27" rx="7" ry="6"/></svg>',
+  coverArt: () => "", me: "liwen", endImage: "assets/img/hero.webp", endSay: "活到老学到老！",
+  badge: '<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>',
   covers: { 1: { zh: "真丰富啊！", title: "Dạo công viên", say: "真丰富啊！" }, 2: { zh: "线上还是线下？", title: "Lớp học số", say: "线上还是线下？" }, 3: { zh: "真棒！", title: "Nhật ký ngày thứ bảy", say: "真棒！" }, 4: { zh: "活到老学到老！", title: "Học để sống có ý nghĩa", say: "活到老学到老！" }, big: { zh: "重新当一回学生！", title: "Ôn cả bài", sub: "Ôn cả bài 11", say: "重新当一回学生！" } },
   plan: { 1: [["即使下雨，也……", "Dù mưa cũng …"], ["就是再忙，也……", "Bận mấy cũng …"], ["不是……，而是……", "Không phải … mà là …"], ["就是说", "Tức là"]] },
   warm: { 1: [["assets/img/w-ziliao.webp", "资料", "tài liệu"], ["assets/img/w-jiazhang.webp", "家长", "phụ huynh"], ["assets/img/w-fenshu.webp", "分数", "điểm số"], ["assets/img/w-wangye.webp", "网页", "trang web"], ["assets/img/w-gangqin.webp", "钢琴", "đàn piano"], ["assets/img/w-zixue.webp", "自学", "tự học"]] },

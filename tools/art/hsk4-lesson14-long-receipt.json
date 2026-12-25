@@ -507,6 +507,66 @@
    "vi": "Gói quà",
    "use": "Nhìn hình nói câu",
    "p": "A mother puts a small toy train into a blank gift box."
+  },
+  {
+   "n": "goods-1",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Trà",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "A green tea tin with a lemon yellow lid, a few tea leaves beside it. One object only, centred, plain candy pink background."
+  },
+  {
+   "n": "goods-2",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Hộp quà",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "An open cardboard gift box. One object only, centred, plain candy pink background."
+  },
+  {
+   "n": "goods-3",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Giày thể thao",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "A white and yellow running shoe, side view. One object only, centred, plain candy pink background."
+  },
+  {
+   "n": "goods-4",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Hộp mù",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "A small purple mystery toy box with a closed lid and a sparkle. One object only, centred, plain candy pink background."
+  },
+  {
+   "n": "goods-5",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Áo khoác",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "An orange zip jacket, front view. One object only, centred, plain candy pink background."
+  },
+  {
+   "n": "goods-6",
+   "s": [
+    1000,
+    900
+   ],
+   "vi": "Tất",
+   "use": "Trang mở đầu, quầy hàng",
+   "p": "A pair of yellow socks with green stripes. One object only, centred, plain candy pink background."
   }
  ]
 }
