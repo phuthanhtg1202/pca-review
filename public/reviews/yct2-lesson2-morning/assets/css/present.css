@@ -1,0 +1,3 @@
+/* the title rises like a sun: a round card in the middle */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 7% 0; margin: 0 auto; width: 60vw; padding: 2.4vh 4vw 3.4vh; border-radius: 6vh; background: #fff; color: var(--ink); flex-direction: column; align-items: center; text-align: center; gap: .6vh; } .cv h2 { color: var(--main); font-size: calc(4.8 * var(--u)); } .cv rt, .cv .vi { color: var(--soft); } .is-long .cv-zh { font-size: calc(9.6 * var(--u)); } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } h2 { font-weight: 700; } .s-w .sun-sky { height: 15.5em; } .s-w .sun input { height: 5vh; } .s-w .tb2 th img { height: 3em; }

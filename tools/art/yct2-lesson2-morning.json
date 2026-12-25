@@ -1,0 +1,445 @@
+{
+ "unit": "yct2-lesson2-morning",
+ "title": "YCT 2, Bài 2: 你早上几点起床？",
+ "paper": "#ddd6fb",
+ "ink": "#1f1850",
+ "style": "Bright children's picture-book illustration that moves from a rosy sunrise to a starry night, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by night violet #4a3aa7 and #1f1850, sun yellow #ffc247, sunrise coral #ef6f53 and soft lilac #f0edff, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Trang mở đầu của bài này không có ảnh nền, chỉ có bầu trời đổi màu; hero.webp dùng cho màn hình trình chiếu và thư viện.",
+  "Các ảnh d-… và w-qichuang, w-shuijiao cho thấy cùng một bạn Tinh Tinh ở các giờ khác nhau trong ngày.",
+  "Kim đồng hồ ở test-1a, 1b, 1c và test-d phải chỉ đúng 6, 9, 12 và 10 giờ: đáp án dựa vào đó."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phòng ngủ của Tinh Tinh, một bên cửa sổ là mặt trời mọc, một bên là trăng sao",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A child's bedroom with one huge window split softly between a rosy sunrise on the left and a starry night with a moon on the right. {XINGXING} sits up in a bed in the middle and stretches; {YUEYUE} waves from the garden outside. Faces in the centre and the upper half; the bottom third is only blanket and floor."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh đi học buổi sáng, trong bong bóng nghĩ là Tinh Tinh ngủ đến trưa",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YUEYUE} and {XINGXING} walk to school on a sunny morning street with schoolbags. She asks something; a thought bubble over {XINGXING} shows it fast asleep with the sun high in the sky. The bottom third is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh nằm trên giường nhìn bể cá, mẹ đứng cạnh",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "At night in a bedroom {YCTMING} in pyjamas lies on his tummy on the bed, chin in hands, watching a small fish in a round bowl; {YCTMAMA} sits on the edge of the bed and smiles. The bottom third is only blanket."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn dán thời gian biểu lên tường lớp",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{YUEYUE}, {YCTDAVID} and {XINGXING} pin colourful timetables made of small drawings to a classroom wall; the drawings show a bed, a school, a bowl of rice and a moon. The bottom third is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Sóc con đứng giữa rừng tuyết gọi bạn",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A small red squirrel with a scarf stands in a snowy forest and calls out with paws around its mouth; behind the trees are a bear cave and a frozen pond. The bottom third is only snow."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt làm bài bên cửa sổ có nắng sớm",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} sits at a desk by a sunny window with a blank worksheet and an alarm clock without numbers. The bottom third is only desk."
+  },
+  {
+   "n": "w-zaoshang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời mọc trên mái nhà",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Sunrise over the rooftops of a small town, a rooster on a fence, fresh morning light."
+  },
+  {
+   "n": "w-qichuang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh vươn vai trên giường buổi sáng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{XINGXING} in striped pyjamas sits up in bed and stretches both arms, morning sun through the window."
+  },
+  {
+   "n": "w-dao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Năm viên đá bước từ bên này sang bên kia suối, một bạn đi từ viên đầu đến viên cuối",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Five stepping stones across a stream; {YCTDAVID} starts at the first stone and a dotted path leads to the last one."
+  },
+  {
+   "n": "w-ne",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nói xong rồi chỉ tay hỏi bạn kia",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} points to herself, then opens her hand towards {YCTMING} to ask him the same question; he thinks."
+  },
+  {
+   "n": "w-wanshang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phố nhỏ buổi tối có trăng và đèn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "The same small town in the evening with a moon, stars and glowing windows."
+  },
+  {
+   "n": "w-shuijiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh ngủ ngon",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{XINGXING} sleeps peacefully under a blanket, the tips of its antennae glow softly, moon in the window."
+  },
+  {
+   "n": "w-yao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn khát, giơ tay muốn lấy cốc nước",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING}, hot and thirsty after playing, reaches out for a glass of water on a table."
+  },
+  {
+   "n": "w-taiyang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời tươi cười trên cao",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big warm smiling sun high above green hills."
+  },
+  {
+   "n": "w-yueliang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trăng khuyết trên cao",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A soft crescent moon with a sleepy smile high above a quiet lake."
+  },
+  {
+   "n": "w-dongtian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mùa đông, tuyết phủ ngôi nhà nhỏ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A cosy cottage in a snowy winter landscape, a snowman beside it."
+  },
+  {
+   "n": "d-school",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh đeo cặp vào cổng trường",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XINGXING} with a schoolbag walks through a school gate."
+  },
+  {
+   "n": "d-lunch",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh ăn cơm trưa",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XINGXING} eats a bowl of rice with chopsticks at a school lunch table, bright noon light."
+  },
+  {
+   "n": "d-water",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh uống nước ở sân bóng",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XINGXING} drinks a glass of water beside a playground in the afternoon."
+  },
+  {
+   "n": "d-dinner",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh ăn mì buổi tối",
+   "use": "Hình trong trò chơi của bài",
+   "p": "{XINGXING} slurps noodles at a kitchen table under an orange evening lamp."
+  },
+  {
+   "n": "song-sunmoon",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bên trái mặt trời gọi bé dậy, bên phải mặt trăng ru bé ngủ",
+   "use": "Bài hát",
+   "p": "A picture in two halves: on the left a sun with an alarm clock wakes a jumping child; on the right a moon in a nightcap sings the same child to sleep."
+  },
+  {
+   "n": "game-pass",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn ngồi hàng dài, thì thầm chuyền câu hỏi",
+   "use": "Trò chơi cả lớp",
+   "p": "Children sit in a long row in a classroom; each turns to the next one with an excited question."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sóc con xin mẹ ra ngoài chơi trong tuyết",
+   "use": "Truyện ngắn, hình 1",
+   "p": "Inside a warm tree hollow a small red squirrel with a scarf points at the snow outside; its mother in an apron nods."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sóc con đứng giữa rừng tuyết vắng gọi các bạn",
+   "use": "Truyện ngắn, hình 2",
+   "p": "The little squirrel stands alone in a snowy clearing and calls, looking around."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sóc con gọi trước hang gấu, gấu ngủ say",
+   "use": "Truyện ngắn, hình 3",
+   "p": "The little squirrel knocks at a cave; inside a big brown bear sleeps curled up under leaves."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sóc con nhìn xuống ao, ếch ngủ dưới bùn",
+   "use": "Truyện ngắn, hình 4",
+   "p": "The little squirrel looks down at a frozen pond; under the ice and mud a green frog sleeps."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ông dê râu dài kể cho sóc con nghe",
+   "use": "Truyện ngắn, hình 5",
+   "p": "A kind old goat with a long beard and glasses explains something to the little squirrel, pointing at a sleeping bear in a small thought bubble."
+  },
+  {
+   "n": "test-1a",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đồng hồ 6 giờ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A round wall clock with plain tick marks, hands showing exactly six o'clock."
+  },
+  {
+   "n": "test-1b",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đồng hồ 9 giờ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "The same round wall clock, hands showing exactly nine o'clock."
+  },
+  {
+   "n": "test-1c",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đồng hồ 12 giờ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "The same round wall clock, hands showing exactly twelve o'clock."
+  },
+  {
+   "n": "test-2a",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ba quả táo",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Three red apples on a plate."
+  },
+  {
+   "n": "test-2b",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Đĩa bánh bao",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Steamed buns on a bamboo plate."
+  },
+  {
+   "n": "test-2c",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bát cơm",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A bowl of white rice."
+  },
+  {
+   "n": "test-3a",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn trai nhìn ống nhòm",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy looks through binoculars."
+  },
+  {
+   "n": "test-3b",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn trai đeo cặp vẫy tay",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy with a backpack waves goodbye."
+  },
+  {
+   "n": "test-3c",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ba bạn gái giơ ngón cái",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Three girls give a thumbs up together."
+  },
+  {
+   "n": "test-4a",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bàn tay làm dấu OK",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A hand making the OK sign, plain background."
+  },
+  {
+   "n": "test-4b",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bàn tay chặn lại",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An open palm held up to say stop, plain background."
+  },
+  {
+   "n": "test-4c",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ngón tay cái giơ lên",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A thumbs-up hand, plain background."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái vươn vai trên giường",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl in pyjamas sits up in bed and stretches happily in the morning."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai xua tay trước quả táo",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A woman offers a red apple; a boy politely waves both hands to say no."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay giơ hai ngón",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A hand holding up two fingers, plain background."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một người cầm đồng hồ chỉ 10 giờ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A person holds a big round clock with plain tick marks whose hands show exactly ten o'clock."
+  }
+ ]
+}

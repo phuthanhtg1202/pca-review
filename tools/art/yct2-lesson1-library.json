@@ -1,0 +1,375 @@
+{
+ "unit": "yct2-lesson1-library",
+ "title": "YCT 2, Bài 1: 我可以坐这儿吗？",
+ "paper": "#d3dbf6",
+ "ink": "#111c4a",
+ "style": "Bright children's picture-book illustration of a cosy children's library at dusk, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by library blue #243b8f and night blue #111c4a, warm lamp yellow #ffb52e, ribbon red #c23b63 and wood brown, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ở hero.webp, nửa dưới bị chữ và sáu chiếc ghế che, nên đặt các bạn ở nửa trên. Ở các ảnh scene, một dải chữ che phần ba bên trái, nên đặt nhân vật ở giữa và bên phải.",
+  "p-empty, p-cat, p-bag, p-panda là cùng một chiếc ghế trong thư viện, chỉ khác thứ đang ở trên ghế.",
+  "story-1 đến story-4 kể truyện Lọ Lem: vẽ cùng một cô bé ở cả bốn ảnh."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Thư viện buổi tối, đèn vàng, Nguyệt Nguyệt đọc sách, Tinh Tinh ôm sách đi tìm chỗ ngồi",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A high children's library at dusk with tall bookshelves, a rolling ladder and warm hanging lamps. {YUEYUE} reads at a long wooden table; {XINGXING} walks in with a pile of picture books, looking for a seat; other children read quietly. All faces are in the upper half; the lower half is only table and floor, because text covers it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh chỉ vào chiếc ghế trống, Nguyệt Nguyệt mỉm cười mời ngồi",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "Library reading table with a green lamp. {XINGXING} holds a book and points politely at the empty chair beside {YUEYUE}; she smiles and opens her hand towards the chair. Both in the centre and right; the left third is only bookshelves."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn trai nói chuyện to, Nguyệt Nguyệt đặt ngón tay lên môi",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In the library {YCTMING} and {YCTDAVID} laugh and talk loudly over a comic book; {YUEYUE} at the next table turns round and puts one finger to her lips, friendly but serious. All in the centre and right; the left third is only bookshelves."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn tập nói cảm ơn và xin lỗi trên sân khấu nhỏ trong thư viện",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A tiny puppet stage in the library corner where {YUEYUE}, {YCTMING} and {XINGXING} act out being polite: one bows, one offers a book with both hands, one waves. In the centre and right; the left third is only a blue curtain."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cuốn truyện phát sáng mở ra, Lọ Lem và cỗ xe bí ngô bay lên",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "At night in the empty library a big fairy-tale book glows open on a table; a small Cinderella in a blue ball gown and a golden pumpkin coach rise out of its pages in sparkles. On the right half; the left third is only dark shelves."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh làm bài bên cây đèn bàn",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} and {XINGXING} sit side by side under a yellow desk lamp with blank worksheets and pencils, thinking hard. In the centre and right; the left third is only shelves."
+  },
+  {
+   "n": "w-keyi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô thủ thư giơ ngón cái, gật đầu cho phép",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A friendly librarian nods and gives a thumbs up to a child who is holding up a book to ask."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn ngồi xuống ghế",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} sits down on a wooden library chair."
+  },
+  {
+   "n": "w-qing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn mở tay mời khách ngồi",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} makes a polite inviting gesture with an open hand towards an empty chair."
+  },
+  {
+   "n": "w-bukeqi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhận sách, bạn kia xua tay cười",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{XINGXING} happily receives a book with both hands; {YUEYUE} smiles and waves her hand as if to say it is nothing."
+  },
+  {
+   "n": "w-buyao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay giơ ra ngăn lại",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} holds up one open palm to say stop, calm and friendly."
+  },
+  {
+   "n": "w-shuohua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nói chuyện, bong bóng lời nói trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} and {YCTDAVID} chat happily with empty speech bubbles above them."
+  },
+  {
+   "n": "w-duibuqi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn cúi đầu xin lỗi vì làm đổ chồng sách",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} bows his head to say sorry beside a pile of books he has just knocked over."
+  },
+  {
+   "n": "w-meiguanxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn kia cười, vỗ vai bạn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} smiles and pats {YCTMING} on the shoulder, the books are being picked up."
+  },
+  {
+   "n": "w-tiaowu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhỏ nhảy múa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl in a party dress and a boy in a bow tie dance together, holding hands."
+  },
+  {
+   "n": "p-empty",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "[sq] Ghế trống",
+   "use": "Trò chơi riêng của bài",
+   "p": "One empty red reading chair with a cushion in a library, seen from the front."
+  },
+  {
+   "n": "p-cat",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "[sq] Chú mèo ngủ trên ghế",
+   "use": "Trò chơi riêng của bài",
+   "p": "The same red reading chair with a fat orange cat asleep on the cushion."
+  },
+  {
+   "n": "p-bag",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "[sq] Cặp sách và áo khoác đặt trên ghế",
+   "use": "Trò chơi riêng của bài",
+   "p": "The same red reading chair with a schoolbag and a coat on it, clearly taken."
+  },
+  {
+   "n": "p-panda",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "[sq] Gấu trúc bông ngồi một bên ghế, còn chỗ trống",
+   "use": "Trò chơi riêng của bài",
+   "p": "A wide red reading bench with a toy panda reading a tiny book on one side and a free place beside it."
+  },
+  {
+   "n": "p-water",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cốc nước",
+   "use": "Trò chơi riêng của bài",
+   "p": "A clear glass of water on a table."
+  },
+  {
+   "n": "p-apple",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn cắn quả táo",
+   "use": "Trò chơi riêng của bài",
+   "p": "{YCTDAVID} bites into a red apple."
+  },
+  {
+   "n": "p-sleep",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn ngủ gục trên sách",
+   "use": "Trò chơi riêng của bài",
+   "p": "{XINGXING} sleeps with its head on an open book."
+  },
+  {
+   "n": "game-chairs",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn chạy quanh vòng ghế, thiếu một ghế",
+   "use": "Trò chơi cả lớp",
+   "p": "Children walk around a ring of chairs in a classroom while music plays; there is one chair fewer than children; one child looks for a seat and laughs."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn chào cô giáo ở cổng trường",
+   "use": "Hình đóng vai 1",
+   "p": "In the morning at a school gate {YUEYUE} and {YCTMING} wave to {YCTTEACHER}, who waves back."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn gái nhường ghế cho bà cụ trên xe buýt",
+   "use": "Hình đóng vai 2",
+   "p": "On a bus {YUEYUE} stands up and offers her seat to a smiling grandmother with a shopping bag."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quả bóng bay trúng đầu bạn trai",
+   "use": "Hình đóng vai 3",
+   "p": "In a park a soft ball bounces lightly off {YCTDAVID}'s head; {XINGXING} runs over with a worried, sorry face."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn vẫy tay bên xe buýt của trường",
+   "use": "Hình đóng vai 4",
+   "p": "{YUEYUE} waves from the step of a yellow school bus to {XINGXING} on the pavement."
+  },
+  {
+   "n": "song-family",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố mẹ, anh chị và em nhỏ cúi chào nhau",
+   "use": "Bài hát",
+   "p": "A family of five in a living room: {YCTBABA}, {YCTMAMA}, a big brother, {YCTJIEJIE} and a small child who bows to them and says thank you; everybody smiles."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lọ Lem xin đi dự tiệc, mẹ kế lắc đầu",
+   "use": "Truyện ngắn, hình 1",
+   "p": "Cinderella, a girl in a patched grey dress with a broom, points hopefully at a shining castle outside the window; her stepmother in a purple dress shakes her head with folded arms, comical, not scary."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bà tiên biến ra chiếc váy xanh",
+   "use": "Truyện ngắn, hình 2",
+   "p": "A kind grandmotherly fairy with a wand makes a sparkling blue ball gown appear; Cinderella claps her hands in wonder."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hoàng tử mời Lọ Lem nhảy",
+   "use": "Truyện ngắn, hình 3",
+   "p": "In a bright ballroom a young prince bows and holds out his hand to Cinderella in her blue gown."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lọ Lem chạy xuống bậc thang, rơi chiếc giày thủy tinh",
+   "use": "Truyện ngắn, hình 4",
+   "p": "Cinderella runs down the moonlit castle steps and loses one glass slipper; the prince at the top reaches out and calls."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái giằng nhau con gấu bông",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two small girls each pull one arm of the same teddy bear, both frowning."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ tặng quà cho con",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A mother gives a wrapped present to her small daughter, who smiles."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô đặt ngón tay lên môi",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman holds one finger to her lips asking for silence."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn cắn quả táo đỏ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Close-up of a child's mouth biting into a red apple."
+  }
+ ]
+}

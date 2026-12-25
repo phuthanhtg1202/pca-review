@@ -1,0 +1,365 @@
+{
+ "unit": "yct1-lesson5-age",
+ "title": "YCT 1, Bài 5: 我6岁。",
+ "paper": "#fde3cc",
+ "ink": "#431407",
+ "style": "Bright children's picture-book illustration of a home birthday party, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by warm orange #c2410c, candle yellow #ffc93c, party teal #0f8a7e and pink #e85d8a on cream #fff1e3, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ở hero.webp, thẻ chữ che góc dưới bên trái và chiếc bánh nằm bên phải, nên giữ các bạn ở giữa và nửa trên. Ở các ảnh scene, tiêu đề nằm ở góc dưới bên trái.",
+  "Số nến trên bánh ở test-3 phải đúng 5 cây, số dâu ở test-1 phải đúng 3 quả: đáp án của bài dựa vào đó.",
+  "Ảnh story-1 đến story-4 là bốn trang album của cùng một gia đình."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phòng khách treo bóng bay và cờ, Nguyệt Nguyệt, Tinh Tinh và các bạn đứng quanh bàn tiệc",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A bright living room decorated with balloons and paper flags for a birthday. {YUEYUE} wears a paper party crown and claps; {XINGXING} holds a wrapped present; {YCTDAVID} and {YCTMARY} cheer behind the table. Keep all faces in the centre and the upper half; the lower-left third is only carpet and the lower-right third is only tablecloth, because text and a cake cover them."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô giáo và Nguyệt Nguyệt ngồi uống trà bên bàn trải khăn ca rô, cô hỏi tuổi",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "A cosy sitting room with a full bookcase, a green armchair and a round table with a pink checked tablecloth, a teapot and two cups. {YCTTEACHER} leans forward and asks a question with a smile; {YUEYUE} holds up six fingers proudly. The lower-left third is only tablecloth and floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt giơ tấm ảnh chụp cùng anh trai, cô giáo ngạc nhiên",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "The same sitting room. {YUEYUE} holds up a big photo of herself beside her twin brother of the same height, with the same round face and short black hair; {YCTTEACHER} looks at the photo in happy surprise. The lower-left third is only tablecloth."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn cầm phiếu đi hỏi nhau trong lớp",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A sunny classroom. {YUEYUE}, {YCTDAVID}, {YCTMARY} and {XINGXING} walk around with clipboards and pencils, asking each other questions and laughing. The clipboards are blank. The lower-left third is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô giáo đưa ngón tay lên môi cười bí mật, các bạn vây quanh",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{YCTTEACHER} puts one finger to her lips with a playful secret smile; {YCTMARY} and {YCTDAVID} lean in, very curious, and one paper crown slips over an ear. Party flags behind them. The lower-left third is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn ngồi làm bài bên đĩa bánh kem đã ăn gần hết",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "After the party: {YUEYUE} and {XINGXING} sit at a table with blank worksheets and pencils beside plates with cake crumbs. Calm evening light, balloons on the ceiling. The lower-left third is only table."
+  },
+  {
+   "n": "land-cake",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc bánh kem to, mặt trên phẳng để cắm nến",
+   "use": "Trang mở đầu",
+   "p": "A round birthday cake with orange and pink icing and strawberries around the side, seen from the front, the flat top completely empty and near the upper edge of the picture, plain white background. No candles."
+  },
+  {
+   "n": "land-candle",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cây nến đang cháy",
+   "use": "Trang mở đầu",
+   "p": "One single slim striped birthday candle, upright, filling the whole height of the picture and exactly in the middle, with a small yellow flame, plain white background."
+  },
+  {
+   "n": "w-sui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh sinh nhật cắm sáu cây nến",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small birthday cake with exactly six lit candles on a table, a paper crown beside it."
+  },
+  {
+   "n": "w-jisui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô cúi xuống hỏi một bé trai đang xòe tay đếm",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A kind woman bends down to ask a small boy a question; he counts on his fingers, thinking."
+  },
+  {
+   "n": "w-yibai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một trăm viên bi xếp thành mười hàng, mỗi hàng mười viên",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One hundred colourful round beads in ten neat rows of ten on a wooden tray, seen from above."
+  },
+  {
+   "n": "w-duoda",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhỏ lễ phép hỏi một bác lớn tuổi",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} politely looks up and asks a tall smiling grown-up woman a question, a question shown only by her open hands."
+  },
+  {
+   "n": "w-ye",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn sinh đôi đứng cạnh nhau, mỗi bạn một bánh có sáu cây nến",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A twin boy and girl of the same height stand side by side, each holding a small cupcake cake with six candles; everything about them matches."
+  },
+  {
+   "n": "w-gege",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai khoác vai em gái",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE}'s twin brother (short black hair, blue striped T-shirt) puts an arm around her shoulder, both smiling."
+  },
+  {
+   "n": "w-jiejie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chị gái chải tóc cho em",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTJIEJIE} brushes her little sister's hair, both looking into a mirror."
+  },
+  {
+   "n": "w-didi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em trai một tuổi ngồi trên thảm",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A one-year-old baby boy in a green bib sits on a rug and laughs, holding a rattle."
+  },
+  {
+   "n": "w-meimei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em gái một tuổi ôm gấu bông",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A one-year-old baby girl in a pink hat hugs a teddy bear."
+  },
+  {
+   "n": "w-mimi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chiếc hộp khóa, hai bạn thì thầm",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two children whisper to each other over a small locked wooden box with a golden key."
+  },
+  {
+   "n": "w-xiangce",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cuốn album ảnh gia đình đang mở",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An open family photo album with a spiral spine on a table, the photos show small smiling family scenes."
+  },
+  {
+   "n": "p-baba",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố",
+   "use": "Trò chơi riêng của bài",
+   "p": "{YCTBABA} waves with a smile, plain cream background, waist up."
+  },
+  {
+   "n": "p-mama",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ",
+   "use": "Trò chơi riêng của bài",
+   "p": "{YCTMAMA} waves with a smile, plain cream background, waist up."
+  },
+  {
+   "n": "song-secret",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cô giáo giơ một ngón tay lên môi trên sân khấu nhỏ, hai bạn hát",
+   "use": "Bài hát",
+   "p": "On a tiny party stage {YCTMARY} and {YCTDAVID} sing into toy microphones and point at {YCTTEACHER}, who holds a finger to her lips and laughs."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang album: hai em bé sinh đôi trong xe đẩy",
+   "use": "Truyện ngắn, hình 1",
+   "p": "A photo-album picture with corner holders: twin babies in pink hats and green tops sit in a double pushchair under a blue checked blanket."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang album: David bảy tuổi đeo cặp đi học",
+   "use": "Truyện ngắn, hình 2",
+   "p": "A photo-album picture: {YCTDAVID} aged seven with a yellow schoolbag and a red book in front of a school door."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang album: đám cưới bố mẹ, bó hoa hồng đỏ",
+   "use": "Truyện ngắn, hình 3",
+   "p": "A photo-album picture: a happy bride and groom, David's parents, both with brown hair, holding red roses, balloons behind them."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trang album: ông bà đứng ở Vạn Lý Trường Thành",
+   "use": "Truyện ngắn, hình 4",
+   "p": "A photo-album picture: smiling grandparents with grey hair stand arm in arm on the Great Wall with green hills behind."
+  },
+  {
+   "n": "game-ball",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn đứng vòng tròn ném bóng",
+   "use": "Trò chơi cả lớp",
+   "p": "Children stand in a circle in a classroom; one throws a soft orange ball to another, who reaches out to catch it."
+  },
+  {
+   "n": "game-draw",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tờ giấy chia bốn ô vẽ bốn tuổi của một người",
+   "use": "Trò chơi cả lớp",
+   "p": "A child's sheet of paper folded in four with four crayon drawings of the same person: baby, child, grown-up and grandparent; crayons around it."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba quả dâu tây",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Exactly three red strawberries on a white table."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một anh học sinh đeo cặp",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A teenage boy with short black hair, a grey cardigan and a black backpack points to the side and smiles, light background."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh kem cắm năm cây nến",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A white cream cake with exactly five candles on a pink background."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gia đình bốn người",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A family of four, mother, father, son and daughter, sit close together on a sofa and smile."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái Trung Quốc chống tay lên bàn",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A Chinese girl of about eight with a black fringe rests her chin on her folded arms and smiles."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bốn cầu thủ bóng rổ trẻ khoác vai nhau",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Four young basketball players in red shirts stand arm in arm with a ball; the shirts are plain."
+  },
+  {
+   "n": "test-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố mẹ và con trai bên bánh sinh nhật",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy with short hair blows out the candles on a birthday cake while his mother and father lean in beside him."
+  }
+ ]
+}

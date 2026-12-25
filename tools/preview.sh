@@ -17,7 +17,7 @@ for u in R.iterdir():
     a=u/"art-prompts.html"; a.write_text(a.read_text().replace('<script src="assets/js/art-prompts.js">','<script src="assets/js/pics.js"></script>\n  <script src="assets/js/art-prompts.js">'))
     if not (j/"unit.js").exists(): continue
     s=(j/"unit.js").read_text(); s=s.replace("`assets/img/${n}.webp`","PCA_PIX[n]").replace("`../_cast/assets/img/face-${n}.webp`","PCA_FACES[n]"); s=re.sub(r'"\.\./_cast/assets/img/face-([\w-]+)\.webp"',r'PCA_FACES["\1"]',s)
-    tpl=r'`\.\./_cast/assets/img/face-\$\{([^}]+)\}\.webp`'; every=s+(j/"page.js").read_text()+(j/"present.js").read_text(); loose=bool(re.search(tpl,every)); s=re.sub(tpl,r'PCA_FACES[\1]',s)
+    tpl=r'`\.\./_cast/assets/img/face-\$\{([^}]+)\}\.webp`'; every=s+(j/"page.js").read_text()+(j/"present.js").read_text()+((j/"play.js").read_text() if (j/"play.js").exists() else ""); loose=bool(re.search(tpl,every)); s=re.sub(tpl,r'PCA_FACES[\1]',s)
     faces={n[5:]:cast[n] for n in cast if re.search(r'face\("%s"\)|PCA_FACES\["%s"\]'%(n[5:],n[5:]),s) or (loose and f'"{n[5:]}"' in every)}
     for x,e in (("audio.js","window.PCA_AUDIO = {};\n"),("strokes.js","window.PCA_STROKES = {};\n")):
         if not (j/x).exists(): (j/x).write_text(e)

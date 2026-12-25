@@ -15,12 +15,16 @@ const NEW = {
   neighbor: { zh: "邻居", vi: "Cô hàng xóm", image: "../_cast/assets/img/face-neighbor.webp", voice: "zh-CN-XiaoyiNeural" },
   nurse: { zh: "护士", vi: "Y tá", image: "../_cast/assets/img/face-nurse.webp", voice: "zh-CN-XiaoyiNeural" },
 };
-const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = { ...NEW };
+/* the children's books; their faces are in _cast too */
+const Y = (id, zh, vi, voice) => ({ zh, vi, image: `../_cast/assets/img/face-${id}.webp`, voice: `zh-CN-${voice}Neural` });
+const KIDS = { xingxing: Y("xingxing", "星星", "Tinh Tinh", "Yunxia"), yueyue: Y("yueyue", "月月", "Nguyệt Nguyệt", "Xiaoyi"), teacher: Y("yct-teacher", "老师", "Cô giáo", "Xiaoxiao"), mama: Y("yct-mama", "妈妈", "Mẹ", "Xiaoxiao"), baba: Y("yct-baba", "爸爸", "Bố", "Yunjian"),
+  jiejie: Y("yct-jiejie", "姐姐", "Chị gái", "Xiaoyi"), didi: Y("yct-didi", "弟弟", "Em trai", "Yunxia"), mingming: Y("yct-mingming", "明明", "Minh Minh", "Yunxia"), david: Y("yct-david", "大卫", "David", "Yunxia"), mali: Y("yct-mali", "玛丽", "Mary", "Xiaoyi") };
+const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = /^yct/.test(me) ? { ...KIDS } : { ...NEW };
 const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */
 for (const d of fs.readdirSync(root).filter((x) => /^(hsk|yct)\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; if (d.startsWith(series)) for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }
 const f = path.join(dir, "assets/js/unit.js"); let t = fs.readFileSync(f, "utf8").normalize("NFC");
 t = t.replace(/CAST\(([^)]*)\)/, (_, a) => `{\n${a.match(/\w+/g).map((k) => { const c = cast[k]; return `      ${k}: { zh: ${JSON.stringify(c.zh)}, vi: ${JSON.stringify(c.vi.replace(/ \(.*/, ""))}, image: ${JSON.stringify(c.image)}, voice: ${JSON.stringify(c.voice)} },`; }).join("\n")}\n    }`);
-const all = t + ["page.js", "present.js"].map((x) => path.join(dir, "assets/js", x)).filter(fs.existsSync).map((x) => fs.readFileSync(x, "utf8")).join("\n");
+const all = t + ["page.js", "present.js", "play.js"].map((x) => path.join(dir, "assets/js", x)).filter(fs.existsSync).map((x) => fs.readFileSync(x, "utf8")).join("\n");
 const block = /\n\s*\/\* earlier lessons \*\/[^\n]*/; const own = t.replace(block, ""), names = Object.values(cast).map((c) => c.zh);
 const need = Object.entries(lex).filter(([k]) => (all.includes(k) || names.includes(k) || ["同学", "同学们", "再见", "我", "你", "好"].includes(k)) && !own.includes(`"${k}": "`));
 t = own.replace(/lexicon: \{/, `lexicon: {\n      /* earlier lessons */ ${need.map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(", ")},`);

@@ -3,9 +3,20 @@ import fs from "node:fs"; import path from "node:path"; import vm from "node:vm"
 export function load(dir) {
   const w = { addEventListener() {} }; w.window = w; const ctx = vm.createContext(Object.assign(w, { console, setTimeout }));
   for (const f of ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/pca-kit.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
+  if (w.PCA_UNIT?.meta.kit === "yct") for (const f of ["../_kit/yct-kit.js", "assets/js/play.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
   let show = null; w.PcaPresent = { start: (o) => { show = o; } }; const pr = path.join(dir, "assets/js/present.js"); if (fs.existsSync(pr)) vm.runInContext(fs.readFileSync(pr, "utf8"), ctx, { filename: pr });
   if (w.PCA_UNIT) w.PCA_UNIT.show = show;
   return { U: w.PCA_UNIT, K: w.PcaKit, AUDIO: w.PCA_AUDIO || {}, STROKES: w.PCA_STROKES || {} };
+}
+/* the children's kit: songs, stories, sheets (book test, matching), picture cards, class games, sentence makers */
+export const combos = (rows) => rows.reduce((A, r) => A.flatMap((a) => r.opts.map((o) => [...a, o[0]])), [[]]);
+function YCT(U, add) {
+  const AB = { a: "yueyue", b: "xingxing" }, lines = (l, put = (t) => t) => (l || []).forEach(([w, t]) => { const who = AB[w] || w; add(put(t), who && U.cast[who] ? who : ""); add(put(t)); });
+  for (const L of U.lessons) {
+    (L.song?.lines || []).forEach((l) => add(l[0])); (L.story?.pics || []).forEach((p) => lines(p.lines)); (L.cards?.items || []).forEach((c) => lines(c.lines)); (L.game?.say || []).forEach((s) => add(s[0]));
+    for (const S of [L.match, L.test]) for (const t of S?.items || []) { const w = (S.bank || []).find((b) => b[0] === t.a); lines(t.lines, (x) => (x.includes("___") ? x.replace("___", w[2]) : x)); (t.opts || []).forEach((o) => add(o)); (S.bank || []).forEach((b) => b[2] && add(b[2])); }
+    if (L.maker) combos(L.maker.rows).forEach((v) => { const o = L.maker.out(v); if (o) add(o[0]); });
+  }
 }
 export function spoken(U, K) {
   const out = new Map(), add = (t, who) => { t = String(t ?? "").trim(); if (K.HAN.test(t) || /^\d{7,}$/.test(t)) out.set(who ? `${who}|${t}` : t, { t, who }); };
@@ -18,6 +29,7 @@ export function spoken(U, K) {
     L.grammar.forEach((g) => (g.table || []).flat().forEach(add1)); [].concat(L.chain || []).forEach((c) => c.items.forEach((i) => add(c.frame.replace("___", i[0]))));
     (L.fill || []).forEach((f) => add(f[0].replace("___", f[1]))); (L.look || []).forEach((l) => add(l.zh.replace("___", l.a))); (L.pair || []).forEach((p) => add(p[0].replace(/…+/g, "")));
   }
+  if (U.meta.kit === "yct") YCT(U, add);
   U.walk.stops.forEach((s) => add(s.a)); U.cando.forEach((c) => add(c[1]));
   U.questions.forEach((q) => { add(q.say); if (q.mode === "order") add(q.a.join("")); else if (K.HAN.test(q.a)) add(q.a); });
   add(U.meta.hero);

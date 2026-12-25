@@ -1,0 +1,11 @@
+/* YCT 1 Lesson 5: a birthday party. The landing is a cake: pick your age and it gets that many candles. The parts hang on a string of flags. */
+window.PCA_PAGE = (h) => { const { U, K, esc, rich, btn, $, $$ } = h, M = U.meta, src = PcaYct.src;
+  const CANDLE = `<svg class="flower" viewBox="0 0 48 48" aria-hidden="true"><rect class="o" x="18" y="18" width="12" height="26" rx="4"/><path class="f" d="M24 3c5 5 6 8 4 11a5 5 0 0 1-8 0c-2-3-1-6 4-11z"/></svg>`;
+  return PcaYct.page(h, {
+    badge: CANDLE, walk: { zh: "生日蜡烛", vi: "Thắp sáu cây nến" }, heads: { review: "Lật các thẻ từ, rồi đi đón sáu vị khách để thắp đủ nến." },
+    landing: () => `<img class="land-pic" src="${U.hero.image}" alt="" style="object-position:${U.hero.focus}"><div class="land-in"><div class="land-card"><h1><button type="button" data-say="${M.hero}">${rich(M.title)}</button><small>${esc(M.titleVi)}</small></h1><p>${esc(M.line)}</p><div class="land-go"><a class="${btn.m}" href="#lesson-1">${esc(M.startLabel)}</a><a class="${btn.plain}" href="present.html">Trình chiếu trên lớp</a></div></div>
+      <div class="cake"><p class="cake-say" aria-live="polite"></p><div class="candles"></div><img class="cake-pic" src="${src("land-cake")}" alt="Bánh sinh nhật"><div class="cake-n" role="group" aria-label="Chọn tuổi">${Array.from({ length: 10 }, (_, i) => `<button type="button" data-age="${i + 1}">${i + 1}</button>`).join("")}</div></div></div>`,
+    start(root) { const set = (n, talk) => { K.store.set("age", n); $(".candles", root).innerHTML = Array.from({ length: n }, (_, i) => `<img src="${src("land-candle")}" alt="" style="--i:${i}">`).join(""); $(".cake-say", root).innerHTML = rich(`我${n}岁。`); $$("[data-age]", root).forEach((b) => b.setAttribute("aria-pressed", +b.dataset.age === n)); if (talk) K.say(`我${n}岁。`); };
+      root.addEventListener("click", (e) => { const b = e.target.closest("[data-age]"); if (b) set(+b.dataset.age, true); }); set(K.store.get("age", 6), false); },
+    order: { 1: ["talk", "words", "numboard", "grammar", "strokes", "practice"], 2: ["talk", "words", "grammar", "game", "strokes", "practice"], 3: ["words", "grammar", "maker", "survey", "pair", "strokes", "practice"], 4: ["song", "words", "story", "game", "strokes", "practice"], 5: ["test", "tricky", "practice"] },
+  }); };

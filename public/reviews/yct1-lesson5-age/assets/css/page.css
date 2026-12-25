@@ -1,0 +1,12 @@
+/* landing: the party room, a white invitation card and the cake */
+.landing { min-height: 100vh; min-height: 100svh; background: var(--accent); display: grid; align-items: end; } .land-in { width: min(1180px, 100% - 32px); margin: 90px auto 5vh; display: grid; grid-template-columns: 1fr minmax(320px, 460px); gap: 36px; align-items: end; }
+.land-card { background: #fff; border-radius: 34px 34px 34px 6px; padding: 26px 32px 30px; display: grid; gap: 14px; } .land-card p { font-size: 1.2rem; max-width: 34ch; }
+.cake { display: grid; justify-items: center; background: rgba(255,255,255,.94); border-radius: 34px; padding: 18px 20px 22px; } .cake-say { font-size: 2.4rem; line-height: 1.5; } .candles { display: flex; justify-content: center; align-items: end; height: 74px; margin-bottom: -10px; z-index: 1; } .candles img { height: 72px; width: 24px; object-fit: cover; border-radius: 6px; animation: pop .35s calc(var(--i) * .06s) cubic-bezier(.3,1.6,.5,1) both; } @keyframes pop { from { transform: translateY(30px) scale(.4); opacity: 0; } }
+.cake-pic { width: 78%; aspect-ratio: 2/1; object-fit: cover; border-radius: 20px; } .cake-n { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; width: 100%; margin-top: 16px; } .cake-n button { min-height: 50px; border: 0; border-radius: 14px; background: var(--pale); font: 600 1.35rem/1 var(--display); } .cake-n [aria-pressed="true"] { background: var(--main); color: #fff; }
+/* flags on a string */
+.table { background: #fff; padding-top: 0; gap: 6px; border-top: 5px solid var(--pop); } .table a { color: #fff; background: var(--main); border-radius: 0; padding: 8px 6px 26px; clip-path: polygon(0 0, 100% 0, 100% 72%, 50% 100%, 0 72%); min-height: 92px; align-content: start; } .table a:nth-child(3n+2) { background: var(--pop); } .table a:nth-child(3n) { background: #b8325f; } .table [aria-current] { background: var(--accent) !important; color: var(--ink); }
+.l-head { min-height: 430px; } .l-sign { border-radius: 34px 34px 34px 6px; } .l-sign h2 { color: var(--main-d); }
+.bubbles img { box-shadow: 0 0 0 4px var(--accent); } .step, .yt > li { border-radius: 26px; }
+/* the album page of the story */
+.yst > li { background: #fff; border: 10px solid #fff; border-radius: 8px; transform: rotate(-1deg); } .yst > li:nth-child(even) { transform: rotate(1deg); } .yst figure img { border-radius: 4px; }
+@media (max-width: 860px) { .land-in { grid-template-columns: 1fr; margin-top: 130px; gap: 18px; } .nb-grid { font-size: .92rem; gap: 3px; } .nb-grid button { min-height: 44px; } }

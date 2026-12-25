@@ -25,8 +25,9 @@
 
     /* choose one of a few: wrong ones go grey and the class tries again; Next shows the answer */
     function choose(name, prompt, opts, right, { html = (x) => rich(x), after = "", say, img, first, cls = "" } = {}) {
+      const talk = Array.isArray(first) ? tap(() => K.say(first)) : null; /* a few lines with their own speakers */
       const miss = new Set(), t = tap((j) => { if (opts[j] === right) { miss.clear(); go(1); } else { miss.add(+j); redraw(); } });
-      add(name, 2, (f) => `<article class="s-ask ${img ? "duo" : ""} ${cls}">${img ? pic(img) : ""}<div class="txt"><div class="ask">${prompt}</div>${first ? hear(first) : ""}
+      add(name, 2, (f) => `<article class="s-ask ${img ? "duo" : ""} ${cls}">${img ? pic(img) : ""}<div class="txt"><div class="ask">${prompt}</div>${talk ? `<button type="button" class="p-hear"${talk("")}>${SPK}<span>Nghe</span></button>` : first ? hear(first) : ""}
         <ul class="opts n${opts.length}">${opts.map((x, j) => `<li><button type="button" class="${f && x === right ? "is-right" : f || miss.has(j) ? "is-out" : ""}"${f || miss.has(j) ? " disabled" : t(j)}>${html(x)}</button></li>`).join("")}</ul>
         <div class="after">${f ? `<p class="is-new">${after || "Đúng rồi!"}</p>` : miss.size ? "<p>Chưa đúng. Thử lại nhé!</p>" : ""}</div></div></article>`, (f) => (f ? say || (K.HAN.test(right) ? right : first || "") : first || "")).hear = !!first;
     }

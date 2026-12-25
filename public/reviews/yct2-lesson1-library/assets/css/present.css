@@ -1,0 +1,3 @@
+/* an open book cover: a blue band on the left holds the title */
+.s-cover > img { height: 100%; } .cv { inset: 0 auto 0 0; width: 44vw; padding: 4vh 3vw; background: rgba(17,28,74,.93); flex-direction: column; align-items: flex-start; justify-content: center; gap: 2vh; } .cv h2 { color: var(--accent); } .cv-zh { white-space: normal; } .is-long .cv-zh { font-size: calc(9.6 * var(--u)); } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } .bubs img { border-radius: 1vh; } .s-w-seats { background: var(--main); color: #fff; } .s-w-seats .vi, .s-w-seats rt { color: #fff; }

@@ -298,5 +298,75 @@ window.PCA_ART = [
 "vi": "Y tá ở sảnh bệnh viện",
 "use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-mama",
+"s": [
+600,
+600
+],
+"vi": "Mẹ (妈妈) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of the mother (a Chinese woman about 35, long black hair tied low over one shoulder, warm smile, mustard-yellow cardigan over a white dress), facing the viewer with a friendly smile, plain butter yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-baba",
+"s": [
+600,
+600
+],
+"vi": "Bố (爸爸) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of the father (a Chinese man about 38, short black hair, round friendly face, thin glasses, moss-green polo shirt, beige trousers), facing the viewer with a friendly smile, plain soft green background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-jiejie",
+"s": [
+600,
+600
+],
+"vi": "Chị gái (姐姐) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of the big sister (a Chinese girl about 11, long black hair in one high ponytail with a red band, red-and-white striped top, blue jeans), facing the viewer with a friendly smile, plain soft red background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-didi",
+"s": [
+600,
+600
+],
+"vi": "Em trai (弟弟) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of the little brother (a Chinese boy about 4, round cheeks, short tufty black hair, orange dungarees over a white T-shirt), facing the viewer with a friendly smile, plain soft orange background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-mingming",
+"s": [
+600,
+600
+],
+"vi": "Minh Minh (明明) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of Mingming (a Chinese boy about 8, short black hair with one cheeky tuft, blue hoodie, grey shorts, red sneakers), facing the viewer with a friendly smile, plain soft sky-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-david",
+"s": [
+600,
+600
+],
+"vi": "David (大卫) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of David (a boy about 8 from New York, curly brown hair, freckles, green T-shirt with a plain white stripe, denim shorts), facing the viewer with a friendly smile, plain soft lime background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-mali",
+"s": [
+600,
+600
+],
+"vi": "Mary (玛丽) trong sách YCT",
+"use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
+"t": "Head-and-shoulders portrait of Mary (a girl about 8 from New York, long wavy blond hair with a blue hairband, light-blue dress, white socks), facing the viewer with a friendly smile, plain soft aqua background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
