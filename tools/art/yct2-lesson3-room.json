@@ -1,0 +1,385 @@
+{
+ "unit": "yct2-lesson3-room",
+ "title": "YCT 2, Bài 3: 你的铅笔呢？",
+ "paper": "#cfe9e2",
+ "ink": "#0a3d40",
+ "style": "Bright children's picture-book illustration of a child's sunny, slightly messy bedroom, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by teal #0b6e6e and #0a3d40, honey wood #c98a4b, warm apricot #ffb84d and brick red #d9573a, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tờ giấy ghi tên bài nằm bên phải, nên đặt nhân vật ở giữa và bên trái.",
+  "w-zhuozi, w-yizi, w-chuang, w-shubao là bốn chỗ trốn trong trò tìm đồ: mặt bàn, mặt ghế, giường và cặp phải trống, vì món đồ hiện lên ở giữa ảnh.",
+  "Tay chỉ ở test-7 phải chỉ xuống dưới."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phòng ngủ bừa bộn, em trai tìm bút chì dưới chăn, Tinh Tinh nhìn vào cặp",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A child's bedroom full of toys, books and clothes. {YCTDIDI} looks for something under a blanket on the bed; {XINGXING} peeps into an open schoolbag on the floor; a pencil sticks out of a shoe where nobody looks. Everybody is in the left and upper part of the picture."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai chị em ngồi vẽ ở bàn tròn, cặp sách ở trên tủ",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTDIDI} and {YCTJIEJIE} draw at a round table; he holds out an empty hand asking for a pencil, she points with her thumb to a red schoolbag lying on a side table behind her. Both on the left half; the right side is only a window and curtains."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bạch Tuyết chỉ cho Nguyệt Nguyệt và Tinh Tinh xem phòng bảy chú lùn",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "A tiny wooden cottage room with seven small beds, a small table and small chairs. Snow White, a kind young woman with black hair in a blue and yellow dress, shows it to {YUEYUE} and {XINGXING}. All on the left half; the right side is only a wooden wall."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt xếp phòng, tay bê chồng sách",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{YUEYUE} carries a pile of books across a half tidy bedroom, a big empty sheet of drawing paper and crayons lie on the desk. On the left half; the right side is only a teal wall."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả nhà lục tung phòng khách để tìm đồ, bố đeo kính trên mũi",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A funny living room scene: {YCTBABA} crawls and looks under the sofa with his glasses on his nose, {YCTMAMA} watches with a smile, {YCTDIDI} lifts a cushion. On the left half; the right side is only a wall."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh làm bài ở bàn học gọn gàng, con mèo nằm trên bàn",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{XINGXING} sits at a tidy desk with a blank worksheet, a cat lies on the corner of the desk. On the left half; the right side is only a wall."
+  },
+  {
+   "n": "face-baixue",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạch Tuyết",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head and shoulders of Snow White: a kind young woman with short black hair, a red hair band, rosy cheeks, a blue and yellow dress; plain background."
+  },
+  {
+   "n": "w-qianbi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cây bút chì vàng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One yellow pencil with a pink eraser on a plain background."
+  },
+  {
+   "n": "w-shubao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cặp sách mở nắp, nhìn từ phía trước",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An open red schoolbag seen from the front, nothing sticking out, plain background."
+  },
+  {
+   "n": "w-zhuozi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái bàn trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small empty wooden table seen from the front, plain background."
+  },
+  {
+   "n": "w-limian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con mèo ngồi trong hộp, mũi tên không cần",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A cat sits inside an open cardboard box, only its head and paws show."
+  },
+  {
+   "n": "w-shangbian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con mèo ngồi trên nóc hộp",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "The same cat sits on top of the closed cardboard box."
+  },
+  {
+   "n": "w-fangjian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Căn phòng có giường, bàn, ghế và tivi",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A cosy child's room seen from the door with a bed, a table, a chair and a television."
+  },
+  {
+   "n": "w-chuang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái giường trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A made bed with a blue blanket seen from the side, nobody in it."
+  },
+  {
+   "n": "w-yizi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái ghế trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One empty wooden chair seen from the front, plain background."
+  },
+  {
+   "n": "w-dianshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tivi trên tường",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A flat television on a wall showing a cartoon fish, a sofa in front."
+  },
+  {
+   "n": "w-ai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú lùn đứng cạnh bạn nhỏ cao hơn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A cheerful dwarf with a red hat and white beard stands beside {YCTDAVID}, who is a head taller."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ chỉ tay sang bên trái bức tranh",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} in the middle points with her whole arm towards the left edge of the picture."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ chỉ tay sang bên phải bức tranh",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} in the middle points with her whole arm towards the right edge of the picture."
+  },
+  {
+   "n": "w-yanjing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cặp kính",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One pair of round glasses on a plain background."
+  },
+  {
+   "n": "p-apple",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả táo đỏ",
+   "use": "Trò chơi riêng của bài",
+   "p": "One red apple on a plain background."
+  },
+  {
+   "n": "p-book",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quyển sách bìa xanh",
+   "use": "Trò chơi riêng của bài",
+   "p": "One closed book with a plain blue cover on a plain background."
+  },
+  {
+   "n": "p-cat",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con mèo cam ngồi",
+   "use": "Trò chơi riêng của bài",
+   "p": "One orange cat sitting and looking at us, plain background."
+  },
+  {
+   "n": "game-relay",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn đứng vòng tròn, mỗi bạn giơ một thẻ hình",
+   "use": "Trò chơi cả lớp",
+   "p": "Children stand in a circle; each holds up a picture card: a pencil, a table, a bag, a chair, a television; one child calls out and points at another."
+  },
+  {
+   "n": "song-updown",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bốn bạn chỉ tay lên trên, xuống dưới, sang trái, sang phải",
+   "use": "Bài hát",
+   "p": "Four children in a row: the first points up, the second points down, the third points to the left, the fourth points to the right."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em trai hỏi mẹ bút chì ở đâu",
+   "use": "Truyện ngắn, hình 1",
+   "p": "In the hall {YCTDIDI} turns out his empty pockets and asks {YCTMAMA}, who is cooking and answers over her shoulder."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Em trai tìm cặp, cặp ở trên ghế",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{YCTDIDI} looks all around the dining room; the schoolbag lies on a chair right behind him."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố tìm ví, mẹ chỉ vào phòng",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{YCTBABA} in a suit pats his pockets; {YCTMAMA} points through an open bedroom door."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bố tìm kính, kính ở trên mũi",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{YCTBABA} looks under a newspaper with his glasses sitting on his nose; {YCTMAMA} and {YCTDIDI} laugh and point at his nose."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ống đựng nhiều bút chì",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A cup full of many coloured pencils."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái hộp rỗng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "An open, completely empty cardboard box."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cặp sách",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A closed blue schoolbag."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nhìn con mèo ngồi trên bàn",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy looks at a cat that sits on top of a table."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô đọc sách",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman reads a book in an armchair, no television anywhere."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn và ghế",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A dining table with chairs."
+  },
+  {
+   "n": "test-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay chỉ xuống dưới",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A hand with one finger pointing straight down, plain background."
+  },
+  {
+   "n": "test-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngồi trong thùng giấy",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A little girl sits inside a big cardboard box and waves."
+  }
+ ]
+}

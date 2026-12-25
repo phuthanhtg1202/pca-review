@@ -15,6 +15,7 @@ window.PcaYct = (() => {
   const vi = (t, c = "") => (t ? `<span class="vi ${c}">${esc(t)}</span>` : "");
   const who = (w) => (U.cast[AB[w] || w] ? AB[w] || w : ""), person = (w) => U.cast[who(w)] || null;
   const talk = (L, put = (t) => t) => L.map(([w, t]) => (who(w) ? [put(t), who(w)] : [put(t)]));
+  const sung = (t) => rich(t).replace(/([，。！？、])(?=<ruby)/g, "$1<wbr>"); /* Chrome finds no line break between a comma and a ruby */
   const PLAY = (t, w = "", cls = "yk-hear") => `<button type="button" class="${cls}" data-say="${esc(t)}"${who(w) ? ` data-who="${who(w)}"` : ""} aria-label="Nghe: ${esc(t)}">${SPK}</button>`;
   /* one line of a story or a little talk: who says it, then the sentence */
   const line = ([w, t, v], i, cls = "") => { const p = person(w); return `<li class="${cls}${i % 2 ? " is-odd" : ""}" data-by="${esc(w)}">${p && !AB[w] ? `<span class="yb-who">${p.image ? `<img src="${p.image}" alt="">` : ""}${esc(p.vi)}</span>` : ""}<button type="button" class="yb-say" data-say="${esc(t)}"${who(w) ? ` data-who="${who(w)}"` : ""}>${rich(t)}</button>${vi(v)}</li>`; };
@@ -58,7 +59,7 @@ window.PcaYct = (() => {
   /* ---------- the review page ---------- */
   function page(h, o) {
     const parts = {
-      song: (x) => (!x.song ? "" : field("song", "on-main ysong", x.song.zh, x.song.vi, x.song.note, `<div class="ys${x.song.image ? "" : " no-pic"}">${x.song.image ? `<img src="${x.song.image}" alt="">` : ""}<ol>${x.song.lines.map(([t, v, act], i) => `<li><button type="button" data-line="${i}">${rich(t)}</button><p>${vi(v)}${act ? ` <em>${esc(act)}</em>` : ""}</p></li>`).join("")}</ol></div>`, all("Đọc cả bài", "data-sing"))),
+      song: (x) => (!x.song ? "" : field("song", "on-main ysong", x.song.zh, x.song.vi, x.song.note, `<div class="ys${x.song.image ? "" : " no-pic"}">${x.song.image ? `<img src="${x.song.image}" alt="">` : ""}<ol>${x.song.lines.map(([t, v, act], i) => `<li><button type="button" data-line="${i}">${sung(t)}</button><p>${vi(v)}${act ? ` <em>${esc(act)}</em>` : ""}</p></li>`).join("")}</ol></div>`, all("Đọc cả bài", "data-sing"))),
       story: (x) => (!x.story ? "" : field("story", "on-pale ystory", x.story.zh, x.story.vi, x.story.note, `<ol class="yst n${x.story.pics.length}">${x.story.pics.map((p, i) => `<li><figure><img src="${p.image}" alt=""><figcaption><b>${i + 1}</b>${esc(p.vi)}</figcaption></figure><ol class="yb">${p.lines.map((l, j) => line(l, j)).join("")}</ol></li>`).join("")}</ol>${x.story.ask ? `<p class="yst-ask">${rich(x.story.ask)}</p>` : ""}`, all("Nghe cả truyện", "data-tell"))),
       cards: (x) => (!x.cards ? "" : field("cards", "ycards", x.cards.zh, x.cards.vi, x.cards.note, `<ol class="yc">${x.cards.items.map((c, i) => `<li data-i="${i}"><img src="${c.image}" alt=""><p class="yc-q">${rich(c.q)}</p><button type="button" class="btn btn-m" data-open>Xem lời nói</button><ol class="yb" hidden>${c.lines.map((l, j) => line(l, j)).join("")}</ol></li>`).join("")}</ol>`)),
       game: (x) => (!x.game ? "" : field("game", "ygame", x.game.zh, x.game.vi, "", `<div class="yg">${x.game.image ? `<img src="${x.game.image}" alt="">` : ""}<ol class="yg-how">${x.game.how.map((s) => `<li>${rich(s)}</li>`).join("")}</ol><ul class="yg-say">${x.game.say.map(([t, v]) => `<li>${PLAY(t)}<span>${rich(t)}${vi(v)}</span></li>`).join("")}</ul></div>`)),
