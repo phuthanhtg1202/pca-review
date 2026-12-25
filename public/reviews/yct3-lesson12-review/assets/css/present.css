@@ -1,0 +1,5 @@
+/* YCT 3 Lesson 12 on the class screen: every part opens on a taped diary page. */
+:root { --main: #3f7d20; --main-d: #2f6116; --deep: #17320a; --ink: #17320a; --pale: #f4f9ea; --pale-d: #d5e8bd; --accent: #ffb52e; --soft: #4d6340; --red: #e4572e; --display: "Signika", "Trebuchet MS", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700; }
+.s-cover > img { height: 100%; } .cv { inset: auto 24% 10% 5%; background: #fffef8; color: var(--ink); padding: 5vh 4vw 3.4vh; box-shadow: 1.6vh 1.6vh 0 var(--main); transform: rotate(-1deg); } .cv::before { content: ""; position: absolute; left: 42%; top: -2.2vh; width: 16vw; height: 4.6vh; background: rgba(255,181,46,.9); transform: rotate(2deg); } .cv-zh { color: var(--main); } .cv rt, .cv .vi { color: var(--soft); } .cv h2 { font-size: calc(5.4 * var(--u)); } .is-long .cv-zh { font-size: calc(10 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .flower { height: 1.7em; } .st { fill: var(--pale-d); } .ck { fill: none; stroke: transparent; stroke-width: 5; stroke-linecap: round; } .is-got .st { fill: var(--red); } .is-got .ck { stroke: #fff; }

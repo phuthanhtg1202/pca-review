@@ -1,0 +1,4 @@
+/* YCT 3 Lesson 10 on the class screen: every part opens on a yellow stadium banner with a checked edge. */
+:root { --main: #b83c06; --main-d: #932e02; --deep: #2b1408; --ink: #2b1408; --pale: #fff4ea; --pale-d: #fbd9bf; --accent: #ffc517; --soft: #6e5140; --display: "Protest Strike", Impact, sans-serif; }
+.s-cover > img { height: 100%; } .cv { inset: auto 0 10%; background: repeating-conic-gradient(var(--deep) 0 25%, #fff 0 50%) 0 0/4vh 4vh no-repeat, var(--accent); background: linear-gradient(90deg, transparent 8vh, var(--accent) 8vh), repeating-conic-gradient(var(--deep) 0 25%, #fff 0 50%) 0 0/4vh 4vh; color: var(--ink); padding: 2.6vh 5vw 2.6vh 14vh; border-block: 1vh solid var(--main); } .cv rt, .cv .vi { color: var(--ink); } .cv h2 { font-size: calc(5.4 * var(--u)); } .is-long .cv-zh { font-size: calc(10.4 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .flower { height: 1.5em; } .st { fill: var(--pale-d); } .is-got .st { fill: var(--main); }

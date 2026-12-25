@@ -1,0 +1,385 @@
+{
+ "unit": "yct3-lesson12-review",
+ "title": "YCT 3, Bài 12: 复习",
+ "paper": "#d5e8bd",
+ "ink": "#17320a",
+ "style": "Bright children's picture-book illustration, rounded simple shapes with soft gouache textures and clean friendly outlines, original character design. Warm afternoon light in a child's tidy, cheerful room, like photos stuck in a diary. Palette led by leaf green #3f7d20 and forest ink #17320a, paper white, tape yellow #ffb52e, tab red #e4572e and sky blue #2f7fb8. Natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, books and screens are blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn nhỏ và người nhà giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tiêu đề nằm ở góc dưới bên trái, nên để trống phần đó. Ở hero.webp, một phần ba dưới cùng nên để trống.",
+  "d-1 và d-2 là hai bức cho trò tìm 8 điểm khác nhau: làm d-1 trước, rồi sửa đúng tám chỗ ghi trong prompt để ra d-2, giữ nguyên góc nhìn và mọi thứ còn lại. Mười hai ảnh w-… và mười tám ảnh p-… phải nhận ra ngay khi thu nhỏ."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Nguyệt Nguyệt và Minh Minh nằm trên thảm, lật quyển nhật ký xanh đầy ảnh",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YUEYUE} and {YCTMINGMING} lie on a rug in the right half and turn the pages of a big green diary full of stuck-in photos, coloured index tabs stick out, a wooden cabinet with small drawers behind them, late sun through the window. The left half is only calm rug and wall, because a page with text covers it. The diary pages show only pictures."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chồng ảnh rơi ra từ quyển nhật ký",
+   "use": "Mở đầu phần nói tên hình",
+   "p": "A stack of photos slides out of a green diary onto a desk, {YUEYUE} catches one, {YCTMINGMING} laughs at another. The lower-left third is only desk."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bàn đầy ảnh, bốn cặp hồ sơ màu",
+   "use": "Mở đầu phần xếp hình",
+   "p": "A messy desk covered with photos, {YCTMINGMING} holds four empty coloured folders in blue, green, yellow and pink, {YUEYUE} rolls up her sleeves. The lower-left third is only desk."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chiếc tủ gỗ mười hai ngăn kéo nhỏ",
+   "use": "Mở đầu phần ngăn kéo",
+   "p": "An old wooden cabinet with exactly twelve small drawers in four rows of three, one is half open and glows softly, {YUEYUE} and {YCTMINGMING} peek in. The lower-left third is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Lễ trao giấy khen cuối khóa",
+   "use": "Mở đầu phần giấy khen",
+   "p": "A happy classroom with paper garlands, {YCTTEACHER} hands a red-framed blank certificate to {YUEYUE}, {YCTMINGMING} and {XINGXING} clap. The lower-left third is only floor."
+  },
+  {
+   "n": "p-swim",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "游泳 bơi",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child swims in a pool."
+  },
+  {
+   "n": "p-football",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "踢足球 đá bóng",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child kicks a football on a green field."
+  },
+  {
+   "n": "p-laugh",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "笑 cười",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Close portrait of a child laughing."
+  },
+  {
+   "n": "p-sing",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "唱歌 hát",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child sings into a microphone."
+  },
+  {
+   "n": "p-basketball",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "打篮球 chơi bóng rổ",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child throws a basketball at a hoop."
+  },
+  {
+   "n": "p-dance",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "跳舞 nhảy múa",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child dances with one arm up."
+  },
+  {
+   "n": "p-run",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "跑步 chạy bộ",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A child jogs in a park."
+  },
+  {
+   "n": "p-happy",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "快乐 vui vẻ",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Parents swing their happy child between them by the hands."
+  },
+  {
+   "n": "p-cry",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "哭 khóc",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Close portrait of a small child crying."
+  },
+  {
+   "n": "p-cake",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "蛋糕 bánh kem",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A round cake with strawberries."
+  },
+  {
+   "n": "p-rain",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "下雨 mưa",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Rain falls on an open umbrella."
+  },
+  {
+   "n": "p-moon",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "月亮 mặt trăng",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A bright crescent moon over dark roofs."
+  },
+  {
+   "n": "p-egg",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "鸡蛋 trứng gà",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Three eggs in a small nest."
+  },
+  {
+   "n": "p-melon",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "西瓜 dưa hấu",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A slice of watermelon."
+  },
+  {
+   "n": "p-snow",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "下雪 tuyết rơi",
+   "use": "Phần nói, trò xếp hình",
+   "p": "Snow falls on a small house."
+  },
+  {
+   "n": "p-dumpling",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "饺子 sủi cảo",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A plate of dumplings."
+  },
+  {
+   "n": "p-noodle",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "面条儿 mì sợi",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A steaming bowl of noodles with chopsticks."
+  },
+  {
+   "n": "p-sun",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "太阳 mặt trời",
+   "use": "Phần nói, trò xếp hình",
+   "p": "A bright sun over hills."
+  },
+  {
+   "n": "w-dou",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "都 đều",
+   "use": "Ngăn kéo 都",
+   "p": "Four children all hold a football and cheer."
+  },
+  {
+   "n": "w-hai",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "还 còn",
+   "use": "Ngăn kéo 还",
+   "p": "A child with crumbs on the cheeks holds up one finger for one more dumpling."
+  },
+  {
+   "n": "w-tai",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "太 quá",
+   "use": "Ngăn kéo 太",
+   "p": "A child wrapped in three scarves shivers in the cold."
+  },
+  {
+   "n": "w-yiqi",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "一起 cùng nhau",
+   "use": "Ngăn kéo 一起",
+   "p": "Three children sing together arm in arm."
+  },
+  {
+   "n": "w-rang",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "让 bảo",
+   "use": "Ngăn kéo 让",
+   "p": "A mother points kindly at a desk with blank exercise books, a child sits down."
+  },
+  {
+   "n": "w-wen",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "问 hỏi",
+   "use": "Ngăn kéo 问",
+   "p": "{YCTTEACHER} bends down with a questioning look to a child who holds up three fingers."
+  },
+  {
+   "n": "w-chuan",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "穿 mặc",
+   "use": "Ngăn kéo 穿",
+   "p": "A small child puts on a jacket alone, one arm still outside."
+  },
+  {
+   "n": "w-song",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "送 tặng",
+   "use": "Ngăn kéo 送",
+   "p": "A big boy gives a cake with a ribbon to a smaller child."
+  },
+  {
+   "n": "w-bie",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "别 đừng",
+   "use": "Ngăn kéo 别",
+   "p": "A girl gently shakes her head and wipes the tears of a crying friend."
+  },
+  {
+   "n": "w-ba",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "把 đem, đưa",
+   "use": "Ngăn kéo 把",
+   "p": "Two hands pass a slice of watermelon to two other hands."
+  },
+  {
+   "n": "w-zhidao",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "知道 biết",
+   "use": "Ngăn kéo 知道",
+   "p": "A child raises a hand eagerly in class."
+  },
+  {
+   "n": "w-gei",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "给 cho",
+   "use": "Ngăn kéo 给",
+   "p": "A father on the phone in an office, in a second bubble his child holds a phone at home."
+  },
+  {
+   "n": "d-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nhật ký trang trái: dã ngoại ngày mưa",
+   "use": "Tìm 8 điểm khác nhau, mở đầu phần tìm điểm khác",
+   "p": "A child's diary painting of a family picnic under a big tree, wide view with everything clearly visible: it RAINS lightly; at the back a grandmother RUNS and a grandfather RUNS; in front a father hands a slice of watermelon to the MOTHER, their son sits beside them; on the right a girl paints at an easel, BAREFOOT; on the cloth a plate FULL OF BREAD; the cloth has a FLOWER pattern; {YCTPANDA} sits at the left edge and SMILES."
+  },
+  {
+   "n": "d-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nhật ký trang phải: dã ngoại ngày tuyết",
+   "use": "Tìm 8 điểm khác nhau",
+   "p": "Exactly the same picture as d-1, same view, same people, same clothes, with only eight changes: it SNOWS instead of raining; the grandmother DANCES; the grandfather WALKS; the father hands the watermelon to the SON; the painting girl WEARS SHOES; the bread plate is EMPTY with a few crumbs; the cloth is PLAIN without flowers; {YCTPANDA} does NOT smile."
+  }
+ ]
+}

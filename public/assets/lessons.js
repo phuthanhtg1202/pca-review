@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1, YCT 3). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -172,5 +172,31 @@ window.PCA_LIBRARY = [
       about: "Hỏi bạn ăn gì, uống gì với 吃, 喝, 什么 và 哪个, nói món mình thích với 爱 và 喜欢, nghe truyện 你喜欢吃什么？ và đọc vè 熊猫爱吃竹子 trên tấm khăn picnic của Tinh Tinh." },
     { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", href: "reviews/yct1-lesson12-review/", id: "yct1-lesson12-review", total: 24, color: "#13806f",
       about: "Ôn cả sách: gọi tên và xếp 14 hình vào bốn rương báu, hỏi đáp với 号, 长, 在, 有, 岁, 喜欢 và đọc truyện chú rùa nhỏ 小小 trên một hòn đảo kho báu." },
+  ] },
+  { id: "yct3", book: "YCT 3", bookZh: "YCT标准教程 3", lessons: [
+    { n: 1, zh: "我三年级。", py: "wǒ sān nián jí", vi: "Tớ học lớp ba.", href: "reviews/yct3-lesson1-grade/", id: "yct3-lesson1-grade", total: 24, color: "#1f5c4d",
+      about: "Ôn lại YCT 2, hỏi và nói mình học lớp mấy với 几年级, kể lớp mình có gì với 都 và 还有, giới thiệu cô giáo, thầy giáo, đọc bài vè 一年级、二年级 và tự làm biển tên để bàn." },
+    { n: 2, zh: "你喜欢什么运动？", py: "nǐ xǐ huan shén me yùn dòng", vi: "Bạn thích môn thể thao nào?", href: "reviews/yct3-lesson2-sports/", id: "yct3-lesson2-sports", total: 24, color: "#1c6fb8",
+      about: "Nói mình thích môn thể thao nào, dùng 打 cho bóng rổ và 踢 cho bóng đá, rủ bạn với 我和你们一起…，好吗？, đáp 太好了 và 欢迎, đọc bài vè 篮球篮球 và truyện 两个朋友 về gấu trúc cao và mèo con thấp." },
+    { n: 3, zh: "我在画画儿呢。", py: "wǒ zài huà huà r ne", vi: "Tớ đang vẽ tranh đây.", href: "reviews/yct3-lesson3-drawing/", id: "yct3-lesson3-drawing", total: 24, color: "#c62a52",
+      about: "Hỏi và nói ai đang làm gì với 在…呢, xin xem một chút với 让我看看, gọi tên 太阳, 月亮, 爷爷, 奶奶, 唱歌, 跳舞, 跑步, đọc truyện 爷爷和奶奶 và phá án “Ai ăn bánh kem?”." },
+    { n: 4, zh: "喂，您好！", py: "wèi nín hǎo", vi: "A lô, xin chào ạ!", href: "reviews/yct3-lesson4-phone/", id: "yct3-lesson4-phone", total: 24, color: "#4b3fbf",
+      about: "Gọi điện thoại lễ phép với 喂，您好, nói mình tìm ai với 我找…, hỏi 你找谁 và 你找哪个, xin hỏi với 我有一个问题，可以问您吗, đọc bài vè hai em bé gọi điện và chơi trò tìm đồ." },
+    { n: 5, zh: "再吃几个。", py: "zài chī jǐ ge", vi: "Ăn thêm mấy cái nữa đi.", href: "reviews/yct3-lesson5-dumplings/", id: "yct3-lesson5-dumplings", total: 24, color: "#a4511b",
+      about: "Nói đói, no với 我饿了, 太饱了, kể món mình thích nhất với 我最爱吃…, mời ăn thêm với 再吃几个, đưa đồ cho ai với 给你, đọc bài vè 我饿了 và chơi bàn cờ đồ ăn với xúc xắc." },
+    { n: 6, zh: "我能自己穿。", py: "wǒ néng zì jǐ chuān", vi: "Em tự mặc được.", href: "reviews/yct3-lesson6-clothes/", id: "yct3-lesson6-clothes", total: 24, color: "#0b757d",
+      about: "Nói mình tự làm được với 我能自己…, đề nghị giúp với 我帮你，好不好？, hỏi đồ ở đâu, hỏi xin dùng đồ với 我能穿你的鞋吗？, đọc truyện thằn lằn chờ rết xỏ giày." },
+    { n: 7, zh: "生日快乐！", py: "shēng rì kuài lè", vi: "Chúc mừng sinh nhật!", href: "reviews/yct3-lesson7-birthday/", id: "yct3-lesson7-birthday", total: 24, color: "#b5176b",
+      about: "Chúc mừng sinh nhật, rủ nhau làm việc với …吧, nói “không… nhưng…” với 不…，但是…, tặng quà với 送 và 给, hát bài 生日快乐歌, tìm hiểu mì trường thọ, mười hai con giáp và lễ thôi nôi của Trung Quốc." },
+    { n: 8, zh: "下雪了。", py: "xià xuě le", vi: "Tuyết rơi rồi.", href: "reviews/yct3-lesson8-snow/", id: "yct3-lesson8-snow", total: 24, color: "#2f5d9b",
+      about: "Nói về thời tiết với 下雪了, 下雨了, đoán với …吧？, khuyên bạn đừng làm gì với 别…了, gọi ra gọi vào với 出来, 出去, đọc truyện bốn mùa 北京 và bài vè nặn người tuyết." },
+    { n: 9, zh: "笑一笑！", py: "xiào yi xiào", vi: "Cười lên nào!", href: "reviews/yct3-lesson9-smile/", id: "yct3-lesson9-smile", total: 24, color: "#8a5a00",
+      about: "Hỏi thăm bạn đang khóc với 你怎么哭了？, nói mất đồ với 我的东西丢了, dỗ bạn 别哭, rủ tìm giúp với 找一找, reo lên 找到了, đọc bài vè 小熊猫 và truyện 弟弟丢了." },
+    { n: 10, zh: "谁跑得快？", py: "shéi pǎo de kuài", vi: "Ai chạy nhanh?", href: "reviews/yct3-lesson10-race/", id: "yct3-lesson10-race", total: 24, color: "#b83c06",
+      about: "Khen và so tốc độ với 跑得快, 吃得多, hỏi ai về nhất với 谁跑第一, nói 些, 知道, 不知道, tả con vật béo gầy, hát bài 两只老虎 và đọc truyện ba con hổ khoe giày." },
+    { n: 11, zh: "妈妈把糖给弟弟了。", py: "mā ma bǎ táng gěi dì di le", vi: "Mẹ đưa kẹo cho em trai rồi.", href: "reviews/yct3-lesson11-candy/", id: "yct3-lesson11-candy", total: 24, color: "#5f2a91",
+      about: "Nhờ đưa đồ với 把…给我吧, kể đồ đã đưa cho ai với 妈妈把糖给弟弟了, gọi tên 水果, 西瓜, 鸡蛋, 面包, chơi tiếp sức chuyền hoa, tô mặt nạ Tôn Ngộ Không và đọc truyện 野餐." },
+    { n: 12, zh: "复习", py: "fù xí", vi: "Ôn tập", href: "reviews/yct3-lesson12-review/", id: "yct3-lesson12-review", total: 24, color: "#3f7d20",
+      about: "Ôn cả sách: gọi tên và xếp 18 hình vào bốn cặp hồ sơ, mở tủ 12 ngăn kéo rồi chơi vỗ tay đoán từ, tìm 8 điểm khác nhau giữa hai trang nhật ký, nói lại câu mẫu của 11 bài và nhận giấy khen." },
   ] },
 ];
