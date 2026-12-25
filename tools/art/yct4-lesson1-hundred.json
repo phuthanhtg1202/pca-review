@@ -1,0 +1,405 @@
+{
+ "unit": "yct4-lesson1-hundred",
+ "title": "YCT 4, Bài 1: 我们有一百零八个学生。",
+ "paper": "#e9dff2",
+ "ink": "#3b1650",
+ "style": "Bright children's picture-book illustration around a sunny school and a busy home, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by plum #7b2d8e and deep #3b1650, pale lilac #f4eefa, warm yellow #ffc93c, orange #ff8a3d, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "16 hình warm- là 16 hình của phần Khởi động trong sách (trang 1), mỗi hình một từ đã học ở YCT 3.",
+  "test-2 phải có đúng năm tờ tiền, test-3 đúng bốn ngón tay: đáp án của bài kiểm tra dựa vào đó.",
+  "Màn hình điện thoại, máy tính và thẻ giá để trống. Trang đã có chữ và số thật."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Minh Minh và Mary đứng trước cổng trường, sau lưng là sân trường đông học sinh",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YCTMING} and {YCTMARY} stand at a big school gate and wave; behind them a wide schoolyard full of tiny children, a red-roofed school building. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh trải những tấm thẻ hình lên bàn",
+   "use": "Mở đầu phần Khởi động",
+   "p": "{YUEYUE} and {XINGXING} spread many small picture cards on a classroom table: a cake, a tiger, a pair of shoes, a football, dumplings. The bottom quarter is only table top."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh dang tay trước trường to, Mary chỉ ngôi trường nhỏ",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMING} spreads his arms proudly in front of a very big school building with many windows; beside him {YCTMARY} points at a small cosy school with a red roof and one tower. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh hỏi bố đang đọc báo trên ghế sofa",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In a cosy living room, {YCTMING} in a yellow T-shirt stands talking to {YCTBABA}, who sits on a sofa reading a newspaper; a floor lamp and a window behind them. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt giơ thẻ giá tự làm, Tinh Tinh đoán giá",
+   "use": "Mở đầu phần Đếm, thẻ giá và vè",
+   "p": "{YUEYUE} holds up a hand-made paper price tag with a string next to a toy mobile phone; {XINGXING} guesses with one finger up, the class laughing. The price tag is blank. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài bên cạnh chiếc máy tính xách tay",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YCTMING} sits at a desk and writes on a blank worksheet; an open laptop and a small pile of books beside him. The bottom quarter is only desk."
+  },
+  {
+   "n": "warm-swim",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một người bơi bướm trong bể",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A swimmer in a blue cap swims butterfly stroke in a pool, splashing."
+  },
+  {
+   "n": "warm-noodles",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát mì",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A big bowl of noodles with a few slices of meat, seen from the side."
+  },
+  {
+   "n": "warm-sun",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời cười",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A smiling cartoon sun with rays in a clear sky."
+  },
+  {
+   "n": "warm-homework",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ngồi viết bài",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A boy sits at a desk and writes in an exercise book with a pencil."
+  },
+  {
+   "n": "warm-watermelon",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả dưa hấu bổ đôi",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A whole watermelon and a half watermelon cut open, red with black seeds."
+  },
+  {
+   "n": "warm-tiger",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con hổ",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A friendly tiger walks on grass."
+  },
+  {
+   "n": "warm-sing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái cầm micro hát",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A girl holds a microphone and sings with one arm raised."
+  },
+  {
+   "n": "warm-shoes",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đôi giày",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "Two pairs of pretty flat shoes in pink and cream."
+  },
+  {
+   "n": "warm-clothes",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quần áo phơi trên dây",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "Three T-shirts, green, yellow and red, hang on a washing line under a blue sky."
+  },
+  {
+   "n": "warm-cake",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc bánh kem",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A chocolate birthday cake with fruit on top, with no writing on it."
+  },
+  {
+   "n": "warm-run",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một người chạy bộ trên đường chạy",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A woman jogs on a running track beside a green field."
+  },
+  {
+   "n": "warm-egg",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Những quả trứng",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A ring of white eggs around one cracked egg with its yellow yolk."
+  },
+  {
+   "n": "warm-football",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn đá bóng",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "Two children in red shirts play football on a school pitch, the ball in front."
+  },
+  {
+   "n": "warm-snow",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tuyết trên Vạn Lý Trường Thành",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "The Great Wall of China covered in snow on a winter hill."
+  },
+  {
+   "n": "warm-gift",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Những hộp quà",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "Three wrapped gift boxes with red ribbons and bows."
+  },
+  {
+   "n": "warm-dumplings",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Khởi động, nghe và đánh số",
+   "p": "A white plate of Chinese dumplings (jiaozi)."
+  },
+  {
+   "n": "w-bai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một trăm bạn nhỏ xếp hàng ngay ngắn",
+   "use": "Thẻ từ 百, ngữ pháp",
+   "p": "A neat block of about a hundred tiny children in rows on a schoolyard, seen from above."
+  },
+  {
+   "n": "w-qian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một sân vận động đầy kín người",
+   "use": "Thẻ từ 千",
+   "p": "A huge stadium crowd: thousands of tiny people filling every seat."
+  },
+  {
+   "n": "w-ling",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một vòng tròn kết bằng lá xanh hình số không",
+   "use": "Thẻ từ 零, ngữ pháp",
+   "p": "A round ring made of green leaves standing upright, like a big zero shape, on a white table."
+  },
+  {
+   "n": "w-shao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhìn một cái đĩa chỉ còn ít bánh",
+   "use": "Thẻ từ 少, ngữ pháp",
+   "p": "{XINGXING} and {YUEYUE} look sadly at a big plate with only two small cookies left on it."
+  },
+  {
+   "n": "w-shouji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc điện thoại di động",
+   "use": "Thẻ từ 手机, trò đếm, thẻ giá",
+   "p": "A modern black mobile phone lying on a table, the screen dark."
+  },
+  {
+   "n": "w-diannao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc máy tính để bàn",
+   "use": "Thẻ từ 电脑, trò đếm, thẻ giá",
+   "p": "A desktop computer with a monitor, keyboard and mouse on a wooden desk, the screen dark."
+  },
+  {
+   "n": "w-shangwang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái mỉm cười lên mạng bằng máy tính xách tay",
+   "use": "Thẻ từ 上网, ngữ pháp",
+   "p": "A smiling young woman uses a laptop at a table; small floating icons of a globe, envelopes and stars come out of the screen."
+  },
+  {
+   "n": "song-chant",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hội trường có một trăm bạn, sân trường có một nghìn bạn",
+   "use": "Bài vè 一百有两个零",
+   "p": "Left: a school hall with a stage and red curtains, about a hundred children watching. Right: a huge schoolyard where a thousand tiny children do morning exercises in rows. A globe linked by dotted lines to a girl on a computer and a girl on a mobile phone in one corner."
+  },
+  {
+   "n": "game-price",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Trò đoán giá: thầy cô giơ thẻ, cả lớp giơ tay đoán",
+   "use": "Trò chơi đoán giá",
+   "p": "{YCTTEACHER} holds up a blank card with a picture of a laptop; {YCTMING}, {YCTMARY} and {XINGXING} raise their hands eagerly to guess the price. The bottom quarter is only classroom floor."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chiếc máy tính xách tay",
+   "use": "Bài kiểm tra trong sách, câu 1",
+   "p": "A closed silver laptop on a plain white background."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay cầm năm tờ tiền một trăm",
+   "use": "Bài kiểm tra trong sách, câu 2",
+   "p": "A hand holds exactly five red Chinese banknotes fanned out, on a plain white background. No readable numbers."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay giơ bốn ngón",
+   "use": "Bài kiểm tra trong sách, câu 3",
+   "p": "A child's hand holds up four fingers, thumb folded, on a plain white background."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chồng sách",
+   "use": "Bài kiểm tra trong sách, câu 4",
+   "p": "A neat stack of five closed books on a plain white background."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái cầm bút, chống cằm suy nghĩ",
+   "use": "Bài kiểm tra trong sách, hình A",
+   "p": "A schoolgirl sits at a desk with a pen and an open notebook, chin on her hand, thinking."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai mẹ con đứng trước máy rút tiền",
+   "use": "Bài kiểm tra trong sách, hình B",
+   "p": "A mother and her small daughter stand at a cash machine in a wall; the girl reaches up to the screen."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gọi điện và nhìn đồng hồ đeo tay",
+   "use": "Bài kiểm tra trong sách, hình C",
+   "p": "A woman in a dark suit talks on a mobile phone and looks at her wristwatch."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nằm trên sàn xem máy tính",
+   "use": "Bài kiểm tra trong sách, hình D",
+   "p": "Two girls lie on their tummies on a wooden floor and look at an open laptop together."
+  }
+ ]
+}

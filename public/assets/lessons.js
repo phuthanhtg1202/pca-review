@@ -226,6 +226,8 @@ window.PCA_LIBRARY = [
       about: "Ôn cả sách qua cuốn nhật ký cuối năm: xếp 18 hình vào bốn ngăn, mở tủ 12 ngăn kéo với 都, 还, 太, 一起, 让, 问, 穿, 送, 别, 把, 知道, 给, chơi vỗ tay đoán từ, tìm tám chỗ khác nhau trong tranh dã ngoại, ôn 11 bài và giấy khen in được." },
   ] },
   { id: "yct4", book: "YCT 4", bookZh: "YCT标准教程 4", lessons: [
+    { n: 1, zh: "我们有一百零八个学生。", py: "wǒ men yǒu yì bǎi líng bā gè xué sheng", vi: "Trường tớ có 108 học sinh.", href: "reviews/yct4-lesson1-hundred/", id: "yct4-lesson1-hundred", total: 26, color: "#7b2d8e",
+      about: "Khởi động với 16 hình, ô chữ và câu hỏi của YCT 3, rồi đọc số có 百, 千 và 零 như 一百零八, nói hơn một số với 多, nói muốn mua gì với 想 và 还想, hỏi giá máy tính, điện thoại. Trang làm theo bảng đếm học sinh của trường: lăn bốn bánh số, đếm theo chục và trăm, làm thẻ giá và đọc vè 一百有两个零." },
     { n: 3, zh: "早上八点半就开门。", py: "zǎo shang bā diǎn bàn jiù kāi mén", vi: "Tám rưỡi sáng đã mở cửa rồi.", href: "reviews/yct4-lesson3-gift-shop/", id: "yct4-lesson3-gift-shop", total: 24, color: "#c8502c",
       about: "Hỏi cửa hàng mấy giờ mở cửa, đóng cửa, nói việc xảy ra sớm với 就, nói bán hết với 卖完了, tìm cặp ngược nghĩa 开 关, 买 卖. Trang làm theo cửa hàng quà tặng: đồng hồ mở và đóng cửa, lật thẻ ngược nghĩa, kể về cửa hàng trong tranh và truyện khỉ con không đóng được cửa." },
     { n: 4, zh: "我感冒了。", py: "wǒ gǎn mào le", vi: "Tớ bị cảm rồi.", href: "reviews/yct4-lesson4-cold/", id: "yct4-lesson4-cold", total: 24, color: "#3b5bdb",
