@@ -1,0 +1,354 @@
+{
+ "unit": "yct4-lesson7-bus-route",
+ "title": "YCT 4, Bài 7: 你们每天怎么去学校？",
+ "paper": "#d9efe6",
+ "ink": "#08362f",
+ "style": "Bright children's picture-book illustration of a small sunny town, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and safe. Palette led by road green #0f6b5c and #08362f, school-bus yellow #ffc21a, soft mint #e9f6f1 and a touch of orange #d9480f, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere, also not on buses, signs or number plates.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Trang mở đầu là tuyến xe buýt: p-home, w-chezhan, p-school, p-bigschool, w-zoo hiện trong ô vuông và w-bus trong vòng tròn nhỏ, nên đặt vật ở giữa ảnh. hero.webp dùng cho trình chiếu và thư viện.",
+  "match-1 đến match-4 là bốn chiếc xe ở trò đoán tên xe trong sách trang 35 (cũng dùng cho thẻ từ 校车, 大巴车, 双层巴士): đừng để chữ trên xe."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xe buýt vàng chạy trên con đường của thị trấn, các bạn vẫy tay ở bến xe",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A long sunny town road seen from the side: a friendly green-and-yellow city bus drives past a bus stop where {XINGXING}, {YUEYUE}, {YCTMARY} and {YCTMING} wave with school bags; a school, a little zoo gate with trees and small houses line the road in the distance. Faces in the upper half, road along the bottom."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh và Mary ở bến xe buổi sáng, anh của Mary lái xe vàng chạy qua",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "Morning at a city bus stop with a bench and a timetable board: {XINGXING} with a school bag asks {YCTMARY}, who points at a bus coming down the road; a cheerful teenage boy (her big brother) drives a small round yellow car past them and waves. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary và Nguyệt Nguyệt cầm bản đồ hỏi đường Minh Minh, bên cạnh là bến xe",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "On a park path {YCTMARY} with a panda backpack points down the road and {YUEYUE} holds an open paper map; {YCTMING} stands beside a red bus shelter right next to them and points at it. The road behind leads far away to a small zoo gate with trees. The bottom quarter is only path."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bãi xe của thị trấn với bốn chiếc xe to",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A sunny town bus depot with four big vehicles parked side by side: a white-and-blue city bus, a pink long-distance coach, a yellow school bus and a red double-decker bus; {XINGXING} looks at them with wide curious eyes. The bottom quarter is only tarmac."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp làm bác tài: một bạn cầm vô lăng, các bạn ngồi sau hát",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "Inside a bright pretend bus made of classroom chairs: {XINGXING} wears a driver's cap and holds a big cardboard steering wheel, {YUEYUE}, {YCTMARY} and {YCTMING} sit in rows behind him and sing with open mouths. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt làm bài trên ghế chờ ở bến xe",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} sits on a bus stop bench and works on a blank worksheet on her knees with a pencil; a bus waits at the stop and a school is just beside it. The bottom quarter is only pavement."
+  },
+  {
+   "n": "w-bus",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt thành phố",
+   "use": "Thẻ từ 公共汽车, viên xe trên tuyến đường, trò tìm quy luật",
+   "p": "A friendly city bus seen from the front side, green and yellow, big windows, centred on a plain light background."
+  },
+  {
+   "n": "w-kai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tay cầm vô lăng lái xe",
+   "use": "Thẻ từ 开",
+   "p": "Two small hands holding the steering wheel of a car, the road ahead seen through the windscreen."
+  },
+  {
+   "n": "w-yuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một ngôi trường nhỏ xíu ở tận cuối con đường dài",
+   "use": "Thẻ từ 远, ngữ pháp 有一点儿远",
+   "p": "A very long winding road from the front of the picture to a tiny school far away near the horizon."
+  },
+  {
+   "n": "w-jin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn đứng ngay trước cổng trường",
+   "use": "Thẻ từ 近",
+   "p": "A child standing just a few steps from a school gate, the school big and close."
+  },
+  {
+   "n": "w-zoo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cổng sở thú có cây và chú sư tử",
+   "use": "Thẻ từ 动物园, bến sở thú trên tuyến đường, trò tìm quy luật",
+   "p": "A cheerful zoo entrance gate with green trees, a smiling lion statue and a panda peeking over the fence."
+  },
+  {
+   "n": "w-lu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường uốn lượn qua đồng cỏ",
+   "use": "Thẻ từ 路, trò tìm quy luật",
+   "p": "A grey road winding through green grass, seen from a little above."
+  },
+  {
+   "n": "w-tiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một con đường dài, ngón tay chỉ vào",
+   "use": "Thẻ từ 条",
+   "p": "One long straight road, a child's pointing finger in the corner showing one road."
+  },
+  {
+   "n": "w-dui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Dấu tích lớn màu xanh",
+   "use": "Thẻ từ 对, ngữ pháp 对吗, trò tìm quy luật",
+   "p": "A big green tick mark shape like a painted brush stroke, on a plain background, no letters."
+  },
+  {
+   "n": "w-chezhan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bến xe buýt có mái che và ghế chờ",
+   "use": "Thẻ từ 车站, bến xe trên tuyến đường, trò tìm quy luật",
+   "p": "A modern bus shelter with a curved roof, a bench and a blank timetable board, on a pavement."
+  },
+  {
+   "n": "w-pangbian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bến xe ngay bên cạnh ngôi trường",
+   "use": "Thẻ từ 旁边, ngữ pháp 就在旁边",
+   "p": "A small bus shelter standing right next to a school gate, side by side."
+  },
+  {
+   "n": "p-home",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Ngôi nhà nhỏ của tớ",
+   "use": "Bến đầu tiên trên tuyến đường",
+   "p": "A small cosy family house with a red door and a little garden, centred."
+  },
+  {
+   "n": "p-school",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Trường tiểu học của tớ",
+   "use": "Bến trường tớ trên tuyến đường, máy ghép câu",
+   "p": "A friendly primary school building with a flag and a gate, centred."
+  },
+  {
+   "n": "p-bigschool",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Trường trung học của anh",
+   "use": "Bến trường của anh trên tuyến đường",
+   "p": "A bigger secondary school building with many windows and a sports field, centred."
+  },
+  {
+   "n": "match-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt thành phố màu trắng xanh",
+   "use": "Trò đoán tên xe trong sách trang 35",
+   "p": "A white-and-blue city bus with a route number board, side view."
+  },
+  {
+   "n": "match-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe khách lớn màu hồng",
+   "use": "Trò đoán tên xe trong sách trang 35, thẻ từ 大巴车",
+   "p": "A pink long-distance coach with a curved windscreen and big side mirrors, front-side view."
+  },
+  {
+   "n": "match-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe đưa đón học sinh màu vàng",
+   "use": "Trò đoán tên xe trong sách trang 35, thẻ từ 校车, máy ghép câu",
+   "p": "A classic yellow school bus with a long bonnet, side view."
+  },
+  {
+   "n": "match-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt hai tầng màu đỏ",
+   "use": "Trò đoán tên xe trong sách trang 35, thẻ từ 双层巴士",
+   "p": "A red double-decker bus, front-side view."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đứng chờ ở bến xe",
+   "use": "Thẻ đóng vai 1",
+   "p": "{YCTMARY} waits at a bus stop with her school bag as a city bus arrives."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai lái chiếc xe vàng",
+   "use": "Thẻ đóng vai 2",
+   "p": "A cheerful teenage boy drives a small round yellow car and waves through the window."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe đưa đón màu vàng dừng trước cổng nhà",
+   "use": "Thẻ đóng vai 3",
+   "p": "{XINGXING} climbs the steps of a yellow school bus that stops in front of a house."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trường ở ngay cạnh nhà",
+   "use": "Thẻ đóng vai 4",
+   "p": "{YUEYUE} walks out of her house door, and the school is right next door, side by side."
+  },
+  {
+   "n": "card-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn xem bản đồ ở ngã ba đường",
+   "use": "Thẻ đóng vai 5",
+   "p": "{YCTMARY} and {YCTMING} look at a paper map at a fork in the road, one sign post without words pointing two ways."
+  },
+  {
+   "n": "song-bus",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Xe buýt chở cả lớp đi sở thú, bác tài vui vẻ",
+   "use": "Bài hát 我爱开公共汽车",
+   "p": "A happy bus driver waves from a green-and-yellow bus full of smiling children and a teacher, driving towards a zoo gate; music notes float in the air. The bottom quarter is only road."
+  },
+  {
+   "n": "game-bingo",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn chơi Bingo với bảng ba nhân ba ô có hình xe và nơi chốn",
+   "use": "Trò Bingo",
+   "p": "Children at desks hold three by three grids with small drawings of a bus, a school bus, a car, a bus stop, a school and a zoo; {XINGXING} jumps up happily, arms in the air. No letters or words."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe buýt dừng ở bến trong thành phố",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A yellow city bus stopped at a bus stop on a city street."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc ngồi ăn tre",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A giant panda sitting and smiling, holding bamboo."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo và bạn học sinh trước bảng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman teacher stands with a schoolgirl in front of a green blackboard, both smiling."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường thẳng xuyên qua rừng cây",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A straight empty road running through a tall green forest."
+  }
+ ]
+}

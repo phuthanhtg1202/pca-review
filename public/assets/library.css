@@ -38,3 +38,4 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 .is-hsk4b { --red: #6d1f56; --red-d: #4a123a; --wine: #2a0a22; --ink: #2a0a22; --blush: #f9e8f1; --blush-d: #e9c5da; }
 .is-yct2 { --red: #243b8f; --red-d: #1a2b6d; --wine: #101a45; --ink: #121a38; --blush: #e8ecfb; --blush-d: #c6d0f3; }
 .is-yct3 { --red: #0a78a8; --red-d: #075a80; --wine: #053248; --ink: #0a2230; --blush: #e1f2fa; --blush-d: #b9e0f1; }
+.is-yct4 { --red: #0f6b5c; --red-d: #0a5246; --wine: #08362f; --ink: #10261f; --blush: #e9f6f1; --blush-d: #c3e6d8; }
