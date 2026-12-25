@@ -488,5 +488,15 @@ window.PCA_ART = [
 "vi": "Sắp xếp ảnh",
 "use": "Nhìn hình nói câu",
 "t": "A man on a carpet sorts printed photos into boxes. Bold theatre-poster illustration with flat gouache shapes and dramatic stage light, rouge #d81e5b, gold #ffc233, jade #00a295, night violet #1f0a2c and warm white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "mask",
+"s": [
+1000,
+1200
+],
+"vi": "Mặt nạ kinh kịch",
+"use": "Trang mở đầu, mặt nạ hiện dần",
+"t": "A symmetrical Beijing opera painted face seen from the front, filling the whole picture: warm white base, rouge forehead mark, jade cheeks, gold nose, black eye shapes, pink brows, violet chin, black headdress with jade and gold beads, plain rouge background. The six equal parts of the picture, two across and three down, each hold a strong colour. Bold theatre-poster illustration with flat gouache shapes and dramatic stage light, rouge #d81e5b, gold #ffc233, jade #00a295, night violet #1f0a2c and warm white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 19: 他们都很棒
 
-49 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -396,4 +396,12 @@ Sắp xếp ảnh. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A man on a carpet sorts printed photos into boxes. Bold theatre-poster illustration with flat gouache shapes and dramatic stage light, rouge #d81e5b, gold #ffc233, jade #00a295, night violet #1f0a2c and warm white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `mask.webp` (1000 × 1200)
+
+Mặt nạ kinh kịch. Dùng cho: Trang mở đầu, mặt nạ hiện dần.
+
+```text
+A symmetrical Beijing opera painted face seen from the front, filling the whole picture: warm white base, rouge forehead mark, jade cheeks, gold nose, black eye shapes, pink brows, violet chin, black headdress with jade and gold beads, plain rouge background. The six equal parts of the picture, two across and three down, each hold a strong colour. Bold theatre-poster illustration with flat gouache shapes and dramatic stage light, rouge #d81e5b, gold #ffc233, jade #00a295, night violet #1f0a2c and warm white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

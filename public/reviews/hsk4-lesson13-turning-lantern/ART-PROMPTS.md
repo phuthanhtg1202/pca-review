@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 13: 美好的日子
 
-52 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+58 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -420,4 +420,52 @@ Gọi bạn. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young man on a hill calls with his hands round his mouth, a friend far below turns round. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-1.webp` (900 × 1500)
+
+Giao thừa. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+Steaming dumplings, a big fish dish and bowls on a round table. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-2.webp` (900 × 1500)
+
+Rằm tháng Giêng. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+Round lanterns with tassels hang in a row, a child looks up at them. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-3.webp` (900 × 1500)
+
+Tết Đoan ngọ. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+A dragon boat with rowers races over waves. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-4.webp` (900 × 1500)
+
+Tết thiếu nhi. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+A small boy looks up at a huge friendly bear. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-5.webp` (900 × 1500)
+
+Trung thu. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+A rabbit sits under a huge full moon beside a plate of mooncakes. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `side-6.webp` (900 × 1500)
+
+Quốc khánh. Dùng cho: Trang mở đầu, đèn kéo quân.
+
+```text
+Fireworks and stars above mountains and a tiled tower. Dark red paper-cut shadow figures on a glowing apricot paper lantern panel, tall composition. Warm gouache illustration lit like a paper lantern: deep teal shadows #06363a, glowing apricot #f7a43a, cream #ffe3b0, touches of brick red #c8361d, soft edges, visible brush grain, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

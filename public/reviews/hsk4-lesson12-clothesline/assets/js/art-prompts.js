@@ -518,5 +518,65 @@ window.PCA_ART = [
 "vi": "Tự treo áo",
 "use": "Nhìn hình nói câu",
 "t": "A small boy on a stool hangs his jacket on a hook. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-1",
+"s": [
+1000,
+1200
+],
+"vi": "Áo len của mẹ",
+"use": "Trang mở đầu, dây phơi",
+"t": "A soft red woollen sweater with a white zigzag hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-2",
+"s": [
+1000,
+1200
+],
+"vi": "Mũ của ông",
+"use": "Trang mở đầu, dây phơi",
+"t": "An olive green sun hat with a butter yellow band hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-3",
+"s": [
+1000,
+1200
+],
+"vi": "Quần của bố",
+"use": "Trang mở đầu, dây phơi",
+"t": "A pair of blue trousers hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-4",
+"s": [
+1000,
+1200
+],
+"vi": "Váy của Tiểu Tuyết",
+"use": "Trang mở đầu, dây phơi",
+"t": "A butter yellow skirt with red dots hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-5",
+"s": [
+1000,
+1200
+],
+"vi": "Tất của Tiểu Minh",
+"use": "Trang mở đầu, dây phơi",
+"t": "A pair of white socks with green stripes hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "line-6",
+"s": [
+1000,
+1200
+],
+"vi": "Áo khoác bà may",
+"use": "Trang mở đầu, dây phơi",
+"t": "A purple winter coat with big yellow buttons hangs from a clothesline on two wooden pegs against a plain pale blue sky, one garment only, centred. Cosy flat illustration with visible coloured-pencil texture, simple rounded people, homely details. Palette led by sky blue #b9e2f5, navy #17315c, sweater red #e2382f, butter yellow #ffe38a and white, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

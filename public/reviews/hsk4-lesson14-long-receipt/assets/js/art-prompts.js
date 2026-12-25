@@ -498,5 +498,65 @@ window.PCA_ART = [
 "vi": "Gói quà",
 "use": "Nhìn hình nói câu",
 "t": "A mother puts a small toy train into a blank gift box. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-1",
+"s": [
+1000,
+900
+],
+"vi": "Trà",
+"use": "Trang mở đầu, quầy hàng",
+"t": "A green tea tin with a lemon yellow lid, a few tea leaves beside it. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-2",
+"s": [
+1000,
+900
+],
+"vi": "Hộp quà",
+"use": "Trang mở đầu, quầy hàng",
+"t": "An open cardboard gift box. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-3",
+"s": [
+1000,
+900
+],
+"vi": "Giày thể thao",
+"use": "Trang mở đầu, quầy hàng",
+"t": "A white and yellow running shoe, side view. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-4",
+"s": [
+1000,
+900
+],
+"vi": "Hộp mù",
+"use": "Trang mở đầu, quầy hàng",
+"t": "A small purple mystery toy box with a closed lid and a sparkle. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-5",
+"s": [
+1000,
+900
+],
+"vi": "Áo khoác",
+"use": "Trang mở đầu, quầy hàng",
+"t": "An orange zip jacket, front view. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "goods-6",
+"s": [
+1000,
+900
+],
+"vi": "Tất",
+"use": "Trang mở đầu, quầy hàng",
+"t": "A pair of yellow socks with green stripes. One object only, centred, plain candy pink background. Bold flat illustration like a modern shop poster, thick dark plum outlines #2b1320, candy pink #ffafc6, white, bottle green #0b7a4b and lemon #ffe45c, tiny halftone dots, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

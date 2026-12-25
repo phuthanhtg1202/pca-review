@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 11: 活到老学到老
 
-50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+56 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -404,4 +404,52 @@ Bàn học ở nhà. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A young woman studies at a kitchen table full of open blank books, headphones on. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-1.webp` (900 × 1200)
+
+Sáu tuổi, tập piano. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+A six-year-old boy in a marigold jumper sits on a piano stool with a red school bag beside him, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-2.webp` (900 × 1200)
+
+Mười tám tuổi, vào đại học. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+An eighteen-year-old student in a blue shirt and graduation cap stands with books under one arm, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-3.webp` (900 × 1200)
+
+Ba mươi tuổi, tự học trên mạng. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+A thirty-year-old man in an ivory shirt sits cross-legged with an open laptop on his knees and headphones on, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-4.webp` (900 × 1200)
+
+Bốn mươi lăm tuổi, lại đi học. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+A forty-five-year-old woman in a green cardigan stands with a yellow folder and a pen, eager smile, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-5.webp` (900 × 1200)
+
+Sáu mươi tuổi, đại học người cao tuổi. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+A sixty-year-old woman with short grey hair, glasses and a peach coat stands with an exercise book, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `age-6.webp` (900 × 1200)
+
+Bảy mươi tám tuổi, biết làm trang web. Dùng cho: Trang mở đầu, khối phím đàn.
+
+```text
+Grandpa Liu (a Chinese man about 70, short white hair, round cheerful face, thin silver glasses, olive knitted cardigan over a white shirt) stands tall, one hand on a walking stick and a tablet in the other, proud smile, full body, plain soft peach background. Warm flat gouache illustration with soft paper grain, rounded friendly shapes, one clear subject. Palette led by plum #6d1f56, ivory #fff8ec, marigold #ffc93c, peach #f7a58b and dark aubergine #2a0a22, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

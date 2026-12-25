@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 17: 运动让我更健康
 
-50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+57 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -404,4 +404,60 @@ Cố lên. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A coach claps beside a tired man who does one more push-up. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-0.webp` (1000 × 1000)
+
+Sẵn sàng tập. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) in sports clothes ties a shoelace and looks up with a grin. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-1.webp` (1000 × 1000)
+
+Sân vận động. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) runs on a red track in light rain. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-2.webp` (1000 × 1000)
+
+Phòng tập. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) lifts dumbbells, a coach claps. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-3.webp` (1000 × 1000)
+
+Bóng bàn. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+Two friends play a fast table tennis rally. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-4.webp` (1000 × 1000)
+
+Sữa chua. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+A young woman in sportswear holds a glass of yoghurt with berries. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-5.webp` (1000 × 1000)
+
+Cân nặng. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+Yang Tongle (a Chinese man about 32, short black hair swept back, slim, crisp white shirt with rolled sleeves, tan belt) stands on a scale and cheers, the dial is blank. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `ring-6.webp` (1000 × 1000)
+
+Động tác. Dùng cho: Trang mở đầu, vòng tập luyện.
+
+```text
+A coach gently corrects the arm position of a person in a yoga pose. Subject centred for a round crop, plain dark forest green background. Energetic sports illustration with bold clean shapes and motion lines, electric lime #c4f135, deep forest #0f2a22, hot pink #ff3f81, cyan #19b7c9 and white, natural skin tones, dynamic low camera. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```

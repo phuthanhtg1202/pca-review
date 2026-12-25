@@ -1,7 +1,7 @@
 /* HSK 4B Lesson 12 on the class screen: tilted photos on a clear sky */
 :root { --main: #c9291f; --main-d: #9d1b13; --deep: #17315c; --ink: #17315c; --pale: #eaf6fc; --pale-d: #cfeaf7; --accent: #ffe38a; --soft: #47608a; --sky: #b9e2f5; --navy: #17315c; --butter: #ffe38a; --display: "Pangolin", "Andika", cursive; }
 h1, h2, h3 { font-weight: 400 !important; }
-.s-cover { background: var(--sky); } .s-cover > img { inset: 12vh auto auto 5vw; width: 52vw; height: 76vh; object-fit: cover; border: 1.300vw solid #fff; box-sizing: border-box; transform: rotate(-1.500deg); }
+.s-cover { background: var(--sky); } .s-cover > img { inset: 12vh auto auto 5vw; width: 52vw; height: 66vh; object-fit: cover; border: 1.300vw solid #fff; box-sizing: border-box; transform: rotate(-1.500deg); }
 .cv { inset: 0 0 0 60vw; background: none; color: var(--navy); display: flex; flex-direction: column; align-items: start; justify-content: center; gap: 2vh; padding: 0 3vw 0 0; box-sizing: border-box; } .cv h2, .cv .vi, .cv rt, .cv-zh, .cv-zh :is(.zh, ruby) { color: var(--navy) !important; } .s-cover .cv-zh { font-size: 5vw; line-height: 1.460; } .cv h2 { font-size: 2.700vw; line-height: 1.250; }
 .s-plan { background: var(--navy); color: #fff; }
 li.is-b:not(.is-hid) .bub { background: var(--butter); color: var(--ink); } li.is-b:not(.is-hid) .bub :is(rt, .zh, ruby) { color: var(--ink); }

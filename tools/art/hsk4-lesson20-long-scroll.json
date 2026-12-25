@@ -507,6 +507,66 @@
    "vi": "Hướng dẫn viên",
    "use": "Nhìn hình nói câu",
    "p": "A tour guide with a small flag points along the Great Wall, a group listens."
+  },
+  {
+   "n": "place-1",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tàu cao tốc",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A white bullet train crosses green hills. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-2",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây Hồ về đêm",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "West Lake at night: a red pagoda, a small covered boat, a full moon on the water. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-3",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tô Châu",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A Suzhou garden: white walls, dark tiled roofs, a round moon gate and a humpback bridge. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-4",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Máy bay",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A white passenger plane flies above clouds and mountain tops. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-5",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây An",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "The Xi'an city wall with the Giant Wild Goose Pagoda behind it. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
+  },
+  {
+   "n": "place-6",
+   "s": [
+    1500,
+    700
+   ],
+   "vi": "Tây Song Bản Nạp",
+   "use": "Trang mở đầu, bức tranh cuộn",
+   "p": "A golden stupa between palm trees, people splash water at a festival. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges."
   }
  ]
 }

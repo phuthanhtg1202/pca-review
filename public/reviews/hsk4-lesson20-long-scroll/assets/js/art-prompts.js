@@ -498,5 +498,65 @@ window.PCA_ART = [
 "vi": "Hướng dẫn viên",
 "use": "Nhìn hình nói câu",
 "t": "A tour guide with a small flag points along the Great Wall, a group listens. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-1",
+"s": [
+1500,
+700
+],
+"vi": "Tàu cao tốc",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "A white bullet train crosses green hills. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-2",
+"s": [
+1500,
+700
+],
+"vi": "Tây Hồ về đêm",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "West Lake at night: a red pagoda, a small covered boat, a full moon on the water. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-3",
+"s": [
+1500,
+700
+],
+"vi": "Tô Châu",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "A Suzhou garden: white walls, dark tiled roofs, a round moon gate and a humpback bridge. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-4",
+"s": [
+1500,
+700
+],
+"vi": "Máy bay",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "A white passenger plane flies above clouds and mountain tops. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-5",
+"s": [
+1500,
+700
+],
+"vi": "Tây An",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "The Xi'an city wall with the Giant Wild Goose Pagoda behind it. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
+},
+{
+"n": "place-6",
+"s": [
+1500,
+700
+],
+"vi": "Tây Song Bản Nạp",
+"use": "Trang mở đầu, bức tranh cuộn",
+"t": "A golden stupa between palm trees, people splash water at a festival. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank."
 }
 ];

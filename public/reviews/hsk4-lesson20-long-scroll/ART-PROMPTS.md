@@ -1,6 +1,6 @@
 # Picture prompts: HSK 4B, Bài 20: 看不完也读不完
 
-50 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+56 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.
@@ -404,4 +404,52 @@ Hướng dẫn viên. Dùng cho: Nhìn hình nói câu.
 
 ```text
 A tour guide with a small flag points along the Great Wall, a group listens. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-1.webp` (1500 × 700)
+
+Tàu cao tốc. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+A white bullet train crosses green hills. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-2.webp` (1500 × 700)
+
+Tây Hồ về đêm. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+West Lake at night: a red pagoda, a small covered boat, a full moon on the water. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-3.webp` (1500 × 700)
+
+Tô Châu. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+A Suzhou garden: white walls, dark tiled roofs, a round moon gate and a humpback bridge. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-4.webp` (1500 × 700)
+
+Máy bay. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+A white passenger plane flies above clouds and mountain tops. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-5.webp` (1500 × 700)
+
+Tây An. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+The Xi'an city wall with the Giant Wild Goose Pagoda behind it. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
+```
+
+## `place-6.webp` (1500 × 700)
+
+Tây Song Bản Nạp. Dùng cho: Trang mở đầu, bức tranh cuộn.
+
+```text
+A golden stupa between palm trees, people splash water at a festival. Wide panorama, horizon at the same height as in the other place pictures, ground runs to both edges. Modern take on Chinese blue-green landscape painting on gold silk: flat mineral blue #1d4e89 and malachite #2f9e7a mountains, gold #efb73e, seal red #c22f1c, crisp ink outlines #17263f, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; papers and screens stay blank.
 ```
