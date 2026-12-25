@@ -1,0 +1,495 @@
+{
+ "unit": "hsk4-lesson6-warm-forehead",
+ "title": "HSK 4A, Bài 6: 我陪你去看病",
+ "paper": "#ffdadd",
+ "ink": "#0b3d45",
+ "style": "Gentle gouache illustration of a modern clean hospital and home, soft round shapes, warm light, caring faces. Palette led by rose #ffc9cf, dark teal #0b3d45, red #e5304f, teal #17a398 and white, natural skin tones. Nothing frightening: no blood, no wounds. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; forms, signs and screens stay blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu."
+ ],
+ "cast": {
+  "NURSE": "a nurse, a Chinese woman of 30 with black hair in a neat bun and a pale blue uniform"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đi khám cùng bạn",
+   "use": "Phần ôn tập, slide kết",
+   "p": "{LIWEN} walks {JIAYUE} into a bright hospital hall, a hand at the elbow, {JIAYUE} has a scarf and red cheeks."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Gọi điện từ trên giường",
+   "use": "Mở đầu và bài khóa 1",
+   "p": "{JIAYUE} lies in bed with red cheeks and a phone at the ear, a lamp and a glass of water stand next to the bed, {LIWEN} on the phone in a small round window."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Điền tờ khai",
+   "use": "Mở đầu và bài khóa 2",
+   "p": "{LIWEN} writes on a blank form at the desk of {NURSE}, {JIAYUE} waits behind with a hand on the forehead."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Trong phòng khám",
+   "use": "Mở đầu và bài khóa 3",
+   "p": "{JIAYUE} rests her head on a hand at the desk of a woman doctor with a mask, a blue curtain behind them."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Từng bước một",
+   "use": "Mở đầu và bài khóa 4",
+   "p": "A long bright hospital corridor with four desks one after another, {JIAYUE} walks from one to the next."
+  },
+  {
+   "n": "w-lihai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đau dữ lắm",
+   "use": "Từ 厉害, ngữ pháp",
+   "p": "A man squeezes his head with both hands, eyes shut."
+  },
+  {
+   "n": "w-pei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đi cùng",
+   "use": "Từ 陪",
+   "p": "A mother and a small child walk hand in hand to a school gate."
+  },
+  {
+   "n": "w-yanzhong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Không nghiêm trọng",
+   "use": "Từ 严重",
+   "p": "A doctor smiles and shakes a hand at a patient who sighs with relief."
+  },
+  {
+   "n": "w-gankuai",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mau dậy đi!",
+   "use": "Từ 赶快",
+   "p": "A mother opens the curtains, a boy jumps out of bed next to an alarm clock."
+  },
+  {
+   "n": "w-kesou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ho suốt",
+   "use": "Từ 咳嗽",
+   "p": "A boy coughs into his elbow, a warm scarf round his neck."
+  },
+  {
+   "n": "w-ke",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ho mấy hôm rồi?",
+   "use": "Từ 咳",
+   "p": "A doctor listens with a stethoscope to a man who coughs."
+  },
+  {
+   "n": "w-fanyi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Dịch giúp",
+   "use": "Từ 翻译",
+   "p": "A man between two people who speak, empty speech bubbles in two colours."
+  },
+  {
+   "n": "w-guahao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lấy số",
+   "use": "Từ 挂号",
+   "p": "A hand takes a blank paper ticket from a machine in a hospital."
+  },
+  {
+   "n": "w-paidui",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xếp hàng",
+   "use": "Từ 排队, ngữ pháp",
+   "p": "Five people stand in line on floor dots."
+  },
+  {
+   "n": "w-hushi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Y tá",
+   "use": "Từ 护士",
+   "p": "A nurse in a pale blue uniform holds a clipboard and smiles."
+  },
+  {
+   "n": "w-dizhi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Địa chỉ",
+   "use": "Từ 地址",
+   "p": "A red pin stands on a small house on a plain map."
+  },
+  {
+   "n": "w-biao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tờ khai",
+   "use": "Từ 表",
+   "p": "A clipboard with an empty form and a pen."
+  },
+  {
+   "n": "w-xingbie",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giới tính",
+   "use": "Từ 性别",
+   "p": "A plain round sign with a man and a woman shape side by side."
+  },
+  {
+   "n": "w-guoji",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quốc tịch",
+   "use": "Từ 国籍",
+   "p": "Passports in four colours fanned out on a table, covers blank."
+  },
+  {
+   "n": "w-jiating",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gia đình hạnh phúc",
+   "use": "Từ 家庭",
+   "p": "Parents and two children hug in a doorway."
+  },
+  {
+   "n": "w-dating",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đợi ở sảnh",
+   "use": "Từ 大厅",
+   "p": "A man sits with a bag in a wide hall with a high glass roof."
+  },
+  {
+   "n": "w-ouer",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thỉnh thoảng",
+   "use": "Từ 偶尔, ngữ pháp",
+   "p": "A calendar page of empty squares, only two of them hold a small coffee cup."
+  },
+  {
+   "n": "w-tiwen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiệt độ hơi cao",
+   "use": "Từ 体温",
+   "p": "A father looks at a thermometer next to a boy in bed."
+  },
+  {
+   "n": "w-dazhen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sợ tiêm",
+   "use": "Từ 打针",
+   "p": "A small boy hides behind his mother, a nurse shows a soft toy."
+  },
+  {
+   "n": "w-anshi",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Uống thuốc đúng giờ",
+   "use": "Từ 按时",
+   "p": "Two pills and a glass of water next to a clock without numbers."
+  },
+  {
+   "n": "w-shen",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bộ đồ trắng",
+   "use": "Từ 身",
+   "p": "A woman in white trousers and a white jacket in a doorway."
+  },
+  {
+   "n": "w-jieguo",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Kết quả rất tốt",
+   "use": "Từ 结果",
+   "p": "A doctor gives a thumbs up over a blank sheet."
+  },
+  {
+   "n": "w-xing",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cúm rất hay gặp",
+   "use": "Từ 性",
+   "p": "Three people in one metro car sneeze into their elbows."
+  },
+  {
+   "n": "w-jiang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Giảm giá rồi",
+   "use": "Từ 降",
+   "p": "A fruit stall with full crates and a happy crowd."
+  },
+  {
+   "n": "w-guang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đừng chỉ uống nước",
+   "use": "Từ 光",
+   "p": "Five empty glasses in front of a man, a full plate untouched."
+  },
+  {
+   "n": "w-youxiao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rất hiệu quả",
+   "use": "Từ 有效",
+   "p": "Two pictures of the same man: ill in bed, then up and stretching."
+  },
+  {
+   "n": "w-han",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mồ hôi",
+   "use": "Từ 汗",
+   "p": "A runner wipes drops from his face with a towel."
+  },
+  {
+   "n": "w-xing3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tỉnh rồi",
+   "use": "Từ 醒",
+   "p": "A baby sits up in a cot and looks over the edge."
+  },
+  {
+   "n": "w-ganjue",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cảm thấy thế nào?",
+   "use": "Từ 感觉",
+   "p": "A nurse bends to a patient in a chair and listens."
+  },
+  {
+   "n": "w-di",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhiệt độ rất thấp",
+   "use": "Từ 低",
+   "p": "A frozen lake with bare trees and one bird in the snow."
+  },
+  {
+   "n": "w-nanshou",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khó chịu",
+   "use": "Từ 难受",
+   "p": "A woman sits on the edge of a bed, a hand on her stomach."
+  },
+  {
+   "n": "w-hao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ngủ sớm để dậy sớm",
+   "use": "Từ 好, ngữ pháp",
+   "p": "Night and morning in one picture: a girl sleeps, then ties her running shoes."
+  },
+  {
+   "n": "w-qingkuang",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nói về tình hình",
+   "use": "Từ 情况",
+   "p": "A patient speaks, a doctor takes notes on blank paper."
+  },
+  {
+   "n": "w-zhiliao",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đang chữa trị",
+   "use": "Từ 治疗",
+   "p": "A man with an arm in a white sling sits by a hospital window with flowers."
+  },
+  {
+   "n": "w-guocheng",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quá trình dài",
+   "use": "Từ 过程",
+   "p": "A seed, a sprout, a small plant and a big tree in one row."
+  },
+  {
+   "n": "w-tong",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bất đồng ngôn ngữ",
+   "use": "Từ 通",
+   "p": "Two people talk with their hands and both look puzzled."
+  },
+  {
+   "n": "w-bu",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Khoa ở tầng ba",
+   "use": "Từ 部",
+   "p": "A cut-open building with four floors, the third one lit."
+  },
+  {
+   "n": "w-shoufei",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thu phí",
+   "use": "Từ 收费",
+   "p": "A car stops at a barrier, a hand reaches out from a small booth."
+  },
+  {
+   "n": "w-bu4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Từng bước một",
+   "use": "Từ 步",
+   "p": "Footprints in the sand lead up a dune."
+  },
+  {
+   "n": "look-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Xếp hàng ở sảnh",
+   "use": "Nhìn hình nói câu",
+   "p": "Five people wait in line in front of a hospital counter, tall windows behind them."
+  },
+  {
+   "n": "look-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đo nhiệt độ",
+   "use": "Nhìn hình nói câu",
+   "p": "A gloved hand holds a white infrared thermometer to a wrist."
+  },
+  {
+   "n": "look-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Đêm khó ngủ",
+   "use": "Nhìn hình nói câu",
+   "p": "An older man lies in bed with an arm over his forehead in blue night light."
+  },
+  {
+   "n": "look-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Có bạn bên cạnh",
+   "use": "Nhìn hình nói câu",
+   "p": "Two friends sit side by side on hospital chairs, one holds the other's hand."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "unit": "_cast",
- "title": "Nhân vật chung của sách HSK 1, 2 và 3",
+ "title": "Nhân vật chung của sách HSK 1, 2, 3 và 4A",
  "paper": "#e9e4f2",
  "ink": "#4b3f6b",
  "style": "Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
@@ -37,7 +37,8 @@
   "TEACHER": "Teacher Zhao (a Chinese woman of 40, office staff of a college, hair in a low bun, white blouse, grey cardigan)",
   "LANDLORD": "Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers)",
   "PASSER": "a passer-by (a Chinese woman of 28, long straight black hair, white blazer over a pale top, shoulder bag)",
-  "NEIGHBOR": "Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers)"
+  "NEIGHBOR": "Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers)",
+  "NURSE": "a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap"
  },
  "art": [
   {
@@ -297,7 +298,7 @@
     600
    ],
    "vi": "Cô giáo ở văn phòng học viện",
-   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "use": "Ảnh đại diện trong bài khóa HSK 4A",
    "p": "Head-and-shoulders portrait of {TEACHER}, welcoming smile, plain soft pale blue background, centred so it still works when cropped to a circle."
   },
   {
@@ -307,7 +308,7 @@
     600
    ],
    "vi": "Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2",
-   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "use": "Ảnh đại diện trong bài khóa HSK 4A",
    "p": "Head-and-shoulders portrait of {LANDLORD}, friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle."
   },
   {
@@ -317,7 +318,7 @@
     600
    ],
    "vi": "Người giúp Trần Thiên Trung mua vé, HSK 4A bài 4",
-   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "use": "Ảnh đại diện trong bài khóa HSK 4A",
    "p": "Head-and-shoulders portrait of {PASSER}, kind smile, plain soft soft periwinkle background, centred so it still works when cropped to a circle."
   },
   {
@@ -327,8 +328,18 @@
     600
    ],
    "vi": "Hàng xóm của Bạch Gia Nguyệt, HSK 4A bài 4",
-   "use": "Ảnh đại diện trong bài khóa HSK 3",
+   "use": "Ảnh đại diện trong bài khóa HSK 4A",
    "p": "Head-and-shoulders portrait of {NEIGHBOR}, cheerful, plain soft warm peach background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-nurse",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Y tá ở sảnh bệnh viện",
+   "use": "Ảnh đại diện trong bài khóa HSK 4A",
+   "p": "Head-and-shoulders portrait of {NURSE}, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle."
   }
  ]
 }

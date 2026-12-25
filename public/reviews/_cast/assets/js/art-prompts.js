@@ -256,7 +256,7 @@ window.PCA_ART = [
 600
 ],
 "vi": "Cô giáo ở văn phòng học viện",
-"use": "Ảnh đại diện trong bài khóa HSK 3",
+"use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of Teacher Zhao (a Chinese woman of 40, office staff of a college, hair in a low bun, white blouse, grey cardigan), welcoming smile, plain soft pale blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 },
 {
@@ -266,7 +266,7 @@ window.PCA_ART = [
 600
 ],
 "vi": "Chủ nhà cho Bạch Gia Nguyệt thuê, HSK 4A bài 2",
-"use": "Ảnh đại diện trong bài khóa HSK 3",
+"use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of Landlord Liu (a Chinese man of 55, short grey-black hair, square glasses, pale blue polo shirt, black trousers), friendly smile, plain soft mustard yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 },
 {
@@ -276,7 +276,7 @@ window.PCA_ART = [
 600
 ],
 "vi": "Người giúp Trần Thiên Trung mua vé, HSK 4A bài 4",
-"use": "Ảnh đại diện trong bài khóa HSK 3",
+"use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of a passer-by (a Chinese woman of 28, long straight black hair, white blazer over a pale top, shoulder bag), kind smile, plain soft soft periwinkle background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 },
 {
@@ -286,7 +286,17 @@ window.PCA_ART = [
 600
 ],
 "vi": "Hàng xóm của Bạch Gia Nguyệt, HSK 4A bài 4",
-"use": "Ảnh đại diện trong bài khóa HSK 3",
+"use": "Ảnh đại diện trong bài khóa HSK 4A",
 "t": "Head-and-shoulders portrait of Auntie next door (a Chinese woman of 55, short wavy black hair, pale blue blouse, light trousers), cheerful, plain soft warm peach background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-nurse",
+"s": [
+600,
+600
+],
+"vi": "Y tá ở sảnh bệnh viện",
+"use": "Ảnh đại diện trong bài khóa HSK 4A",
+"t": "Head-and-shoulders portrait of a Chinese woman of 30 with black hair in a neat bun, pale blue nurse uniform and a small white cap, kind and calm, plain soft a bright hospital hall background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];
