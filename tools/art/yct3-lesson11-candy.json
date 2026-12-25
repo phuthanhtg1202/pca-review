@@ -1,0 +1,405 @@
+{
+ "unit": "yct3-lesson11-candy",
+ "title": "YCT 3, Bài 11: 妈妈把糖给弟弟了。",
+ "paper": "#f7e2c4",
+ "ink": "#2e1f3d",
+ "style": "Bright children's picture-book illustration of a cosy autumn costume night, rounded simple shapes with soft gouache textures and clean friendly outlines, warm and cheerful, original character design. Palette led by pumpkin orange #f08a24, chestnut brown #8a4a12, plum night #2e1f3d, cream #fff3e3 and candy pink #e0457b, with natural skin tones. For young children: nothing scary, no monsters, no blood. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Sáu món chuyền tay (p-candy đến p-flower) vẽ cùng một góc trên nền kem trơn. Tám con vật chạy tiếp sức (p-tiger đến p-bird) cùng một kiểu áo chạy.",
+  "p-mask chỉ có nét viền đậm trên nền trắng, không tô màu, để trang tô màu được. Vẽ mẫu mới, không chép hình trong sách."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đêm hội hóa trang: Nguyệt Nguyệt đội mũ phù thủy đưa túi kẹo cho em trai trước cửa nhà có đèn bí ngô",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "On a warm autumn evening in front of a house porch with friendly smiling carved pumpkin lanterns and paper lanterns, {YUEYUE} in a purple witch hat and cape hands a big bag of wrapped candy to {YCTDIDI}, who wears a striped cat costume; both laugh. Cosy, not scary. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bữa sáng: mẹ hỏi bố ăn gì, bố chỉ miếng dưa hấu",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "At a sunny breakfast table {YCTMAMA} holds a plate with a slice of red watermelon and looks at {YCTBABA}, who has bread and a fried egg on his plate and points happily at the watermelon. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt mặc đồ phù thủy xin bố kẹo, ngoài cửa em trai đưa kẹo cho bạn",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In a living room on costume night {YUEYUE} in a witch hat and cape holds out an empty hand to {YCTBABA}, who shrugs and points out of the open door, where {YCTDIDI} in a cat costume hands a bag of candy to a classmate in a tiger costume. Friendly pumpkin lantern by the door. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Đường chạy tiếp sức trong công viên, các con vật chuyền bông hoa",
+   "use": "Mở đầu phần 3",
+   "p": "Cartoon animals in running vests on a red park running track pass a flower like a relay baton: a tiger hands the flower to a monkey; an ox, a dog, a panda, a cat and a bird wait their turn; a pavilion and trees behind. The bottom quarter is only track."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bốn bạn đi dã ngoại, khỉ con ngồi trên cây",
+   "use": "Mở đầu phần 4",
+   "p": "{YCTMING}, {YCTMARY}, {YUEYUE} and {YCTDAVID} carry a picnic basket to a table with a white cloth on a green meadow; in a big tree a mother monkey and a baby monkey peek out. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài bên rổ trái cây và đĩa kẹo",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTMING} writes on a blank worksheet at a table with a bowl of fruit, a slice of watermelon and a small dish of wrapped candy; a smiling pumpkin lantern on the shelf. The bottom quarter is only table."
+  },
+  {
+   "n": "w-shuiguo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một rổ trái cây",
+   "use": "Thẻ từ 水果",
+   "p": "A basket full of apples, oranges, grapes, bananas and a slice of watermelon."
+  },
+  {
+   "n": "w-jidan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy quả trứng trong bát",
+   "use": "Thẻ từ 鸡蛋",
+   "p": "Six eggs in a round bowl, one of them cracked open into a sunny fried egg on a small plate beside it."
+  },
+  {
+   "n": "w-xigua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả dưa hấu và một miếng dưa đỏ",
+   "use": "Thẻ từ 西瓜",
+   "p": "A whole round watermelon and one bright red slice with black seeds."
+  },
+  {
+   "n": "w-ba",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố đưa tay xin miếng dưa hấu",
+   "use": "Thẻ từ 把, cấu trúc 把……给我吧",
+   "p": "{YCTBABA} holds out his open hand and {YCTMAMA} puts a slice of watermelon into it, both smiling."
+  },
+  {
+   "n": "w-tang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một đống kẹo bọc giấy nhiều màu",
+   "use": "Thẻ từ 糖",
+   "p": "A heap of colourful wrapped candies with twisted wrappers in pink, orange, green and purple."
+  },
+  {
+   "n": "w-wanshengjie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn nhỏ mặc đồ hóa trang cầm đèn bí ngô",
+   "use": "Thẻ từ 万圣节",
+   "p": "Three children in cute costumes, a witch, a cat and a little pumpkin, hold small smiling pumpkin lanterns and candy bags at dusk. Friendly, not scary."
+  },
+  {
+   "n": "w-gave",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ đưa túi kẹo cho em trai",
+   "use": "Cấu trúc 把……给……了 phần 2",
+   "p": "{YCTMAMA} hands a small bag of wrapped candy to {YCTDIDI}, who hugs it with a big grin."
+  },
+  {
+   "n": "w-houzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chú khỉ ngồi trên cành cây",
+   "use": "Thẻ từ 猴子",
+   "p": "A cheerful brown monkey sits on a tree branch and holds a banana."
+  },
+  {
+   "n": "w-yecan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn dã ngoại trên bãi cỏ",
+   "use": "Thẻ từ 野餐",
+   "p": "A picnic on a green meadow: a white tablecloth with sandwiches, a cake, juice and fruit, a picnic basket beside it."
+  },
+  {
+   "n": "p-candy",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một nắm kẹo",
+   "use": "Trò chuyền tay",
+   "p": "A handful of colourful wrapped candies on a plain cream background, seen from above."
+  },
+  {
+   "n": "p-watermelon",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một miếng dưa hấu",
+   "use": "Trò chuyền tay",
+   "p": "One slice of red watermelon on a plain cream background, seen from above."
+  },
+  {
+   "n": "p-egg",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một quả trứng",
+   "use": "Trò chuyền tay",
+   "p": "One brown egg on a plain cream background, seen from above."
+  },
+  {
+   "n": "p-bread",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một ổ bánh mì",
+   "use": "Trò chuyền tay",
+   "p": "One small loaf of bread on a plain cream background, seen from above."
+  },
+  {
+   "n": "p-fruit",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một đĩa trái cây",
+   "use": "Trò chuyền tay",
+   "p": "A small plate of mixed fruit, an apple, an orange and grapes, on a plain cream background, seen from above."
+  },
+  {
+   "n": "p-flower",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bông hoa",
+   "use": "Trò chuyền tay",
+   "p": "One big pink flower with a green stem on a plain cream background."
+  },
+  {
+   "n": "p-tiger",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Hổ mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon tiger in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-monkey",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Khỉ mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon monkey in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-ox",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Trâu mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon ox with small horns in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-dog",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Chó mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon dog in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-panda",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Gấu trúc mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon panda in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-cat",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Mèo mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon cat in a running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-fish",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Cá mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon fish standing on its fins in a tiny running vest, ready to run, plain cream background."
+  },
+  {
+   "n": "p-bird",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Chim mặc áo chạy",
+   "use": "Trò chạy tiếp sức",
+   "p": "A friendly cartoon little bird in a tiny running vest, ready to fly off, plain cream background."
+  },
+  {
+   "n": "p-mask",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Mặt nạ khỉ vua kiểu kinh kịch, chỉ có nét viền, chưa tô màu",
+   "use": "Trò tô mặt nạ Tôn Ngộ Không",
+   "p": "A front view of an opera-style mask of the Monkey King from the old Chinese tale, only bold dark outlines on white with no colour at all, colouring-book style, symmetrical curls around the eyes and on the forehead. An original design.",
+   "cut": true
+  },
+  {
+   "n": "game-relay",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ đưa bông hoa cho bạn tiếp theo trong lúc chạy",
+   "use": "Trò chơi cả lớp phần 3",
+   "p": "In a school playground {XINGXING} runs and hands a pink flower to {YUEYUE}, who reaches back to take it; classmates cheer behind them."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bàn dã ngoại: bánh kem và nước quả đã biến mất",
+   "use": "Truyện, tranh 1",
+   "p": "At a picnic table on a meadow {YCTMING} stares at an empty cake plate and {YCTMARY} holds an empty juice cup upside down; {YUEYUE} and {YCTDAVID} look puzzled. In the tree behind, a mother monkey hides with a slice of cake."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn kêu mất cả bánh mì, trứng và trái cây",
+   "use": "Truyện, tranh 2",
+   "p": "{YUEYUE} holds both hands to her cheeks beside an empty plate, {YCTDAVID} scratches his head beside an empty fruit bowl; the picnic table is almost bare."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn chỉ lên cây: khỉ mẹ đưa đồ ăn cho khỉ con",
+   "use": "Truyện, tranh 3",
+   "p": "{YCTMING} points up into a big tree, the other children look up and laugh: a mother monkey hands a piece of cake to a baby monkey on the branch."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn đưa bánh mì cho khỉ con",
+   "use": "Truyện, tranh 4",
+   "p": "{YCTDAVID} kneels on the grass and gives a piece of bread to a happy baby monkey; {YCTMING}, {YCTMARY} and {YUEYUE} watch and smile."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ăn dưa hấu",
+   "use": "Bài kiểm tra, hình A",
+   "p": "A little boy sits in a chair and eats a big slice of watermelon."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa bánh bao và trứng",
+   "use": "Bài kiểm tra, hình B",
+   "p": "A bamboo steamer with white steamed buns and a few boiled eggs beside it."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chị đưa điện thoại cho em gái",
+   "use": "Bài kiểm tra, hình C",
+   "p": "A young woman talks on a mobile phone on a sofa while a happy little girl jumps beside her, waiting for her turn."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bàn tay cầm táo",
+   "use": "Bài kiểm tra, hình D",
+   "p": "Two open hands hold two red apples."
+  }
+ ]
+}
