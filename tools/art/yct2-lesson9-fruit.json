@@ -1,0 +1,347 @@
+{
+ "unit": "yct2-lesson9-fruit",
+ "title": "YCT 2, Bài 9: 你今天做什么了？",
+ "paper": "#f6e9a8",
+ "ink": "#123d1f",
+ "style": "Bright children's picture-book illustration with a sunny yellow table and big green leaves, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by banana yellow #ffd429, jungle green #2c7a3f and #123d1f, cream #fff8d9, apple red #e2574c, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "p-bird, p-dog và p-cat phải là con vật màu trắng trên nền trắng ngà, viền đậm, để trang tô màu được.",
+  "Sáu món trong hộp cơm (p-apple đến p-icecream) chụp từ cùng một góc, trong ô hộp màu trắng."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hộp cơm trưa mở nắp giữa bàn vàng, Nguyệt Nguyệt cầm quả chuối",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YUEYUE} sits at a yellow table with an open lunch box full of fruit and food and holds up a banana. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ mở hộp cơm hỏi Nguyệt Nguyệt",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "In a kitchen {YCTMAMA} opens an empty lunch box with only an apple core and a banana peel and looks at {YUEYUE}, who smiles proudly. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh giơ tranh con vật đen trắng, bố vỗ tay",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMING} holds up a funny drawing of a black-and-white animal and pouts; {YCTBABA} claps with delight; a real black-and-white puppy sits beside them. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh và Nguyệt Nguyệt ngồi đối diện chơi nói ngược",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING} and {YUEYUE} sit face to face on the floor; one shows thumbs up, the other crosses her arms like an X, both laugh. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp vỗ tay và giậm chân",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "Children in a classroom clap their hands and stamp their feet, a bunch of bananas on the teacher's desk. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài bên rổ trái cây",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YCTMING} writes on a blank worksheet next to a basket of fruit on a yellow table. The bottom quarter is only table."
+  },
+  {
+   "n": "w-shuiguo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Rổ trái cây nhiều loại",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A basket full of apples, bananas, grapes and oranges."
+  },
+  {
+   "n": "w-xiangjiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nải chuối vàng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A bunch of ripe yellow bananas."
+  },
+  {
+   "n": "w-le",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa trống chỉ còn lõi táo và vỏ chuối",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An empty plate with an apple core and a banana peel; {YUEYUE} pats her tummy."
+  },
+  {
+   "n": "w-hua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn cầm cọ vẽ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} paints a small bird on paper with a brush."
+  },
+  {
+   "n": "w-xiongmao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc ăn trúc",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big panda sits and eats bamboo."
+  },
+  {
+   "n": "w-mei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả chuối còn nguyên trên đĩa, cậu bé lắc đầu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} shakes his head beside a plate with an untouched banana."
+  },
+  {
+   "n": "w-dongxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn đầy đồ ăn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A table full of many different snacks and fruits."
+  },
+  {
+   "n": "w-bingqilin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cây kem ba viên",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An ice cream cone with three scoops."
+  },
+  {
+   "n": "p-apple",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả táo trong hộp cơm",
+   "use": "Trò chơi riêng của bài",
+   "p": "One red apple in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-banana",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả chuối trong hộp cơm",
+   "use": "Trò chơi riêng của bài",
+   "p": "One banana in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-rice",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cơm trong hộp",
+   "use": "Trò chơi riêng của bài",
+   "p": "White rice in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-bun",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh bao trong hộp",
+   "use": "Trò chơi riêng của bài",
+   "p": "One steamed bun in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-noodles",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mì trong hộp",
+   "use": "Trò chơi riêng của bài",
+   "p": "Noodles in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-icecream",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Kem trong hộp",
+   "use": "Trò chơi riêng của bài",
+   "p": "A small ice cream cone in a white lunch box compartment, seen from above."
+  },
+  {
+   "n": "p-bird",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chim trắng để tô màu",
+   "use": "Trò chơi riêng của bài",
+   "p": "A small white bird with bold dark outlines, no colour, colouring-book style.",
+   "cut": true
+  },
+  {
+   "n": "p-dog",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó trắng để tô màu",
+   "use": "Trò chơi riêng của bài",
+   "p": "A small white puppy with bold dark outlines, no colour, colouring-book style.",
+   "cut": true
+  },
+  {
+   "n": "p-cat",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo trắng để tô màu",
+   "use": "Trò chơi riêng của bài",
+   "p": "A small white kitten with bold dark outlines, no colour, colouring-book style.",
+   "cut": true
+  },
+  {
+   "n": "game-opposite",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn ngồi đối diện, một bạn chìa táo, một bạn xua tay",
+   "use": "Trò chơi cả lớp",
+   "p": "Two children sit face to face: one shows an apple with a bite, the other waves with an untouched apple."
+  },
+  {
+   "n": "song-clap",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn vỗ tay và giậm chân quanh nải chuối",
+   "use": "Bài hát",
+   "p": "A row of children: half clap their hands, half stamp their feet, a big banana dances in the middle."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuột ôm bụng vào phòng khám của bác sĩ thỏ",
+   "use": "Truyện ngắn, hình 1",
+   "p": "A little rat holds its aching tummy in the clinic of a rabbit doctor with a stethoscope."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chuột kể: một chuối, hai táo và kem",
+   "use": "Truyện ngắn, hình 2",
+   "p": "The little rat talks; a thought bubble shows exactly one banana, two apples and an ice cream."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ thỏ hỏi, chuột giơ ba ngón tay",
+   "use": "Truyện ngắn, hình 3",
+   "p": "The rabbit doctor raises its eyebrows; the little rat shows three fingers, a thought bubble with exactly three ice creams."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ thỏ sửng sốt vì bốn cốc nước đá",
+   "use": "Truyện ngắn, hình 4",
+   "p": "The rabbit doctor is shocked; beside the little rat a thought bubble with exactly four glasses of ice water."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai con mèo ngồi cạnh nhau",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Exactly two cats sit side by side."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô nằm trên giường nói chuyện điện thoại",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A woman lies in bed at night and talks on the phone, wide awake."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ăn chuối",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl eats a banana."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn vẽ tranh bên giá vẽ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Children paint at an easel."
+  }
+ ]
+}

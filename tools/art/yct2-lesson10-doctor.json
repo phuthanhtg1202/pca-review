@@ -1,0 +1,484 @@
+{
+ "unit": "yct2-lesson10-doctor",
+ "title": "YCT 2, Bài 10: 你怎么了？",
+ "paper": "#cdeae3",
+ "ink": "#0b3b3a",
+ "style": "Bright children's picture-book illustration in a friendly mint-coloured clinic with a sunny garden outside, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by mint #e6f7f3 and #0f766e, deep teal #0b3b3a, soft pink #ff9db0, plaster beige #f3b98c, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "p-teddy: gấu bông ngồi thẳng, nhìn thẳng, chiếm gần hết khung vuông. Đầu ở giữa phía trên, hai tai ở hai góc trên, tay trái ở giữa bên trái, bụng ở giữa, bàn chân trái ở góc dưới bên trái. Các chấm chạm đặt theo vị trí này.",
+  "Mỗi cặp b-… (trước và nay) vẽ cùng góc nhìn, cùng nền để thanh trượt ghép khớp."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Bác sĩ Nguyệt Nguyệt khám cho gấu bông, Minh Minh cầm băng cá nhân",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YUEYUE} in a doctor's coat examines a big teddy bear on a small bed, {YCTMING} holds a sticking plaster. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh trùm chăn, mẹ mở rèm",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMAMA} opens the curtains in the morning; {YCTMING} hides under a blanket, only his eyes and one foot are visible. The bottom quarter is only blanket and floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh đeo cặp chạy ra cửa, mẹ ngạc nhiên",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMING} jumps to the door with his schoolbag and a big smile; {YCTMAMA} stands with a coat and looks surprised. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh đứng trước tủ lạnh trống",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING} looks into an empty fridge with an empty milk bottle in his hand. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bướm bay vào vườn, ong và kiến ngước nhìn",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A colourful butterfly flies into a garden; a round bee and a small ant look up in surprise. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài, chân gác lên gối",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YCTMING} writes on a blank worksheet in bed with one bandaged foot on a pillow. The bottom quarter is only blanket."
+  },
+  {
+   "n": "w-zenmele",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái cúi xuống hỏi bạn đang khóc",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} bends down with a worried face to {XINGXING}, who cries."
+  },
+  {
+   "n": "w-teng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé nhăn mặt ôm ngón tay",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} makes a face and holds his red finger."
+  },
+  {
+   "n": "w-jiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn chân trần có ngón cái sưng đỏ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child's bare foot with a red swollen big toe."
+  },
+  {
+   "n": "w-yiyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tòa nhà bệnh viện có xe cứu thương",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A friendly hospital building with an ambulance in front."
+  },
+  {
+   "n": "w-yisheng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ đeo ống nghe",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A smiling doctor with a stethoscope."
+  },
+  {
+   "n": "w-xianzai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé nhảy lên, miếng băng rơi ra",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} jumps happily and a sticking plaster falls off his foot."
+  },
+  {
+   "n": "w-yiqian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Album ảnh cũ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} looks at an old photo album with a baby picture."
+  },
+  {
+   "n": "w-hudie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con bướm nhiều màu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A colourful butterfly on a flower."
+  },
+  {
+   "n": "w-fei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chim và bướm bay trên trời",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A bird and a butterfly fly in a blue sky."
+  },
+  {
+   "n": "p-teddy",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu bông ngồi thẳng trên giường khám",
+   "use": "Trò chơi riêng của bài",
+   "p": "A brown teddy bear sits upright on a clinic bed and looks straight at us, fills the frame, head at top centre, ears at both top corners, arms spread, feet at the bottom."
+  },
+  {
+   "n": "b-worm",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con sâu xanh trên lá",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A green caterpillar on a leaf, garden background."
+  },
+  {
+   "n": "b-butterfly",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con bướm trên cùng chiếc lá",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A colourful butterfly on the same leaf, same garden background."
+  },
+  {
+   "n": "b-puppy",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó con trên thảm",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A tiny puppy on a round carpet."
+  },
+  {
+   "n": "b-bigdog",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chó lớn trên cùng tấm thảm",
+   "use": "Hình trong trò chơi của bài",
+   "p": "The same dog grown up big on the same round carpet."
+  },
+  {
+   "n": "b-short",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái tóc ngắn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Portrait of a girl with short hair, plain wall."
+  },
+  {
+   "n": "b-long",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cùng bạn gái, tóc dài",
+   "use": "Hình trong trò chơi của bài",
+   "p": "Portrait of the same girl with long hair, same plain wall."
+  },
+  {
+   "n": "b-scribble",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tờ giấy toàn nét nguệch ngoạc",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A small child's hand with a pencil over a paper full of scribbles."
+  },
+  {
+   "n": "b-write",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tờ giấy có hàng nét viết ngay ngắn",
+   "use": "Hình trong trò chơi của bài",
+   "p": "A child's hand with a pencil over a paper with neat rows of brush lines, no readable letters."
+  },
+  {
+   "n": "match-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái no căng, đẩy đĩa ra",
+   "use": "Bài nối câu trong sách",
+   "p": "A girl with a full tummy pushes her plate away."
+  },
+  {
+   "n": "match-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đứng cạnh tờ lịch, nhảy lên vui",
+   "use": "Bài nối câu trong sách",
+   "p": "A boy cheers beside a wall calendar without print, one day circled in red, a beach ball under his arm."
+  },
+  {
+   "n": "match-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai mở tủ lạnh trống",
+   "use": "Bài nối câu trong sách",
+   "p": "A boy looks into an empty fridge."
+  },
+  {
+   "n": "match-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chạy nhảy, giơ bàn chân lành",
+   "use": "Bài nối câu trong sách",
+   "p": "A boy jumps with both feet fine, his friend with a football is glad."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ chìa tay cho bác sĩ",
+   "use": "Hình đóng vai 1",
+   "p": "A child shows a sore hand to a doctor at a desk."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ quấn băng cho bạn nhỏ",
+   "use": "Hình đóng vai 2",
+   "p": "The doctor puts a small bandage on the child's hand."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ vẫy tay với bác sĩ",
+   "use": "Hình đóng vai 3",
+   "p": "A few days later the child waves happily with the healed hand at the clinic door."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bướm chào, ong và kiến ngạc nhiên",
+   "use": "Truyện ngắn, hình 1",
+   "p": "A butterfly greets a bee and an ant on a flower; both look puzzled."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bướm nhớ lại lúc còn là sâu",
+   "use": "Truyện ngắn, hình 2",
+   "p": "The butterfly talks, a thought bubble shows a green caterpillar."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bướm bay lượn, ong và kiến vỗ tay",
+   "use": "Truyện ngắn, hình 3",
+   "p": "The butterfly flies a loop, the bee and the ant clap."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bướm, ong và kiến ôm nhau",
+   "use": "Truyện ngắn, hình 4",
+   "p": "The butterfly, the bee and the ant hug on a flower."
+  },
+  {
+   "n": "test-1a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái giơ tay trong lớp",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl raises her hand in a classroom."
+  },
+  {
+   "n": "test-1b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người đàn ông làm việc với máy tính",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A man works at a laptop."
+  },
+  {
+   "n": "test-1c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô y tá và bạn gái",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A nurse talks to a girl in a clinic."
+  },
+  {
+   "n": "test-2a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn chân quấn băng, có nạng",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A bandaged foot and a pair of crutches."
+  },
+  {
+   "n": "test-2b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đôi chân đi giày thể thao",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two legs with trainers walk."
+  },
+  {
+   "n": "test-2c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đầu gối",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A knee of a child in shorts."
+  },
+  {
+   "n": "test-3a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ đo chiều cao cho bé",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A doctor measures a child's height."
+  },
+  {
+   "n": "test-3b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ khám tai cho bé",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A doctor looks into a child's ear."
+  },
+  {
+   "n": "test-3c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bé ngậm nhiệt kế",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A child with a thermometer in the mouth."
+  },
+  {
+   "n": "test-4a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em bé quay mặt, không chịu ăn",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A baby turns away from a spoon and refuses the food."
+  },
+  {
+   "n": "test-4b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai uống nước",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy drinks a glass of water."
+  },
+  {
+   "n": "test-4c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ăn ngon lành",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy eats with a big appetite."
+  }
+ ]
+}

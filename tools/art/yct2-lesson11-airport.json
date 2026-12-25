@@ -1,0 +1,294 @@
+{
+ "unit": "yct2-lesson11-airport",
+ "title": "YCT 2, Bài 11: 我来北京一年了。",
+ "paper": "#cddaf0",
+ "ink": "#0a234c",
+ "style": "Bright children's picture-book illustration in a bright airport hall with big windows and planes outside, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by airport blue #17468f and #0a234c, light sky #eef3fb, orange #ff7a3d, warm yellow #ffd166, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Đồng hồ trong các ảnh không cần có số. test-a phải chỉ đúng chín giờ.",
+  "card-cat1 và card-cat2 là cùng một con mèo, cùng góc nhìn, cách nhau một năm."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mary kéo vali trong sân bay, máy bay ngoài cửa kính",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YCTMARY} with a small suitcase waves in an airport hall, a plane outside the big window, a big round clock on the wall. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh kéo tay mẹ, chỉ khu vui chơi",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMING} pulls {YCTMAMA}'s hand at the airport gate and points at a small playground; a big round clock above them. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary gọi điện thoại bên cửa sổ, ngoài kia là Bắc Kinh",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMARY} talks on the phone at a window with a view of Beijing roofs; her long hair and height marks on the wall. The bottom quarter is only window sill."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh hét vào loa, Nguyệt Nguyệt để ngón tay lên môi",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{XINGXING} shouts into a megaphone, {YUEYUE} puts a finger to her lips and whispers. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bố con chạy bộ trong công viên sáng Chủ nhật",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A boy and his father jog in a park on a sunny morning. The bottom quarter is only path."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài trên ghế chờ, vali bên cạnh",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YCTMING} sits on an airport seat and writes on a blank worksheet on his suitcase. The bottom quarter is only floor."
+  },
+  {
+   "n": "w-ling",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả trứng to tròn như số không",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big round egg on a nest, shaped like a zero."
+  },
+  {
+   "n": "w-wan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn chơi cầu trượt",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Children play on a slide."
+  },
+  {
+   "n": "w-fenzhong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ bấm giờ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A hand holds a round stopwatch without numbers."
+  },
+  {
+   "n": "w-lai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mary bước ra khỏi máy bay, vẫy tay",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMARY} comes down the stairs of a plane and waves."
+  },
+  {
+   "n": "w-nian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cái cây qua bốn mùa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One tree shown in four seasons, side by side."
+  },
+  {
+   "n": "w-xuexi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái học bài bên bàn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} studies at a desk with books."
+  },
+  {
+   "n": "w-hanyu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mary nói chuyện với cô giáo người Trung",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMARY} talks with {YCTTEACHER}, brush and ink on the table, no letters."
+  },
+  {
+   "n": "w-yong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay cầm bút chì viết",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A hand writes with a pencil on blank paper."
+  },
+  {
+   "n": "w-dadianhua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai gọi điện thoại",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} talks on a phone and laughs."
+  },
+  {
+   "n": "w-xiaoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ cát",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big hourglass with orange sand."
+  },
+  {
+   "n": "w-yundong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chơi bóng rổ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy plays basketball."
+  },
+  {
+   "n": "game-shout",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Thầy hét to, học sinh nói thầm",
+   "use": "Trò chơi cả lớp",
+   "p": "A teacher shouts with hands around the mouth, the children whisper with fingers on their lips."
+  },
+  {
+   "n": "card-cat1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo con nằm trong chiếc giày",
+   "use": "Hình đóng vai cat1",
+   "p": "A tiny orange kitten sleeps inside a shoe next to an armchair."
+  },
+  {
+   "n": "card-cat2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo lớn nằm hết ghế",
+   "use": "Hình đóng vai cat2",
+   "p": "The same orange cat grown big and fat fills the whole armchair, the shoe beside it looks tiny."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bố con chạy bộ buổi sáng",
+   "use": "Truyện ngắn, hình 1",
+   "p": "Morning: a boy and his father jog in the park."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cậu bé ngủ trưa",
+   "use": "Truyện ngắn, hình 2",
+   "p": "Noon: the boy sleeps on a bed with the sun outside."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cậu bé xem tivi buổi chiều",
+   "use": "Truyện ngắn, hình 3",
+   "p": "Afternoon: the boy watches TV on a sofa."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cậu bé đọc sách buổi tối",
+   "use": "Truyện ngắn, hình 4",
+   "p": "Evening: the boy reads a book in bed under a lamp."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ chỉ chín giờ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A round wall clock whose hands show exactly nine o'clock."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai gọi điện thoại đồ chơi",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A small boy talks into a toy phone."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em trai và chị cao hơn đứng cạnh nhau",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A small boy and his taller big sister stand side by side."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái tóc rất dài",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young woman with very long hair, side view."
+  }
+ ]
+}
