@@ -1,6 +1,6 @@
 # PCA Review Library
 
-Chinese review pages for the books HSK 1, HSK 2 and HSK 3 (新HSK教程 1, 2, 3) and the children's book YCT 1 (YCT标准教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
+Chinese review pages for the books HSK 1, HSK 2, HSK 3, HSK 4A and HSK 4B (新HSK教程 1, 2, 3, 4上, 4下) and the children's book YCT 1 (YCT标准教程 1), a sister of the PEA and Cali review libraries. A static site: open `public/index.html`, or publish `public/` (see `wrangler.jsonc`). No build step.
 
 - `public/index.html`, `public/assets/lessons.js`: the library page and its list of lessons: 15 each for HSK 1 and HSK 2, 18 for HSK 3, 10 for HSK 4A, 10 for HSK 4B, 12 for YCT 1. Give a lesson an `href` to open it.
 - `public/reviews/_kit/`: shared by all lessons. `pca-kit.js` (pinyin, tones, sound, strokes, saving, questions), `review-kit.js` with `review-base.css` (the review page), `present-kit.js` with `present-base.css` (the class presentation), `art-page.js`, `fonts/`, `hanzi-writer`.
