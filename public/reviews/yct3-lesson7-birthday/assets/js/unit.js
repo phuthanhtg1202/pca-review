@@ -1,0 +1,147 @@
+/* YCT 3 (YCT标准教程 3), Lesson 7: 生日快乐！ All content of the review page and the presentation. Source: book pages 33–37,
+   test scripts (p68–69) and answers (p70) at the back of the book. For children of about 6 to 10. The unit's own game: play.js.
+   From the book: words, the two texts, the song, the birthday customs, the draw-and-compare frame, the pair-work example, the test and its answers.
+   Written for this page: Vietnamese, the pair-work scenes beyond the book's example, the gift game, the compare choices, the practice questions. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  const w = (zh, py, pos, vi, en, hv, pic, ex, note) => ({ zh, py, pos, vi, en, hv, image: img(pic), ex, ...(note ? { note } : {}) });
+  const mc = (l, q, a, o, why) => ({ l, mode: "mc", q, a, o, why }), li = (l, say, a, o, why) => ({ l, mode: "listen", say, q: "Nghe và chọn chữ đúng.", a, o, why }), tn = (l, say, a, o) => ({ l, mode: "tone", say, q: "Nghe và chọn pinyin đúng.", a, o }), or = (l, q, a) => ({ l, mode: "order", q, a }), tf = (l, q, a, why) => ({ l, mode: "tf", q, a, why });
+  window.PCA_UNIT = {
+    meta: {
+      id: "yct3-lesson7-birthday", course: "YCT 3", lesson: "Bài 7", kit: "yct", digits: true,
+      title: "生日快乐！", titlePy: "shēngrì kuàilè", titleVi: "Chúc mừng sinh nhật!", hero: "生日快乐！", heroPy: "shēng rì kuài lè",
+      line: "Mai là sinh nhật mẹ! Hai chị em chuẩn bị một bữa tiệc bất ngờ. Chạm một hộp quà để xem bên trong có gì.",
+      about: "Chúc mừng sinh nhật, rủ nhau làm với 吧, nói 不会…但是会…, tặng quà với 送 và 给, hát bài 生日快乐歌 và biết vài phong tục sinh nhật của Trung Quốc. Trang làm theo một bữa tiệc sinh nhật bất ngờ cho mẹ: sáu hộp quà để mở, thiệp chúc mừng tự làm và trò chuyền quà.",
+      theme: "#d97706", navLabel: "Dây cờ sinh nhật", startLabel: "Vào bữa tiệc", home: "../../index.html",
+    },
+    design: { concept: "a surprise birthday party for mum in a warm living room: balloons, a big cake and six wrapped presents on the table", navigation: "a string of triangle party flags across the page", signature: "the six presents: tap one, hear 这是我们送您的…, see it open and hear mum say thank you", fonts: ["Coiny", "LXGW WenKai GB", "Andika"], palette: ["#d97706", "#7c2d12", "#fff4e0", "#ec4899", "#0e9f8e"] },
+    hero: { image: img("hero"), focus: "50% 35%" },
+    lexicon: {
+      /* earlier lessons */ "不客气": "bú kè qi", "你们": "nǐ men", "大家": "dà jiā", "再见": "zài jiàn", "们": "men", "你": "nǐ", "妈": "mā", "我": "wǒ", "学": "xué", "生": "shēng", "老": "lǎo", "师": "shī", "谢": "xiè", "客": "kè", "气": "qì", "同": "tóng", "小": "xiǎo", "天": "tiān", "是": "shì", "很": "hěn", "一": "yī", "几": "jǐ", "的": "de", "这": "zhè", "哪": "nǎ", "吗": "ma", "太": "tài", "十": "shí", "个": "gè", "没": "méi", "二": "èr", "三": "sān", "五": "wǔ", "六": "liù", "喜欢": "xǐ huan", "今": "jīn", "真": "zhēn", "去": "qù", "怎么": "zěn me", "明": "míng", "看": "kàn", "在": "zài", "电": "diàn", "那": "nà", "售货员": "shòu huò yuán", "女": "nǚ", "男": "nán", "好看": "hǎo kàn", "水": "shuǐ", "果": "guǒ", "中": "zhōng", "他": "tā", "岁": "suì", "电话": "diàn huà", "医生": "yī shēng", "读": "dú", "友": "yǒu", "朋": "péng", "弟弟": "dì di", "小朋友": "xiǎo péng yǒu", "姐姐": "jiě jie", "打电话": "dǎ diàn huà", "觉": "jiào", "日": "rì", "了": "le", "可": "kě", "以": "yǐ", "打": "dǎ", "四": "sì", "月": "yuè", "服务员": "fú wù yuán", "饺子": "jiǎo zi", "国": "guó", "话": "huà", "她们": "tā men", "同学们": "tóng xué men", "没关系": "méi guān xi", "哥哥": "gē ge", "妹妹": "mèi mei", "小猫": "xiǎo māo", "狗": "gǒu", "游": "yóu", "是谁": "shì shéi", "教": "jiào", "但": "dàn", "起": "qǐ", "样": "yàng", "面": "miàn", "礼": "lǐ", "快": "kuài", "爸": "bà", "泳": "yǒng", "篮球": "lán qiú", "球": "qiú", "得": "de", "比": "bǐ", "鱼": "yú", "儿": "ér", "每": "měi", "乐": "lè", "画画": "huà huà", "漂": "piào", "我们班": "wǒ men bān", "跳": "tiào", "舞": "wǔ", "长": "cháng", "客气": "kè qi", "真好": "zhēn hǎo", "不快": "bú kuài", "周": "zhōu", "子": "zi", "越": "yuè", "什": "shén", "么": "me", "我的": "wǒ de", "你的": "nǐ de", "姐": "jiě", "练": "liàn", "不会做": "bú huì zuò", "自": "zì", "准": "zhǔn", "很好": "hěn hǎo", "十二": "shí èr", "星": "xīng", "现": "xiàn", "苹": "píng", "喜": "xǐ", "欢": "huān", "关": "guān", "亮": "liàng", "山": "shān", "蛋": "dàn", "糕": "gāo", "奶": "nǎi", "想吃": "xiǎng chī", "卡": "kǎ", "吃了": "chī le", "南": "nán", "关系": "guān xì", "不吃": "bù chī", "熊猫": "xióng māo", "不好看": "bù hǎo kàn", "教你": "jiāo nǐ", "我教": "wǒ jiāo", "程": "chéng", "物": "wù", "不好吃": "bù hǎo chī", "标准": "biāo zhǔn", "不好": "bù hǎo", "连": "lián", "送你": "sòng nǐ", "给我": "gěi wǒ", "男孩": "nán hái", "女孩": "nǚ hái", "月月": "Yuè yue", "李芳": "Lǐ Fāng", "张伟强": "Zhāng Wěi qiáng", "艾玛": "Ài mǎ", "大象": "dà xiàng", "长颈鹿": "cháng jǐng lù", "小蝌蚪": "xiǎo kē dǒu", "鸭子": "yā zi", "乌龟": "wū guī", "青蛙": "qīng wā", "明明": "Míng ming", "熊医生": "xióng yī shēng", "乐乐": "Lè le", "星星": "Xīng xing", "寿": "shòu", "灰姑娘": "huī gū niang", "后妈": "hòu mā", "仙女": "xiān nǚ", "王子": "wáng zǐ", "弟": "dì", "玛丽": "Mǎ lì", "大卫": "Dà wèi", "小鸭子": "xiǎo yā zi", "老爷爷": "lǎo yé ye", "白雪公主": "bái xuě gōng zhǔ", "丑小鸭": "chǒu xiǎo yā", "天鹅": "tiān é", "鸭爸爸": "yā bà ba", "鸭妈妈": "yā mā ma", "大鸭子": "dà yā zi", "连一连": "lián yi lián", "怎": "zěn", "骆驼": "luò tuo", "没吃": "méi chī", "蝴蝶": "hú dié", "蚂蚁": "mǎ yǐ", "蜜蜂": "mì fēng", "我看看": "wǒ kàn kan", "做的": "zuò de", "篮": "lán", "做什么": "zuò shén me",
+      "生日": "shēng rì", "礼物": "lǐ wù", "送": "sòng", "给": "gěi", "蛋糕": "dàn gāo", "吧": "ba", "但是": "dàn shì", "花": "huā", "快乐": "kuài lè", "生日快乐": "shēng rì kuài lè",
+      "明天": "míng tiān", "什么": "shén me", "我们": "wǒ men", "她": "tā", "做": "zuò", "一个": "yí ge", "会": "huì", "不会": "bú huì", "画": "huà", "漂亮": "piào liang", "太漂亮了": "tài piào liang le", "谢谢": "xiè xie",
+      "这是": "zhè shì", "您": "nín", "现在": "xiàn zài", "可以": "kě yǐ", "吃": "chī", "祝": "zhù", "祝你": "zhù nǐ", "每天": "měi tiān", "歌": "gē", "生日快乐歌": "shēng rì kuài lè gē",
+      "长寿面": "cháng shòu miàn", "十二生肖": "shí èr shēng xiào", "生肖": "shēng xiào", "抓周": "zhuā zhōu", "寿比南山": "shòu bǐ nán shān", "南山": "nán shān",
+      "越南人": "Yuè nán rén", "中国人": "Zhōng guó rén", "人": "rén", "越南": "Yuè nán", "中国": "Zhōng guó", "一岁": "yí suì", "那天": "nà tiān", "生日那天": "shēng rì nà tiān",
+      "来": "lái", "一起": "yì qǐ", "唱歌": "chàng gē", "唱": "chàng", "跳舞": "tiào wǔ", "打篮球": "dǎ lán qiú", "画画儿": "huà huàr", "画儿": "huàr", "游泳": "yóu yǒng",
+      "书": "shū", "鞋": "xié", "苹果": "píng guǒ", "传": "chuán", "传礼物": "chuán lǐ wù", "朋友": "péng you", "老师": "lǎo shī", "爸爸": "bà ba", "妈妈": "mā ma",
+      "想要": "xiǎng yào", "想": "xiǎng", "要": "yào", "饿": "è", "不饿": "bú è", "饱": "bǎo", "没吃饱": "méi chī bǎo", "不吃了": "bù chī le", "好吃": "hǎo chī", "很好吃": "hěn hǎo chī", "真好吃": "zhēn hǎo chī",
+      "号": "hào", "几号": "jǐ hào", "三号": "sān hào", "四号": "sì hào", "五号": "wǔ hào", "今天": "jīn tiān", "哪天": "nǎ tiān", "最": "zuì", "爱": "ài", "和": "hé", "小狗": "xiǎo gǒu", "玩": "wán", "玩了": "wán le",
+      "觉得": "jué de", "怎么样": "zěn me yàng", "怎么了": "zěn me le", "男的": "nán de", "女的": "nǚ de", "水果": "shuǐ guǒ", "水果蛋糕": "shuǐ guǒ dàn gāo", "谁": "shéi", "班": "bān", "同学": "tóng xué",
+      "这个": "zhè ge", "哪儿": "nǎr", "在哪儿": "zài nǎr", "买": "mǎi", "买的": "mǎi de", "不是": "bú shì", "奶奶": "nǎi nai", "自己": "zì jǐ", "让": "ràng", "看看": "kàn kan", "让我看看": "ràng wǒ kàn kan", "爷爷": "yé ye", "不": "bù",
+      "生日礼物": "shēng rì lǐ wù", "读一读": "dú yi dú", "唱一唱": "chàng yi chàng", "练一练": "liàn yi liàn", "说一说": "shuō yi shuō", "看一看": "kàn yi kàn", "比一比": "bǐ yi bǐ", "说": "shuō", "还": "hái", "贺卡": "hè kǎ", "做贺卡": "zuò hè kǎ", "好的": "hǎo de", "好": "hǎo",
+    },
+    cast: {
+      jiejie: { zh: "姐姐", vi: "Chị gái", image: "../_cast/assets/img/face-yct-jiejie.webp", voice: "zh-CN-XiaoyiNeural" },
+      didi: { zh: "弟弟", vi: "Em trai", image: "../_cast/assets/img/face-yct-didi.webp", voice: "zh-CN-YunxiaNeural" },
+      mama: { zh: "妈妈", vi: "Mẹ", image: "../_cast/assets/img/face-yct-mama.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      baba: { zh: "爸爸", vi: "Bố", image: "../_cast/assets/img/face-yct-baba.webp", voice: "zh-CN-YunjianNeural" },
+      teacher: { zh: "老师", vi: "Cô giáo", image: "../_cast/assets/img/face-yct-teacher.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      xingxing: { zh: "星星", vi: "Tinh Tinh", image: "../_cast/assets/img/face-xingxing.webp", voice: "zh-CN-YunxiaNeural" },
+      yueyue: { zh: "月月", vi: "Nguyệt Nguyệt", image: "../_cast/assets/img/face-yueyue.webp", voice: "zh-CN-XiaoyiNeural" },
+    },
+    lessons: [
+      {
+        id: "1", time: "读一读 1", zh: "我们给妈妈做一个蛋糕吧", tone: "wǒ men gěi mā ma zuò yí ge dàn gāo ba", title: "Tặng mẹ quà gì nhỉ?", say: "我们给妈妈做一个蛋糕吧。", place: "Chị ngồi trên ghế, em ngồi vẽ. Mai là sinh nhật mẹ, hai chị em bàn nhỏ với nhau.", image: img("scene-1"), book: "Sách trang 33 và 34",
+        dialogue: [["jiejie", "明天是妈妈的生日。我们送她什么礼物？", "Mai là sinh nhật mẹ. Chúng mình tặng mẹ quà gì?"], ["didi", "我们给妈妈做一个蛋糕吧。", "Chúng mình làm cho mẹ một cái bánh kem đi."], ["jiejie", "你会做蛋糕吗？", "Em biết làm bánh kem không?"], ["didi", "不会，但是我会画蛋糕。", "Không biết, nhưng em biết vẽ bánh kem."]],
+        words: [
+          w("生日", "shēngrì", "danh từ", "sinh nhật", "birthday", "sinh nhật", "w-shengri", [["你的生日", "sinh nhật của bạn"], ["明天是妈妈的生日。", "Mai là sinh nhật mẹ."]]),
+          w("礼物", "lǐwù", "danh từ", "món quà", "gift, present", "lễ vật", "w-liwu", [["生日礼物", "quà sinh nhật"], ["我们送她什么礼物？", "Chúng mình tặng mẹ quà gì?"]], "Hai tiếng: lǐ đọc xuống rồi lên, wù đọc rơi xuống."),
+          w("蛋糕", "dàngāo", "danh từ", "bánh ngọt, bánh kem", "cake", "đản cao", "w-dangao", [["做蛋糕", "làm bánh kem"], ["画蛋糕", "vẽ bánh kem"]]),
+          w("给", "gěi", "giới từ", "cho (ai), giúp (ai)", "for, to", "cấp", "w-gei", [["给妈妈做蛋糕", "làm bánh cho mẹ"], ["给他打电话", "gọi điện cho bạn ấy"]], "给 + người đứng trước việc mình làm cho người đó."),
+          w("吧", "ba", "trợ từ", "nhé, đi (rủ rê, gợi ý)", "(a mild suggestion)", "ba", "w-ba", [["说吧。", "Nói đi."], ["来吧！", "Lại đây nào!"]], "Đọc nhẹ, không có thanh."),
+          w("但是", "dànshì", "liên từ", "nhưng", "but, however", "đãn thị", "w-danshi", [["这个蛋糕好吃，但是不好看。", "Cái bánh này ngon, nhưng không đẹp."]]),
+        ],
+        grammar: [
+          { title: "给 + người + làm gì: làm gì cho ai", formula: ["我们", "给妈妈", "做一个蛋糕", "吧。"], image: img("w-gei"), vi: "Muốn nói làm việc gì cho ai, đặt 给 và người đó trước việc làm. 吧 ở cuối câu là rủ nhau cùng làm.",
+            arrows: [{ from: "我们做一个蛋糕。", to: "我们给妈妈做一个蛋糕。", why: "Thêm 给妈妈: làm cho mẹ." }, { from: "我们做一个蛋糕给妈妈吧。", to: "我们给妈妈做一个蛋糕吧。", why: "给妈妈 đứng trước 做.", fix: true }, { from: "我们给妈妈做一个蛋糕。", to: "我们给妈妈做一个蛋糕吧。", why: "Thêm 吧: thành lời rủ rê." }],
+            ex: [["我们给妈妈做一个蛋糕吧。", "Chúng mình làm cho mẹ một cái bánh kem đi."], ["给他打电话吧。", "Gọi điện cho bạn ấy đi."]], build: [["我们", "chúng mình"], ["给妈妈", "cho mẹ"], ["做一个蛋糕", "làm một cái bánh kem"], ["吧。", "đi"]], buildVi: "Chúng mình làm cho mẹ một cái bánh kem đi." },
+          { title: "不会…，但是会…: không biết … nhưng biết …", formula: ["我", "不会做蛋糕", "但是", "我会画蛋糕。"], image: img("w-danshi"), vi: "但是 nối hai ý ngược nhau: không biết việc này, nhưng biết việc kia.",
+            arrows: [{ from: "我不会做蛋糕。", to: "我不会做蛋糕，但是我会画蛋糕。", why: "Thêm 但是 và việc mình biết làm." }, { from: "但是我不会唱。", to: "我不会唱，但是我会跳舞。", why: "Đổi việc: không biết hát, nhưng biết nhảy." }],
+            ex: [["不会，但是我会画蛋糕。", "Không biết, nhưng em biết vẽ bánh kem."]], build: [["我", "em"], ["不会做蛋糕，", "không biết làm bánh,"], ["但是", "nhưng"], ["我会画蛋糕。", "em biết vẽ bánh."]], buildVi: "Em không biết làm bánh, nhưng em biết vẽ bánh." },
+        ],
+        strokes: ["给", "但"],
+      },
+      {
+        id: "2", time: "读一读 2", zh: "妈妈，生日快乐", tone: "mā ma shēng rì kuài lè", title: "Mẹ ơi, chúc mừng sinh nhật!", say: "妈妈，生日快乐！", place: "Bóng bay, dải cờ và một chiếc bánh kem có nến. Chị tặng mẹ một bó hoa.", image: img("scene-2"), book: "Sách trang 33 và 34",
+        dialogue: [["jiejie", "妈妈，生日快乐！这是我们送您的花。", "Mẹ ơi, chúc mừng sinh nhật! Đây là hoa chúng con tặng mẹ."], ["mama", "太漂亮了，谢谢。", "Đẹp quá, cảm ơn các con."], ["didi", "妈妈，现在可以吃蛋糕吗？", "Mẹ ơi, bây giờ ăn bánh kem được chưa ạ?"]],
+        words: [
+          w("送", "sòng", "động từ", "tặng", "to give (a gift)", "tống", "w-song", [["送你一个礼物", "tặng bạn một món quà"], ["我们送她什么礼物？", "Chúng mình tặng mẹ quà gì?"]]),
+          w("花", "huā", "danh từ", "hoa", "flower", "hoa", "w-hua", [["送您的花", "hoa tặng mẹ"], ["太漂亮了！", "Đẹp quá!"]]),
+          w("快乐", "kuàilè", "tính từ", "vui vẻ", "happy", "khoái lạc", "w-kuaile", [["生日快乐！", "Chúc mừng sinh nhật!"], ["祝你每天快乐！", "Chúc bạn ngày nào cũng vui!"]], "生日快乐 là câu chúc mừng sinh nhật."),
+        ],
+        grammar: [
+          { title: "送 + người + quà: tặng ai cái gì", formula: ["我们", "送", "她", "什么礼物？"], image: img("w-song"), vi: "Sau 送 là người được tặng, rồi đến món quà.",
+            arrows: [{ from: "我们送她什么礼物？", to: "我们送她一个蛋糕。", why: "Hỏi tặng gì, đáp bằng món quà." }, { from: "我们送什么礼物她？", to: "我们送她什么礼物？", why: "Người được tặng đứng ngay sau 送.", fix: true }],
+            ex: [["我送你一个礼物。", "Tớ tặng bạn một món quà."]], build: [["我们", "chúng mình"], ["送", "tặng"], ["她", "mẹ"], ["什么礼物？", "quà gì"]], buildVi: "Chúng mình tặng mẹ quà gì?" },
+          { title: "这是 + 我们送您的 + quà", formula: ["这是", "我们送您的", "花。"], image: img("w-hua"), vi: "Khi đưa quà, nói 这是 rồi kể ai tặng ai, thêm 的 rồi đến món quà.",
+            arrows: [{ from: "这是花。", to: "这是我们送您的花。", why: "Thêm 我们送您的: hoa chúng con tặng mẹ." }, { from: "这是我们送您的花。", to: "这是我送你的书。", why: "Đổi người tặng, người nhận và món quà." }],
+            ex: [["妈妈，生日快乐！这是我们送您的花。", "Mẹ ơi, chúc mừng sinh nhật! Đây là hoa chúng con tặng mẹ."], ["太漂亮了，谢谢。", "Đẹp quá, cảm ơn các con."]], build: [["这是", "đây là"], ["我们送您的", "chúng con tặng mẹ"], ["花。", "hoa"]], buildVi: "Đây là hoa chúng con tặng mẹ." },
+        ],
+        maker: { zh: "做贺卡", vi: "Làm thiệp sinh nhật", note: "Chọn người được tặng và món quà. Đọc to tấm thiệp của mình.",
+          rows: [{ vi: "Tặng ai?", opts: [["妈妈", "妈妈", "mẹ"], ["爸爸", "爸爸", "bố"], ["老师", "老师", "cô giáo"], ["朋友", "朋友", "bạn"]] }, { vi: "Quà gì?", opts: [["花", "花", "hoa", img("w-hua")], ["蛋糕", "蛋糕", "bánh kem", img("w-dangao")], ["书", "书", "sách", img("g-book")], ["画儿", "画儿", "bức tranh", img("g-drawing")]] }],
+          out: ([a, b]) => { const you = a === "朋友" ? "你" : "您", call = a === "朋友" ? "" : `${a}，`; return [`${call}生日快乐！这是我送${you}的${b}。`, `${{ 妈妈: "Mẹ ơi, c", 爸爸: "Bố ơi, c", 老师: "Cô ơi, c", 朋友: "C" }[a]}húc mừng sinh nhật! Đây là ${{ 花: "hoa", 蛋糕: "bánh kem", 书: "cuốn sách", 画儿: "bức tranh" }[b]} ${a === "朋友" ? "tớ tặng bạn" : `con tặng ${{ 妈妈: "mẹ", 爸爸: "bố", 老师: "cô" }[a]}`}.`]; } },
+        game: { zh: "传礼物", vi: "Trò chuyền quà", image: img("game-parcel"), how: ["Cả lớp ngồi thành vòng tròn. Một bạn cầm hộp quà.", "Nhạc nổi lên thì chuyền hộp quà sang bạn bên cạnh. Nhạc dừng thì giữ hộp lại.", "Bạn đang cầm hộp quà đứng lên, đưa quà cho một bạn và nói câu chúc. Bạn kia cảm ơn."], say: [["生日快乐！", "Chúc mừng sinh nhật!"], ["这是我送你的礼物。", "Đây là quà tớ tặng bạn."], ["太漂亮了，谢谢！", "Đẹp quá, cảm ơn bạn!"]] },
+        strokes: ["送", "花"],
+      },
+      {
+        id: "3", time: "看一看", zh: "中国的生日", tone: "Zhōng guó de shēng rì", title: "Sinh nhật ở Trung Quốc", say: "寿比南山！", place: "Người Trung Quốc mừng sinh nhật thế nào? Cùng xem bốn phong tục, rồi so với nhà mình.", image: img("scene-3"), book: "Sách trang 35 và 36", grammar: [],
+        words: [
+          w("长寿面", "chángshòumiàn", "danh từ", "mì trường thọ", "longevity noodles", "trường thọ diện", "c-noodles", [["生日那天吃长寿面", "ngày sinh nhật ăn mì trường thọ"]], "Sợi mì thật dài, ăn để chúc sống thật lâu."),
+          w("十二生肖", "shí'èr shēngxiào", "danh từ", "mười hai con giáp", "12 Chinese zodiac", "thập nhị sinh tiếu", "c-zodiac", [["十二生肖", "chuột, trâu, hổ, mèo… mỗi năm một con vật"]], "Ở Việt Nam có con mèo, ở Trung Quốc là con thỏ."),
+          w("抓周", "zhuāzhōu", "danh từ", "lễ thôi nôi bốc đồ", "baby draws lots", "trảo chu", "c-zhuazhou", [["一岁的生日", "sinh nhật một tuổi"]], "Bé tròn một tuổi bò ra bốc một món đồ, cả nhà đoán sau này bé thích gì."),
+          w("寿比南山", "shòu bǐ nán shān", "câu chúc", "sống lâu như núi Nam Sơn", "may you live as long as the southern mountain", "thọ tỉ Nam Sơn", "c-shoubi", [["爷爷，寿比南山！", "Chúc ông sống lâu như núi Nam Sơn!"]], "Câu chúc thọ dành cho ông bà."),
+        ],
+        match: { zh: "连一连", vi: "Đọc tên, chọn hình", note: "Đọc tên phong tục, chọn hình đúng.", bank: [["A", img("c-zhuazhou"), null, "bé bò bốc đồ"], ["B", img("c-noodles"), null, "bát mì dài"], ["C", img("c-shoubi"), null, "ông cụ bên núi cao"], ["D", img("c-zodiac"), null, "vòng mười hai con vật"]],
+          items: [{ kind: "pick", lines: [["", "长寿面"]], a: "B", vi: "mì trường thọ", why: "Sợi mì thật dài." }, { kind: "pick", lines: [["", "十二生肖"]], a: "D", vi: "mười hai con giáp", why: "Mười hai con vật xếp thành vòng." }, { kind: "pick", lines: [["", "抓周"]], a: "A", vi: "lễ thôi nôi bốc đồ", why: "Bé một tuổi bò ra bốc đồ." }, { kind: "pick", lines: [["", "寿比南山"]], a: "C", vi: "sống lâu như núi Nam Sơn", why: "Lời chúc thọ, có núi cao." }] },
+        maker: { zh: "比一比", vi: "So sánh sinh nhật", note: "Sách hỏi: sinh nhật ở nước mình và ở Trung Quốc giống và khác nhau thế nào? Chọn một việc ở mỗi bên rồi đọc câu so sánh.",
+          rows: [{ vi: "Ở nhà mình", opts: [["吃蛋糕", "吃蛋糕", "ăn bánh kem", img("w-dangao")], ["送花", "送花", "tặng hoa", img("w-hua")], ["唱歌", "唱歌", "hát mừng", img("song-cake")]] }, { vi: "Ở Trung Quốc", opts: [["吃长寿面", "吃长寿面", "ăn mì trường thọ", img("c-noodles")], ["抓周", "抓周", "bé bốc đồ", img("c-zhuazhou")], ["说寿比南山", "说寿比南山", "chúc thọ ông bà", img("c-shoubi")]] }],
+          out: ([a, b]) => [`越南人${a}，但是中国人还${b}。`, `Người Việt ${{ 吃蛋糕: "ăn bánh kem", 送花: "tặng hoa", 唱歌: "hát mừng" }[a]}, nhưng người Trung Quốc còn ${{ 吃长寿面: "ăn mì trường thọ", 抓周: "cho bé bốc đồ", 说寿比南山: "chúc ông bà “thọ tỉ Nam Sơn”" }[b]}.`] },
+        strokes: ["生", "日"],
+      },
+      {
+        id: "4", time: "唱一唱", zh: "生日快乐歌", tone: "shēng rì kuài lè gē", title: "Bài hát mừng sinh nhật", say: "祝你生日快乐！", place: "Tắt đèn, thắp nến, cả nhà cùng hát. Rồi rủ nhau chơi, ai không biết thì nói thật nhé!", image: img("scene-4"), book: "Sách trang 33 và 35", grammar: [], words: [],
+        song: { zh: "生日快乐歌", vi: "Bài hát chúc mừng sinh nhật", image: img("song-cake"), act: "Hát dòng thứ ba với tên người được chúc: mẹ, bố, cô giáo hay tên một bạn.", note: "Hát theo giai điệu Happy Birthday. Dòng thứ ba đổi 妈妈 thành người mình muốn chúc.",
+          lines: [["祝你生日快乐，", "Chúc bạn sinh nhật vui vẻ,"], ["祝你生日快乐，", "Chúc bạn sinh nhật vui vẻ,"], ["祝妈妈生日快乐，", "Chúc mẹ sinh nhật vui vẻ,", "Đổi tên người được chúc"], ["祝你每天快乐！", "Chúc bạn ngày nào cũng vui!"]] },
+        cards: { zh: "说一说", vi: "Rủ bạn, bạn tìm lý do", note: "Bạn A rủ bằng 吧, bạn B nói 但是… để từ chối. Nhìn hình rồi nói, xong mở ra để so.",
+          items: [
+            { image: img("card-1"), q: "Cả lớp đang hát. A rủ B hát cùng.", lines: [["a", "来一起唱歌吧。", "Lại đây hát cùng đi."], ["b", "但是我不会唱。", "Nhưng tớ không biết hát."]] },
+            { image: img("card-2"), q: "Bể bơi mát quá. A rủ B đi bơi.", lines: [["a", "我们去游泳吧。", "Chúng mình đi bơi đi."], ["b", "但是我不会游泳。", "Nhưng tớ không biết bơi."]] },
+            { image: img("card-3"), q: "Ở sân trường, A cầm quả bóng rổ.", lines: [["a", "来一起打篮球吧。", "Lại đây chơi bóng rổ đi."], ["b", "但是我不会打篮球。", "Nhưng tớ không biết chơi bóng rổ."], ["a", "没关系，我教你。", "Không sao, tớ dạy cho."]] },
+            { image: img("card-4"), q: "Nhạc vui quá. A rủ B nhảy.", lines: [["a", "我们一起跳舞吧。", "Chúng mình cùng nhảy đi."], ["b", "我不会跳舞，但是我会唱歌。", "Tớ không biết nhảy, nhưng tớ biết hát."]] },
+          ] },
+        strokes: ["快", "乐"],
+      },
+      {
+        id: "5", time: "练一练", zh: "你想要什么生日礼物", tone: "nǐ xiǎng yào shén me shēng rì lǐ wù", title: "Làm bài trong sách", say: "你想要什么生日礼物？", place: "Tiệc xong rồi. Ngồi vào bàn làm bài kiểm tra trong sách, làm xong được ăn bánh!", image: img("scene-5"), book: "Sách trang 37", words: [], grammar: [], strokes: [],
+        test: { note: "Câu 1 đến 4: nghe rồi chọn A, B hay C. Câu 5 đến 8: đọc rồi chọn hình.", bank: [["A", img("test-a"), null, "bạn gái ôm hộp quà"], ["B", img("test-b"), null, "bạn trai khoe quà với ông"], ["C", img("test-c"), null, "bạn trai chán bát cơm"], ["D", img("test-d"), null, "hai bạn ăn bánh ngon"]],
+          items: [
+            { kind: "abc", lines: [["xingxing", "你想要什么生日礼物？"], ["yueyue", "我想要花。"], ["teacher", "男的会送女的什么？"]], opts: ["蛋糕", "花", "画"], a: "B", vi: "Bạn muốn quà sinh nhật gì? Tớ muốn hoa. Bạn trai sẽ tặng bạn gái gì?", why: "Bạn gái nói: 我想要花。" },
+            { kind: "abc", lines: [["xingxing", "你吃蛋糕吗？这个蛋糕很好吃。"], ["yueyue", "谢谢，我不吃了，我不饿。"], ["teacher", "女的现在觉得怎么样？"]], opts: ["不饿", "没吃饱", "想吃蛋糕"], a: "A", vi: "Bạn ăn bánh không? Cảm ơn, tớ không ăn nữa, tớ không đói. Bạn gái bây giờ thấy thế nào?", why: "Bạn gái nói: 我不饿。" },
+            { kind: "abc", lines: [["xingxing", "今天几号？"], ["yueyue", "今天三号，明天是我的生日。"], ["teacher", "哪天是她的生日？"]], opts: ["三号", "四号", "今天"], a: "B", vi: "Hôm nay ngày mấy? Hôm nay mùng ba, mai là sinh nhật tớ. Sinh nhật bạn ấy ngày nào?", why: "Hôm nay mùng ba, ngày mai là mùng bốn: 四号。" },
+            { kind: "abc", lines: [["xingxing", "生日那天你快乐吗？"], ["yueyue", "快乐，我最爱和小狗玩了。"], ["teacher", "女的生日那天做什么了？"]], opts: ["不快乐", "送礼物了", "和小狗玩了"], a: "C", vi: "Ngày sinh nhật bạn có vui không? Vui, tớ thích nhất là chơi với cún con. Ngày sinh nhật bạn gái làm gì?", why: "我最爱和小狗玩了。" },
+            { kind: "pick", lines: [["a", "怎么了？不好吃？"], ["b", "我想吃水果蛋糕。"]], a: "C", vi: "Sao thế? Không ngon à? Tớ muốn ăn bánh kem hoa quả.", why: "Bạn trai chán, không muốn ăn bát trước mặt." },
+            { kind: "pick", lines: [["a", "这是谁送你的生日礼物？"], ["b", "我们班同学。"]], a: "A", vi: "Ai tặng bạn quà sinh nhật này? Các bạn lớp tớ.", why: "Bạn gái đang ôm hộp quà." },
+            { kind: "pick", lines: [["yueyue", "这个蛋糕在哪儿买的？真好吃。"], ["xingxing", "不是买的，是我奶奶自己做的。"]], a: "D", vi: "Bánh này mua ở đâu thế? Ngon thật. Không phải mua đâu, bà tớ tự làm đấy.", why: "Hai bạn đang ăn bánh." },
+            { kind: "pick", lines: [["a", "让我看看，这是什么礼物？"], ["b", "不，这是爷爷给我买的。"]], a: "B", vi: "Cho tớ xem nào, đây là quà gì? Không, cái này ông mua cho tớ.", why: "Bạn trai đang khoe món quà." },
+          ] },
+        tricky: [["sh", "shēngrì", "Uốn lưỡi đọc “sâng”, rồi “rư” cũng uốn lưỡi, giọng rơi.", "生日"], ["g", "gěi", "Đọc “cẩy”, giọng xuống rồi lên. Đừng đọc thành “kěi”.", "给"], ["s", "sòng", "Đầu lưỡi chạm răng, không uốn: “xung” giọng rơi.", "送"], ["h", "huā", "Hơi ra từ cổ họng như “khoa”, giọng cao và bằng.", "花"]],
+      },
+    ],
+    walk: { intro: "Sáu hộp quà đang chờ trên bàn. Nói đúng một câu là mở được một hộp.", got: "Mở được một hộp quà!", all: "Mở hết sáu hộp quà! Bữa tiệc bắt đầu thôi!", some: "Mở được {n} hộp rồi. Đi lại một vòng để mở hết sáu hộp nhé.",
+      stops: [
+        { time: "1", vi: "Mai là sinh nhật mẹ. Hỏi chị: tặng mẹ quà gì?", a: "我们送她什么礼物？", o: ["我们送她什么花？", "她送我们什么礼物？"] }, { time: "1", vi: "Rủ chị làm bánh kem cho mẹ.", a: "我们给妈妈做一个蛋糕吧。", o: ["我们做妈妈一个蛋糕。", "妈妈给我们做蛋糕吧。"] }, { time: "1", vi: "Em không biết làm bánh, nhưng biết vẽ bánh.", a: "不会，但是我会画蛋糕。", o: ["会，但是我不会画。", "不会，我不画蛋糕。"] },
+        { time: "2", vi: "Tặng hoa cho mẹ và chúc mừng sinh nhật.", a: "妈妈，生日快乐！这是我们送您的花。", o: ["妈妈，谢谢！这是您送我们的花。", "妈妈，生日礼物！这是花吗？"] }, { time: "2", vi: "Mẹ nhận hoa, khen đẹp và cảm ơn.", a: "太漂亮了，谢谢。", o: ["不客气。", "没关系。"] }, { time: "4", vi: "Hát câu cuối của bài hát mừng sinh nhật.", a: "祝你每天快乐！", o: ["祝你每天生日！", "你每天快乐吗？"] },
+      ] },
+    cando: [["Chúc mừng sinh nhật", "生日快乐！"], ["Hỏi tặng quà gì", "我们送她什么礼物？"], ["Rủ bạn cùng làm với 吧", "我们给妈妈做一个蛋糕吧。"], ["Nói không biết việc này nhưng biết việc kia", "不会，但是我会画蛋糕。"], ["Đưa quà tặng ai đó", "这是我们送您的花。"]],
+    questions: [
+      mc("1", "Ngày mai là sinh nhật ai?", "妈妈", ["姐姐", "弟弟"], "明天是妈妈的生日。"), mc("1", "弟弟会做蛋糕吗？", "不会，但是他会画蛋糕。", ["会，他很会做。", "他不吃蛋糕。"], "Em trai nói: 不会，但是我会画蛋糕。"), li("1", "蛋糕", "蛋糕", ["礼物", "生日"]), tn("1", "给", "gěi", ["gēi", "gèi"]), or("1", "Xếp câu: Chúng mình làm cho mẹ một cái bánh kem đi.", ["我们", "给妈妈", "做一个", "蛋糕吧。"]),
+      mc("2", "Hai chị em tặng mẹ món gì?", "花", ["书", "苹果"], "这是我们送您的花。"), li("2", "生日快乐！", "生日快乐！", ["生日礼物！", "太漂亮了！"]), tn("2", "花", "huā", ["huá", "huà"]), or("2", "Xếp câu: Đây là hoa chúng con tặng mẹ.", ["这是", "我们", "送您的", "花。"]), tf("2", "Em trai hỏi: bây giờ ăn bánh kem được chưa?", "Đúng", "妈妈，现在可以吃蛋糕吗？"),
+      mc("3", "Ngày sinh nhật, người Trung Quốc hay ăn món gì?", "长寿面", ["饺子", "苹果"], "长寿面: sợi mì dài, chúc sống lâu."), mc("3", "Bé tròn một tuổi bò ra bốc một món đồ. Đó là phong tục gì?", "抓周", ["长寿面", "十二生肖"]), li("3", "十二生肖", "十二生肖", ["长寿面", "寿比南山"]), tf("3", "寿比南山 là lời chúc ông bà sống thật lâu.", "Đúng", "Sống lâu như núi Nam Sơn."), tf("3", "十二生肖 là mười hai món quà sinh nhật.", "Sai", "十二生肖 là mười hai con giáp."),
+      mc("4", "祝你生日___！", "快乐", ["礼物", "蛋糕"], "祝你生日快乐！"), li("4", "祝你每天快乐！", "祝你每天快乐！", ["祝你生日快乐！", "祝妈妈生日快乐！"]), tn("4", "快", "kuài", ["kuāi", "kuǎi"]), mc("4", "Bạn rủ: 来一起唱歌吧。 Mình không biết hát. Nói gì?", "但是我不会唱。", ["好的，我会唱。", "谢谢，不客气。"], "Từ chối bằng 但是 và lý do."), tf("4", "吧 ở cuối câu dùng để rủ bạn cùng làm.", "Đúng", "我们去游泳吧。"),
+      mc("5", "今天三号，明天是我的生日。Sinh nhật bạn ấy là ngày nào?", "四号", ["三号", "五号"], "Ngày mai là mùng bốn."), li("5", "我不饿", "我不饿", ["我没吃饱", "我想吃"]), mc("5", "这是谁送你的生日礼物？", "我们班同学。", ["我不饿。", "四号。"], "Hỏi 谁 thì đáp người: các bạn lớp tớ."), tf("5", "这个蛋糕是奶奶自己做的。 Nghĩa là: bánh này mua ở cửa hàng.", "Sai", "自己做的: tự làm, không phải mua."),
+    ],
+    gifts: [["w-hua", "花", "hoa", "太漂亮了，谢谢！", "Đẹp quá, cảm ơn con!"], ["w-dangao", "蛋糕", "bánh kem", "我很喜欢，谢谢！", "Mẹ thích lắm, cảm ơn con!"], ["g-book", "书", "cuốn sách", "谢谢！我很喜欢。", "Cảm ơn con! Mẹ rất thích."], ["g-drawing", "画儿", "bức tranh", "太漂亮了！是你画的吗？", "Đẹp quá! Con vẽ đấy à?"], ["g-shoes", "鞋", "đôi giày", "太漂亮了，谢谢你们！", "Đẹp quá, cảm ơn các con!"], ["g-apple", "苹果", "táo", "谢谢！我们一起吃吧。", "Cảm ơn con! Cả nhà cùng ăn nhé."]],
+    extraSay: ["妈妈，这是我们送您的花。", "妈妈，这是我们送您的蛋糕。", "妈妈，这是我们送您的书。", "妈妈，这是我们送您的画儿。", "妈妈，这是我们送您的鞋。", "妈妈，这是我们送您的苹果。", "我很喜欢，谢谢！", "谢谢！我很喜欢。", "太漂亮了！是你画的吗？", "太漂亮了，谢谢你们！", "谢谢！我们一起吃吧。"],
+  };
+})();

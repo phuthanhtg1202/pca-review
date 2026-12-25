@@ -1,0 +1,344 @@
+{
+ "unit": "yct3-lesson7-birthday",
+ "title": "YCT 3, Bài 7: 生日快乐！",
+ "paper": "#fbe3bd",
+ "ink": "#3b1d0b",
+ "style": "Bright children's picture-book illustration of a warm birthday party, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by party orange #d97706 and cocoa #7c2d12, cream #fff4e0, balloon pink #ec4899, mint #0e9f8e, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Ảnh không chép hình trong sách; chỉ vẽ theo nội dung.",
+  "Hộp quà trên trang mở đầu được vẽ bằng CSS, không cần ảnh."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai chị em bê bánh kem có nến, mẹ ngạc nhiên vui mừng, bóng bay khắp phòng",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YCTJIEJIE} and {YCTDIDI} carry a big birthday cake with lit candles towards a surprised and happy {YCTMAMA} in a cosy living room full of balloons and paper party flags, {YCTBABA} smiling behind. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chị ngồi ghế bàn chuyện, em ngồi vẽ bánh kem trên giấy",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTJIEJIE} sits on a sofa and talks, thinking, while {YCTDIDI} kneels at a low table drawing a cake with crayons on paper, a calendar on the wall, a house plant."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chị tặng mẹ bó hoa, em chạy tới bàn có bánh kem, bố đứng bên",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "Birthday party in the living room: {YCTJIEJIE} gives a bunch of flowers to a delighted {YCTMAMA}, {YCTDIDI} runs to a table with a pink birthday cake with candles, {YCTBABA} in an apron, balloons and paper streamers."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bàn tiệc kiểu Trung Quốc có bát mì dài và quả đào thọ",
+   "use": "Mở đầu phần 3",
+   "p": "A Chinese family birthday table: a big bowl of very long noodles with an egg, peach-shaped buns, red paper lanterns, a grandma and grandpa smiling, warm and festive."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả nhà đứng quanh bánh kem có nến, cùng hát",
+   "use": "Mở đầu phần 4",
+   "p": "The family stands around a birthday cake with lit candles in a dim cosy room, everyone singing and clapping, {YCTMAMA} in the middle, {YCTJIEJIE} and {YCTDIDI} with party hats."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Em trai làm bài bên bàn, đĩa bánh kem bên cạnh",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTDIDI} sits at the table after the party, doing a worksheet with a pencil, a small plate with a slice of cake beside him, balloons in the background."
+  },
+  {
+   "n": "w-shengri",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đội mũ sinh nhật, thổi nến",
+   "use": "Thẻ từ mới 生日",
+   "p": "{YUEYUE} in a party hat blows out candles on a small birthday cake."
+  },
+  {
+   "n": "w-liwu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hộp quà gói giấy đỏ, nơ to",
+   "use": "Thẻ từ mới 礼物",
+   "p": "A gift box wrapped in red paper with a big ribbon bow, on a plain background."
+  },
+  {
+   "n": "w-dangao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh kem sô-cô-la có hoa quả",
+   "use": "Thẻ từ mới 蛋糕, hộp quà",
+   "p": "A round chocolate cake with fruit and cream on top, on a plate."
+  },
+  {
+   "n": "w-gei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai làm bánh cho mẹ, mẹ đứng nhìn",
+   "use": "Thẻ từ mới 给, ngữ pháp",
+   "p": "{YCTDIDI} stirs cake batter in a bowl in the kitchen for {YCTMAMA}, who watches with a smile."
+  },
+  {
+   "n": "w-ba",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái vẫy tay rủ bạn trai lại chơi",
+   "use": "Thẻ từ mới 吧",
+   "p": "{YUEYUE} waves and calls {XINGXING} to come and play, a ball at her feet."
+  },
+  {
+   "n": "w-danshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai không biết làm bánh nhưng vẽ bánh rất đẹp",
+   "use": "Thẻ từ mới 但是, ngữ pháp",
+   "p": "{YCTDIDI} looks puzzled at a messy flour-covered bowl on one side, and proudly holds up a nice drawing of a cake on the other side."
+  },
+  {
+   "n": "w-song",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai tặng quà cho bạn gái",
+   "use": "Thẻ từ mới 送, ngữ pháp",
+   "p": "{XINGXING} gives a wrapped present to {YUEYUE}, who smiles."
+  },
+  {
+   "n": "w-hua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bó hoa nhiều màu",
+   "use": "Thẻ từ mới 花, hộp quà",
+   "p": "A colourful bunch of flowers tied with a ribbon."
+  },
+  {
+   "n": "w-kuaile",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn nhảy lên vui vẻ, bóng bay",
+   "use": "Thẻ từ mới 快乐",
+   "p": "{XINGXING} and {YUEYUE} jump happily with balloons and confetti."
+  },
+  {
+   "n": "c-noodles",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát mì trường thọ, sợi mì thật dài, có trứng",
+   "use": "Phong tục 长寿面",
+   "p": "A big bowl of very long noodles with a fried egg, green vegetables and a few tomato slices, chopsticks lifting one long noodle."
+  },
+  {
+   "n": "c-zodiac",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vòng tròn mười hai con giáp",
+   "use": "Phong tục 十二生肖",
+   "p": "A round wheel with twelve cute zodiac animals around it: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog, pig. No writing."
+  },
+  {
+   "n": "c-zhuazhou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em bé một tuổi bò trên tấm thảm, xung quanh là bút, sách, đồ chơi",
+   "use": "Phong tục 抓周",
+   "p": "A one-year-old baby crawls on a big mat, reaching for one of several objects around: a brush pen, a book, a toy abacus, a spoon, a ball."
+  },
+  {
+   "n": "c-shoubi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ông cụ râu dài cầm quả đào, phía sau là núi cao",
+   "use": "Phong tục 寿比南山",
+   "p": "A smiling old grandpa with a long white beard holds a big peach, a tall green mountain and a pine tree behind him, a crane flying."
+  },
+  {
+   "n": "g-book",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cuốn sách gói nơ",
+   "use": "Hộp quà, làm thiệp",
+   "p": "A picture book tied with a ribbon bow."
+  },
+  {
+   "n": "g-drawing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bức tranh trẻ con vẽ mẹ và hai con",
+   "use": "Hộp quà, làm thiệp",
+   "p": "A child's crayon drawing of a mum and two children holding hands under a sun, pinned on paper. No writing."
+  },
+  {
+   "n": "g-shoes",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đôi giày mới trong hộp",
+   "use": "Hộp quà",
+   "p": "A pair of new shoes in an open shoe box with tissue paper."
+  },
+  {
+   "n": "g-apple",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Giỏ táo đỏ",
+   "use": "Hộp quà",
+   "p": "A small basket of shiny red apples."
+  },
+  {
+   "n": "song-cake",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả nhà vỗ tay hát quanh bánh kem",
+   "use": "Bài hát, làm câu so sánh",
+   "p": "{YCTJIEJIE}, {YCTDIDI} and {YCTBABA} clap and sing around a birthday cake with candles for {YCTMAMA}, musical notes floating."
+  },
+  {
+   "n": "game-parcel",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn ngồi vòng tròn chuyền hộp quà",
+   "use": "Trò chơi cả lớp",
+   "p": "Children sit in a circle on the classroom floor and pass a wrapped present to each other, laughing, {XINGXING} and {YUEYUE} among them, a music player nearby."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn đang hát, một bạn rủ bạn kia lại hát",
+   "use": "Hình đóng vai 1",
+   "p": "Children sing together in class, {YUEYUE} waves to {XINGXING} to join, he looks shy."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bể bơi, bạn gái rủ bạn trai bơi",
+   "use": "Hình đóng vai 2",
+   "p": "At a swimming pool, {YUEYUE} in a swim cap waves from the water, {XINGXING} stands at the edge looking unsure."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Sân trường, bạn gái cầm bóng rổ rủ bạn trai",
+   "use": "Hình đóng vai 3",
+   "p": "On the school playground {YUEYUE} holds a basketball and invites {XINGXING}, who scratches his head."
+  },
+  {
+   "n": "card-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Nhạc vui, bạn gái nhảy, bạn trai muốn hát",
+   "use": "Hình đóng vai 4",
+   "p": "Music notes in the air, {YUEYUE} dances, {XINGXING} holds a toy microphone and points to himself."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ôm hộp quà đỏ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A girl sits on the floor hugging a big red wrapped present, smiling."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai khoe món quà mới với ông",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy shows a new toy to his grandpa, both laughing, sitting on a sofa."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chống cằm chán, đẩy bát ra",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy rests his chin on his hand and looks bored at a bowl on the table, pushing it away."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn ăn bánh kem ngon lành",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two children eat slices of cake at a table, happy and enjoying it."
+  }
+ ]
+}
