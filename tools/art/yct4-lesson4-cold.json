@@ -1,0 +1,483 @@
+{
+ "unit": "yct4-lesson4-cold",
+ "title": "YCT 4, Bài 4: 我感冒了。",
+ "paper": "#d6e0fb",
+ "ink": "#1c2a6b",
+ "style": "Bright children's picture-book illustration in a cosy sick-day bedroom or a sunny storybook forest clinic, rounded simple shapes with soft gouache textures and clean friendly outlines, warm and gentle, original character design. Palette led by periwinkle blue #3b5bdb and pale blue #edf2ff, deep navy #1c2a6b, thermometer red #ff6b6b, sunny yellow #ffd43b, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh. Đại Minh có gương mặt riêng của bài này: tạo face-daming trước.",
+  "Bác sĩ Gà Trống và năm con vật xuất hiện nhiều lần (truyện, phòng chờ, scene-4): tạo p-rooster, p-dog, p-panda, p-bird, p-cat, p-fox trước rồi dùng làm ảnh tham chiếu.",
+  "Sáu ảnh p-bread … p-juice cùng nền xanh nhạt, cùng góc nhìn để khay đồ ăn trông đều nhau."
+ ],
+ "cast": {
+  "DAMING": "Daming, a boy about 9 (short spiky black hair, round cheeks, warm brown skin, sky-blue pyjamas with little white stars)",
+  "ROOSTER": "Doctor Rooster, a plump friendly rooster with a bright red comb, round glasses and a white doctor's coat with a stethoscope",
+  "DOG": "a floppy-eared golden puppy in a green jumper",
+  "PANDA": "a round panda in a blue hoodie",
+  "BIRD": "a small yellow bird in a little green scarf",
+  "CAT": "a ginger cat in a purple jumper",
+  "FOX": "a comical red fox in a big flowery headscarf and a long blue dress, pretending to be a sweet old patient"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đại Minh quấn chăn trên giường, ngoài cửa sổ là phòng khám của Bác sĩ Gà Trống trong rừng",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{DAMING} sits in bed wrapped in a blue blanket with a cup of water on the bedside table; through the big window a tiny storybook forest clinic is visible where {ROOSTER} waves from the door and a small queue of animals waits. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ gọi điện cho cô giáo, Đại Minh nằm trên giường",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMAMA} talks on a mobile phone with a worried face, holding a glass of water; behind her {DAMING} lies in bed with a cool cloth on his forehead. The bottom quarter is only floor and blanket."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ sờ trán Đại Minh, trên khay có bánh mì và cốc nước",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTMAMA} bends over the bed and feels the forehead of {DAMING}; on the bedside tray a half-eaten slice of bread, a glass of water and a small medicine bottle with a spoon. The bottom quarter is only blanket and floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Minh Minh chạy bộ buổi sáng trong công viên",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{YUEYUE} and {YCTMING} jog happily side by side along a park path in the early morning sun, waving to the viewer. The bottom quarter is only path and grass."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các con vật xếp hàng trước phòng khám trong rừng",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "A small wooden forest clinic with a red cross shape made of two plain planks; in front a queue: {DOG}, {PANDA}, {BIRD}, {CAT} and, last, {FOX} peeking out from behind a tree. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Đại Minh khỏe lại, ngồi ở bàn làm bài",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{DAMING}, healthy again and smiling, sits at a desk by a sunny window and writes on a blank worksheet; his blanket is folded on the bed behind him. The bottom quarter is only desk and floor."
+  },
+  {
+   "n": "face-daming",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gương mặt Đại Minh",
+   "use": "Tên người nói trong bài khóa",
+   "p": "Portrait of {DAMING}, head and shoulders, looking at the viewer with a gentle smile, plain pale-blue background."
+  },
+  {
+   "n": "w-shenti",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ khỏe mạnh giơ hai tay khoe cơ",
+   "use": "Thẻ từ 身体",
+   "p": "{YCTMING} stands tall and flexes both arms proudly, glowing with health, on a sunny lawn."
+  },
+  {
+   "n": "w-shufu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ nằm thư thái trên ghế lười",
+   "use": "Thẻ từ 舒服",
+   "p": "{YUEYUE} relaxes on a soft beanbag with her eyes half closed and a big contented smile."
+  },
+  {
+   "n": "w-shengbing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ nằm ốm, mặt đỏ, khăn trên trán",
+   "use": "Thẻ từ 生病",
+   "p": "A child lies in bed looking poorly, pink cheeks, a folded cloth on the forehead."
+  },
+  {
+   "n": "w-ganmao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ hắt xì, cầm khăn giấy",
+   "use": "Thẻ từ 感冒",
+   "p": "{DAMING} sneezes into a tissue, with a red nose and a box of tissues next to him."
+  },
+  {
+   "n": "w-xiuxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ngồi nghỉ dưới gốc cây, lau mồ hôi",
+   "use": "Thẻ từ 休息",
+   "p": "{YCTMING} sits under a shady tree after running, drinking from a water bottle and taking a rest."
+  },
+  {
+   "n": "w-yao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Lọ thuốc và cái thìa",
+   "use": "Thẻ từ 药",
+   "p": "A friendly medicine bottle without any label print and a small spoon with pink syrup, on a white table."
+  },
+  {
+   "n": "w-yidianr",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một mẩu bánh mì nhỏ và nửa cốc nước",
+   "use": "Thẻ từ 一点儿",
+   "p": "A small piece of bread on a plate and a glass only a little bit full of water, showing \"just a little\"."
+  },
+  {
+   "n": "w-teng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ôm đầu, nhăn mặt vì đau",
+   "use": "Thẻ từ 疼",
+   "p": "{YUEYUE} holds her head with both hands and winces, small comic pain lines around her head."
+  },
+  {
+   "n": "game-guess",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một bạn diễn động tác hắt xì, cả đội giơ tay đoán",
+   "use": "Trò chơi đoán từ",
+   "p": "In a bright classroom {YCTMING} acts out sneezing in front of the class while {YUEYUE} and other children raise their hands eagerly to guess; a few blank word cards on the teacher's desk."
+  },
+  {
+   "n": "p-bread",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: bánh mì",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A slice of soft bread on a small plate. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "p-rice",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: cơm",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A small bowl of white rice with chopsticks. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "p-medicine",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: thuốc",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A spoon of pink medicine syrup next to a small plain bottle. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "p-water",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: nước",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A clear glass of water. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "p-milk",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: sữa",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A glass of milk. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "p-juice",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Món ăn uống: nước quả",
+   "use": "Khay đồ ăn cho bạn ốm (phần 2)",
+   "p": "A glass of orange juice with a straw. Centred on a plain pale-blue background, seen from slightly above."
+  },
+  {
+   "n": "song-run",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ba bạn nhỏ chạy và nhảy trong công viên",
+   "use": "Bài hát 早上好",
+   "p": "Three children run and jump along a park path in the morning, laughing; one leaps in the air, trees and a bright sky behind."
+  },
+  {
+   "n": "card-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn nhỏ đến phòng khám, bác sĩ hỏi",
+   "use": "Đóng vai 1",
+   "p": "{YUEYUE} sits on a stool in a doctor's office holding her head; a kind doctor at a desk with a stethoscope listens to her."
+  },
+  {
+   "n": "card-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác sĩ đưa thuốc và cốc nước",
+   "use": "Đóng vai 2",
+   "p": "The kind doctor hands {YUEYUE} a small medicine bottle and points at a glass of water; she nods."
+  },
+  {
+   "n": "card-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Vài ngày sau bạn nhỏ khỏe lại, vẫy tay chào bác sĩ",
+   "use": "Đóng vai 3 (tự nghĩ lời)",
+   "p": "A few days later {YUEYUE}, healthy and cheerful, waves to the smiling doctor at the clinic door."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chó con đau mắt, Gà Trống đưa thuốc",
+   "use": "Truyện tranh 1",
+   "p": "{DOG} rubs one sore eye; {ROOSTER} holds out a small medicine bottle."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Gấu trúc bị cảm, Gà Trống đưa cốc nước",
+   "use": "Truyện tranh 2",
+   "p": "{PANDA} with a red runny nose and a tissue; {ROOSTER} offers a big glass of water."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chim non đau cánh, Gà Trống hỏi han",
+   "use": "Truyện tranh 3",
+   "p": "{BIRD} flutters and holds up one wing as if it hurts; {ROOSTER} leans in kindly to ask."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Mèo con đau chân, Gà Trống dặn nghỉ ngơi",
+   "use": "Truyện tranh 4",
+   "p": "{CAT} limps and points at one leg; {ROOSTER} raises a wing and points to a small bed for resting."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cáo đội khăn bước vào, Gà Trống ngờ ngợ",
+   "use": "Truyện tranh 5",
+   "p": "{FOX} shuffles in, hiding a grin behind a paw; {ROOSTER} looks up from his desk, puzzled."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cáo lộ mặt, Gà Trống bỏ chạy",
+   "use": "Truyện tranh 6",
+   "p": "{FOX} throws off the headscarf with a cheeky grin; {ROOSTER} runs out of the door in comic panic, feathers flying. Funny, not scary."
+  },
+  {
+   "n": "p-rooster",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bác sĩ Gà Trống ngồi bàn khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "{ROOSTER} sits behind a small desk with a stethoscope and smiles at the viewer, head and shoulders filling the frame."
+  },
+  {
+   "n": "p-dog",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Chó con chờ khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "Portrait of {DOG}, head and shoulders, looking at the viewer, plain pale-blue background."
+  },
+  {
+   "n": "p-panda",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Gấu trúc chờ khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "Portrait of {PANDA}, head and shoulders, looking at the viewer, plain pale-blue background."
+  },
+  {
+   "n": "p-bird",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Chim non chờ khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "Portrait of {BIRD}, head and shoulders, looking at the viewer, plain pale-blue background."
+  },
+  {
+   "n": "p-cat",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Mèo con chờ khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "Portrait of {CAT}, head and shoulders, looking at the viewer, plain pale-blue background."
+  },
+  {
+   "n": "p-fox",
+   "s": [
+    500,
+    500
+   ],
+   "vi": "Cáo chờ khám",
+   "use": "Phòng chờ khám (trò chơi)",
+   "p": "Portrait of {FOX}, head and shoulders, looking at the viewer, plain pale-blue background."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ thú y khám cho chú chó",
+   "use": "Bài kiểm tra 1",
+   "p": "A vet with a stethoscope examines a fluffy grey dog on a table."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nằm ốm trên giường",
+   "use": "Bài kiểm tra 2",
+   "p": "A girl lies in bed with a thermometer in her mouth and a hand on her forehead."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ uống thuốc bằng thìa",
+   "use": "Bài kiểm tra 3",
+   "p": "A grown-up's hand gives a small child medicine from a spoon."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đá bóng trên sân cỏ",
+   "use": "Bài kiểm tra 4",
+   "p": "A boy kicks a football on a green field."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngáp, buồn ngủ",
+   "use": "Bài kiểm tra 5 đến 8, hình A",
+   "p": "A blond girl yawns widely and covers her mouth, sleepy."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái ôm má, mệt mỏi",
+   "use": "Bài kiểm tra 5 đến 8, hình B",
+   "p": "A young woman rests her cheek on her hand and closes her eyes, tired."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bà cụ chạy bộ",
+   "use": "Bài kiểm tra 5 đến 8, hình C",
+   "p": "A cheerful grey-haired grandmother jogs with a towel around her neck."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ông nằm viện, bác sĩ đến thăm",
+   "use": "Bài kiểm tra 5 đến 8, hình D",
+   "p": "An old man sits up in a hospital bed smiling while a doctor and a nurse talk with him."
+  }
+ ]
+}

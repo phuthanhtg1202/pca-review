@@ -226,6 +226,8 @@ window.PCA_LIBRARY = [
       about: "Ôn cả sách YCT 3." },
   ] },
   { id: "yct4", book: "YCT 4", bookZh: "YCT标准教程 4", lessons: [
+    { n: 4, zh: "我感冒了。", py: "wǒ gǎn mào le", vi: "Tớ bị cảm rồi.", href: "reviews/yct4-lesson4-cold/", id: "yct4-lesson4-cold", total: 24, color: "#3b5bdb",
+      about: "Nói bị cảm, bị ốm với 感冒了, 生病了, hỏi 你哪儿不舒服, kể đã ăn uống một chút với 吃了一点儿……. Trang làm theo một ngày nghỉ ốm: phòng chờ của Bác sĩ Gà Trống, khay đồ ăn cho bạn ốm, bài hát 早上好 và truyện cáo giả ốm." },
     { n: 7, zh: "你们每天怎么去学校？", py: "nǐ men měi tiān zěn me qù xué xiào", vi: "Mỗi ngày các bạn đi học bằng gì?", href: "reviews/yct4-lesson7-bus-route/", id: "yct4-lesson7-bus-route", total: 24, color: "#0f6b5c",
       about: "Hỏi đi bằng gì với 怎么去, nói cách đi với 坐公共汽车去 và 开车去, nói xa gần với 很近 và 有一点儿远, hỏi lại cho chắc với 对吗, chỉ chỗ với 就在旁边. Trang làm theo một tuyến xe buýt: năm bến để chạm, máy ghép câu đi học, bốn loại xe để đoán, trò tìm quy luật, bài hát 我爱开公共汽车 và trò Bingo." },
     { n: 9, zh: "你是什么时候去的？", py: "nǐ shì shén me shí hou qù de", vi: "Bạn đi lúc nào?", href: "reviews/yct4-lesson9-first-flight/", id: "yct4-lesson9-first-flight", total: 25, color: "#0e6f7c",
