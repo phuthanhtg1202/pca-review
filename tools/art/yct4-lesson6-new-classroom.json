@@ -1,0 +1,302 @@
+{
+ "unit": "yct4-lesson6-new-classroom",
+ "title": "YCT 4, Bài 6: 你去过我们的新教室吗？",
+ "paper": "#f3e2c7",
+ "ink": "#5a1f12",
+ "style": "Bright children's picture-book illustration of a sunny new school, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by school brick red #b5482c, sunflower yellow #f5b82e, lawn green #3f7d3a and warm cream #fbf3e8, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo face-girl và face-boy trước, rồi đưa làm ảnh tham chiếu để hai bạn giống nhau ở hero, scene-1, scene-2, scene-5, w-zou, w-guo. David lấy từ trang nhân vật chung (reviews/_cast/).",
+  "Ở hero.webp, nửa dưới bị thẻ chữ và sơ đồ che, nên đặt nhân vật và các tòa nhà ở nửa trên. Ở các ảnh scene, thẻ tên bài nằm ở góc dưới bên trái.",
+  "sun-1, sun-2, sun-3 phải đúng hướng: ảnh 1 mặt trời bên trái, bóng sang phải; ảnh 2 mặt trời ở giữa phía sau bạn, bóng ngắn về phía người xem; ảnh 3 mặt trời bên phải, bóng sang trái. Nếu AI vẽ ngược, lật ảnh theo chiều ngang.",
+  "w-zuo và w-you: bạn nhỏ quay lưng lại người xem để trái phải của bạn trùng với trái phải của người xem.",
+  "test-3 phải có đúng 4 bạn (câu nghe nói 5 bạn, đáp án là Sai)."
+ ],
+ "cast": {
+  "GIRL": "a cheerful girl about 8 with chin-length wavy blond hair and a pink bow, lilac pinafore dress over a white puff-sleeved blouse, white socks",
+  "BOY": "a lively boy about 8 with dark brown skin and short curly black hair, bright yellow T-shirt, blue shorts, white sneakers",
+  "FRIEND": "David's friend (a boy about 8 with short straight black hair and a fringe, round face)",
+  "XM": "Xiaoming (a Chinese boy about 9 with short black hair, swimming goggles pushed up on his forehead, red zip jacket, light jeans, small yellow backpack)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Hai bạn nhỏ đứng bên cửa sổ trên cao nhìn xuống khu trường mới",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "View from a high lookout window over a sunny new school campus: rows of new cream-and-red classroom buildings with flower beds between them; {GIRL} and {BOY} stand at the window seen from behind at the left, the boy pointing ahead. All faces and buildings are in the upper half; the lower half is only a soft green lawn."
+  },
+  {
+   "n": "face-girl",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn gái trong bài khóa",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head and shoulders of {GIRL}, smiling, plain background."
+  },
+  {
+   "n": "face-boy",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn trai trong bài khóa",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Head and shoulders of {BOY}, big friendly grin, plain background."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bạn trai giang tay trước tòa nhà mới, bạn gái chắp tay háo hức",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "In front of a grand new school building with columns and a small dome, {BOY} spreads his arms wide to show how big it is; {GIRL} clasps her hands, curious. The bottom left corner is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn nhìn qua cửa sổ xuống các dãy lớp học và vườn hoa",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "Seen from behind, {BOY} and {GIRL} look out of a tall window at a school campus below: one building on the left, one on the right, a flower garden in the middle and one more building far behind the right building; the boy points. The bottom left corner is only window sill."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tiểu Minh đeo ba lô đứng trên đường mòn, nắng chiếu",
+   "use": "Mở đầu và phần 3",
+   "p": "{XM} stands on a country path between trees on a sunny day, a long clear shadow on the ground. The bottom left corner is only grass."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai bạn nhỏ thi mặc quần áo, quần áo vứt trên sàn",
+   "use": "Mở đầu và truyện",
+   "p": "In a bright bedroom {YCTDAVID} and {FRIEND} race to get dressed: clothes and two pairs of shoes on the floor, both boys laughing. The bottom left corner is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Một bạn ngồi bàn đầu trong lớp học mới, làm bài",
+   "use": "Mở đầu và phần 5",
+   "p": "{GIRL} sits at a desk in the front row of a bright new classroom with a blank worksheet and a pencil. The bottom left corner is only floor."
+  },
+  {
+   "n": "w-jiaoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Lớp học mới: bàn ghế xếp hàng, bảng đen trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A bright new empty classroom with neat rows of small desks and chairs, a clean empty blackboard and big windows."
+  },
+  {
+   "n": "w-zou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai bước đi, vẫy tay rủ bạn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{BOY} walks forward in mid-step and waves his hand for a friend to come along."
+  },
+  {
+   "n": "w-guo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai kể chuyện, bên cạnh là bóng nghĩ hình tòa nhà mới",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{BOY} remembers happily with a thought bubble showing a new school building he has already visited."
+  },
+  {
+   "n": "w-qian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn đứng, mũi tên to chỉ thẳng về phía trước",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child seen from behind stands on a path; a big bright arrow on the ground points straight ahead, away from the viewer."
+  },
+  {
+   "n": "w-hou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn đứng, mũi tên to chỉ về phía sau lưng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child faces the viewer on a path; a big bright arrow on the ground points behind the child, away from the viewer."
+  },
+  {
+   "n": "w-zuo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn giơ tay trái, mũi tên chỉ sang trái",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child seen from behind raises the left arm; a big bright arrow on the ground points to the left."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn giơ tay phải, mũi tên chỉ sang phải",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child seen from behind raises the right arm; a big bright arrow on the ground points to the right."
+  },
+  {
+   "n": "game-hunt",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Một bạn bịt mắt tìm thẻ, cả lớp chỉ đường",
+   "use": "Trò chơi cả lớp",
+   "p": "In a classroom one child searches for a hidden card tucked under a book, while classmates point the way and call out loudly with open mouths; one card peeks out from under a pot of flowers."
+  },
+  {
+   "n": "sun-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiểu Minh, mặt trời bên trái, bóng đổ sang phải (buổi chiều)",
+   "use": "Trò mặt trời và cái bóng, ảnh 1",
+   "p": "{XM} stands facing the viewer on a path between trees in warm late-afternoon light; the sun is low on the left side of the picture and his long shadow falls clearly to the right side of the picture."
+  },
+  {
+   "n": "sun-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiểu Minh, mặt trời phía trước, bóng ngắn phía sau (buổi trưa)",
+   "use": "Trò mặt trời và cái bóng, ảnh 2",
+   "p": "{XM} stands facing the viewer on a rocky path at midday; the sun is high in the sky in the middle, behind the boy, and his short shadow falls toward the viewer, in front of his feet."
+  },
+  {
+   "n": "sun-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tiểu Minh, mặt trời bên phải, bóng đổ sang trái (buổi sáng)",
+   "use": "Trò mặt trời và cái bóng, ảnh 3",
+   "p": "{XM} stands facing the viewer under a big tree in fresh morning light; the sun is low on the right side of the picture and his long shadow falls clearly to the left side of the picture."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai bạn mặc đồ lót, quần áo trên sàn, sẵn sàng thi",
+   "use": "Truyện, hình 1",
+   "p": "{YCTDAVID} and {FRIEND}, both in vests and shorts, stand ready next to two piles of clothes and two pairs of shoes on the floor, about to start a race."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "David mặc tay áo bên phải trước, bạn kia xỏ ống quần trái",
+   "use": "Truyện, hình 2",
+   "p": "{YCTDAVID} pulls on the right sleeve of a striped jumper while {FRIEND} steps into the left leg of white trousers."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bạn của David cầm hai chiếc giày, bối rối không biết chiếc nào bên trái",
+   "use": "Truyện, hình 3",
+   "p": "{FRIEND} holds up two sneakers, one in each hand, looking puzzled; {YCTDAVID} is already putting on his shoes."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "David đi giày xong rất nhanh, bạn kia ngồi gãi đầu",
+   "use": "Truyện, hình 4",
+   "p": "{YCTDAVID} stands proudly with both shoes on; {FRIEND} sits on the floor scratching his head with the shoes in front of him."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "David cho bạn xem đế giày có hình vẽ nửa trái tim hai bên",
+   "use": "Truyện, hình 5",
+   "p": "{YCTDAVID} shows the soles of his two sneakers to {FRIEND}: each sole has one half of a simple picture, and when the two shoes stand side by side the two halves make one whole smiling face, so you can tell left from right."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chú chó con",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A happy golden puppy sitting with its tongue out, plain background."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ao cá có mấy chú cá chép",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A green pond with several orange and white koi fish swimming among leaves."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bốn bạn ngồi đọc bài trong lớp",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Exactly four children sit at a long table in a classroom, reading and writing together. Only four children in the picture."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn trai cười, ngồi bàn đầu trong lớp",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A smiling boy sits at the very first desk of a classroom, with other children sitting in rows behind him."
+  }
+ ]
+}
