@@ -1,0 +1,308 @@
+{
+ "unit": "yct3-lesson6-clothes",
+ "title": "YCT 3, Bài 6: 我能自己穿。",
+ "paper": "#bfe6e1",
+ "ink": "#06343c",
+ "style": "Bright children's picture-book illustration, rounded simple shapes with soft gouache textures and clean friendly outlines, original character design. Fresh sunny-morning light, clean cotton feeling, a light wind. Palette led by teal #0b757d and deep sea #06343c, cotton white, peg orange #ff8f4c, sun yellow #ffd84d, button pink #d9447a. Natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, books and screens are blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn nhỏ và người nhà giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tiêu đề nằm ở góc dưới bên trái, nên để trống phần đó. Ở hero.webp, một phần ba dưới cùng nên để trống.",
+  "Truyện (st-1 đến st-4): thằn lằn và rết phải giống nhau ở cả bốn hình; rết đáng yêu như thú bông, không gây sợ."
+ ],
+ "cast": {
+  "YCTLIZARD": "Lizard, a sporty bright green cartoon lizard standing on two legs, orange headband and orange running shorts, long tail",
+  "YCTCENTIPEDE": "Centipede, a long, soft, round and cute lime-green cartoon centipede with a big friendly face, two short feelers and very many little legs, like a plush toy"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Dây phơi quần áo ngoài sân, em gái tự mặc áo, rết đang xỏ giày",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A sunny yard in the morning. The top third is only blue-teal sky, because a washing line with text covers it. In the middle {YCTMEIMEI} proudly pulls a yellow shirt over her head by herself, one arm out, {YCTJIEJIE} claps beside a laundry basket, in the lower left {YCTCENTIPEDE} sits in a long row of tiny colourful shoes and puts them on one after another. The lower middle is only grass."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chị cầm áo gọi em dậy, em ngồi trên giường xua tay",
+   "use": "Mở đầu và bài đọc 1, ngữ pháp 能自己",
+   "p": "A sunny children's bedroom. {YCTJIEJIE} holds up a small yellow shirt, {YCTMEIMEI} in pyjamas sits up in bed, messy hair, proudly taps her own chest: she will do it herself. The lower-left third is only blanket and carpet."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Em gái nhìn đôi giày to của chị dưới gầm bàn",
+   "use": "Mở đầu và bài đọc 2, ngữ pháp 能…吗",
+   "p": "A hallway with a wooden table. Under the table stands a pair of big red shoes. {YCTMEIMEI} on her knees reaches for them, one tiny bare foot stretched out next to a huge shoe, {YCTJIEJIE} shakes her head and laughs. The lower-left third is only wooden floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Phòng thay đồ của lớp: các bạn tập mặc áo, xỏ giày",
+   "use": "Mở đầu phần nói và trò chơi",
+   "p": "A cheerful classroom dress-up corner with a mirror and a clothes rail. {XINGXING} has both antennae stuck in a jumper, {YUEYUE} ties her shoes, {YCTMINGMING} buttons his shirt. The lower-left third is only carpet."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Quần áo gọn gàng, các bạn ngồi làm bài",
+   "use": "Mở đầu bài kiểm tra trong sách",
+   "p": "{XINGXING}, {YUEYUE} and {YCTMEIMEI} neatly dressed at a low table with blank sheets, shoes lined up in a row beside the mat, a clothes rail behind. The lower-left third is only mat."
+  },
+  {
+   "n": "face-lizard",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Thằn lằn (蜥蜴)",
+   "use": "Gương mặt trong truyện",
+   "p": "Head-and-shoulders portrait of {YCTLIZARD}, big grin, plain soft teal background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-centi",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Rết (蜈蚣)",
+   "use": "Gương mặt trong truyện",
+   "p": "Head-and-shoulders portrait of {YCTCENTIPEDE}, shy smile, plain soft teal background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "w-yifu",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "衣服 quần áo",
+   "use": "Thẻ từ 衣服",
+   "p": "A neat pile of children's clothes with a shirt, trousers and a dress hanging behind it."
+  },
+  {
+   "n": "w-bang",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "帮 giúp",
+   "use": "Thẻ từ 帮, ngữ pháp",
+   "p": "{YCTJIEJIE} helps {YCTMEIMEI} to close the top button of a coat, both smile."
+  },
+  {
+   "n": "w-chuan",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "穿 mặc",
+   "use": "Thẻ từ 穿",
+   "p": "{XINGXING} pulls a striped shirt over his head, one antenna already out."
+  },
+  {
+   "n": "w-neng",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "能 làm được",
+   "use": "Thẻ từ 能",
+   "p": "A proud small child stands with flexed arms like a strong hero, a cape made of a towel."
+  },
+  {
+   "n": "w-ziji",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "自己 tự mình",
+   "use": "Thẻ từ 自己",
+   "p": "{YCTMEIMEI} points at her own nose and smiles, her shoes tied by herself."
+  },
+  {
+   "n": "w-xie",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "鞋 giày",
+   "use": "Thẻ từ 鞋, ngữ pháp",
+   "p": "A pair of red shoes standing on the floor under a wooden table."
+  },
+  {
+   "n": "i-dress",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ tự mặc quần áo",
+   "use": "Thay từ, trò chơi",
+   "p": "A child buttons a shirt in front of a mirror."
+  },
+  {
+   "n": "i-shoe",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ tự đi giày",
+   "use": "Trò chơi",
+   "p": "A child sitting on a step ties a shoe."
+  },
+  {
+   "n": "i-sleep",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ tự đi ngủ",
+   "use": "Trò chơi",
+   "p": "A child tucks into bed alone with a teddy bear, night lamp on."
+  },
+  {
+   "n": "i-home",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ về nhà",
+   "use": "Trò chơi",
+   "p": "A child with a school bag walks towards the front door of a house."
+  },
+  {
+   "n": "i-school",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ đi đến trường",
+   "use": "Trò chơi",
+   "p": "A child with a school bag walks towards a school building."
+  },
+  {
+   "n": "i-eat",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ tự ăn cơm",
+   "use": "Thay từ, trò chơi",
+   "p": "A child eats rice with chopsticks, grains on the cheek."
+  },
+  {
+   "n": "i-wash",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ rửa tay",
+   "use": "Thay từ, trò chơi",
+   "p": "A child washes hands with lots of foam at a basin."
+  },
+  {
+   "n": "i-write",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ viết chữ",
+   "use": "Thay từ, trò chơi",
+   "p": "A child writes with a pencil in a blank exercise book."
+  },
+  {
+   "n": "st-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 1: thằn lằn gọi điện rủ rết chạy bộ",
+   "use": "Truyện 我在穿鞋呢！",
+   "p": "Split scene: {YCTLIZARD} on the phone jogging on the spot at home, {YCTCENTIPEDE} on the phone in a cosy tree-hole room, happy."
+  },
+  {
+   "n": "st-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 2: thằn lằn chờ ngoài cửa",
+   "use": "Truyện 我在穿鞋呢！",
+   "p": "{YCTLIZARD} waits before the round door of a tree-hole house and looks at a wrist watch without numbers, the sun is still low."
+  },
+  {
+   "n": "st-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 3: rết ngồi giữa một núi giày",
+   "use": "Truyện 我在穿鞋呢！, mở đầu phần truyện",
+   "p": "{YCTLIZARD} peeks through the door with wide eyes: inside {YCTCENTIPEDE} sits in the middle of a mountain of tiny colourful shoes and puts one on, only a few legs are done. The lower-left third is only floor."
+  },
+  {
+   "n": "st-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 4: thằn lằn xin giúp, rết xua tay",
+   "use": "Truyện 我在穿鞋呢！",
+   "p": "{YCTLIZARD} holds out a little shoe and offers to help, {YCTCENTIPEDE} politely shakes the head and proudly ties a shoe alone, sunset outside the window."
+  },
+  {
+   "n": "t-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái tự cài khuy áo",
+   "use": "Bài nghe câu 1",
+   "p": "A little girl buttons her own shirt."
+  },
+  {
+   "n": "t-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai quét nhà cùng mẹ",
+   "use": "Bài nghe câu 2",
+   "p": "A small boy sweeps the floor with a broom, his mother beside him wipes a table and smiles."
+  },
+  {
+   "n": "t-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn gái mặc đồ ngủ, đi chân đất",
+   "use": "Bài nghe câu 3",
+   "p": "Three little girls in pyjamas jump on a bed, all barefoot. No shoes in the picture."
+  },
+  {
+   "n": "t-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một đôi giày to và một đôi giày bé",
+   "use": "Bài nghe câu 4",
+   "p": "A big pair of sneakers next to a tiny pair of the same sneakers."
+  }
+ ]
+}

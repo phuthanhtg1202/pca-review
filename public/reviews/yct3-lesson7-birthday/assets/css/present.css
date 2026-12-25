@@ -1,0 +1,5 @@
+/* YCT 3 Lesson 7 on the class screen: every part opens on a cake tier with dripping icing. */
+:root { --main: #b5176b; --main-d: #8f0f53; --deep: #4a0a30; --ink: #36091f; --pale: #fff1f7; --pale-d: #fbcfe2; --accent: #ffd166; --soft: #7a4c63; --mint: #35b5a2; --display: "Lemonada", "Comic Sans MS", cursive; }
+h2, .ask, .w-vi { font-weight: 600; line-height: 1.4; } .ask { font-size: calc(3.8 * var(--u)); }
+.s-cover > img { height: 100%; } .cv { inset: auto 8% 0; justify-content: center; background: radial-gradient(circle at 4vh 2vh, var(--accent) 3.8vh, transparent 3.9vh) 0 0/8vh 6vh repeat-x, linear-gradient(var(--accent) 2vh, transparent 2vh), var(--main); border-radius: 5vh 5vh 0 0; padding: 8vh 4vw 4vh; } .cv h2 { font-size: calc(4 * var(--u)); } .is-long .cv-zh { font-size: calc(10 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .cu-zh { font: 400 calc(11 * var(--u))/1.5 var(--kai); } .cu-t { font-size: calc(4 * var(--u)); line-height: 1.55; } .flower { height: 1.8em; } .st { fill: var(--pale-d); } .fl { fill: transparent; } .is-got .st { fill: var(--main); } .is-got .fl { fill: #ff7a1f; }

@@ -1,0 +1,319 @@
+{
+ "unit": "yct3-lesson9-smile",
+ "title": "YCT 3, Bài 9: 笑一笑！",
+ "paper": "#f6e6a8",
+ "ink": "#33240a",
+ "style": "Bright children's picture-book illustration, rounded simple shapes with soft gouache textures and clean friendly outlines, original character design. Sunny playroom light, rounded shapes with friendly cocoa-brown outlines. Palette led by sun yellow #ffd426 and cocoa #33240a, sea green #2a9d8f, cheek coral #ff6b57 and cream #fffbe8. Natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; signs, books and screens are blank.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn nhỏ và người nhà giống nhau ở mọi ảnh.",
+  "Ở các ảnh scene, tiêu đề nằm ở góc dưới bên trái, nên để trống phần đó. Ở hero.webp, một phần ba dưới cùng nên để trống.",
+  "Truyện (st-1 đến st-4): em gấu trúc dính đầy lá xanh nên không ai nhận ra; trong st-4 nước rửa trôi lá. Tiếng khóc vẽ đáng yêu, không bi thảm."
+ ],
+ "cast": {
+  "YCTTOYPANDA": "Toy panda, a soft plush panda with a worn red ribbon round its neck and one button eye, about as long as a child's arm",
+  "YCTTIGER": "Tiger, a kind big orange cartoon tiger with a round belly, small rounded ears and a blue scarf",
+  "YCTBABYPANDA": "Baby panda, a tiny round panda cub, black-and-white, with a very round tummy"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Em trai ôm gấu trúc bông vừa tìm thấy, cười toe, chị vỗ tay",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A bright playroom. On the right half {YCTDIDI} hugs {YCTTOYPANDA} and laughs with one last tear on his cheek, {YCTJIEJIE} with a torch claps beside him, toys and open boxes all around. The left half is only a calm yellow wall and carpet, because a big round face with text covers it."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Em trai ngồi khóc giữa đống gấu bông, chị ngồi xuống hỏi",
+   "use": "Mở đầu và bài đọc 1, ngữ pháp 怎么…了",
+   "p": "{YCTDIDI} sits on the playroom carpet among many soft toys and cries with big round tears, {YCTJIEJIE} kneels beside him and puts a hand on his shoulder. The lower-left third is only carpet."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai chị em cầm đèn pin tìm, tai gấu trúc thò ra sau rèm",
+   "use": "Mở đầu và bài đọc 2, ngữ pháp 找一找",
+   "p": "{YCTJIEJIE} with a torch and {YCTDIDI} on hands and knees search a bedroom, he points excitedly at a curtain, two black ears of {YCTTOYPANDA} peek out behind it. The lower-left third is only wooden floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Góc đồ thất lạc của trường, các bạn mếu máo xếp hàng",
+   "use": "Mở đầu phần trò chơi",
+   "p": "A school lost-and-found corner with a wooden shelf full of cardboard boxes, {XINGXING} behind the counter with a magnifying glass, four funny sad children wait in a line. The lower-left third is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai chị em làm bài, gấu trúc bông ngồi trên bàn",
+   "use": "Mở đầu bài kiểm tra trong sách",
+   "p": "{YCTJIEJIE} and {YCTDIDI} at a table with blank sheets, {YCTTOYPANDA} sits on the table between them like a teacher. The lower-left third is only table."
+  },
+  {
+   "n": "face-tiger",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Hổ (老虎)",
+   "use": "Gương mặt trong truyện",
+   "p": "Head-and-shoulders portrait of {YCTTIGER}, warm smile, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "w-ku",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "哭 khóc",
+   "use": "Thẻ từ 哭",
+   "p": "A small child cries with open mouth and big round tears, eyes shut."
+  },
+  {
+   "n": "w-dongxi",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "东西 đồ vật",
+   "use": "Thẻ từ 东西",
+   "p": "A shopping basket full of many different things: ball, apple, cup, toy car, sock, spoon."
+  },
+  {
+   "n": "w-diu",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "丢 mất đồ",
+   "use": "Thẻ từ 丢, ngữ pháp",
+   "p": "A child turns out empty pockets and an empty school bag, puzzled, a pencil lies forgotten far behind."
+  },
+  {
+   "n": "w-xiao",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "笑 cười",
+   "use": "Thẻ từ 笑",
+   "p": "{YUEYUE} laughs out loud with closed happy eyes."
+  },
+  {
+   "n": "w-dao",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "到 tìm thấy",
+   "use": "Thẻ từ 到, ngữ pháp",
+   "p": "{XINGXING} pulls a lost red mitten out from under a sofa and holds it up in triumph."
+  },
+  {
+   "n": "g-panda",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Gấu trúc bông",
+   "use": "Thay từ, trò tìm đồ",
+   "p": "{YCTTOYPANDA} sitting on a plain cream background."
+  },
+  {
+   "n": "g-pencil",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Bút chì",
+   "use": "Thay từ, trò tìm đồ",
+   "p": "One yellow pencil with a red eraser on a plain cream background."
+  },
+  {
+   "n": "g-hat",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Mũ",
+   "use": "Thay từ, trò tìm đồ",
+   "p": "A blue child's cap on a plain cream background."
+  },
+  {
+   "n": "g-ball",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Bóng đá",
+   "use": "Thay từ, trò tìm đồ",
+   "p": "A black-and-white football on a plain cream background."
+  },
+  {
+   "n": "g-bag",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Cặp sách",
+   "use": "Trò tìm đồ",
+   "p": "A green school bag on a plain cream background."
+  },
+  {
+   "n": "g-shoes",
+   "s": [
+    800,
+    800
+   ],
+   "vi": "Giày",
+   "use": "Trò tìm đồ",
+   "p": "A pair of small red shoes on a plain cream background."
+  },
+  {
+   "n": "r-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc nhỏ vừa chạy vừa nhảy đến trường",
+   "use": "Bài vè",
+   "p": "{YCTBABYPANDA} with a school bag skips happily to school."
+  },
+  {
+   "n": "r-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc nhỏ chào cô giáo",
+   "use": "Bài vè",
+   "p": "{YCTBABYPANDA} bows politely to {YCTTEACHER} at the classroom door."
+  },
+  {
+   "n": "r-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc nhỏ mở cặp, cặp trống trơn",
+   "use": "Bài vè",
+   "p": "{YCTBABYPANDA} at a school desk looks into an empty school bag with round surprised eyes."
+  },
+  {
+   "n": "r-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn cùng giúp tìm",
+   "use": "Bài vè",
+   "p": "Children look under desks and behind curtains to help {YCTBABYPANDA}."
+  },
+  {
+   "n": "r-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tìm thấy rồi, cả nhóm cười ha ha",
+   "use": "Bài vè",
+   "p": "{YCTBABYPANDA} holds up a blank book and a pencil, all friends laugh loudly."
+  },
+  {
+   "n": "st-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 1: hổ gặp gấu trúc đang khóc",
+   "use": "Truyện 弟弟丢了",
+   "p": "In a bamboo forest {YCTTIGER} bends down to {YCTPANDA}, who sits on a stone and cries."
+  },
+  {
+   "n": "st-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 2: hổ giúp đi tìm",
+   "use": "Truyện 弟弟丢了",
+   "p": "{YCTTIGER} and {YCTPANDA} search behind bamboo, the tiger shades his eyes with a paw and looks far."
+  },
+  {
+   "n": "st-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 3: một con vật nhỏ màu xanh dính đầy lá",
+   "use": "Truyện 弟弟丢了, mở đầu phần truyện",
+   "p": "{YCTTIGER} points at a small round creature completely covered in green leaves, only two eyes to be seen, {YCTPANDA} shakes his head, dark rain clouds come up. The lower-left third is only grass."
+  },
+  {
+   "n": "st-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Truyện hình 4: mưa rửa trôi lá, em gấu trúc hiện ra",
+   "use": "Truyện 弟弟丢了",
+   "p": "Rain washes the leaves off the small creature and it is {YCTBABYPANDA}, laughing, {YCTPANDA} runs to hug him, {YCTTIGER} claps."
+  },
+  {
+   "n": "t-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn học sinh cười tươi",
+   "use": "Bài đọc câu 5",
+   "p": "Two pupils with school bags smile brightly at the viewer."
+  },
+  {
+   "n": "t-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú trao lại chú chó cho bạn nhỏ",
+   "use": "Bài đọc câu 6",
+   "p": "A man hands a small brown dog back to a happy boy at a front door."
+  },
+  {
+   "n": "t-7",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đang khóc",
+   "use": "Bài đọc câu 7",
+   "p": "A little girl cries and wipes her eyes with her hands."
+  },
+  {
+   "n": "t-8",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ cầm máy ảnh",
+   "use": "Bài đọc câu 8",
+   "p": "A child holds a camera and waves for a smile."
+  }
+ ]
+}

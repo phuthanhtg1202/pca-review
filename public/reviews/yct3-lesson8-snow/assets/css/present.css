@@ -1,0 +1,5 @@
+/* YCT 3 Lesson 8 on the class screen: every part opens on a hill of snow. */
+:root { --main: #2f5d9b; --main-d: #234a7e; --deep: #122c52; --ink: #15294a; --pale: #eef5fc; --pale-d: #c9def2; --accent: #ffc36b; --soft: #4c6282; --hat: #c22733; --display: "Dosis", "Trebuchet MS", sans-serif; }
+h2, .ask, .w-vi { font-weight: 700; }
+.s-cover > img { height: 100%; } .cv { inset: auto -3% 0; background: #fff; color: var(--ink); border-radius: 50% 50% 0 0 / 16vh 16vh 0 0; justify-content: center; padding: 7vh 5vw 4vh; } .cv-zh { color: var(--main); } .cv rt { color: var(--soft); } .cv h2 { color: var(--hat); font-size: calc(5.6 * var(--u)); } .cv .vi { color: var(--soft); } .is-long .cv-zh { font-size: calc(10 * var(--u)); }
+.bubs li.is-b .bub { background: var(--main); } .flower { height: 1.6em; } .st { fill: none; stroke: var(--pale-d); stroke-width: 4.4; stroke-linecap: round; } .is-got .st { stroke: var(--hat); }
