@@ -1,0 +1,401 @@
+{
+ "unit": "yct5-lesson4-habits",
+ "title": "YCT 5, Bài 4: 每个人都有自己的习惯。",
+ "paper": "#f6e4da",
+ "ink": "#3b1f2b",
+ "style": "Bright children's picture-book illustration of everyday family life, soft gouache textures, rounded simple shapes and clean friendly outlines, warm morning light, original character design. Palette led by raspberry red #8a3b5c, deep plum #3b1f2b, morning yellow #f4b942, teal #2f8f83 and warm ivory #fbf1ec, with natural skin tones. For young children: friendly and calm. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh. Bài này có ba gương mặt riêng: làm face-nvhai, face-nanhai và face-yeye trước, rồi dùng làm ảnh tham chiếu cho hero, scene-1, scene-2, scene-5, w-yiqian và w-qiguai.",
+  "Lỗ Tấn (鲁迅) có trong sáu tranh truyện story-1 đến story-6: làm story-2 trước rồi dùng làm ảnh tham chiếu để ông giống nhau ở mọi tranh.",
+  "w-gangqin, w-sanbu, w-pashan và w-kafei còn hiện trong bốn ô cửa sổ ở trang mở đầu và trong trò Thói quen này của ai, nên để vật chính ở giữa tranh.",
+  "say-1 đến say-6 là sáu tranh của bài Let's say trong sách trang 30; test-1 đến test-5 là năm hình phần đọc của bài kiểm tra trang 33 và 34."
+ ],
+ "cast": {
+  "NVHAI": "the girl (a Chinese girl about 9, light-brown hair in two bunches with red bands, round face, yellow short-sleeved top with a white sailor collar and a red bow, navy pleated skirt, white socks)",
+  "NANHAI": "the boy (a boy about 9 with dark brown skin, short curly black hair, wide smile, yellow T-shirt, purple shorts)",
+  "YEYE": "the grandfather (a Chinese man about 70, bald on top with short grey hair at the sides, kind round face, light-blue V-neck sweater over a white shirt, navy trousers)",
+  "LUXUN": "Lu Xun, the famous Chinese writer, drawn simply as in a children's history book (a Chinese man about 50, short bristly black hair, thick black moustache, slim face, dark grey traditional long gown)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Buổi sáng trên một con phố nhỏ: bốn ô cửa sổ, cô hàng xóm chơi đàn, ông đi dạo, bố đeo ba lô, mẹ cầm cốc cà phê",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "Early morning on a quiet little street of cream-coloured row houses with raspberry-red window frames and flower boxes. In one open upstairs window a young woman with a ponytail plays an upright piano, a few music notes floating out as simple shapes; on the pavement {YEYE} strolls with his hands behind his back towards a small park; {YCTBABA} in hiking boots waves from a doorway with a backpack; at another window {YCTMAMA} holds a steaming cup. In front, {NVHAI} stands smiling and listening to the piano. Morning sun low in the sky. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ở lớp học: bạn gái kể cho bạn trai về cô hàng xóm chơi đàn, bóng nghĩ có cây đàn piano",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "In a bright school corridor with a big window and green trees outside, {NVHAI} talks happily to {NANHAI}, one hand open as she explains; a pink thought bubble above her shows a young woman with a ponytail playing a grand piano next to a window with a round wall clock (hands only, no numbers). The bottom quarter is only light chequered floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ba khung tranh: ông đi dạo trong công viên, bố dẫn hai con leo núi, mẹ uống cà phê buổi tối",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "One wide picture in three slanted panels like the book page: on the left {YEYE} takes an evening walk in a park beside a wooden bench; in the middle {YCTBABA} in a cap and backpack leads {NVHAI} and her little brother (a Chinese boy about 7, short black hair, blue jacket, small backpack) up a rocky mountain path, shading his eyes; on the right {YCTMAMA} sits by a purple checked tablecloth at night, a crescent moon in the window, sipping from a coffee cup. The bottom quarter is only path, grass and tablecloth."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh ngồi bàn, trước mặt sáu tấm tranh nhỏ",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "{YUEYUE} and {XINGXING} sit side by side at a classroom table looking at six small blank picture cards laid out in two rows, pointing and talking. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Phòng đọc sách xưa: giá sách gỗ, bàn có quyển sách mở, chậu rửa tay",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "An old-style Chinese study from about a hundred years ago: tall wooden bookshelves full of thread-bound books, a desk with an open book, an ink stone and a brush, a small wash basin on a stand, warm lamp light, no people. The bottom quarter is only desk and floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt ngồi ghế đá công viên làm bài, ông đi dạo phía sau",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} sits on a park bench with a blank worksheet on a clipboard, pencil in hand, thinking; behind her on the park path {YEYE} takes his morning walk. Trees and a small lake. The bottom quarter is only path and grass."
+  },
+  {
+   "n": "face-nvhai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn gái",
+   "use": "Gương mặt nhân vật trong bài khóa",
+   "p": "Head-and-shoulders portrait of {NVHAI}, cheerful and chatty, looking at the viewer, plain soft pale-pink background."
+  },
+  {
+   "n": "face-nanhai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bạn trai",
+   "use": "Gương mặt nhân vật trong bài khóa",
+   "p": "Head-and-shoulders portrait of {NANHAI}, friendly and curious, looking at the viewer, plain soft pale-yellow background."
+  },
+  {
+   "n": "face-yeye",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Ông",
+   "use": "Gương mặt nhân vật trong trò Thói quen này của ai",
+   "p": "Head-and-shoulders portrait of {YEYE}, gentle smile, looking at the viewer, plain soft pale-green background."
+  },
+  {
+   "n": "w-linju",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai nhà cạnh nhau, hai người hàng xóm vẫy tay chào qua hàng rào",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two little houses side by side; over the low fence between their gardens a woman and an old man wave hello to each other."
+  },
+  {
+   "n": "w-xiguan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhỏ đánh răng trước gương, lịch có những dấu tích liền nhau",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child brushes their teeth at a bathroom mirror; beside the mirror hangs a calendar with a neat row of tick marks, one for every day (simple marks, no numbers)."
+  },
+  {
+   "n": "w-yihuir",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ngồi chơi xếp hình, đồng hồ cát nhỏ bên cạnh",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{XINGXING} plays with building blocks on a rug for a little while; a small sand timer stands beside the blocks."
+  },
+  {
+   "n": "w-yiqian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ nằm trên giường nghe đàn vọng sang trước khi dậy, trời vừa sáng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Just before getting up: {NVHAI} lies awake in bed in pyjamas with her eyes half open, smiling; through the window floating music notes drift in from the house next door; the morning sun rises."
+  },
+  {
+   "n": "w-gangqin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bàn tay đang chơi đàn piano",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Close-up of two hands playing the black and white keys of a piano, seen from above."
+  },
+  {
+   "n": "w-zhoumo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cả nhà đi chơi cuối tuần, xách giỏ dã ngoại",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A family of four walks out of the front door on a sunny weekend morning with a picnic basket and a kite, everyone relaxed and happy."
+  },
+  {
+   "n": "w-dai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố dắt tay hai con đi, con mang theo cặp sách",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "On a sunny path, {YCTBABA} holds the hands of two children and takes them along a path; one child carries a book under her arm."
+  },
+  {
+   "n": "w-qiguai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ ngạc nhiên nhìn một con mèo đội mũ đi bằng hai chân",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "In a garden, {NANHAI} scratches his head in surprise at a cat that walks on two legs wearing a little hat: something very strange."
+  },
+  {
+   "n": "w-kafei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cốc cà phê nóng bốc khói trên đĩa",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One white cup of hot coffee with steam on a saucer, coffee beans beside it, plain background."
+  },
+  {
+   "n": "w-gongyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Công viên có hồ nước, cầu nhỏ và cây liễu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A pretty park with a small lake, a stone bridge, willow trees, benches and flower beds on a sunny day."
+  },
+  {
+   "n": "w-sanbu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người dắt chó đi dạo trong công viên",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An older couple walks slowly along a tree-lined park path with a golden dog on a lead, relaxed and smiling."
+  },
+  {
+   "n": "w-pashan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người leo lên một sườn núi đá",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two hikers with backpacks climb a rocky mountain slope with green trees and blue mountains behind, one reaching up towards the top."
+  },
+  {
+   "n": "say-1",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Thời khóa biểu treo trên tường, thứ nào cũng có giờ tiếng Trung",
+   "use": "Bài nói theo tranh, tranh 1",
+   "p": "A hand-drawn class timetable pinned to a classroom wall: a grid of five columns, one small square in every column coloured red to mark the same lesson each day. No writing, letters or numbers on it, only coloured squares."
+  },
+  {
+   "n": "say-2",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Ba bạn gái trò chuyện vui vẻ cạnh bảng đen",
+   "use": "Bài nói theo tranh, tranh 2",
+   "p": "Three girls from different countries (one Chinese, one with blond hair, one with black hair and darker skin) chat happily together next to a blackboard in a classroom."
+  },
+  {
+   "n": "say-3",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Anh trai chạy bộ trên đường buổi tối, có đèn đường",
+   "use": "Bài nói theo tranh, tranh 3",
+   "p": "An older boy of about 14 in a yellow T-shirt and blue shorts jogs along a road beside a park in the evening, street lamps on, the sky dark blue."
+  },
+  {
+   "n": "say-4",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Bố và con trai ăn cá ở bàn ăn, tờ lịch thứ Bảy trên tường",
+   "use": "Bài nói theo tranh, tranh 4",
+   "p": "At a round dining table with a white tablecloth, {YCTBABA} and a boy in a green jumper eat a whole steamed fish with chopsticks; on the wall hangs a tear-off calendar showing a weekend page marked only with a big red dot."
+  },
+  {
+   "n": "say-5",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Cô gái mặc áo choàng tắm lau tóc, ngoài cửa sổ là trăng sao",
+   "use": "Bài nói theo tranh, tranh 5",
+   "p": "A young woman in a pink bathrobe dries her long black hair with a towel after a bath, standing by a window with a crescent moon and stars outside."
+  },
+  {
+   "n": "say-6",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Mấy bạn trai bơi trong bể bơi",
+   "use": "Bài nói theo tranh, tranh 6",
+   "p": "Three boys swim happily in the lanes of a blue swimming pool, splashing."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tượng Lỗ Tấn ngồi trên ghế đá, quyển sách cạnh bên",
+   "use": "Truyện ngắn, hình 1",
+   "p": "A grey stone statue of {LUXUN} sitting in a chair, in a quiet courtyard, with a thread-bound book drawn larger beside it and bookshelves in the background."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lỗ Tấn ngồi đọc sách say mê bên giá sách",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{LUXUN} sits at a wooden desk reading an open book with great interest, surrounded by tall bookshelves full of books and a small framed photo on the wall."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lỗ Tấn rửa tay ở chậu nước trước khi đọc sách",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{LUXUN} washes his hands carefully in a small basin on a stand before reading; a stack of books waits on the chair and desk beside him."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lỗ Tấn cẩn thận sửa quyển sách bị rách",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{LUXUN} sits at his desk and carefully mends a torn old book with a small brush and paste, frowning with concentration; bookshelves behind."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Quyển sách mở trên bàn, cạnh là tờ giấy nhắc ba điều",
+   "use": "Truyện ngắn, hình 5",
+   "p": "Close-up of a wooden desk with an open book, a bamboo bookmark and a small paper note card pinned up beside it with three short blank lines (no writing)."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Lỗ Tấn vừa đọc vừa nghĩ, ngón tay chỉ theo dòng chữ",
+   "use": "Truyện ngắn, hình 6",
+   "p": "{LUXUN} reads at his desk, one finger following the lines of the book, his lips moving as he reads aloud and his eyes thoughtful; bookshelves and a framed photo behind."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đội quả bóng đá trên đầu",
+   "use": "Bài kiểm tra trong sách, câu đọc 1",
+   "p": "A teenage boy in a red sports shirt balances a football on his forehead, arms out."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai viết bài bằng tay trái",
+   "use": "Bài kiểm tra trong sách, câu đọc 2",
+   "p": "A boy in a checked shirt sits at a desk writing in an exercise book with a pencil in his left hand."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái cầm quả táo, trước mặt là nhiều hoa quả",
+   "use": "Bài kiểm tra trong sách, câu đọc 3",
+   "p": "A smiling young woman in a blue jacket holds up an apple; in front of her on the table are oranges, apples and pears."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn trai chơi bóng rổ",
+   "use": "Bài kiểm tra trong sách, câu đọc 4",
+   "p": "Two teenage boys play basketball outdoors; the one in front in a striped shirt holds the ball on one hand."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Em trai đang vẽ tranh nhiều màu",
+   "use": "Bài kiểm tra trong sách, câu đọc 5",
+   "p": "A small boy in a yellow T-shirt paints a big colourful picture on paper with crayons and paints spread around."
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "unit": "yct5-lesson9-ice-cream",
+ "title": "YCT 5, Bài 9: 冰激凌既好吃又便宜。",
+ "paper": "#fbe3d6",
+ "ink": "#4a2318",
+ "style": "Bright children's picture-book illustration of a supermarket and sweet treats, soft gouache textures, rounded simple shapes and clean friendly outlines, warm and cheerful, original character design. Palette led by strawberry pink #c2456e, chocolate brown #4a2318, vanilla cream #fff3ea, mint #8ed9c4 and wafer orange #f2a93b, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh. Anh bán kem của bài này: làm face-shouhuo trước, rồi dùng làm ảnh tham chiếu cho hero và scene-2.",
+  "w-binggan, w-yinliao, w-wanju và g-toycookie là các món quà ở quầy kem và cột trong bảng món thích nhất: cùng góc nhìn, nền trơn giống nhau.",
+  "say-1 đến say-6 là sáu tranh của bài 已经……了 trong sách trang 70.",
+  "test-1 đến test-6 là sáu ảnh của bài nghe trong sách trang 73; sách dùng ảnh chụp, ở đây vẽ cùng phong cách với cả bài."
+ ],
+ "cast": {
+  "SHOUHUO": "the ice-cream seller (a cheerful Chinese teenager about 16, short black hair, big smile, yellow T-shirt over an orange long-sleeved shirt, white apron)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Quầy kem mới trong siêu thị, anh bán kem đưa cây kem cho Minh Minh",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "Inside a bright supermarket, a new ice-cream counter with a long glass freezer full of colourful ice-cream tubs, a soft-serve machine and a hanging promotion banner with only an ice-cream cone drawn on it; {SHOUHUO} smiles behind the counter and hands a swirl cone to {YCTMING}, who reaches up happily. Shelves of drinks, cookies and fruit behind. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ và Nguyệt Nguyệt đi qua tiệm bánh, trong tủ kính có đồng hồ và bánh kem",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMAMA} with a blue shopping bag and {YUEYUE} walk past a row of shop windows: one window shows a big wristwatch on a stand, the next a three-tier cake with pink roses; the girl points at the cake and smiles up at her mother. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Anh bán kem ở quầy kem mới, Minh Minh đưa tay nhận kem",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "At a supermarket ice-cream counter with a glass freezer of ice-cream tubs, cones on top and a soft-serve machine, {SHOUHUO} leans over the counter and offers a soft-serve cone; {YCTMING} reaches for it with a big smile. Behind them: a fruit stand with pears and apples and a sale sign with only a star drawn on it. The bottom quarter is only counter top."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh xem sáu bức tranh nhỏ trên bàn",
+   "use": "Mở đầu phần 3",
+   "p": "{YUEYUE} and {XINGXING} sit at a classroom table looking at six small blank picture cards laid out in two rows, a plate of cookies and two cups of juice beside them, thinking and smiling. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bốn bạn quanh bàn lên kế hoạch tiệc sinh nhật",
+   "use": "Mở đầu phần 4, kế hoạch tiệc sinh nhật",
+   "p": "Four children plan a birthday party around a table with a big sheet of paper showing only a drawn cake and balloons: a boy with glasses in a blue sweater, a boy in a yellow T-shirt sitting on a chair and pointing at the paper, a girl in a green dress, and an older blond girl in a lilac top leaning in. Balloons and party hats on the table. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt làm bài bên quầy kem, cây kem đặt cạnh",
+   "use": "Mở đầu phần 5",
+   "p": "{YUEYUE} sits on a high stool at a small round table by the ice-cream counter and writes on a blank worksheet, a half-eaten strawberry ice cream in a cup beside her, pencils and an eraser. The bottom quarter is only table top."
+  },
+  {
+   "n": "face-shouhuo",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Anh bán kem",
+   "use": "Gương mặt nhân vật trong bài nói ngắn và trò chơi quầy kem",
+   "p": "Head-and-shoulders portrait of {SHOUHUO}, friendly and lively, looking at the viewer, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "w-shoubiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chiếc đồng hồ đeo tay đẹp",
+   "use": "Thẻ từ mới, hộp quà",
+   "p": "One shiny silver wristwatch with a dark blue face, hands only and no numbers, lying on a small gift cushion, plain background."
+  },
+  {
+   "n": "w-jide",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chạm tay lên đầu, nhớ ra một điều, bong bóng ý nghĩ có hộp quà",
+   "use": "Thẻ từ mới",
+   "p": "{YUEYUE} taps her head with one finger and smiles as she remembers; a thought bubble shows a wrapped gift box."
+  },
+  {
+   "n": "w-yijing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai giơ bài tập đã làm xong, mọi ô đều có dấu tích",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} proudly holds up a finished worksheet covered in green tick marks, a finished glass of milk beside him: everything is already done."
+  },
+  {
+   "n": "w-banfa",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nảy ra một ý hay, bóng đèn sáng trên đầu",
+   "use": "Thẻ từ mới",
+   "p": "{YUEYUE} with a sudden bright idea, one finger raised, a glowing light bulb above her head, a cheeky grin."
+  },
+  {
+   "n": "w-qiaokeli",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một thanh sô-cô-la bẻ mấy miếng",
+   "use": "Thẻ từ mới, bảng món thích nhất, máy rao hàng",
+   "p": "A bar of milk chocolate with a few squares broken off, unwrapped from gold foil, on a plain background."
+  },
+  {
+   "n": "w-chaoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Lối đi trong siêu thị với kệ hàng và xe đẩy",
+   "use": "Thẻ từ mới",
+   "p": "A bright supermarket aisle with neat shelves of colourful packets and bottles, a red shopping basket on the floor and a trolley, no writing on any packet."
+  },
+  {
+   "n": "w-bingjiling",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cây kem ốc quế hai viên hồng và trắng",
+   "use": "Thẻ từ mới, quầy kem, bảng món thích nhất",
+   "p": "One ice-cream cone with a pink strawberry scoop and a white vanilla scoop, a little sprinkles on top, standing upright on a plain background."
+  },
+  {
+   "n": "w-chang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nếm một thìa kem, mắt sáng lên",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTMING} tastes a small spoon of ice cream from a sample cup, eyes wide with delight."
+  },
+  {
+   "n": "w-jiyou",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cây kem bên cạnh đồng xu nhỏ, bạn gái giơ hai ngón cái",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YUEYUE} holds an ice-cream cone in one hand and gives a big thumbs-up with the other; a tiny price tag with only a small coin drawn on it hangs from the cone: tasty and cheap."
+  },
+  {
+   "n": "w-pianyi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bàn tay đưa một đồng xu nhỏ mua được cả túi táo",
+   "use": "Thẻ từ mới",
+   "p": "A child's hand hands one small coin to a smiling fruit seller who gives back a whole big bag of red apples: very cheap."
+  },
+  {
+   "n": "w-binggan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa bánh quy tròn",
+   "use": "Thẻ từ mới, quà tặng kèm, bảng món thích nhất",
+   "p": "A small plate with a stack of round golden cookies with chocolate chips, plain background."
+  },
+  {
+   "n": "w-yinliao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba chai nước uống nhiều màu",
+   "use": "Thẻ từ mới, quà tặng kèm, bảng món thích nhất",
+   "p": "Three drinks bottles side by side: orange juice, green tea and a red fizzy drink, plain labels with no writing, plain background."
+  },
+  {
+   "n": "w-wanju",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Rùa đồ chơi có bánh xe và dây kéo",
+   "use": "Thẻ từ mới, quà tặng kèm, bảng món thích nhất",
+   "p": "A wooden pull-along toy turtle with a green shell and little wheels, a string to pull it, plain background."
+  },
+  {
+   "n": "g-cake",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh kem sô-cô-la thật to",
+   "use": "Hộp quà, ngữ pháp",
+   "p": "A big round chocolate birthday cake with chocolate curls and strawberries on top, on a cake stand, no candles with numbers, plain background."
+  },
+  {
+   "n": "g-book",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một quyển sách bìa cứng thắt nơ",
+   "use": "Hộp quà",
+   "p": "A hardback book with a plain green cover and no title, tied with a red ribbon bow as a present, plain background."
+  },
+  {
+   "n": "g-toycookie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh quy hình đồ chơi: ô tô, gấu, máy bay",
+   "use": "Quầy kem: món quà đồ chơi",
+   "p": "A small paper bag of cookies shaped like toys: a little car, a teddy bear, an aeroplane and a robot, golden and iced in bright colours, plain background."
+  },
+  {
+   "n": "say-1",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Bố mở tủ lạnh trống, hỏi con còn sữa không",
+   "use": "Bài 已经……了, tranh 1",
+   "p": "{YCTBABA} holds open an almost empty fridge and looks surprised; {YCTMING} stands beside the fridge and shrugs, an empty milk carton in his hand."
+  },
+  {
+   "n": "say-2",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Mẹ chỉ phòng tắm, bạn gái nghĩ: mình tắm rồi",
+   "use": "Bài 已经……了, tranh 2",
+   "p": "In the evening at home, {YCTMAMA} points to the bathroom door; {YUEYUE} in pyjamas with damp hair smiles, and a thought bubble shows her already washing her face."
+  },
+  {
+   "n": "say-3",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Bạn gái gọi điện cho bạn trai đang ở Bắc Kinh",
+   "use": "Bài 已经……了, tranh 3",
+   "p": "Split picture: on the right {YUEYUE} talks on a phone at a desk; on the left {YCTMING} answers his phone happily, a thought bubble shows him eating dumplings in a Beijing street with red lanterns."
+  },
+  {
+   "n": "say-4",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Hai bạn trai ôm bóng, một bạn chân đã khỏi",
+   "use": "Bài 已经……了, tranh 4",
+   "p": "Two boys in football kits on a sports ground: {YCTMING} holds a football and points at the legs of {XINGXING}, who walks normally and smiles, fully healed."
+  },
+  {
+   "n": "say-5",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Mọi người đi ra khỏi rạp chiếu phim",
+   "use": "Bài 已经……了, tranh 5",
+   "p": "Outside a cinema entrance with a red curtain, people are walking out; a boy in a striped shirt asks a girl in a red top, who answers with a thought bubble showing a film screen with a closing curtain."
+  },
+  {
+   "n": "say-6",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Em trai muốn thêm kem, anh trai mở ví trống",
+   "use": "Bài 已经……了, tranh 6",
+   "p": "Beside an ice-cream cart, {YCTDIDI} holds an empty cone and points at the freezer wanting more; {YCTMING} shows his open, empty wallet with an apologetic smile."
+  },
+  {
+   "n": "song-chant",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các món ăn có mặt cười: bánh quy, chai nước, kem, chuối, dưa hấu",
+   "use": "Bài vè",
+   "p": "A cheerful page of smiling food characters dancing together: a juice bottle, a dumpling, a cookie, an apple, an ice-cream cone, a milk carton, a banana, a watermelon and a slice of bread, all with little happy faces."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ăn kem",
+   "use": "Bài kiểm tra 1, câu 1",
+   "p": "A girl with light-brown hair happily licks a pink ice-cream cone, close-up, plain light background."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ổ bánh mì cắt lát",
+   "use": "Bài kiểm tra 1, câu 2",
+   "p": "A loaf of brown bread cut into slices, fanned out, plain light background."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái lấy bánh quy trong hũ, ra dấu suỵt",
+   "use": "Bài kiểm tra 1, câu 3",
+   "p": "A girl holds one finger to her lips to say shh while her other hand takes a cookie from a big glass cookie jar, plain light background."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nếm bánh kem dâu",
+   "use": "Bài kiểm tra 1, câu 4",
+   "p": "A little girl licks cream from her finger in front of a white cream cake topped with strawberries, eyes wide, plain light background."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đưa quả táo",
+   "use": "Bài kiểm tra 1, câu 5",
+   "p": "A smiling girl in a white school shirt and dark tie holds out a red apple towards the viewer, plain light background."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai uống nước bằng ống hút",
+   "use": "Bài kiểm tra 1, câu 6",
+   "p": "A laughing boy drinks from a paper cup with a straw, plain light background."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+/* landing: the gym floor under a navy scoreboard wall, the ball rack in front */
+.landing { background: linear-gradient(var(--deep) 0 34%, #f3d9b5 34% 36%, #e9c48f 36%); min-height: 100vh; min-height: 100svh; display: grid; align-items: center; } .land-in { width: min(1200px, 100% - 32px); margin: 0 auto; padding: 84px 0 28px; display: grid; gap: 26px; }
+.land-text { display: grid; grid-template-columns: auto 1.3fr 1fr; gap: 20px 36px; align-items: end; color: #fff; } .landing h1 { font-size: clamp(2.2rem, 4.6vw, 3.9rem); color: #fff; } .landing h1 small { color: var(--accent); } .land-text p { font-size: 1.15rem; margin-bottom: 14px; }
+.land-score { display: grid; justify-items: center; margin: 0; padding: .4em .8em .2em; border-radius: 14px; background: #111026; border: 4px solid var(--accent); font-family: var(--display); } .land-score span { color: #fff; font-size: 1rem; letter-spacing: .12em; } .land-score b { color: var(--accent); font-size: 4.2rem; line-height: 1; text-shadow: 0 0 14px rgba(255,210,63,.6); }
+/* the scoreboard: a panel per part */
+.table { background: #111026; gap: 6px; padding-block: 10px; } .table a { background: var(--deep); color: #fff; border-radius: 10px; min-height: 92px; border-bottom: 4px solid var(--main); } .table .panel { font: 800 1.6rem/1 var(--display); color: #ff8b6b; font-style: normal; letter-spacing: .06em; margin-bottom: 4px; }
+.table [aria-current] { background: var(--accent); color: var(--ink); border-bottom-color: var(--accent-d); } .table [aria-current] .panel { color: var(--main-d); }
+.l-head { min-height: 440px; } .l-sign { background: var(--deep); color: #fff; border-left: 12px solid var(--main); } .l-sign h2 { color: var(--accent); font-family: var(--display); }
+.bubble { border-radius: 18px 18px 18px 6px; } .talk:not(.is-letter) .bubbles li:nth-child(even) .bubble { border-radius: 18px 18px 6px 18px; } .step { border-radius: 14px; border-top: 8px solid var(--main); } .btn, .yk { border-radius: 10px; }
+@media (max-width: 860px) { .land-text { grid-template-columns: 1fr; } .land-score { justify-self: start; } .landing { background: linear-gradient(var(--deep) 0 58%, #e9c48f 58%); } }

@@ -1,0 +1,181 @@
+/* YCT 5 (YCT标准教程 5), Lesson 12: 坐飞机或者坐火车都可以。 All content of the review page and the presentation. Source: book pages 91–98,
+   the text translations, test scripts and answers at the back of the book. For children of about 6 to 10. The unit's own games: play.js. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  const w = (zh, py, pos, vi, en, hv, pic, ex, note) => ({ zh, py, pos, vi, en, hv, image: img(pic), ex, ...(note ? { note } : {}) });
+  const mc = (l, q, a, o, why) => ({ l, mode: "mc", q, a, o, why }), li = (l, say, a, o, why) => ({ l, mode: "listen", say, q: "Nghe và chọn chữ đúng.", a, o, why }), tn = (l, say, a, o) => ({ l, mode: "tone", say, q: "Nghe và chọn pinyin đúng.", a, o }), or = (l, q, a) => ({ l, mode: "order", q, a }), tf = (l, q, a, why) => ({ l, mode: "tf", q, a, why });
+  /* Let's say (book page 94): the six pictures and the things in each; the sentences with 或者 are built in play.js */
+  const SAY = [
+    { q: "请问怎么去动物园？", vi: "Cho hỏi đi sở thú thế nào?", pic: "say-1", items: [["坐公共汽车", "đi xe buýt"], ["坐地铁", "đi tàu điện ngầm"]] },
+    { q: "你想吃什么？", vi: "Bạn muốn ăn gì?", pic: "say-2", items: [["苹果", "táo"], ["香蕉", "chuối"], ["橘子", "quýt"], ["西瓜", "dưa hấu"]] },
+    { q: "你想喝什么？", vi: "Bạn muốn uống gì?", pic: "say-3", items: [["水", "nước"], ["咖啡", "cà phê"], ["牛奶", "sữa"], ["果汁", "nước quả"]] },
+    { q: "你想要什么颜色的？", vi: "Bạn muốn cái màu gì?", pic: "say-4", items: [["蓝色的", "màu xanh lam"], ["红色的", "màu đỏ"], ["黑色的", "màu đen"], ["白色的", "màu trắng"]] },
+    { q: "你想要什么生日礼物？", vi: "Bạn muốn quà sinh nhật gì?", pic: "say-5", items: [["手表", "đồng hồ"], ["自行车", "xe đạp"], ["手机", "điện thoại"], ["书", "sách"], ["裙子", "váy"]] },
+    { q: "这个周末你想做什么？", vi: "Cuối tuần này bạn muốn làm gì?", pic: "say-6", items: [["爬山", "leo núi"], ["游泳", "bơi"], ["打网球", "chơi quần vợt"], ["去动物园", "đi sở thú"]] },
+  ];
+  /* Let's compare (book page 95): Beijing to Shanghai */
+  const TRIP = [["汽车", "ô tô khách", 15, 350, "c-bus"], ["火车", "tàu hỏa", 5, 550, "c-train"], ["飞机", "máy bay", 2, 1200, "c-plane"]];
+  const WHY = [["想快一点儿", "muốn nhanh hơn", 2], ["想便宜一点儿", "muốn rẻ hơn", 0], ["想安全、准时", "muốn an toàn, đúng giờ", 1]];
+  window.PCA_UNIT = {
+    meta: {
+      id: "yct5-lesson12-plane-or-train", course: "YCT 5", lesson: "Bài 12", kit: "yct", digits: true,
+      title: "坐飞机或者坐火车都可以。", titlePy: "zuò fēi jī huò zhě zuò huǒ chē dōu kě yǐ", titleVi: "Đi máy bay hoặc đi tàu hỏa đều được.", hero: "坐飞机或者坐火车都可以。", heroPy: "zuò fēi jī huò zhě zuò huǒ chē dōu kě yǐ",
+      line: "Chào mừng đến nhà ga! Từ Bắc Kinh đi Thượng Hải, bạn chọn ô tô, tàu hỏa hay máy bay?",
+      about: "Nói chọn cái nào cũng được với ……或者……都可以, khuyên ai với 如果……，那么就……吧, kể với 不但……而且…… và 从……到……. Trang làm theo một nhà ga trước Tết: bảng giờ tàu Bắc Kinh đi Thượng Hải, sáu tranh nói câu với 或者, nối nửa câu, bài kiểm tra trong sách và truyện cả nhà về quê ăn Tết.",
+      theme: "#1d3557", navLabel: "Những tấm vé tàu", startLabel: "Lên tàu thôi", home: "../../index.html",
+    },
+    design: { concept: "a railway station hall just before Spring Festival: a navy departures board with amber letters, red paper tickets and lanterns", navigation: "a strip of red train tickets, one for each part; the part you are in is the ticket with a hole punched in it", signature: "the departures board Beijing to Shanghai: pick the bus, the train or the plane, say what you want (faster, cheaper, safe and on time) and hear 如果……，那么就……吧", fonts: ["Saira Condensed", "LXGW WenKai GB", "Andika"], palette: ["#1d3557", "#0f1d33", "#eef3f8", "#ffb81c", "#d63a3a"] },
+    hero: { image: img("hero"), focus: "50% 45%" },
+    lexicon: {
+      /* earlier lessons */ "心": "xīn", "老师": "lǎo shī", "同学": "tóng xué", "再见": "zài jiàn", "白": "Bái", "好": "hǎo", "们": "men", "你": "nǐ", "不": "bù", "妈": "mā", "种": "zhòng", "我": "wǒ", "大": "dà", "学": "xué", "生": "shēng", "气": "qì", "同": "tóng", "再": "zài", "见": "jiàn", "小": "xiǎo", "什么": "shén me", "天": "tiān", "是": "shì", "很": "hěn", "也": "yě", "一": "yī", "请": "qǐng", "人": "rén", "的": "de", "这": "zhè", "哪": "nǎ", "吗": "ma", "十": "shí", "有": "yǒu", "个": "gè", "六": "liù", "不喜欢": "bù xǐ huan", "真": "zhēn", "去": "qù", "哪儿": "nǎ r", "机": "jī", "手": "shǒu", "明": "míng", "看": "kàn", "点": "diǎn", "课": "kè", "作": "zuò", "那个": "nà ge", "那": "nà", "售货员": "shòu huò yuán", "果": "guǒ", "中": "zhōng", "和": "hé", "做": "zuò", "饭": "fàn", "里": "li", "上": "shàng", "医生": "yī shēng", "读": "dú", "友": "yǒu", "朋": "péng", "时候": "shí hou", "车": "chē", "医": "yī", "弟弟": "dì di", "问": "wèn", "说": "shuō", "小朋友": "xiǎo péng yǒu", "姐姐": "jiě jie", "觉": "jiào", "开": "kāi", "日": "rì", "下": "xià", "院": "yuàn", "工": "gōng", "雨": "yǔ", "了": "le", "雪": "xuě", "来": "lái", "回": "huí", "可": "kě", "以": "yǐ", "打": "dǎ", "月": "yuè", "服务员": "fú wù yuán", "国": "guó", "年": "nián", "写": "xiě", "火": "huǒ", "她们": "tā men", "同学们": "tóng xué men", "飞": "fēi", "北": "běi", "京": "jīng", "时": "shí", "点儿": "diǎn r", "哥哥": "gē ge", "妹妹": "mèi mei", "说一说": "shuō yi shuō", "事": "shì", "只": "zhī", "小猫": "xiǎo māo", "小狗": "xiǎo gǒu", "游": "yóu", "间": "jiān", "帮": "bāng", "次": "cì", "过": "guò", "教": "jiào", "但": "dàn", "起": "qǐ", "样": "yàng", "面": "miàn", "礼": "lǐ", "快": "kuài", "爸": "bà", "足": "zú", "泳": "yǒng", "篮球": "lán qiú", "踢": "tī", "足球": "zú qiú", "球": "qiú", "得": "de", "比": "bǐ", "还没": "hái méi", "身": "shēn", "别": "bié", "色": "sè", "条": "tiáo", "爷爷": "yé ye", "鱼": "yú", "离": "lí", "近": "jìn", "动": "dòng", "慢": "màn", "慢一点儿": "màn yì diǎn r", "最": "zuì", "白色": "bái sè", "很快": "hěn kuài", "儿": "ér", "出": "chū", "每": "měi", "红": "hóng", "等": "děng", "站": "zhàn", "网": "wǎng", "十个": "shí gè", "黑": "hēi", "黑色": "hēi sè", "小鸟": "xiǎo niǎo", "车站": "chē zhàn", "颜": "yán", "红色": "hóng sè", "奶奶": "nǎi nai", "米": "mǐ", "周": "zhōu", "子": "zi", "方": "fāng", "还有": "hái yǒu", "什": "shén", "么": "me", "复": "fù", "习": "xí", "常": "cháng", "成": "chéng", "认": "rèn", "练": "liàn", "故事": "gù shi", "差": "chà", "市": "shì", "自": "zì", "海": "hǎi", "铁": "tiě", "准": "zhǔn", "现": "xiàn", "苹": "píng", "喜": "xǐ", "欢": "huān", "为": "wèi", "园": "yuán", "春": "chūn", "天天": "tiān tiān", "太阳": "tài yáng", "而": "ér", "体": "tǐ", "爬": "pá", "山": "shān", "担": "dān", "蛋": "dàn", "糕": "gāo", "奶": "nǎi", "吃什么": "chī shén me", "想吃": "xiǎng chī", "一点": "yì diǎn", "然": "rán", "表": "biǎo", "安": "ān", "节": "jié", "经": "jīng", "蓝": "lán", "熊猫": "xióng māo", "动物": "dòng wù", "全": "quán", "当": "dāng", "喝什么": "hē shén me", "叔叔": "shū shu", "月亮": "yuè liang", "牛": "niú", "瓜": "guā", "锻炼身体": "duàn liàn shēn tǐ", "程": "chéng", "想要": "xiǎng yào", "物": "wù", "旅": "lǚ", "都不": "dōu bù", "香": "xiāng", "公": "gōng", "价": "jià", "老虎": "lǎo hǔ", "已": "yǐ", "店员": "diàn yuán", "练一练": "liàn yi liàn", "猴子": "hóu zi", "标准": "biāo zhǔn", "健": "jiàn", "连": "lián", "面条": "miàn tiáo", "蕉": "jiāo", "无": "wú", "丽": "lì", "幸": "xìng", "男孩": "nán hái", "女孩": "nǚ hái", "月月": "Yuè yue", "李芳": "Lǐ Fāng", "张伟强": "Zhāng Wěi qiáng", "艾玛": "Ài mǎ", "大象": "dà xiàng", "长颈鹿": "cháng jǐng lù", "小蝌蚪": "xiǎo kē dǒu", "鸭子": "yā zi", "乌龟": "wū guī", "青蛙": "qīng wā", "明明": "Míng ming", "熊医生": "xióng yī shēng", "乐乐": "Lè le", "星星": "Xīng xing", "读一读": "dú yi dú", "写一写": "xiě yi xiě", "龙": "lóng", "灰姑娘": "huī gū niang", "后妈": "hòu mā", "仙女": "xiān nǚ", "王子": "wáng zǐ", "玛丽": "Mǎ lì", "大卫": "Dà wèi", "小鸭子": "xiǎo yā zi", "老爷爷": "lǎo yé ye", "白雪公主": "bái xuě gōng zhǔ", "丑小鸭": "chǒu xiǎo yā", "天鹅": "tiān é", "鸭爸爸": "yā bà ba", "鸭妈妈": "yā mā ma", "大鸭子": "dà yā zi", "连一连": "lián yi lián", "怎": "zěn", "骆驼": "luò tuo", "蝴蝶": "hú dié", "蚂蚁": "mǎ yǐ", "蜜蜂": "mì fēng", "蓝色": "lán sè", "什么颜色": "shén me yán sè", "汁": "zhī", "篮": "lán", "比一比": "bǐ yi bǐ", "西": "xī", "都要": "dōu yào", "胖老虎": "pàng lǎo hǔ", "瘦老虎": "shòu lǎo hǔ", "护士叔叔": "hù shi shū shu", "在哪儿": "zài nǎr", "想去": "xiǎng qù", "小蜥蜴": "xiǎo xī yì", "小蜈蚣": "xiǎo wú gōng", "己": "jǐ", "东": "dōng", "因": "yīn", "所": "suǒ", "裙": "qún", "大明": "Dà míng", "狐狸": "hú li", "公鸡医生": "gōng jī yī shēng", "午": "wǔ", "汽": "qì", "公共": "gōng gòng", "就在": "jiù zài", "迟": "chí", "兔子": "tù zi", "迟到的": "chí dào de", "候": "hòu", "很累": "hěn lèi", "熊猫宝宝": "xióng māo bǎo bao", "叶公": "Yè gōng", "很便宜": "hěn pián yi", "骑自行车": "qí zì xíng chē", "你想要什么": "nǐ xiǎng yào shén me", "宜": "yí", "便": "pián",
+      "地": "dì", "听一听": "tīng yi tīng", "听": "tīng", "坐": "zuò", "飞机": "fēi jī", "或者": "huò zhě", "或": "huò", "者": "zhě", "火车": "huǒ chē", "都可以": "dōu kě yǐ", "可以": "kě yǐ", "坐飞机": "zuò fēi jī", "坐火车": "zuò huǒ chē", "坐地铁": "zuò dì tiě", "坐汽车": "zuò qì chē",
+      "地铁": "dì tiě", "上海": "Shàng hǎi", "北京": "Běi jīng", "可能": "kě néng", "不可能": "bù kě néng", "可能会": "kě néng huì", "担心": "dān xīn", "别担心": "bié dān xīn", "非常担心": "fēi cháng dān xīn",
+      "如果": "rú guǒ", "那么": "nà me", "那么就": "nà me jiù", "工作": "gōng zuò", "出差": "chū chāi", "安全": "ān quán", "准时": "zhǔn shí", "方便": "fāng biàn", "很方便": "hěn fāng biàn", "更方便": "gèng fāng biàn", "更": "gèng",
+      "这里": "zhè li", "怎么去呢": "zěn me qù ne", "呢": "ne", "公共汽车": "gōng gòng qì chē", "坐公共汽车": "zuò gōng gòng qì chē", "哪个": "nǎ ge", "但是": "dàn shì", "会": "huì", "很慢": "hěn màn", "迟到": "chí dào", "会迟到": "huì chí dào", "想": "xiǎng", "快一点儿": "kuài yì diǎn r", "一点儿": "yì diǎn r", "就": "jiù", "吧": "ba",
+      "她": "tā", "地方": "dì fang", "那个地方": "nà ge dì fang", "为什么": "wèi shén me", "坐什么": "zuò shén me",
+      "爸爸": "bà ba", "我爸爸": "wǒ bà ba", "在": "zài", "他": "tā", "经常": "jīng cháng", "去北京": "qù Běi jīng", "从": "cóng", "到": "dào", "中国": "Zhōng guó", "不但": "bú dàn", "而且": "ér qiě", "很安全": "hěn ān quán", "很准时": "hěn zhǔn shí", "所以": "suǒ yǐ", "非常": "fēi cháng", "喜欢": "xǐ huan", "爸爸说": "bà ba shuō", "怎么去": "zěn me qù",
+      "帮助": "bāng zhù", "别人": "bié rén", "不会": "bú huì", "医院": "yī yuàn", "很忙": "hěn máng", "忙": "máng", "茶": "chá", "咖啡": "kā fēi", "下雨": "xià yǔ",
+      "请问": "qǐng wèn", "动物园": "dòng wù yuán", "去动物园": "qù dòng wù yuán", "吃": "chī", "喝": "hē", "要": "yào", "颜色": "yán sè", "颜色的": "yán sè de", "什么颜色的": "shén me yán sè de", "生日": "shēng rì", "礼物": "lǐ wù", "生日礼物": "shēng rì lǐ wù", "周末": "zhōu mò", "这个周末": "zhè ge zhōu mò", "做什么": "zuò shén me",
+      "苹果": "píng guǒ", "香蕉": "xiāng jiāo", "橘子": "jú zi", "西瓜": "xī guā", "水": "shuǐ", "牛奶": "niú nǎi", "果汁": "guǒ zhī", "蓝色的": "lán sè de", "红色的": "hóng sè de", "黑色的": "hēi sè de", "白色的": "bái sè de",
+      "手表": "shǒu biǎo", "自行车": "zì xíng chē", "手机": "shǒu jī", "书": "shū", "裙子": "qún zi", "爬山": "pá shān", "游泳": "yóu yǒng", "打网球": "dǎ wǎng qiú", "网球": "wǎng qiú",
+      "这个": "zhè ge", "饮料": "yǐn liào", "这个饮料": "zhè ge yǐn liào", "好喝": "hǎo hē", "很好喝": "hěn hǎo hē", "明天": "míng tiān", "只要": "zhǐ yào", "每天": "měi tiān", "锻炼": "duàn liàn", "因为": "yīn wèi", "天气": "tiān qì", "不好": "bù hǎo", "这里的": "zhè li de", "蛋糕": "dàn gāo", "既": "jì", "又": "yòu", "好吃": "hǎo chī", "好看": "hǎo kàn",
+      "我们": "wǒ men", "都": "dōu", "没去": "méi qù", "健康": "jiàn kāng", "很健康": "hěn jiàn kāng", "能": "néng", "一个": "yí ge", "健康的": "jiàn kāng de", "身体": "shēn tǐ", "在家": "zài jiā", "上网": "shàng wǎng",
+      "汽车": "qì chē", "时间": "shí jiān", "价格": "jià gé", "个小时": "ge xiǎo shí", "小时": "xiǎo shí", "元": "yuán", "便宜": "pián yi", "便宜一点儿": "pián yi yì diǎn r", "想快一点儿": "xiǎng kuài yì diǎn r", "想便宜一点儿": "xiǎng pián yi yì diǎn r", "想安全": "xiǎng ān quán",
+      "春节": "Chūn jié", "回家": "huí jiā", "春节回家": "Chūn jié huí jiā", "的时候": "de shí hou", "无论": "wú lùn", "多么": "duō me", "远": "yuǎn", "大家": "dà jiā", "过年": "guò nián", "回家过年": "huí jiā guò nián", "有人": "yǒu rén", "还": "hái", "还有人": "hái yǒu rén", "骑": "qí", "摩托车": "mó tuō chē", "觉得": "jué de", "幸福": "xìng fú", "很幸福": "hěn xìng fú",
+      "怎么": "zěn me", "去上海": "qù Shàng hǎi", "这次": "zhè cì", "已经": "yǐ jīng", "等了": "děng le", "一个小时": "yí gè xiǎo shí", "怎么还没来": "zěn me hái méi lái", "还没来": "hái méi lái", "没来": "méi lái", "不会迟到的": "bú huì chí dào de", "渴了吧": "kě le ba", "渴": "kě", "喝点儿": "hē diǎn r", "什么饮料": "shén me yǐn liào", "都行": "dōu xíng", "行": "xíng",
+      "妈妈": "mā ma", "下雪": "xià xuě", "上课": "shàng kè", "既方便又准时": "jì fāng biàn yòu zhǔn shí", "十个小时": "shí gè xiǎo shí", "累": "lèi", "不累吗": "bú lèi ma", "自己": "zì jǐ", "不觉得": "bù jué de",
+      "最近": "zuì jìn", "当然了": "dāng rán le", "当然": "dāng rán", "每个": "měi gè", "朋友": "péng you", "一起": "yì qǐ", "打篮球": "dǎ lán qiú", "踢足球": "tī zú qiú", "还是": "hái shi", "不坐": "bú zuò", "不想": "bù xiǎng", "特别": "tè bié",
+      "你们": "nǐ men", "准备": "zhǔn bèi", "什么时候": "shén me shí hou", "离开": "lí kāi", "没": "méi", "其他": "qí tā", "事儿": "shì r", "下午": "xià wǔ", "回去": "huí qu", "这家": "zhè jiā", "超市": "chāo shì", "怎么样": "zěn me yàng", "东西": "dōng xi", "多": "duō", "上午": "shàng wǔ", "很好": "hěn hǎo",
+      "米饭": "mǐ fàn", "面条儿": "miàn tiáo r", "现在": "xiàn zài", "家": "jiā", "这种": "zhè zhǒng", "这种蛋糕": "zhè zhǒng dàn gāo", "好成绩": "hǎo chéng jì", "成绩": "chéng jì", "想有": "xiǎng yǒu", "复习": "fù xí", "认真": "rèn zhēn",
+      "坐火车旅游": "zuò huǒ chē lǚ yóu", "旅游": "lǚ yóu", "去哪儿": "qù nǎr", "我也": "wǒ yě", "火车站": "huǒ chē zhàn",
+    },
+    cast: {
+      mali: { zh: "玛丽", vi: "Mary", image: "../_cast/assets/img/face-yct-mali.webp", voice: "zh-CN-XiaoyiNeural" },
+      yueyue: { zh: "月月", vi: "Nguyệt Nguyệt", image: "../_cast/assets/img/face-yueyue.webp", voice: "zh-CN-XiaoyiNeural" },
+      mingming: { zh: "明明", vi: "Minh Minh", image: "../_cast/assets/img/face-yct-mingming.webp", voice: "zh-CN-YunxiaNeural" },
+    },
+    lessons: [
+      {
+        id: "1", time: "读一读", zh: "怎么去呢", tone: "zěn me qù ne", title: "Đi thế nào đây?", say: "坐公共汽车或者坐地铁都可以。", place: "Mary cầm tấm bản đồ, chỉ một chỗ muốn đến. Nguyệt Nguyệt chỉ cho bạn cách đi.", image: img("scene-1"), book: "Sách trang 91 và 92",
+        dialogue: [["mali", "我想去这里，怎么去呢？", "Tớ muốn đến chỗ này, đi thế nào nhỉ?"], ["yueyue", "坐公共汽车或者坐地铁都可以。", "Đi xe buýt hoặc đi tàu điện ngầm đều được."], ["mali", "哪个更方便？", "Cái nào tiện hơn?"], ["yueyue", "坐公共汽车更方便，但是可能会很慢。", "Đi xe buýt tiện hơn, nhưng có thể sẽ rất chậm."], ["mali", "我担心会迟到。", "Tớ lo sẽ bị muộn."], ["yueyue", "如果想快一点儿，那么就坐地铁吧。", "Nếu muốn nhanh hơn một chút thì đi tàu điện ngầm nhé."]],
+        words: [
+          w("地铁", "dìtiě", "danh từ", "tàu điện ngầm", "subway", "địa thiết", "w-ditie", [["坐地铁", "đi tàu điện ngầm"]]),
+          w("或者", "huòzhě", "liên từ", "hoặc, hay là (trong câu kể)", "or (used in a statement)", "hoặc giả", "w-huozhe", [["茶或者咖啡都可以", "trà hoặc cà phê đều được"]], "Câu hỏi thì dùng 还是, câu kể thì dùng 或者."),
+          w("方便", "fāngbiàn", "tính từ", "tiện, thuận tiện", "convenient", "phương tiện", "w-fangbian", [["很方便", "rất tiện"]]),
+          w("可能", "kěnéng", "phó từ", "có thể, có lẽ", "probably", "khả năng", "w-keneng", [["可能会下雨", "có thể sẽ mưa"], ["不可能下雨", "không thể mưa được"]]),
+          w("担心", "dānxīn", "động từ", "lo, lo lắng", "worry", "đảm tâm", "w-danxin", [["非常担心", "rất lo"], ["别担心", "đừng lo"]]),
+          w("如果", "rúguǒ", "liên từ", "nếu", "if", "như quả", "w-ruguo", [["如果你不喜欢帮助别人，那么别人也不会帮助你。", "Nếu bạn không thích giúp người khác thì người khác cũng sẽ không giúp bạn."]], "Đi cùng 那么: 如果……，那么……"),
+          w("那么", "nàme", "liên từ", "thì, vậy thì", "then", "na ma", "w-ruguo", [["那么就坐地铁吧", "thì đi tàu điện ngầm nhé"]]),
+        ],
+        grammar: [
+          { title: "……或者……都可以: cái nào cũng được", formula: ["坐公共汽车", "或者", "坐地铁", "都可以"], image: img("w-huozhe"), vi: "Có hai cách, cách nào cũng được thì nối hai cách bằng 或者, cuối câu nói 都可以.",
+            arrows: [{ from: "坐公共汽车，坐地铁都可以。", to: "坐公共汽车或者坐地铁都可以。", why: "Nối hai cách bằng 或者." }, { from: "坐公共汽车或者坐地铁可以。", to: "坐公共汽车或者坐地铁都可以。", why: "Cả hai đều được: nhớ có 都.", fix: true }, { from: "坐公共汽车或者坐地铁都可以。", to: "茶或者咖啡都可以。", why: "Đổi hai thứ khác: trà hoặc cà phê." }],
+            ex: [["坐飞机或者坐火车都可以。", "Đi máy bay hoặc đi tàu hỏa đều được."]], build: [["坐公共汽车", "đi xe buýt"], ["或者", "hoặc"], ["坐地铁", "đi tàu điện ngầm"], ["都可以。", "đều được"]], buildVi: "Đi xe buýt hoặc đi tàu điện ngầm đều được." },
+          { title: "如果……，那么就……吧: nếu … thì … nhé", formula: ["如果", "想快一点儿", "那么就", "坐地铁吧"], image: img("w-ruguo"), vi: "Muốn khuyên bạn: nói điều bạn muốn sau 如果, rồi nói nên làm gì sau 那么就, cuối câu thêm 吧 cho nhẹ nhàng.",
+            arrows: [{ from: "想快一点儿，就坐地铁吧。", to: "如果想快一点儿，那么就坐地铁吧。", why: "Thêm 如果 và 那么: nếu … thì …" }, { from: "那么想快一点儿，如果就坐地铁吧。", to: "如果想快一点儿，那么就坐地铁吧。", why: "如果 đứng trước, 那么 đứng sau.", fix: true }, { from: "如果想快一点儿，那么就坐地铁吧。", to: "如果想便宜一点儿，那么就坐公共汽车吧。", why: "Muốn rẻ hơn thì đi xe buýt." }],
+            ex: [["如果想快一点儿，那么就坐地铁吧。", "Nếu muốn nhanh hơn một chút thì đi tàu điện ngầm nhé."]], build: [["如果", "nếu"], ["想快一点儿，", "muốn nhanh hơn"], ["那么就", "thì"], ["坐地铁吧。", "đi tàu điện ngầm nhé"]], buildVi: "Nếu muốn nhanh hơn thì đi tàu điện ngầm nhé." },
+        ],
+        strokes: ["地", "铁"],
+      },
+      {
+        id: "2", time: "说一说", zh: "爸爸喜欢坐火车", tone: "bà ba xǐ huan zuò huǒ chē", title: "Bố thích đi tàu hỏa", say: "从上海到北京，坐飞机或者坐火车都可以。", place: "Minh Minh kể về bố. Bố làm việc ở Thượng Hải và hay đi công tác Bắc Kinh.", image: img("scene-2"), book: "Sách trang 91 và 93", letter: "Đọc bài Minh Minh kể về bố. Chạm vào từng câu để nghe.",
+        dialogue: [["mingming", "我爸爸在上海工作，他经常去北京出差。", "Bố tớ làm việc ở Thượng Hải, bố hay đi công tác Bắc Kinh."], ["mingming", "从上海到北京，坐飞机或者坐火车都可以。", "Từ Thượng Hải đến Bắc Kinh, đi máy bay hoặc đi tàu hỏa đều được."], ["mingming", "爸爸说，中国的火车不但很安全而且很准时，", "Bố nói, tàu hỏa ở Trung Quốc không những rất an toàn mà còn rất đúng giờ,"], ["mingming", "所以他非常喜欢坐火车。", "vì vậy bố rất thích đi tàu hỏa."]],
+        words: [
+          w("火车", "huǒchē", "danh từ", "tàu hỏa", "train", "hỏa xa", "w-huoche", [["坐火车", "đi tàu hỏa"]]),
+          w("上海", "Shànghǎi", "danh từ riêng", "Thượng Hải", "Shanghai", "Thượng Hải", "w-shanghai", [["去上海", "đi Thượng Hải"]]),
+          w("工作", "gōngzuò", "động từ, danh từ", "làm việc; công việc", "to work; work", "công tác", "w-gongzuo", [["在医院工作", "làm việc ở bệnh viện"], ["工作很忙", "công việc rất bận"]]),
+          w("出差", "chūchāi", "động từ", "đi công tác", "go on a business trip", "xuất sai", "w-chuchai", [["经常出差", "hay đi công tác"], ["去上海出差", "đi Thượng Hải công tác"]], "Từ mở rộng, sách đánh dấu *."),
+          w("安全", "ānquán", "tính từ", "an toàn", "safe", "an toàn", "w-anquan", [["火车很安全。", "Tàu hỏa rất an toàn."]]),
+          w("准时", "zhǔnshí", "tính từ", "đúng giờ", "punctual", "chuẩn thời", "w-zhunshi", [["不但很安全而且很准时", "không những rất an toàn mà còn rất đúng giờ"]]),
+        ],
+        grammar: [
+          { title: "不但……而且……: không những … mà còn …", formula: ["火车", "不但", "很安全", "而且", "很准时"], image: img("w-anquan"), vi: "Có hai điều tốt thì nói điều thứ nhất sau 不但, điều thứ hai sau 而且.",
+            arrows: [{ from: "火车很安全，很准时。", to: "火车不但很安全而且很准时。", why: "Nối hai điều tốt bằng 不但……而且……" }, { from: "火车而且很安全不但很准时。", to: "火车不但很安全而且很准时。", why: "不但 đứng trước, 而且 đứng sau.", fix: true }, { from: "火车不但很安全而且很准时。", to: "这个饮料不但很好喝而且很健康。", why: "Đổi sang nói về đồ uống." }],
+            ex: [["中国的火车不但很安全而且很准时。", "Tàu hỏa ở Trung Quốc không những rất an toàn mà còn rất đúng giờ."]], build: [["火车", "tàu hỏa"], ["不但很安全", "không những rất an toàn"], ["而且很准时。", "mà còn rất đúng giờ"]], buildVi: "Tàu hỏa không những rất an toàn mà còn rất đúng giờ." },
+          { title: "从……到……: từ … đến …", formula: ["从", "上海", "到", "北京"], image: img("w-shanghai"), vi: "Nói đi từ đâu đến đâu: nơi đi sau 从, nơi đến sau 到. Rồi nói đi bằng gì.",
+            arrows: [{ from: "到上海从北京。", to: "从上海到北京。", why: "从 trước, 到 sau.", fix: true }, { from: "从上海到北京。", to: "从上海到北京，坐飞机或者坐火车都可以。", why: "Nói tiếp đi bằng gì." }],
+            ex: [["从北京到上海，坐火车要5个小时。", "Từ Bắc Kinh đến Thượng Hải, đi tàu hỏa mất 5 tiếng."]], build: [["从", "từ"], ["上海", "Thượng Hải"], ["到", "đến"], ["北京。", "Bắc Kinh"]], buildVi: "Từ Thượng Hải đến Bắc Kinh." },
+        ],
+        strokes: ["火", "安"],
+      },
+      {
+        id: "3", time: "比一比", zh: "或者都可以", tone: "huò zhě dōu kě yǐ", title: "Nói câu với 或者, nối câu, so sánh", say: "如果想快一点儿，那么就坐飞机吧。", place: "Ở quầy bán vé, sáu bức tranh, năm câu bị cắt đôi và bảng giờ tàu Bắc Kinh đi Thượng Hải đang chờ bạn.", image: img("scene-3"), book: "Sách trang 94 và 95", words: [], grammar: [], strokes: ["或", "可"],
+        sets: SAY,
+        match: { zh: "连一连", vi: "Nối hai nửa câu", note: "Đọc nửa câu đầu, chọn nửa câu sau A, B, C, D hay E cho hợp.",
+          bank: [["A", null, "又好看。", "lại còn đẹp."], ["B", null, "所以我们都没去。", "nên chúng mình đều không đi."], ["C", null, "而且很健康。", "mà còn rất tốt cho sức khỏe."], ["D", null, "就能有一个健康的身体。", "thì sẽ có một cơ thể khỏe mạnh."], ["E", null, "那么我们就在家上网。", "thì chúng mình ở nhà lên mạng."]],
+          items: [
+            { kind: "pick", lines: [["", "这个饮料不但很好喝___"]], a: "C", vi: "Đồ uống này không những rất ngon mà còn rất tốt cho sức khỏe.", why: "不但 đi với 而且." },
+            { kind: "pick", lines: [["", "如果明天下雨，___"]], a: "E", vi: "Nếu ngày mai trời mưa thì chúng mình ở nhà lên mạng.", why: "如果 đi với 那么." },
+            { kind: "pick", lines: [["", "只要你每天锻炼，___"]], a: "D", vi: "Chỉ cần bạn tập thể dục mỗi ngày thì sẽ có một cơ thể khỏe mạnh.", why: "只要 đi với 就." },
+            { kind: "pick", lines: [["", "因为天气不好，___"]], a: "B", vi: "Vì thời tiết không tốt nên chúng mình đều không đi.", why: "因为 đi với 所以." },
+            { kind: "pick", lines: [["", "这里的蛋糕既好吃___"]], a: "A", vi: "Bánh ga tô ở đây vừa ngon lại vừa đẹp.", why: "既 đi với 又." },
+          ] },
+        trip: { from: "北京—上海", rows: TRIP, why: WHY },
+      },
+      {
+        id: "4", time: "故事", zh: "春节回家", tone: "Chūn jié huí jiā", title: "Về nhà ăn Tết", say: "春节的时候，无论多么远，大家都要回家过年。", place: "Tết đến rồi. Nhà ga đông người, ai cũng muốn về nhà.", image: img("scene-4"), book: "Sách trang 96", words: [], grammar: [], strokes: ["春", "节"],
+        story: { zh: "春节回家", vi: "Về nhà ăn Tết", note: "Đọc truyện. Mỗi tranh là một cách về nhà: bạn hãy làm động tác máy bay, xe buýt, tàu hỏa, xe máy!", ask: "Tết này nhà bạn về quê bằng gì? Nói với bạn: 我们坐火车回家。",
+          pics: [
+            { image: img("story-1"), vi: "Xếp hàng mua vé về quê", lines: [["", "春节的时候，无论多么远，大家都要回家过年。", "Dịp Tết, dù xa đến mấy, mọi người đều muốn về nhà ăn Tết."]] },
+            { image: img("story-2"), vi: "Máy bay bay trên mây", lines: [["", "有人坐飞机回家。", "Có người đi máy bay về nhà."]] },
+            { image: img("story-3"), vi: "Xe khách chạy trên đường", lines: [["", "有人坐汽车回家。", "Có người đi ô tô khách về nhà."]] },
+            { image: img("story-4"), vi: "Tàu hỏa chạy qua núi", lines: [["", "有人坐火车回家。", "Có người đi tàu hỏa về nhà."]] },
+            { image: img("story-5"), vi: "Hai người đi xe máy", lines: [["", "还有人骑摩托车回家！", "Còn có người đi xe máy về nhà!"]] },
+            { image: img("story-6"), vi: "Cả nhà ăn cơm đoàn viên", lines: [["", "只要能回家过年，大家就觉得很幸福。", "Chỉ cần được về nhà ăn Tết, mọi người đều thấy rất hạnh phúc."]] },
+          ] },
+      },
+      {
+        id: "5", time: "练一练", zh: "别担心", tone: "bié dān xīn", title: "Làm bài trong sách", say: "别担心，不会迟到的。", place: "Tàu sắp chạy. Ngồi trên toa tàu làm bài kiểm tra trong sách nào.", image: img("scene-5"), book: "Sách trang 97 và 98", words: [], grammar: [], strokes: ["担", "心"],
+        test: { note: "Nghe hai bạn nói rồi chọn: câu nói đúng hay sai với hình?", zh: "听一听", vi: "Nghe: đúng hay sai?",
+          items: [
+            { kind: "tf", image: img("test-1"), lines: [["a", "你怎么去上海？坐火车吗？"], ["b", "不，我这次坐飞机去。"]], a: "Đúng", vi: "Bạn đi Thượng Hải bằng gì? Đi tàu hỏa à? Không, lần này tớ đi máy bay.", why: "Hình là máy bay: 我这次坐飞机去。" },
+            { kind: "tf", image: img("test-2"), lines: [["a", "已经等了一个小时了，公共汽车怎么还没来？"], ["b", "别担心，不会迟到的。"]], a: "Sai", vi: "Đợi một tiếng rồi, sao xe buýt vẫn chưa đến? Đừng lo, không muộn đâu.", why: "Hai bạn nói về xe buýt, hình là xe đạp." },
+            { kind: "tf", image: img("test-3"), lines: [["a", "渴了吧？喝点儿什么饮料？"], ["b", "茶或者果汁都行。"]], a: "Sai", vi: "Khát rồi phải không? Uống chút gì nhé? Trà hoặc nước quả đều được.", why: "Bạn ấy muốn trà hoặc nước quả, hình là cốc nước lọc." },
+            { kind: "tf", image: img("test-4"), lines: [["b", "妈妈，明天下雪，我怎么去上课？"], ["a", "坐地铁吧，既方便又准时。"]], a: "Sai", vi: "Mẹ ơi, mai có tuyết, con đi học thế nào? Đi tàu điện ngầm nhé, vừa tiện vừa đúng giờ.", why: "Mẹ bảo đi tàu điện ngầm, hình là cô lái ô tô." },
+            { kind: "tf", image: img("test-5"), lines: [["a", "你每天工作十个小时，不累吗？"], ["b", "只要自己喜欢，就不觉得累。"]], a: "Sai", vi: "Mỗi ngày bạn làm việc mười tiếng, không mệt à? Chỉ cần mình thích thì không thấy mệt.", why: "Chú ấy nói không thấy mệt, hình là người đang ngáp, rất mệt." },
+          ] },
+        gaps: [
+          { lines: [["a", "你最近还锻炼身体吗？"], ["b", "当然了，我每个周末都和朋友一起打篮球___踢足球。"]], o: ["还是", "或者", "而且"], a: "或者", vi: "Dạo này bạn còn tập thể dục không? Tất nhiên rồi, cuối tuần nào tớ cũng chơi bóng rổ hoặc đá bóng với bạn.", why: "Câu kể, không phải câu hỏi: dùng 或者." },
+          { lines: [["b", "你为什么不坐公共汽车去？"], ["a", "我___会迟到。"]], o: ["担心", "不想", "特别"], a: "担心", vi: "Sao bạn không đi xe buýt? Tớ lo sẽ bị muộn.", why: "担心会迟到: lo sẽ muộn." },
+          { lines: [["a", "你们准备什么时候离开北京？"], ["b", "___没其他事儿，我们明天下午就回去。"]], o: ["所以", "或者", "如果"], a: "如果", vi: "Các bạn định bao giờ rời Bắc Kinh? Nếu không có việc gì khác thì chiều mai chúng tớ về.", why: "如果 đi với 就: nếu … thì …" },
+          { lines: [["a", "这家超市怎么样？"], ["b", "东西___多，而且便宜。"]], o: ["如果", "不但", "只要"], a: "不但", vi: "Siêu thị này thế nào? Không những nhiều đồ mà còn rẻ.", why: "而且 đi với 不但." },
+          { lines: [["a", "明天天气怎么样？"], ["b", "上午很好，下午___会下雨。"]], o: ["可能", "担心", "方便"], a: "可能", vi: "Mai thời tiết thế nào? Buổi sáng đẹp, buổi chiều có thể sẽ mưa.", why: "可能会下雨: có thể sẽ mưa." },
+        ],
+        compose: [
+          { tiles: ["可以", "或者", "都", "米饭", "面条儿"], a: ["米饭或者面条儿都可以。", "面条儿或者米饭都可以。"], vi: "Cơm hoặc mì đều được." },
+          { tiles: ["在", "现在", "可能", "家", "她"], a: ["她现在可能在家。"], vi: "Bây giờ có lẽ cô ấy ở nhà." },
+          { tiles: ["既", "坐火车", "又", "方便", "安全"], a: ["坐火车既方便又安全。", "坐火车既安全又方便。"], vi: "Đi tàu hỏa vừa tiện vừa an toàn." },
+          { tiles: ["好吃", "健康", "而且", "这种蛋糕", "不但"], a: ["这种蛋糕不但好吃，而且健康。", "这种蛋糕不但健康，而且好吃。"], vi: "Loại bánh này không những ngon mà còn tốt cho sức khỏe." },
+          { tiles: ["好成绩", "想有", "如果", "那么", "复习", "吧", "认真"], a: ["如果想有好成绩，那么认真复习吧。"], vi: "Nếu muốn có điểm tốt thì hãy ôn bài thật chăm chỉ nhé." },
+        ],
+        tricky: [["h", "huǒ", "Hơi ra từ cổ họng như “h” hơi khàn, giọng xuống rồi lên.", "火"], ["zh", "zhě", "Uốn lưỡi lên, không bật hơi. Đừng đọc thành “giê”.", "者"], ["ü", "quán", "Chữ u sau q đọc là “uy” tròn môi: quán đọc gần như “chuyén”.", "全"], ["x", "xīn", "Mặt lưỡi chạm vòm, hơi lùa qua như “x” nhẹ, giọng cao và bằng.", "心"]],
+      },
+    ],
+    walk: { intro: "Tàu chạy qua sáu ga. Nói đúng câu thì tàu chạy tiếp đến ga sau.", got: "Tàu chạy tiếp!", all: "Đến ga cuối rồi, về đến nhà ăn Tết!", some: "Tàu đã qua {n} ga. Chạy thêm một vòng cho đủ sáu ga nhé.",
+      stops: [
+        { time: "1", vi: "Đi xe buýt hay tàu điện ngầm đều được.", a: "坐公共汽车或者坐地铁都可以。", o: ["坐公共汽车还是坐地铁都可以。", "坐公共汽车或者坐地铁可以都。"] },
+        { time: "2", vi: "Hỏi bạn: cái nào tiện hơn?", a: "哪个更方便？", o: ["哪个很方便？", "那个更方便。"] },
+        { time: "3", vi: "Tớ lo sẽ bị muộn.", a: "我担心会迟到。", o: ["我担心迟到会。", "别担心，不会迟到的。"] },
+        { time: "4", vi: "Khuyên bạn: muốn nhanh thì đi tàu điện ngầm.", a: "如果想快一点儿，那么就坐地铁吧。", o: ["那么想快一点儿，如果就坐地铁吧。", "如果想慢一点儿，那么就坐地铁吧。"] },
+        { time: "5", vi: "Tàu hỏa an toàn, lại đúng giờ.", a: "火车不但很安全而且很准时。", o: ["火车而且很安全不但很准时。", "火车不但很安全而且很慢。"] },
+        { time: "6", vi: "Tết đến, ai cũng muốn về nhà.", a: "春节的时候，大家都要回家过年。", o: ["春节的时候，大家都不回家。", "大家都要回家春节的时候。"] },
+      ] },
+    cando: [["Nói cái nào cũng được", "坐飞机或者坐火车都可以。"], ["Hỏi cái nào tiện hơn", "哪个更方便？"], ["Nói điều mình lo", "我担心会迟到。"], ["Khuyên bạn nên làm gì", "如果想快一点儿，那么就坐地铁吧。"], ["Khen hai điều tốt", "火车不但很安全而且很准时。"]],
+    questions: [
+      mc("1", "Mary muốn đến chỗ trên bản đồ. Nguyệt Nguyệt nói đi bằng gì cũng được?", "坐公共汽车或者坐地铁", ["坐飞机或者坐火车", "坐汽车或者骑自行车"], "坐公共汽车或者坐地铁都可以。"), mc("1", "她坐什么去那个地方？为什么？", "坐地铁，因为她担心会迟到。", ["坐公共汽车，因为更方便。", "坐火车，因为很安全。"], "如果想快一点儿，那么就坐地铁吧。"),
+      tf("1", "Đi xe buýt tiện hơn nhưng có thể sẽ rất chậm.", "Đúng", "坐公共汽车更方便，但是可能会很慢。"), or("1", "Xếp câu: Đi xe buýt hoặc tàu điện ngầm đều được.", ["坐公共汽车", "或者", "坐地铁", "都可以。"]), li("1", "地铁", "地铁", ["火车", "可能"]), tn("1", "担心", "dānxīn", ["dǎnxīn", "dànxìn"]),
+      mc("2", "爸爸在哪儿工作？", "在上海", ["在北京", "在医院"], "我爸爸在上海工作。"), mc("2", "爸爸喜欢怎么去北京？为什么？", "坐火车，因为火车很安全，很准时。", ["坐飞机，因为飞机很快。", "坐汽车，因为汽车很便宜。"], "所以他非常喜欢坐火车。"),
+      or("2", "Xếp câu: Tàu hỏa không những rất an toàn mà còn rất đúng giờ.", ["火车", "不但很安全", "而且很准时。"]), li("2", "准时", "准时", ["安全", "出差"]), tn("2", "工作", "gōngzuò", ["gòngzuò", "gōngzuó"]), tf("2", "Bố hay đi công tác Thượng Hải.", "Sai", "他经常去北京出差。"),
+      mc("3", "你想喝什么？ Chọn câu trả lời đúng.", "牛奶或者果汁都可以。", ["牛奶还是果汁都可以。", "牛奶或者果汁可以都。"]), mc("3", "如果明天下雨，___", "那么我们就在家上网。", ["又好看。", "而且很健康。"], "如果 đi với 那么."),
+      mc("3", "因为天气不好，___", "所以我们都没去。", ["又好看。", "就能有一个健康的身体。"]), mc("3", "Từ Bắc Kinh đi Thượng Hải, cách nào nhanh nhất?", "坐飞机", ["坐火车", "坐汽车"], "坐飞机2个小时。"), mc("3", "Muốn rẻ nhất thì nói thế nào?", "如果想便宜一点儿，那么就坐汽车吧。", ["如果想快一点儿，那么就坐汽车吧。", "如果想便宜一点儿，那么就坐飞机吧。"], "汽车350元。"), li("3", "方便", "方便", ["地方", "安全"]),
+      mc("4", "春节的时候，大家都要做什么？", "回家过年", ["去北京出差", "坐地铁上课"], "无论多么远，大家都要回家过年。"), tf("4", "Có người đi xe máy về nhà.", "Đúng", "还有人骑摩托车回家！"), or("4", "Xếp câu: Có người đi tàu hỏa về nhà.", ["有人", "坐火车", "回家。"]), mc("4", "Chỉ cần được về nhà ăn Tết, mọi người thấy thế nào?", "很幸福", ["很累", "很担心"], "大家就觉得很幸福。"), li("4", "春节", "春节", ["回家", "过年"]),
+      mc("5", "我___会迟到。", "担心", ["不想", "特别"]), mc("5", "东西___多，而且便宜。", "不但", ["如果", "只要"]), mc("5", "上午很好，下午___会下雨。", "可能", ["担心", "方便"]), or("5", "Xếp câu: Bây giờ có lẽ cô ấy ở nhà.", ["她", "现在", "可能", "在家。"]), tf("5", "“茶或者果汁都行” nghĩa là trà hay nước quả đều được.", "Đúng"), tn("5", "或者", "huòzhě", ["huózhě", "huòzhé"]),
+    ],
+    extraSay: [
+      ...SAY.flatMap((s) => [s.q, ...s.items.flatMap((x, i) => s.items.slice(i + 1).map((y) => `${x[0]}或者${y[0]}都可以。`))]),
+      ...TRIP.map(([z, , h, y]) => `坐${z}要${h}个小时，${y}元。`), ...WHY.map(([z, , i]) => `如果${z}，那么就坐${TRIP[i][0]}吧。`), "从北京到上海，坐飞机或者坐火车都可以。",
+      "你最近还锻炼身体吗？", "当然了，我每个周末都和朋友一起打篮球或者踢足球。", "你为什么不坐公共汽车去？", "我担心会迟到。", "你们准备什么时候离开北京？", "如果没其他事儿，我们明天下午就回去。", "这家超市怎么样？", "东西不但多，而且便宜。", "明天天气怎么样？", "上午很好，下午可能会下雨。",
+      "米饭或者面条儿都可以。", "面条儿或者米饭都可以。", "她现在可能在家。", "坐火车既方便又安全。", "坐火车既安全又方便。", "这种蛋糕不但好吃，而且健康。", "这种蛋糕不但健康，而且好吃。", "如果想有好成绩，那么认真复习吧。",
+    ],
+  };
+})();

@@ -1,0 +1,400 @@
+{
+ "unit": "yct5-lesson2-rabbits",
+ "title": "YCT 5, Bài 2: 兔子更可爱。",
+ "paper": "#f3e3d3",
+ "ink": "#5a1622",
+ "style": "Bright children's picture-book illustration of a school stage show and friendly animals, soft gouache textures, rounded simple shapes and clean friendly outlines, warm and playful, original character design. Palette led by velvet red #a8323e and #5a1622, spotlight gold #f2b632, leaf green #3f8f5a and cream #fbf1e6, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh. Diệp công và con rồng của truyện: làm face-yegong và face-long trước, rồi dùng làm ảnh tham chiếu cho story-1 đến story-6.",
+  "g-egg, w-chongzi, g-sleep, w-hudie là bốn bước con bướm lớn lên trong trò chơi phần 2: cùng một cành cây xanh, cùng ánh sáng từ bên trái.",
+  "dog-a đến dog-d là bốn chú chó của bài nghe trang 14: cùng nền kem, cùng cỡ. Chú chó C (点点) phải thật rõ: vàng, béo tròn, chân ngắn, đuôi ngắn, tai dài; các chú khác phải khác hẳn.",
+  "Trang 15 của sách là ảnh thật ba cầu thủ bóng rổ: trang này không vẽ họ, chỉ dùng tên và cột chiều cao.",
+  "test-1 đến test-6 là sáu tranh của bài nghe trang 17."
+ ],
+ "cast": {
+  "YEGONG": "Lord Ye, a Chinese nobleman from long ago (about 40, small neat black beard, hair in a top knot under a small black hat, bright red silk robe with wide sleeves)",
+  "LONG": "the dragon, a long green Chinese dragon with a friendly face, golden eyes, soft whiskers, small antlers and a cream belly, more cute than fierce"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Tinh Tinh mặc đồ voi, Nguyệt Nguyệt mặc đồ thỏ cúi chào trên sân khấu trường",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A school stage on show day: red velvet curtains drawn open, warm spotlights from above. In the centre {XINGXING} wears a grey elephant costume with a hood and a long soft trunk, and {YUEYUE} wears a white bunny costume with long ears and a round fluffy tail; they bow together, smiling. At the side a costume rail holds butterfly wings and a green caterpillar suit. The backs of a few children's heads in the audience at the very bottom. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Trên sân khấu: Tinh Tinh đồ voi và Nguyệt Nguyệt đồ thỏ cãi nhau vui vẻ, bạn gấu trúc và cá sấu phía sau",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "On a school stage with red curtains and a painted green landscape backdrop, {XINGXING} in a grey elephant costume lifts the soft trunk proudly, and {YUEYUE} in a white bunny costume puts her hands on her hips and grins; they playfully argue. Behind them a child in a panda costume and a child crawling in a green crocodile costume rehearse. The bottom quarter is only wooden stage floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt đứng cạnh bụi cây kể về con sâu và con bướm, cô giáo mỉm cười",
+   "use": "Mở đầu và bài nói phần 2",
+   "p": "In a sunny school garden, {YUEYUE} stands beside a leafy bush and gives a little talk to the class, pointing at a green caterpillar on a leaf and a colourful butterfly on a yellow flower; {YCTTEACHER} stands beside her and smiles. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh và Nguyệt Nguyệt ghép thẻ xếp vòng tròn trên thảm, chú chó vàng nhỏ ngồi ở góc",
+   "use": "Mở đầu phần 3",
+   "p": "On a classroom carpet, sixteen blank cards of different shapes lie in a big ring; {XINGXING} and {YUEYUE} kneel beside it, each holding up a blank card, matching pairs. In the corner a small plump golden-yellow puppy with short legs and long floppy ears sits and wags its short tail. The bottom quarter is only carpet."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn đo chiều cao trên thước dán tường, trên bàn có quyển truyện vẽ con rồng",
+   "use": "Mở đầu phần 4 và ngữ pháp so sánh",
+   "p": "In a classroom, {XINGXING} stands on tiptoe against a colourful height chart on the wall (stripes only, no numbers) while {YUEYUE} marks the top of the head with a sticker; a basketball lies on the floor; on a small table an open picture book shows a friendly green Chinese dragon. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt mặc đồ thỏ ngồi sau cánh gà làm bài",
+   "use": "Mở đầu phần 5",
+   "p": "Backstage after the show: {YUEYUE} in her white bunny costume with the hood down sits on a wooden box and works on a blank worksheet with a pencil; costumes hang on a rail behind her and a spotlight glows through the curtain. The bottom quarter is only floorboards."
+  },
+  {
+   "n": "face-yegong",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Diệp công",
+   "use": "Gương mặt nhân vật trong truyện",
+   "p": "Head-and-shoulders portrait of {YEGONG}, cheerful and a little proud, looking at the viewer, plain soft cream background."
+  },
+  {
+   "n": "face-long",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Rồng",
+   "use": "Gương mặt nhân vật trong truyện",
+   "p": "Head-and-shoulders portrait of {LONG}, curious and kind, looking at the viewer, plain soft pale-blue background."
+  },
+  {
+   "n": "w-daxiang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú voi xám vòi dài",
+   "use": "Thẻ từ mới, ngữ pháp, giá bộ đồ",
+   "p": "A friendly grey elephant standing in tall grass, its long trunk curled up happily, big ears, centred."
+  },
+  {
+   "n": "w-tuzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú thỏ trắng",
+   "use": "Thẻ từ mới, giá bộ đồ",
+   "p": "A fluffy white rabbit sitting on green grass with long upright ears and a round short tail, centred."
+  },
+  {
+   "n": "w-hudie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con bướm sặc sỡ đậu trên bông hoa",
+   "use": "Thẻ từ mới, giá bộ đồ, bước 4 bướm lớn lên",
+   "p": "A colourful orange-and-black butterfly with open wings resting on a yellow flower at the tip of a leafy green branch, soft light from the left."
+  },
+  {
+   "n": "w-chongzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con sâu xanh bò trên lá",
+   "use": "Thẻ từ mới, giá bộ đồ, bước 2 bướm lớn lên",
+   "p": "A plump green caterpillar with tiny legs crawling along a leaf of a leafy green branch, nibbling the edge, soft light from the left."
+  },
+  {
+   "n": "w-weiba",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú mèo trắng đang đi, đuôi dài cong lên",
+   "use": "Thẻ từ mới",
+   "p": "A white cat walking to the right, its long tail curving high in the air; the tail is clearly the focus of the picture."
+  },
+  {
+   "n": "w-ai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bé gái thấp đứng cạnh chú cao",
+   "use": "Thẻ từ mới",
+   "p": "A small girl with a basket stands next to a tall man in an apron; she only reaches his waist and looks up at him; both smile."
+  },
+  {
+   "n": "w-pang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú gấu trúc tròn trịa ngồi xoa bụng",
+   "use": "Thẻ từ mới",
+   "p": "A very round, chubby cartoon panda sits on the ground patting its full round tummy, a bowl of bamboo beside it, content and happy."
+  },
+  {
+   "n": "w-duan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cây bút chì dài và một cây bút chì ngắn",
+   "use": "Thẻ từ mới",
+   "p": "Two yellow pencils lying side by side on a plain background: one long, one very short, both pointing the same way."
+  },
+  {
+   "n": "w-geng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát ít anh đào và bát nhiều anh đào hơn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two bowls side by side: the left bowl has three red cherries, the right bowl is overflowing with many more cherries."
+  },
+  {
+   "n": "w-taoyan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nguyệt Nguyệt nhăn mặt vì con bọ trên vở",
+   "use": "Thẻ từ mới",
+   "p": "{YUEYUE} at a desk leans back and wrinkles her nose at a small black beetle crawling across her open notebook, clearly disliking it, a little funny."
+  },
+  {
+   "n": "w-gaosu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nguyệt Nguyệt nói nhỏ với cô giáo",
+   "use": "Thẻ từ mới",
+   "p": "{YUEYUE} stands on tiptoe and tells {YCTTEACHER} something, one hand beside her mouth; the teacher bends down to listen and smiles."
+  },
+  {
+   "n": "w-jianglai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tinh Tinh mơ về mình khi lớn lên",
+   "use": "Thẻ từ mới",
+   "p": "{XINGXING} looks up dreamily, chin resting on both hands; a big thought bubble above shows a grown-up, taller version of the same character in a pilot's uniform beside a small plane."
+  },
+  {
+   "n": "g-egg",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Những quả trứng bướm nhỏ xíu trên lá",
+   "use": "Bước 1 bướm lớn lên",
+   "p": "Close-up of a few tiny round pale-yellow butterfly eggs on a green leaf of a leafy green branch, dewdrops nearby, soft light from the left."
+  },
+  {
+   "n": "g-sleep",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái kén treo dưới cành cây",
+   "use": "Bước 3 bướm lớn lên",
+   "p": "A brown chrysalis hanging quietly under a twig of a leafy green branch, a calm sleeping feeling, soft light from the left."
+  },
+  {
+   "n": "dog-a",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chó A: chó vàng thân dài, đuôi dài mảnh",
+   "use": "Trò đoán chú chó, tranh A",
+   "p": "Side view facing right: a slim yellow dog with a long body, short legs and a long thin tail held out straight; not fat. Plain cream background."
+  },
+  {
+   "n": "dog-b",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chó B: chó to lông nâu đen, đuôi dài xù",
+   "use": "Trò đoán chú chó, tranh B",
+   "p": "A big brown-and-black dog like a shepherd dog sitting up tall, ears pointed up, tongue out, long bushy tail on the ground. Plain cream background."
+  },
+  {
+   "n": "dog-c",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chó C (点点): chó con vàng béo tròn, chân ngắn, đuôi ngắn, tai dài",
+   "use": "Trò đoán chú chó, tranh C",
+   "p": "A small plump golden-yellow puppy with fluffy fur, short legs, a very short stubby tail, long floppy ears, big round shiny eyes and a tiny nose, standing and smiling, a red collar. Plain cream background."
+  },
+  {
+   "n": "dog-d",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chó D: chó to lông đen xù",
+   "use": "Trò đoán chú chó, tranh D",
+   "p": "A big fluffy black dog like a chow chow with a thick mane, small ears and a calm face, standing. Plain cream background."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Diệp công ngồi ngắm bức tranh rồng",
+   "use": "Truyện, hình 1",
+   "p": "Long ago in China, {YEGONG} sits on a floor mat in his elegant room and happily unrolls a scroll painting of a dragon; another dragon painting hangs on the wall behind him."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Trên bàn, ghế, giường, cột nhà đều có hình rồng",
+   "use": "Truyện, hình 2",
+   "p": "Inside {YEGONG}'s house: a low table, a chair and a bed are all carved and painted with dragons, a wooden pillar is wrapped with a carved dragon, and a dragon screen stands in the corner; nobody in the room."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Diệp công khoe với hai người bạn",
+   "use": "Truyện, hình 3",
+   "p": "{YEGONG} sits on a mat and talks proudly to two friends in green and blue robes, waving his arms; a teapot and cups on a tray between them, a dragon painting on the wall."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Con rồng trên mây nhìn xuống mái nhà",
+   "use": "Truyện, hình 4",
+   "p": "Above the clouds, {LONG} curls its long body and looks down with curiosity at the grey tiled roofs of a little old Chinese town far below."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rồng ló đầu vào cửa sổ, Diệp công giật mình sợ hãi",
+   "use": "Truyện, hình 5",
+   "p": "At night, {LONG} pokes its big head in through the window with a friendly smile, mist swirling; {YEGONG} sits on the floor by his bed, hands on his cheeks, mouth open in fright. Funny, not scary."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Rồng giận bay đi, Diệp công ôm đầu trốn",
+   "use": "Truyện, hình 6",
+   "p": "{LONG} flies off out of the window in a huff with a cross face, its tail swishing away; {YEGONG} crouches on the floor covering his head with his hands. Funny, not scary."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai thì thầm vào tai bạn gái",
+   "use": "Bài kiểm tra, câu 1",
+   "p": "A boy in a blue T-shirt cups his hand and whispers into the ear of a girl with pigtails; she listens with wide eyes."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú thỏ nâu nhỏ",
+   "use": "Bài kiểm tra, câu 2",
+   "p": "A small light-brown rabbit with long ears sitting on a white surface, seen from the side."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đội mũ len cầm tuyết trên tay",
+   "use": "Bài kiểm tra, câu 3",
+   "p": "A smiling girl in a pink knitted hat, a scarf and a warm coat holds a handful of fresh snow in both hands, snowflakes falling."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé tóc rất ngắn đang cười",
+   "use": "Bài kiểm tra, câu 4",
+   "p": "A happy little boy with very short black hair, a white shirt and dark braces, laughing, head and shoulders."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con bướm xanh đậu trên bàn tay",
+   "use": "Bài kiểm tra, câu 5",
+   "p": "A blue-and-black butterfly resting on an open hand, wings spread, plain light background."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ mặc áo blouse trắng",
+   "use": "Bài kiểm tra, câu 6",
+   "p": "A friendly young doctor in a white coat with a stethoscope around his neck, standing straight and smiling."
+  }
+ ]
+}

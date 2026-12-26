@@ -1,0 +1,449 @@
+{
+ "unit": "yct5-lesson5-so-young",
+ "title": "YCT 5, Bài 5: 他们多么年轻啊！",
+ "paper": "#f7efe4",
+ "ink": "#5a2a35",
+ "style": "Warm children's picture-book illustration in the mood of a family photo album, soft gouache textures, rounded simple shapes and clean friendly outlines, gentle and happy, original character design. Palette led by album rose #b5485d and deep plum #5a2a35, cream paper #f7efe4, warm gold #e8b04b and teal #3f8f8a, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/): bố, mẹ, Minh Minh, Nguyệt Nguyệt, Tinh Tinh, rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Bài này có thêm cô Bạch và họ hàng của Minh Minh: làm face-bai, f-yeye, f-nainai, f-waigong, f-waipo, f-bobo, f-gugu, f-jiujiu, w-shushu và w-ayi trước, rồi dùng làm ảnh tham chiếu cho hero, scene-1, album-then, album-now, w-sunzi và song-chant.",
+  "album-then là ảnh cũ: trang web tự làm ảnh này ngả màu nâu xám, nên cứ tạo ảnh màu bình thường. Ông bà trong ảnh cũ là ông bà nội lúc còn trẻ (cùng gương mặt).",
+  "f-… và w-shushu, w-ayi là chân dung trong khung tròn trên cây gia đình: mặt ở giữa ảnh, nền trơn.",
+  "match-1 đến match-6 là sáu tranh của bài nối trong sách trang 38; test-1 đến test-6 là sáu tranh của bài nghe trong sách trang 41."
+ ],
+ "cast": {
+  "BAI": "Aunt Bai (a Chinese woman about 40, short wavy black hair, warm smile, red jacket over a yellow top, small lilac shopping bag)",
+  "BAISISTER": "Aunt Bai's younger sister (a Chinese woman about 22, long straight black hair, red-and-white striped long-sleeved top, dark brown skirt)",
+  "YEYE": "Grandpa (father's father, a Chinese man about 68, short grey hair, kind round face, thin glasses, brown knitted vest over a white shirt)",
+  "NAINAI": "Grandma (father's mother, a Chinese woman about 66, short curly grey hair, rosy cheeks, cream cardigan with a small red heart brooch)",
+  "WAIGONG": "Grandpa on the mother's side (a Chinese man about 70, almost bald with white hair at the sides, white moustache, white shirt, grey cardigan)",
+  "WAIPO": "Grandma on the mother's side (a Chinese woman about 68, grey hair in a neat bun, gentle smile, rose-red blouse)",
+  "BOBO": "Uncle Bobo, the father's elder brother (a Chinese man about 45, short black hair going grey at the temples, square face, green sweater vest over a shirt)",
+  "SHUSHU": "Uncle Shushu, the father's younger brother (a Chinese man about 30, short spiky black hair, rectangular glasses, teal T-shirt)",
+  "GUGU": "Aunt Gugu, the father's younger sister (a Chinese woman about 32, long wavy black hair, pink dress, holding a small bunch of flowers)",
+  "JIUJIU": "Uncle Jiujiu, the mother's younger brother (a Chinese man about 30, short neat black hair, round face, blue polo shirt)",
+  "AYI": "Aunt Ayi, the mother's younger sister (a Chinese woman about 26, long straight black hair, grey cardigan, small silver earrings)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Phòng khách nhà Minh Minh, trên tường treo hai khung ảnh gia đình, cả nhà đứng ngắm",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A cosy living room with a cream wall: two wooden picture frames hang side by side, the left one an old faded sepia family photo, the right one a bright colour family photo (both photos show only small blurry figures). {YCTMING} points up at the old photo and laughs; {YEYE} and {NAINAI} stand beside him smiling proudly; {YCTBABA} looks on from the sofa. A rose-red rug and a potted plant. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bố và Minh Minh gặp cô Bạch và em gái cô trước một bồn cây ngoài phố",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "On a sunny pavement in front of low apartment buildings and a long planter box of green bushes, {YCTBABA} and {YCTMING} stand on the right; facing them on the left are {BAI} and {BAISISTER}. {BAI} smiles and gestures towards {YCTMING}; {YCTMING} scratches his head shyly. The bottom quarter is only pavement and planter."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh đứng cạnh bức tường có hai khung ảnh, chỉ vào ảnh cũ",
+   "use": "Mở đầu và bài nói phần 2",
+   "p": "{YCTMING} stands next to a pale brick-patterned wall with two framed photos hung one above the other: the upper one an old black-and-white family photo, the lower one a colour photo of a big family (figures small and simple). He points to the upper photo and talks to the viewer. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh ngồi bàn, trước mặt sáu bức tranh nhỏ",
+   "use": "Mở đầu và bài nối phần 3",
+   "p": "{YUEYUE} and {XINGXING} sit at a classroom table looking at six small blank picture cards laid out in two rows, pencils in hand, smiling and pointing. The bottom quarter is only table."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai cây lớn cạnh nhau, trên cành treo những khung tròn để trống: cây gia đình bên nội và bên ngoại",
+   "use": "Mở đầu và bài vè phần 4",
+   "p": "Two big friendly green trees stand side by side in a sunny meadow, their branches touching; from the branches hang round empty wooden frames like little lockets, plain and blank inside, on ribbons. {YCTMING} sits on the grass between the trees looking up. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt làm bài bên cạnh một cuốn album ảnh mở",
+   "use": "Mở đầu và bài kiểm tra phần 5",
+   "p": "{YUEYUE} works on a blank worksheet at a desk; beside her lies an open photo album with blank photo corners, and a small camera. The bottom quarter is only desk."
+  },
+  {
+   "n": "face-bai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô Bạch",
+   "use": "Gương mặt nhân vật trong bài khóa",
+   "p": "Head-and-shoulders portrait of {BAI}, friendly and chatty, looking at the viewer, plain soft cream background."
+  },
+  {
+   "n": "album-then",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Ảnh cũ hai mươi năm trước: ông bà còn trẻ, hai cậu bé (bố và chú)",
+   "use": "Khung ảnh bên trái trên tường (trang mở đầu, phần 2)",
+   "p": "An old family photo taken twenty years ago, shown as the picture itself without a frame: {YEYE} and {NAINAI} as a young couple about 40 (same faces, black hair, simple old-fashioned clothes), with two boys in front of them: an older boy about 10 who will grow up to be {YCTBABA} (round face) and a younger boy about 7, smiling widely. Studio background. Soft faded colours."
+  },
+  {
+   "n": "album-now",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Ảnh năm ngoái: ông bà, bố mẹ, chú và Minh Minh",
+   "use": "Khung ảnh bên phải trên tường (trang mở đầu, phần 2), trò chơi kể ảnh gia đình",
+   "p": "A bright colour family photo taken last year, shown as the picture itself without a frame: {YEYE} and {NAINAI} sit in front; behind them stand {YCTBABA}, {YCTMAMA} and {SHUSHU}; {YCTMING} stands between the grandparents with a big proud grin. A garden behind them. Everybody smiles at the camera."
+  },
+  {
+   "n": "w-erzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố khoác vai con trai",
+   "use": "Thẻ từ 儿子",
+   "p": "{YCTBABA} puts his arm round the shoulders of {YCTMING}, both smiling at the viewer; plain soft background."
+  },
+  {
+   "n": "w-ayi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chân dung một cô trẻ, tóc dài, cười hiền (dì)",
+   "use": "Thẻ từ 阿姨, cây gia đình (dì)",
+   "p": "Head-and-shoulders portrait of {AYI}, smiling kindly, on a plain soft background, centred."
+  },
+  {
+   "n": "w-shuai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chàng trai đẹp trai mặc vest, giơ ngón cái",
+   "use": "Thẻ từ 帅",
+   "p": "A handsome young man about 18 in a neat navy blazer with a stylish haircut, smiling confidently and giving a thumbs-up, plain soft background."
+  },
+  {
+   "n": "w-nver",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ ôm con gái nhỏ",
+   "use": "Thẻ từ 女儿",
+   "p": "{YCTMAMA} hugs her little daughter (a Chinese girl about 6 with two short pigtails, yellow dress), both cheek to cheek and smiling, plain soft background."
+  },
+  {
+   "n": "w-nianqing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái trẻ năng động đứng cạnh một bà cụ đang cười",
+   "use": "Thẻ từ 年轻",
+   "p": "A lively young woman about 20 in sporty clothes jumps happily beside a smiling old lady with white hair, to show young and old, plain soft background."
+  },
+  {
+   "n": "w-zhaoxiang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một bạn nhỏ cầm máy ảnh chụp ảnh",
+   "use": "Thẻ từ 照相",
+   "p": "A child holds a big camera up to one eye and takes a photo, a little flash of light from the camera, plain soft background."
+  },
+  {
+   "n": "w-zhang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một tấm ảnh và một tờ giấy đặt trên bàn",
+   "use": "Thẻ từ 张",
+   "p": "One single photo print and one single sheet of blank paper lying flat side by side on a wooden table, seen from above, simple and clear."
+  },
+  {
+   "n": "w-zhaopian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy tấm ảnh trải trên bàn, có cả ảnh hồi nhỏ",
+   "use": "Thẻ từ 照片, cấu trúc ảnh chụp lúc nào",
+   "p": "Several printed photos spread on a table, seen from above: baby photos and family photos with small simple figures, some with white borders."
+  },
+  {
+   "n": "w-duome",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chú mèo con đáng yêu khiến mọi người reo lên",
+   "use": "Thẻ từ 多么, cấu trúc 多么……啊",
+   "p": "Three children crowd round a tiny fluffy kitten and clasp their hands in delight, eyes shining, plain soft background."
+  },
+  {
+   "n": "w-haizi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy đứa trẻ dễ thương đứng cười",
+   "use": "Thẻ từ 孩子",
+   "p": "Three cute small children of different heights stand in a row holding hands and laughing, plain soft background."
+  },
+  {
+   "n": "w-shushu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chân dung chú (em trai của bố), trẻ, đeo kính",
+   "use": "Thẻ từ 叔叔, cây gia đình (chú)",
+   "p": "Head-and-shoulders portrait of {SHUSHU}, friendly grin, on a plain soft background, centred."
+  },
+  {
+   "n": "w-sunzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ông nội bế hai cháu trai",
+   "use": "Thẻ từ 孙子",
+   "p": "{YEYE} sits on a bench with two little grandsons, one on each knee, all three laughing, plain soft background."
+  },
+  {
+   "n": "match-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cánh đồng xanh, mặt trời chiếu, trời đẹp",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 1",
+   "p": "A green countryside under a bright sun in a clear blue sky, little hills and bushes, a perfect fine day."
+  },
+  {
+   "n": "match-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chú mèo con màu vàng ngồi ngoan",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 2",
+   "p": "A slim golden-yellow cat sitting upright with its long tail curled, cute and friendly, plain background."
+  },
+  {
+   "n": "match-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ăn sủi cảo ngon lành",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 3",
+   "p": "A boy sits at a table and eats dumplings with chopsticks from a plate, very happy, cheeks full."
+  },
+  {
+   "n": "match-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ướm chiếc váy trắng trước gương",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 4",
+   "p": "A girl holds a pretty white dress up in front of herself before a tall standing mirror, delighted."
+  },
+  {
+   "n": "match-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn chạy nhảy vui vẻ trên bãi cỏ",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 5",
+   "p": "Three children run and play happily on a green lawn by some bushes, laughing."
+  },
+  {
+   "n": "match-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai cao lớn cầm quả bóng rổ",
+   "use": "Bài nối 多么……啊 (sách trang 38), câu 6",
+   "p": "A tall teenage boy in a yellow vest and black shorts holds a basketball and smiles, handsome and sporty."
+  },
+  {
+   "n": "song-chant",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai cây gia đình: bên trái nhà bố, bên phải nhà mẹ, mỗi người trong một khung tròn",
+   "use": "Bài vè 家庭歌",
+   "p": "Two leafy trees side by side. Hanging from the left tree in round frames: {YEYE} and {NAINAI} together at the top, below them {BOBO}, {SHUSHU}, {GUGU} and {YCTBABA}. Hanging from the right tree: {WAIGONG} and {WAIPO} together at the top, below them {JIUJIU}, {AYI} and {YCTMAMA}. Cheerful and tidy, every face clear."
+  },
+  {
+   "n": "f-yeye",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung ông nội",
+   "use": "Cây gia đình",
+   "p": "Head-and-shoulders portrait of {YEYE}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-nainai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bà nội",
+   "use": "Cây gia đình",
+   "p": "Head-and-shoulders portrait of {NAINAI}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-waigong",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung ông ngoại",
+   "use": "Cây gia đình, thẻ từ 外公",
+   "p": "Head-and-shoulders portrait of {WAIGONG}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-waipo",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bà ngoại",
+   "use": "Cây gia đình, thẻ từ 外婆",
+   "p": "Head-and-shoulders portrait of {WAIPO}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-bobo",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung bác (anh trai của bố)",
+   "use": "Cây gia đình, thẻ từ 伯伯",
+   "p": "Head-and-shoulders portrait of {BOBO}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-gugu",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung cô (em gái của bố)",
+   "use": "Cây gia đình, thẻ từ 姑姑",
+   "p": "Head-and-shoulders portrait of {GUGU}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "f-jiujiu",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Chân dung cậu (em trai của mẹ)",
+   "use": "Cây gia đình, thẻ từ 舅舅",
+   "p": "Head-and-shoulders portrait of {JIUJIU}, smiling warmly at the viewer, plain soft cream background, centred."
+  },
+  {
+   "n": "game-play",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Một bạn đứng trên bục nói 爸爸的爸爸, các bạn ngồi bàn giơ tay đáp",
+   "use": "Trò chơi đố người thân",
+   "p": "A bright classroom: a boy in a yellow vest stands at the front by a small wooden lectern and opens his arms to ask a riddle; three children at their desks put their hands up eagerly to answer, one already calling out. Speech bubbles stay empty."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú đưa thư đội mũ trắng đưa một tờ giấy",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 1",
+   "p": "A smiling delivery man in a light grey uniform and white cap holds out a sheet of paper with one hand."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ gọi cậu bé đang ngủ trên giường dậy",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 2",
+   "p": "A mother gently wakes her sleepy son, who lies in bed hugging a soft toy puppy."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái cầm máy ảnh chụp chú chó",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 3",
+   "p": "A little girl in a pink T-shirt sits on the floor and takes a photo with a small camera; a corgi dog sits beside her."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bà cụ tóc bạc ngắm tấm ảnh hồi còn trẻ",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 4",
+   "p": "An old lady with white hair, seen from behind her shoulder, holds a framed photo of herself as a smiling young woman."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cô gái khum tay gọi to",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 5",
+   "p": "Two young women in pink and yellow T-shirts cup their hands round their mouths and call out loudly, happy."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú thỏ con nằm trong giỏ mây",
+   "use": "Bài kiểm tra phần nghe (sách trang 41), tranh 6",
+   "p": "A small light-brown bunny sits in a woven wicker basket."
+  }
+ ]
+}
