@@ -2,11 +2,11 @@
 import fs from "node:fs"; import path from "node:path"; import vm from "node:vm";
 export function load(dir) {
   const w = { addEventListener() {} }; w.window = w; const ctx = vm.createContext(Object.assign(w, { console, setTimeout }));
-  for (const f of ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/pca-kit.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
+  for (const f of ["assets/js/unit.js", "assets/js/audio.js", "assets/audio/pack.js", "assets/js/strokes.js", "../_kit/pca-kit.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
   if (w.PCA_UNIT?.meta.kit === "yct") for (const f of ["../_kit/yct-kit.js", "assets/js/play.js"]) { const p = path.join(dir, f); if (fs.existsSync(p)) vm.runInContext(fs.readFileSync(p, "utf8"), ctx, { filename: f }); }
   let show = null; w.PcaPresent = { start: (o) => { show = o; } }; const pr = path.join(dir, "assets/js/present.js"); if (fs.existsSync(pr)) vm.runInContext(fs.readFileSync(pr, "utf8"), ctx, { filename: pr });
   if (w.PCA_UNIT) w.PCA_UNIT.show = show;
-  return { U: w.PCA_UNIT, K: w.PcaKit, AUDIO: w.PCA_AUDIO || {}, STROKES: w.PCA_STROKES || {} };
+  return { U: w.PCA_UNIT, K: w.PcaKit, AUDIO: w.PCA_AUDIO || {}, PACK: w.PCA_PACK || {}, STROKES: w.PCA_STROKES || {} };
 }
 /* the children's kit: songs, stories, sheets (book test, matching), picture cards, class games, sentence makers */
 export const combos = (rows) => rows.reduce((A, r) => A.flatMap((a) => r.opts.map((o) => [...a, o[0]])), [[]]);

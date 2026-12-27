@@ -2,7 +2,7 @@
    The PEA / Cali kits read letters, spaces and English voices; this one is made for Chinese:
      pinyin   every Chinese string gets its pinyin from the unit's lexicon, coloured by tone
      tones    the pitch of any pinyin (with tone changes) as an SVG line
-     sound    recorded Mandarin (assets/js/audio.js), the browser's Chinese voice when a clip is missing
+     sound    recorded Mandarin (assets/js/audio.js names each clip, assets/audio/pack.js holds them), the browser's Chinese voice when a clip is missing
      strokes  stroke order and writing practice (hanzi-writer, data in assets/js/strokes.js)
      store    saved progress; questions, prepare, judge
    Load order: unit.js, audio.js, strokes.js, ../_kit/hanzi-writer.min.js, ../_kit/pca-kit.js, then the design. */
@@ -100,6 +100,12 @@ window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = name
   const player = typeof Audio === "function" ? new Audio() : null;
   function quiet() { run++; if (player) { player.onended = player.onerror = null; player.pause(); } if (window.speechSynthesis) window.speechSynthesis.cancel(); mark(null); }
   function mark(el) { if (now) now.classList.remove("is-saying"); now = el || null; if (now) now.classList.add("is-saying"); }
+  /* a lesson's recordings come in one file, assets/audio/pack.js; it is fetched once the page is up, and a tap before then waits for it */
+  let packing = null;
+  const pack = () => (window.PCA_PACK ? Promise.resolve() : (packing ||= new Promise((done) => {
+    const s = document.createElement("script"); s.src = "assets/audio/pack.js"; s.onload = done; s.onerror = () => { packing = null; s.remove(); done(); }; document.head.appendChild(s);
+  })));
+  if (typeof document === "object" && Object.keys(CLIPS).length) { if (document.readyState === "complete") pack(); else window.addEventListener("load", pack); }
   /* say(text | [[text, who], …], { slow, el, each, onEnd }) */
   function say(what, { who, slow, el, each, onEnd } = {}) {
     quiet(); const me = run;
@@ -110,11 +116,16 @@ window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = name
       if (++i >= list.length) { mark(null); if (onEnd) onEnd(); return; }
       const [t, w] = list[i], src = clip(t, w);
       if (each) each(i); else mark(el);
-      if (src && player) {
-        player.src = src; player.preservesPitch = true; player.playbackRate = slow ? 0.65 : 1; player.defaultPlaybackRate = player.playbackRate;
+      if (!src || !player) return speak(t, slow, next);
+      const play = () => {
+        if (me !== run) return;
+        const data = (window.PCA_PACK || {})[src]; if (!data) return speak(t, slow, next);
+        player.src = `data:audio/mpeg;base64,${data}`; player.preservesPitch = true; player.playbackRate = slow ? 0.65 : 1; player.defaultPlaybackRate = player.playbackRate;
         player.onended = () => setTimeout(next, list.length > 1 ? 260 : 0); player.onerror = () => speak(t, slow, next);
         const p = player.play(); if (p && p.catch) p.catch((e) => { if (e.name !== "AbortError" && me === run) { mark(null); if (onEnd) onEnd(); } });
-      } else speak(t, slow, next);
+      };
+      /* already there: play inside the tap itself, which phones ask for */
+      if (window.PCA_PACK) play(); else pack().then(play);
     };
     next();
   }
