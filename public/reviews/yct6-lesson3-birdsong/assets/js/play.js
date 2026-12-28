@@ -16,10 +16,10 @@
 
   /* Let's recognize: hear a time, touch the clock */
   PcaYct.widget("clocks", { zh: "认一认", vi: "Nghe giờ, chỉ đồng hồ", cls: "on-pale", note: "Một bạn nói giờ, bạn kia chỉ thật nhanh vào đồng hồ đúng. Chơi với máy: bấm “Bắt đầu”, nghe rồi chạm. Chưa bấm thì chạm vào đồng hồ để nghe giờ.",
-    mount(el, { K, x, rich, vi, shuffle, $ }) { const C = x.clocks; let left = [], q = -1, at = -1, miss = -1, ok = 0;
-      const draw = () => { el.innerHTML = `<div class="cx"><ol>${C.map(([h, m, z, v], i) => `<li><button type="button" data-c="${i}" class="${i === at ? "is-on" : i === miss ? "is-no" : ""}" aria-label="Đồng hồ ${i + 1}">${face(h, m)}<span>${i === at || i === miss ? rich(z) + vi(v) : ""}</span></button></li>`).join("")}</ol><div class="cx-b"><button type="button" class="btn btn-a" data-go>${q >= 0 ? "Nghe lại" : "Bắt đầu"}</button><p aria-live="polite">${q >= 0 ? `Câu ${C.length - left.length} trên ${C.length}${miss >= 0 ? ". Chưa đúng, nghe lại nhé." : ""}` : ok ? `Xong! Đúng ngay ${ok} trên ${C.length} lần.` : "Mẹo: 1刻 là 15 phút, 3刻 là 45 phút, 半 là rưỡi."}</p></div></div>`; };
+    mount(el, { K, x, rich, vi, shuffle, $ }) { const C = x.clocks; let left = [], q = -1, at = -1, miss = -1, ok = -1;
+      const draw = () => { el.innerHTML = `<div class="cx"><ol>${C.map(([h, m, z, v], i) => `<li><button type="button" data-c="${i}" class="${i === at ? "is-on" : i === miss ? "is-no" : ""}" aria-label="Đồng hồ ${i + 1}">${face(h, m)}<span>${i === at || i === miss ? rich(z) + vi(v) : ""}</span></button></li>`).join("")}</ol><div class="cx-b"><button type="button" class="btn btn-a" data-start>${q >= 0 ? "Nghe lại" : "Bắt đầu"}</button><p aria-live="polite">${q >= 0 ? `Câu ${C.length - left.length} trên ${C.length}${miss >= 0 ? ". Chưa đúng, nghe lại nhé." : ""}` : ok >= 0 ? `Xong! Đúng ngay ${ok} trên ${C.length} lần.` : "Mẹo: 1刻 là 15 phút, 3刻 là 45 phút, 半 là rưỡi."}</p></div></div>`; };
       const next = () => { q = left.pop() ?? -1; at = miss = -1; draw(); if (q >= 0) K.say(C[q][2]); };
-      el.addEventListener("click", (e) => { if (e.target.closest("[data-go]")) { if (q >= 0) return K.say(C[q][2]); left = shuffle(C.map((_, i) => i)); ok = 0; return next(); }
+      el.addEventListener("click", (e) => { if (e.target.closest("[data-start]")) { if (q >= 0) return K.say(C[q][2]); left = shuffle(C.map((_, i) => i)); ok = 0; return next(); }
         const b = e.target.closest("[data-c]"); if (!b) return; const i = +b.dataset.c; if (q < 0) { at = i; draw(); K.say(C[i][2]); } else if (i === q) { if (miss < 0) ok++; next(); } else { miss = i; draw(); K.say(C[q][2]); }
         const f = $(`[data-c="${i}"]`, el); if (f) f.focus({ preventScroll: true }); });
       draw(); } });
