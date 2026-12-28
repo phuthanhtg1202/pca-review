@@ -1,0 +1,436 @@
+{
+ "unit": "yct6-lesson11-swap",
+ "title": "YCT 6, Bài 11: 我用帽子换你的盘子。",
+ "paper": "#fdf0ea",
+ "ink": "#6b2a66",
+ "style": "Children's picture-book illustration of a school-yard swap market, soft gouache textures, rounded simple shapes and clean friendly outlines, bright afternoon light, original character design. Palette led by plum #6b2a66 and #3a1338, pale peach #fdf0ea, aqua #7dd3c8 and coral #e2562f, with natural skin tones. For children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Gương mặt Mary, Jack, David, mẹ, Nguyệt Nguyệt, Tinh Tinh và Minh Minh lấy ở trang prompt nhân vật chung (reviews/_cast/): đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Tám ảnh g- là đồ bày trên tấm khăn: mỗi ảnh một món, cùng góc nhìn, cùng một nền hồng đào nhạt.",
+  "story-1 đến story-4 là một truyện: người áo xanh và người áo nâu phải giống nhau ở cả bốn tranh.",
+  "t-1 đến t-5 là năm tranh phần nghe trong sách trang 91. Tranh 2 và 3 cố ý không khớp với bài nghe, nên giữ đúng nội dung prompt."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Chợ đổi đồ ở sân trường: Mary chìa cái mũ, Jack ngồi sau tấm khăn bày đĩa, đồ chơi, đồng hồ",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A cheerful swap market in a Chinese school yard: striped blankets on the ground with toys, plates, clocks and books. {YCTMARY} stands and holds out a yellow cap to {YCTJACK}, who sits behind a blanket and holds up a blue and white plate; {YCTDAVID} stands beside an old red bicycle behind them. Trees and paper bunting without writing above. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mary chìa mũ xin đổi lấy cái đĩa của Jack",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTMARY} holds out a slightly faded yellow cap with both hands and points at a blue and white plate; {YCTJACK} sits behind a striped blanket with a few plates, a toy and a clock on it and looks at the cap, thinking. School yard behind. The bottom quarter is only the plain blanket and the ground."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bố giữ yên xe, David tập xe đạp trong công viên",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In a sunny park, {YCTDAVID} at about six years old, wearing a helmet, rides a small red bicycle and looks nervous but brave; his blond father runs beside him and holds the saddle. The bottom quarter is only the path."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt, Tinh Tinh, Minh Minh đổi đồ với nhau trên tấm khăn",
+   "use": "Mở đầu phần 3",
+   "p": "{YUEYUE}, {XINGXING} and {YCTMING} sit around a striped blanket with a school bag, a football, a cup, a plate and an alarm clock and swap things, laughing. The bottom quarter is only the blanket."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mấy người đời xưa ngồi vẽ rắn trên đất, bình rượu ở giữa",
+   "use": "Mở đầu phần 4",
+   "p": "Ancient China: three men in simple robes kneel on the sandy ground of a courtyard and each draws a snake in the sand with a stick; a clay jug stands on a low stool between them. Friendly and funny. The bottom quarter is only sand."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tinh Tinh làm bài bên bàn, giỏ đồ đổi được ở cạnh",
+   "use": "Mở đầu phần 5",
+   "p": "{XINGXING} sits at a desk and writes in a notebook, a basket with a cap, a plate and a small toy beside the notebook, afternoon light from a window. The bottom quarter is only desk."
+  },
+  {
+   "n": "w-yuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy đồng xu và tờ tiền giấy trơn không chữ số",
+   "use": "Thẻ từ mới 元",
+   "p": "A few round gold and silver toy coins and two plain pink and green play banknotes without any writing, digits, faces or real design, beside a small purse. Plain soft background."
+  },
+  {
+   "n": "w-gui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai cái đĩa: một cái với chồng xu cao, một cái với một đồng xu",
+   "use": "Thẻ từ mới 贵, ngữ pháp",
+   "p": "Two blue and white plates side by side: next to the left plate a very tall stack of coins, next to the right plate one single coin. No writing. Plain soft background."
+  },
+  {
+   "n": "w-hua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ trả tiền, đồng hồ tròn trên tường",
+   "use": "Thẻ từ mới 花, ngữ pháp",
+   "p": "A child takes coins out of a small purse and puts them on a shop counter; a plain round clock without digits on the wall."
+  },
+  {
+   "n": "w-huan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bàn tay đổi mũ lấy đĩa, hai mũi tên cong",
+   "use": "Thẻ từ mới 换, ngữ pháp",
+   "p": "Two children's hands swap things: one hand gives a yellow cap, the other gives a blue and white plate, two simple curved arrows between them. Plain soft background."
+  },
+  {
+   "n": "w-jiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con gấu bông cũ có miếng vá cạnh con gấu mới",
+   "use": "Thẻ từ mới 旧",
+   "p": "An old worn teddy bear with a patch and a loose thread sits next to a brand new one of the same kind. Plain soft background."
+  },
+  {
+   "n": "w-shi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đội thử mũ trước gương",
+   "use": "Thẻ từ mới 试",
+   "p": "{YUEYUE} tries on a yellow cap in front of a mirror and turns her head to look."
+  },
+  {
+   "n": "w-heshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai mặc áo khoác vừa khít, giơ ngón cái",
+   "use": "Thẻ từ mới 合适",
+   "p": "{YCTMING} wears a blue jacket that fits him exactly, arms a little out, and gives a thumbs up. Plain soft background."
+  },
+  {
+   "n": "w-liang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chiếc xe đạp cũ màu đỏ",
+   "use": "Thẻ từ mới 辆, món quà sinh nhật",
+   "p": "One old red children's bicycle with a small bell and a few scratches, seen from the side. Plain soft background."
+  },
+  {
+   "n": "w-wei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chuẩn bị quà cho mẹ",
+   "use": "Thẻ từ mới 为",
+   "p": "{YUEYUE} ties a ribbon around a gift box at a table, a card with a plain heart beside it; through the open door {YCTMAMA} works in the kitchen and does not notice."
+  },
+  {
+   "n": "w-jinzhang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai hồi hộp trước khi lên sân khấu, trán có giọt mồ hôi",
+   "use": "Thẻ từ mới 紧张",
+   "p": "A boy about 10 in a white shirt stands at the side of a stage, hands pressed together, a drop of sweat on his forehead, looking nervous."
+  },
+  {
+   "n": "w-gan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đứng trên cầu nhảy bể bơi, tự tin",
+   "use": "Thẻ từ mới 敢, ngữ pháp",
+   "p": "A girl about 10 in a modest one-piece swimsuit and cap stands bravely on a low diving board at an indoor pool, hands on her hips, smiling; a coach watches from the side."
+  },
+  {
+   "n": "w-haipa",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ trùm chăn, sợ cái bóng của chiếc áo",
+   "use": "Thẻ từ mới 害怕",
+   "p": "A small boy in bed pulls the blanket up to his nose and looks with big eyes at the shadow of a coat on a hanger. Funny, not scary."
+  },
+  {
+   "n": "g-maozi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái mũ lưỡi trai vàng hơi bạc màu",
+   "use": "Thẻ từ mới 帽子, tấm khăn đổi đồ",
+   "p": "A yellow baseball cap, a little faded, without any logo. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-shubao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái cặp sách xanh",
+   "use": "Tấm khăn đổi đồ, món quà sinh nhật",
+   "p": "A bright blue school backpack with two pockets, no logo. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-zuqiu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả bóng đá",
+   "use": "Tấm khăn đổi đồ",
+   "p": "A black and white football. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-beizi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái cốc sứ có quai, mẻ một chút ở miệng",
+   "use": "Tấm khăn đổi đồ",
+   "p": "A green china mug with a handle and a tiny chip on the rim. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-panzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cái đĩa sứ hoa xanh",
+   "use": "Tấm khăn đổi đồ",
+   "p": "A round blue and white china plate with a flower pattern, standing upright. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-wanju",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con rô bốt đồ chơi",
+   "use": "Tấm khăn đổi đồ",
+   "p": "A small friendly toy robot in red and silver. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-naozhong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức hai chuông",
+   "use": "Tấm khăn đổi đồ",
+   "p": "A round red alarm clock with two bells on top, short marks instead of digits. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "g-dianhua",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Điện thoại bàn kiểu cũ",
+   "use": "Tấm khăn đổi đồ",
+   "p": "An old-style green desk telephone with a curly cord and blank buttons. One object in the centre, whole and easy to recognise, on a plain pale peach background."
+  },
+  {
+   "n": "m-dangao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bánh sinh nhật to nhiều tầng",
+   "use": "Món quà sinh nhật",
+   "p": "A big two-layer birthday cake with strawberries and lit candles, no writing or digits. Plain soft background."
+  },
+  {
+   "n": "p-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bầu trời đầy sao",
+   "use": "Nối 多漂亮啊",
+   "p": "A clear night sky full of shining stars above dark hills, beautiful."
+  },
+  {
+   "n": "p-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc mẹ và gấu trúc con",
+   "use": "Nối 多可爱啊",
+   "p": "A giant panda mother and her cub sit together in a zoo garden and eat bamboo, very cute."
+  },
+  {
+   "n": "p-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chạy rất nhanh trên đường chạy",
+   "use": "Nối 跑得多快啊",
+   "p": "A boy about 10 sprints very fast on a red running track, far ahead of two other runners."
+  },
+  {
+   "n": "p-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cầu thủ bóng rổ rất cao đứng cạnh hai bạn gái",
+   "use": "Nối 长得多高啊",
+   "p": "A very tall smiling basketball player holds a ball and stands between two small girls who look up at him and only reach his waist. No numbers on the shirt."
+  },
+  {
+   "n": "p-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai mẹ con gói sủi cảo",
+   "use": "Nối 包饺子",
+   "p": "A mother and her daughter make Chinese dumplings together at a table with flour, dough circles and a bowl of filling."
+  },
+  {
+   "n": "p-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đi xe đạp một mình",
+   "use": "Nối 骑自行车",
+   "p": "A boy about 8 with a helmet rides a bicycle on his own along a park path, happy."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy người ngồi quanh bình rượu, bắt đầu thi vẽ rắn",
+   "use": "Truyện 画蛇添足, tranh 1",
+   "p": "Ancient China: four men in simple robes of different colours sit in a circle in a courtyard around one clay jug and hold sticks, ready for a drawing contest on the sand."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người áo xanh vẽ xong con rắn đầu tiên, giơ que",
+   "use": "Truyện 画蛇添足, tranh 2",
+   "p": "Ancient China: the man in the blue robe proudly lifts his stick, a finished snake without feet drawn in the sand in front of him; the others are still drawing half snakes."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người áo xanh vẽ thêm bốn cái chân cho con rắn",
+   "use": "Truyện 画蛇添足, tranh 3",
+   "p": "Ancient China: the same man in the blue robe holds the clay jug in one hand and with the other adds four little feet to the snake he drew in the sand, looking smug; behind him the man in the brown robe finishes his snake."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người áo nâu cầm bình rượu, chỉ vào con rắn có chân",
+   "use": "Truyện 画蛇添足, tranh 4",
+   "p": "Ancient China: the man in the brown robe holds the clay jug and points at the snake with four feet in the sand; the man in the blue robe scratches his head, embarrassed; the others laugh."
+  },
+  {
+   "n": "t-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô thay bóng đèn trong phòng",
+   "use": "Bài nghe câu 1",
+   "p": "A woman stands on a low step stool in a room and changes the light bulb of a ceiling lamp."
+  },
+  {
+   "n": "t-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ôm một chồng hộp quà",
+   "use": "Bài nghe câu 2",
+   "p": "A smiling girl carries a tall stack of colourful gift boxes with ribbons in both arms. No newspapers."
+  },
+  {
+   "n": "t-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé lấy hai tay che mắt",
+   "use": "Bài nghe câu 3",
+   "p": "A small boy covers his eyes with both hands because he is afraid, shoulders up. No animals in the picture. Gentle, not scary."
+  },
+  {
+   "n": "t-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một đôi giày đỏ",
+   "use": "Bài nghe câu 4",
+   "p": "A pair of shiny red girls' shoes with a small bow, side by side. Plain soft background."
+  },
+  {
+   "n": "t-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái mặc đồ múa ba lê nấp sau rèm sân khấu",
+   "use": "Bài nghe câu 5",
+   "p": "A girl about 9 in a pink ballet dress with leggings peeks out nervously from behind a red stage curtain."
+  }
+ ]
+}

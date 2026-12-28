@@ -1,0 +1,4 @@
+/* the cover's text sits on a big lily leaf at the lower right; the pond games fill the class screen */
+.s-cover > img { height: 100%; } .cv { inset: auto 4vw 5vh auto; width: fit-content; max-width: 88vw; background: var(--main); color: #fff; border-radius: 14vh 14vh 3vh 14vh; padding: 4vh 6vw; gap: 3vw; border-bottom: 1.4vh solid var(--accent); } .cv h2 { font-family: var(--display); color: var(--accent); } .cv .vi, .cv rt { color: #fff; } .cv-zh { font-size: calc(9.4 * var(--u)); } .is-long .cv-zh { font-size: calc(7.6 * var(--u)); } .s-cover .tonefield { display: none; }
+.s-w-frogs, .s-w-sums { background: var(--main); color: #fff; } .s-w-frogs h2, .s-w-sums h2 { color: var(--accent); } .s-w-paws, .s-w-week, .s-w-hear3, .s-w-gaps, .s-w-compose { background: var(--pale); }
+.s-w .fg, .s-w .sm { text-align: left; } .s-w .fg { font-size: .9em; } .s-w .pw { font-size: .8em; } .s-w .pw li button { min-height: 6em; } .s-w .wk { font-size: .82em; }

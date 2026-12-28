@@ -1,0 +1,5 @@
+/* a wooden arrow sign across the picture */
+.s-cover > img { height: 100%; } .cv { inset: auto auto 6vh 0; display: grid; max-width: 78vw; background: #f0d9a8; color: var(--ink); border-radius: 0; padding: 2.4vh 9vw 2.6vh 4vw; clip-path: polygon(0 0, calc(100% - 6vw) 0, 100% 50%, calc(100% - 6vw) 100%, 0 100%); } .cv h2 { color: var(--main-d); } .is-long .cv-zh { font-size: calc(8.2 * var(--u)); } .cv .vi, .cv rt { color: inherit; } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } .s-w-compass, .s-w-pandas, .s-w-letter { background: var(--main); color: #fff; } .s-w .wy, .s-w .cm, .s-w .pd, .s-w .jb, .s-w .dc, .s-w .lt, .s-w .ls { text-align: left; } .s-w .wy { font-size: .8em; } .s-w .wy-map > span { aspect-ratio: 5/4; } .s-w .pd, .s-w .cm { font-size: .88em; } .s-w .jb { font-size: .72em; } .s-w .jb img { aspect-ratio: 16/9; } .s-w .lt { font-size: .82em; } .s-w .ls { font-size: .95em; } .s-w .cm-d { width: 20em; }
+.is-sheet .st-text .yt-line i, .is-sheet.is-abc .yt-line i { display: none; }
+.s-w-compass rt, .s-w-pandas rt, .s-w-compass .vi, .s-w-pandas .vi { color: #fff; }

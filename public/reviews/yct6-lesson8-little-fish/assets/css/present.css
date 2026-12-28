@@ -1,0 +1,6 @@
+/* the class screen: a waterline under the picture, the title swims in deep teal */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 0 0; padding: 2.4vh 4vw 3vh; background: var(--deep); color: #fff; border-radius: 50% 50% 0 0 / 5vh 5vh 0 0; } .cv :is(h2, .vi, rt) { color: #fff; } .cv h2 { color: #ffc58c; } .is-long .cv-zh { font-size: calc(8 * var(--u)); } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } :is(.s-w-order2, .s-w-listen5) { background: var(--main); color: #fff; }
+.s-w :is(.ca, .or, .la, .l5) { text-align: left; } .s-w .ca img { height: 54vh; aspect-ratio: auto; } .s-w .or { font-size: .85em; } .s-w .or-duo img { height: 32vh; aspect-ratio: auto; } .s-w .la { font-size: .78em; } .s-w .l5 { font-size: .92em; gap: .6em; } .s-w .l5-c { padding: .8em 1.2em; gap: .6em; } .s-w .la-say { min-height: 4em; }
+/* the book's long reading texts: use the width, and do not print the text twice after the answer */
+.is-sheet.is-abc.is-wide .ask { flex-wrap: nowrap; max-width: 88vw; justify-content: start; text-align: left; } .is-sheet.is-abc.is-wide .ask .yt-line { font-size: calc(4.6 * var(--u)); } .is-sheet.is-abc.is-wide .after .yt-line { display: none; }
