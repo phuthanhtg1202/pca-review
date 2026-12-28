@@ -1,0 +1,285 @@
+{
+ "unit": "yct6-lesson2-maths",
+ "title": "YCT 6, Bài 2: 他数学好极了。",
+ "paper": "#cfe6d2",
+ "ink": "#0a3440",
+ "style": "Cheerful children's picture-book illustration of a summer lily pond, soft watercolour with clean ink outlines, light and airy, rounded friendly shapes, original character design. Palette led by pond teal #0f6b66, leaf green, pale leaf #edf7ea, sun yellow #ffd24a and lotus pink #c2356b, with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu.",
+  "song-frogs phải có đúng ba con ếch, vì cả lớp đếm theo hình. w-jia và w-jian cũng phải đúng số táo.",
+  "Trong hình không viết số. Các con số trên trang đều là chữ thật, không nằm trong ảnh."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đầm sen: Nguyệt Nguyệt, Minh Minh và em trai ngồi trên lá sen đếm ếch",
+   "use": "Màn hình bắt đầu trình chiếu, trang ôn cả bài, slide kết",
+   "p": "A wide sunny lily pond with teal water, huge round lily pads and pink lotus flowers; {YUEYUE}, {YCTMING} and {YCTDIDI} sit cross-legged on big lily pads and count the green frogs on their fingers; three frogs jump and splash. Faces in the upper half, the right third is calm water."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hành lang trường: Nguyệt Nguyệt đố Minh Minh",
+   "use": "Mở đầu và bài đọc phần 1",
+   "p": "A bright school corridor with children's drawings on the wall: {YUEYUE}, holding coloured pencils, asks a riddle with a cheeky smile; {YCTMING}, a blue book under his arm, thinks and points a finger up. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Anh trai giảng bài cho em, em mơ đang đạp xe",
+   "use": "Mở đầu và bài đọc phần 2",
+   "p": "A table full of books: a kind older brother about 14 with short black hair and a light-blue shirt holds a red book and explains a maths problem to {YCTDIDI}, who writes with a pencil; in a dream cloud above, {YCTDIDI} rides a bicycle down a sunny hill and waves. The bottom quarter is only the table."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mèo in dấu chân mực tím, chuột con đứng nhìn",
+   "use": "Mở đầu phần 3",
+   "p": "A playful yellow-and-white striped cat walks over big sheets of white paper and leaves rows of purple paw prints; a small grey mouse in red dungarees looks up at the prints and counts on its fingers. The bottom quarter is plain white paper."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Năm bạn ngồi trên lá sen chơi đếm ếch",
+   "use": "Mở đầu phần 4",
+   "p": "Five children of different looks, {YUEYUE}, {YCTMING}, {YCTDAVID} and {YCTMARY} among them, sit on lily pads in a circle on a pond, clap and chant; one boy has a tiny frog on his head; a ladybird on a leaf in front. The bottom quarter is only water."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp giơ tay, cô giáo cười",
+   "use": "Mở đầu phần 5",
+   "p": "A classroom with a pond outside the window: {YCTTEACHER} at a clean green board smiles, {YCTDIDI} and {YCTMING} raise their hands proudly, a frog looks in from the window sill. The bottom quarter is only desks."
+  },
+  {
+   "n": "song-frogs",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ba con ếch nhảy tõm xuống nước",
+   "use": "Bài vè đếm ếch",
+   "p": "Exactly three bright green frogs with big eyes and wide smiles jump from lily pads into teal water with a splash, all four legs of each frog clearly visible."
+  },
+  {
+   "n": "w-rongyi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai làm bài rất dễ, cười thoải mái",
+   "use": "Thẻ từ mới",
+   "p": "A relaxed boy leans back at his desk and finishes an easy puzzle of three big pieces with one hand."
+  },
+  {
+   "n": "w-gangcai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái vừa chạy ra khỏi phòng, dấu chân còn trên sàn",
+   "use": "Thẻ từ mới",
+   "p": "A girl has just run out of a door, only her back foot and fresh wet footprints are still visible, a boy looks after her."
+  },
+  {
+   "n": "w-wan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Rất nhiều đồng xu: một vạn",
+   "use": "Thẻ từ mới",
+   "p": "A huge glittering mountain of gold coins, a tiny mouse stands in front with its mouth open."
+  },
+  {
+   "n": "w-jia",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba quả táo thêm hai quả táo",
+   "use": "Thẻ từ mới",
+   "p": "Three red apples on a table and a child's hand adds two more red apples to the row."
+  },
+  {
+   "n": "w-jian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba quả táo, một bạn lấy đi hai",
+   "use": "Thẻ từ mới",
+   "p": "Three red apples on a table, a child's hand takes two of them away, one stays."
+  },
+  {
+   "n": "w-shuxue",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Sách toán có hình tam giác, thước kẻ",
+   "use": "Thẻ từ mới",
+   "p": "A purple maths book with a yellow puzzle of triangles on the cover, a ruler, a set square and a pencil."
+  },
+  {
+   "n": "w-jile",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai giơ hai ngón cái, sao bay quanh",
+   "use": "Thẻ từ mới",
+   "p": "A boy with two thumbs up and a huge smile, golden stars around him."
+  },
+  {
+   "n": "w-jiang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Anh trai giảng bài cho em",
+   "use": "Thẻ từ mới",
+   "p": "An older brother explains with an open book and one raised finger, his small brother listens with big eyes."
+  },
+  {
+   "n": "w-mingbai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái chợt hiểu ra, bóng đèn sáng",
+   "use": "Thẻ từ mới",
+   "p": "A girl suddenly understands, a bright light bulb glows above her head, her pencil in the air."
+  },
+  {
+   "n": "w-canjia",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn đứng vào vạch xuất phát, một bạn chạy đến tham gia",
+   "use": "Thẻ từ mới",
+   "p": "Four children with plain running bibs stand at a start line, a fifth runs up happily to join them."
+  },
+  {
+   "n": "w-bisai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thỏ thắng cuộc đua, chạy qua dải băng",
+   "use": "Thẻ từ mới",
+   "p": "A rabbit runs through a finish ribbon in a race, a red flag waves, other animals run behind."
+  },
+  {
+   "n": "w-qi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đang đạp xe",
+   "use": "Thẻ từ mới",
+   "p": "A boy with a helmet rides a blue bicycle along a path, seen from the side."
+  },
+  {
+   "n": "w-zixingche",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chiếc xe đạp xanh",
+   "use": "Thẻ từ mới",
+   "p": "One blue children's bicycle with a basket, seen from the side."
+  },
+  {
+   "n": "w-xiwang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nhìn sao băng và ước",
+   "use": "Thẻ từ mới",
+   "p": "A girl at a window looks up at a shooting star, her hands folded, full of hope."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái xòe tay đếm ngón",
+   "use": "Bài kiểm tra trong sách, câu 1",
+   "p": "A girl with a ponytail counts on the fingers of both hands."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô mặc vest ngồi trước bàn cờ, mỉm cười",
+   "use": "Bài kiểm tra trong sách, câu 2",
+   "p": "A smiling young woman in a dark suit sits behind a chessboard with all pieces in place."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bé gái mặc váy hoa, dang tay",
+   "use": "Bài kiểm tra trong sách, câu 3",
+   "p": "A small girl with two ponytails shows off her flowered dress, arms out."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái được y tá tiêm vào tay, rất dũng cảm",
+   "use": "Bài kiểm tra trong sách, câu 4",
+   "p": "A brave girl in a pink T-shirt gets an injection in her upper arm from a nurse in blue."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái nhắm mắt, chắp tay ước",
+   "use": "Bài kiểm tra trong sách, câu 5",
+   "p": "A girl in a white blouse closes her eyes and folds her hands to make a wish."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cửa có biển hình người nam: nhà vệ sinh nam",
+   "use": "Bài kiểm tra trong sách, câu 6",
+   "p": "A yellow door with a plain dark sign that shows only a simple standing man figure, the men's room."
+  }
+ ]
+}

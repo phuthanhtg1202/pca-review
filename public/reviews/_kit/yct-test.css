@@ -14,3 +14,4 @@
 /* class screen: a long set of questions and answers in two columns; the buttons inside a game */
 .s-names .bubs:has(> :nth-child(5)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(2.2 * var(--u)) calc(4 * var(--u)); width: min(92vw, calc(150 * var(--u))); align-items: end; } .s-names:has(.bubs > :nth-child(5)) .bub { font-size: calc(5.4 * var(--u)); }
 .s-w .btn:not(.tk-nav .btn) { min-height: 2.6em; padding: .3em 1.3em; border: 0; border-radius: 999px; background: var(--main); color: #fff; font: 700 .9em/1.2 var(--read); }
+.s-roles .bubs:has(> :nth-child(7)) { gap: 1.1vh; } .s-roles:has(.bubs > :nth-child(7)) .bub { font-size: calc(4.8 * var(--u)); } .s-roles:has(.bubs > :nth-child(7)) li.is-hid .bub { font-size: calc(2.9 * var(--u)); min-height: calc(8 * var(--u)); } .s-roles:has(.bubs > :nth-child(7)) .bubs img { width: calc(8.5 * var(--u)); }
