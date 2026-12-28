@@ -299,8 +299,11 @@ window.PCA_LIBRARY = [
     { n: 11, zh: "我用帽子换你的盘子。", py: "wǒ yòng mào zi huàn nǐ de pán zi", vi: "Tớ lấy mũ đổi cái đĩa của cậu." },
     { n: 12, zh: "以后要注意。", py: "yǐ hòu yào zhù yì", vi: "Sau này phải chú ý nhé." },
     /* lessons 13 to 15 */
-    { n: 13, zh: "我爱吃辣的。", py: "wǒ ài chī là de", vi: "Con thích ăn cay." },
-    { n: 14, zh: "有的熊猫一直睡觉。", py: "yǒu de xióng māo yì zhí shuì jiào", vi: "Có con gấu trúc ngủ suốt." },
-    { n: 15, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 6" },
+    { n: 13, zh: "我爱吃辣的。", py: "wǒ ài chī là de", vi: "Con thích ăn cay.", href: "reviews/yct6-lesson13-spicy/", id: "yct6-lesson13-spicy", total: 28, color: "#b3261e",
+      about: "Gọi món ăn theo vị với 辣的, 甜的, nói càng … càng … với 越……越……, không ăn được với 吃不了, không chịu nổi với 受不了, hơn một chút với 更……一点儿, mời mọi người bàn với 讨论一下. Trang làm theo gian bếp của gia đình: tủ lạnh mười món, cả lớp giơ tay, dãy tranh càng … càng …, việc khó chịu nhất, bài vè năm vị và bài kiểm tra trong sách." },
+    { n: 14, zh: "有的熊猫一直睡觉。", py: "yǒu de xióng māo yì zhí shuì jiào", vi: "Có con gấu trúc ngủ suốt.", href: "reviews/yct6-lesson14-pandas/", id: "yct6-lesson14-pandas", total: 28, color: "#2f6b3c",
+      about: "Hỏi đường với 打扰一下, chỉ đường với 从……往……走，然后向……转, nói mình có quen nơi nào không với 对……熟悉, kể có con … có con … với 有的……有的……, đi đi lại lại với 走来走去, trông có vẻ với 看起来. Trang làm theo công viên gấu trúc: bản đồ chỉ đường, la bàn đông tây nam bắc, khu gấu trúc, nghề nghiệp sau này, trò xúc xắc, lá thư của gấu trúc, lời nhắn ngày tốt nghiệp và bài kiểm tra trong sách." },
+    { n: 15, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 6", href: "reviews/yct6-lesson15-review/", id: "yct6-lesson15-review", total: 24, color: "#46408f",
+      about: "Ôn cả sách qua cuốn kỷ yếu tốt nghiệp: tô màu 16 chữ theo ba bộ 冫, 氵, 灬, điền 正在, 地, 被, 着, 又, 一下 vào câu, hỏi đáp theo sáu bức ảnh với 一边……一边……, 离, 一……就……, 越……越……, 虽然……但是……, 有的……有的……, nối tám cặp câu, vòng ôn 14 bài và giấy khen in được." },
   ] },
 ];

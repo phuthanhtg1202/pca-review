@@ -165,6 +165,6 @@
   out.push("往前走。", "向左转。", "向右转。", "从这儿往东走，然后向右转。", "从这儿往西走，然后向左转。", "我想买两张票。", "到了！这儿是熊猫馆。", "上北、下南、左西、右东。", "你真棒！");
   L2.pandas.items.forEach(([z]) => out.push(`有的熊猫${z}，`, `有的${z}，`, `还有的${z}。`, `有的${z}。`));
   L3.jobs.items.forEach(([z]) => out.push(z, `我们班有的想当${z}，`, `有的想当${z}，`, `有的想当${z}。`, `还有的想当${z}。`));
-  let k = 0; out.push(...L4.letter.text.map((t) => t.replace(/___/g, () => L4.letter.gaps[k++][0])), ...L4.letter.sign);
+  let k = 0; out.push(...L4.letter.text.map((t) => t.replace(/___/g, () => L4.letter.gaps[k++][0])), ...L4.letter.sign, ...L4.letter.gaps.map((g) => g[0]));
   L5.listen.items.forEach((t) => out.push(t.star, t.say));
 })();

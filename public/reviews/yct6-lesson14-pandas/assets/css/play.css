@@ -24,3 +24,4 @@
 @media (max-width: 900px) { .wy, .cm, .dc { grid-template-columns: minmax(0, 1fr); } .cm-d { width: min(100%, 24em); margin: 0 auto; } .jb ul, .pd ul { grid-template-columns: repeat(3, 1fr); } .lt-p { grid-template-columns: 1fr; } .lt-p img { width: 7em; } }
 @media (max-width: 560px) { .jb ul, .pd ul { grid-template-columns: 1fr 1fr; } .ls > li { grid-template-columns: 1fr; } .wy-map { padding: 1.4em; } .wy-me { width: calc((100% - 2.8em) / 6); left: calc(1.4em + var(--x) * (100% - 2.8em) / 6); top: calc(1.4em + var(--y) * (100% - 2.8em) / 4); } .cm-d { font-size: .8em; } }
 @media (prefers-reduced-motion: reduce) { .wy-me { transition: none; } }
+.dc-b li .zh rt, .dc-b li .zh rt * { color: var(--ink) !important; }
