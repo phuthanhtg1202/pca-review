@@ -41,6 +41,7 @@ h1, h2, p, ol { margin: 0; padding: 0; } ol { list-style: none; } h1, h2 { font:
 .is-yct4 { --red: #0f6b5c; --red-d: #0a5246; --wine: #08362f; --ink: #10261f; --blush: #e9f6f1; --blush-d: #c3e6d8; }
 .is-yct6 { --red: #5b3a8c; --red-d: #452b6d; --wine: #281543; --ink: #1f1530; --blush: #f1ebf9; --blush-d: #d8c8ee; }
 .is-yct5 { --red: #b3261e; --red-d: #8c1d17; --wine: #4f100c; --ink: #2a1210; --blush: #fbeceb; --blush-d: #f2c9c6; }
+.is-basic-yct { --red: #1c6ea4; --red-d: #14527c; --wine: #12324a; --ink: #14283a; --blush: #e4f3fc; --blush-d: #bfe0f3; }
 .is-basic { --red: #a8322a; --red-d: #86241e; --wine: #3f1512; --ink: #26110f; --blush: #fbeee4; --blush-d: #efd3c0; }
 /* Basic: topic cards in groups, each with its list of contents */
 .decks { padding: 34px 0 20px; } .decks:last-child { padding-bottom: 80px; } .decks .wrap > h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); margin-bottom: 20px; } .shelf h3 { margin: 0; font: 400 2.1rem/1.25 var(--kai); } .shelf ul { list-style: disc; margin: 10px 0 0; padding-left: 1.2em; } .decks .shelf ul li { display: list-item; background: none; border-radius: 0; overflow: visible; } .shelf .in .zh { font-size: 1.15em; }

@@ -1,0 +1,3 @@
+@import url("../../../_kit/fonts/andika.css"); @import url("../../../_kit/fonts/dela-gothic-one.css");
+/* LXGW WenKai GB (SIL OFL), only this deck's characters */
+@font-face { font-family: "PCA Kai"; src: url("yct-chao-hoi.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }

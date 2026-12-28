@@ -5,3 +5,10 @@ window.BASIC_LIST = [
   ["thu-tu-net", "笔顺", "Quy tắc viết chữ"], ["cau-tao-chu", "汉字结构", "Cấu tạo chữ Hán"], ["bo-con-nguoi", "偏旁（一）", "Các bộ về con người"], ["bo-thien-nhien", "偏旁（二）", "Các bộ về thiên nhiên và đồ vật"],
   ["trong-lop", "课堂用语", "Câu dùng trong lớp"], ["chao-hoi", "礼貌用语", "Chào hỏi lịch sự"], ["so-dem", "数字和时间", "Số đếm và ngày giờ"], ["cau-co-ban", "基本句子", "Câu cơ bản"],
 ];
+/* the 12 topics of the children's version (Basic YCT) */
+window.BASIC_KIDS = [
+  ["yct-chao-hoi", "你好！", "Chào bạn!"], ["yct-so-dem", "一二三", "Đếm từ 1 đến 10"], ["yct-trong-lop", "上课了", "Vào lớp rồi!"],
+  ["yct-4-thanh", "四声", "Bốn thanh nhảy múa"], ["yct-nguyen-am", "韵母", "Sáu khuôn miệng"], ["yct-phu-am-1", "声母（一）", "Âm đầu: b p m f d t n l"],
+  ["yct-phu-am-2", "声母（二）", "Âm đầu: g k h j q x"], ["yct-phu-am-3", "声母（三）", "Âm đầu: z c s zh ch sh r"], ["yct-ghep-van", "拼一拼", "Ghép vần"],
+  ["yct-net-chu", "笔画", "Nét chữ đầu tiên"], ["yct-chu-tranh", "象形字", "Chữ là bức tranh"], ["yct-bo-thu", "偏旁", "Sáu bộ dễ nhớ"],
+];

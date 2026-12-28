@@ -5,26 +5,27 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#a8322a">
   <title>Prompt ảnh, tab Basic</title>
-  <meta name="claude:search" content="Prompt tạo ảnh cho 16 bộ slide Basic, kèm tên tệp, kích thước và nút chép.">
+  <meta name="claude:search" content="Prompt tạo ảnh cho 16 bộ slide Basic và 12 bộ Basic YCT, kèm tên tệp, kích thước và nút chép.">
   <link rel="stylesheet" href="assets/fonts/lam-quen.css">
   <link rel="stylesheet" href="../../assets/library.css">
 </head>
 <body class="is-basic">
   <!-- Prompts: tools/art/basic/<slug>.json, packed into assets/js/art/ by tools/build-basic.py -->
-  <header class="top"><div class="wrap"><h1><span id="n"></span> prompt ảnh</h1><p>Tab Basic, 16 chủ đề. Mỗi prompt đã đủ nhân vật và phong cách, chép là dùng được.</p><div class="books" id="tabs"></div></div></header>
+  <header class="top"><div class="wrap"><h1><span id="n"></span> prompt ảnh</h1><p>Tab Basic (16 chủ đề) và Basic YCT (12 chủ đề). Mỗi prompt đã đủ nhân vật và phong cách, chép là dùng được.</p><div class="books" id="tabs"></div></div></header>
   <section class="how"><div class="wrap"><ul style="margin:0;padding:0">
     <li>Hiện mỗi ảnh đang dùng tạm một ảnh có sẵn của HSK 1, HSK 2 hoặc YCT 1, nên slide dùng được ngay.</li>
     <li>Đưa ảnh gương mặt ở trang nhân vật (reviews/_cast/) làm ảnh tham chiếu để nhân vật giống nhau.</li>
     <li>Lưu dạng WebP, đúng tên tệp và kích thước, rồi chép đè vào reviews/basic/assets/img/.</li>
     <li>Không để chữ hay số trong ảnh. Slide đã có chữ Hán thật.</li></ul></div></section>
   <main class="wrap"><ol class="pr" id="list"></ol></main>
-  <footer class="foot"><div class="wrap"><a href="../../index.html#basic">Về tab Basic</a></div></footer>
+  <footer class="foot"><div class="wrap"><a href="../../index.html#basic">Về tab Basic</a> <a href="../../index.html#basic-yct">Về tab Basic YCT</a></div></footer>
   <script src="assets/js/list.js"></script>
-  <script>BASIC_LIST.forEach(([s]) => document.write(`<script src="assets/js/art/${s}.js"><\/script>`));</script>
+  <script>window.BASIC_ALL = [...BASIC_LIST, ...BASIC_KIDS];</script>
+  <script>BASIC_ALL.forEach(([s]) => document.write(`<script src="assets/js/art/${s}.js"><\/script>`));</script>
   <script>
-    const at = BASIC_LIST.findIndex((x) => `#${x[0]}` === location.hash), now = BASIC_LIST[Math.max(0, at)];
+    const at = BASIC_ALL.findIndex((x) => `#${x[0]}` === location.hash), now = BASIC_ALL[Math.max(0, at)];
     document.getElementById("n").textContent = Object.values(BASIC_ART).flat().length; window.PCA_ART = BASIC_ART[now[0]];
-    document.getElementById("tabs").innerHTML = BASIC_LIST.map(([s, , vi], i) => `<a href="#${s}"${s === now[0] ? ' aria-current="true"' : ""} style="font-size:1rem;padding:0 14px;min-height:46px">${i + 1}. ${vi}</a>`).join("");
+    document.getElementById("tabs").innerHTML = BASIC_ALL.map(([s, , vi], i) => `${i === 16 ? '<b style="flex-basis:100%;color:#fff">Basic YCT</b>' : ""}<a href="#${s}"${s === now[0] ? ' aria-current="true"' : ""} style="font-size:1rem;padding:0 14px;min-height:46px">${i % 16 + 1}. ${vi}</a>`).join("");
     addEventListener("hashchange", () => location.reload());
   </script>
   <script src="../_kit/art-page.js"></script>

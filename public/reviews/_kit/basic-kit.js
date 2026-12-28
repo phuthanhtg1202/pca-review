@@ -1,10 +1,10 @@
 /* Basic decks, part 2: the slide kinds of the Basic topics, played by present-kit.js. Styles: basic.css. */
 (() => {
-  const K = window.PcaKit, B = window.BASIC, { T, src, PICS } = B, { esc, rich, zh, py, toneLine } = K, SHOW = () => window.PcaShow;
+  const K = window.PcaKit, B = window.BASIC, { T, TAB, src, PICS } = B, { esc, rich, zh, py, toneLine } = K, SHOW = () => window.PcaShow;
   let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647, (seed - 1) / 2147483646);
   const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   const img = (p) => (p ? `<img src="${src(p)}" alt="">` : ""), pic = (p, c = "") => `<figure class="pic ${c}">${img(p)}</figure>`;
-  const vi = (t) => (t ? `<p class="vi">${rich(t)}</p>` : ""), any = (t) => (K.HAN.test(t) ? rich(t) : py(t));
+  const vi = (t) => (t ? `<p class="vi">${rich(t)}</p>` : ""), PIN = /^[a-züāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹ’', ]+$/i, any = (t) => (K.HAN.test(t) ? rich(t) : PIN.test(t) ? py(t) : esc(t)); /* Chinese, pinyin or Vietnamese */
   const sayBtn = (t, html, c = "") => `<button type="button" class="${c}" data-say="${esc(t)}">${html}</button>`;
   const cls = (i, f) => (i < f ? (i === f - 1 ? "is-open is-new" : "is-open") : "is-shut");
 
@@ -49,11 +49,12 @@
       shape(s) { add(s.h, s.it.length + 1, (f) => `<article class="b-shape"><h2>${rich(s.h)}</h2><ol>${s.it.map(([t, n, cs], i) => `<li class="${cls(i, f)}">${box(t)}<b>${esc(n)}</b><p>${[...cs].map((c) => sayBtn(c, rich(c))).join("")}</p></li>`).join("")}</ol></article>`, (f) => (f ? [...s.it[f - 1][2]].map((c) => [c]) : "")); },
       ask(s) { const o = K.shuffle([s.a, ...s.o], rnd), tones = s.t === "tone"; choose("Đố nhanh", rich(s.q, { bare: s.bare }), tones ? [s.a, ...s.o].sort((a, b) => K.toneOf(a) - K.toneOf(b)) : o, s.a, { html: (x) => (tones ? `${toneLine(x, { w: 150, h: 96, label: false })}${py(x)}` : s.t === "py" ? py(x) : rich(x, { bare: s.bare })), first: s.hear, img: s.img && src(s.img), say: s.hear || (K.HAN.test(s.a) ? s.a : ""), after: s.why ? rich(s.why) : "", cls: tones ? "is-tones" : "" }); },
     };
+    if (window.BASIC_MORE) Object.assign(D, window.BASIC_MORE({ K, B, T, PICS, add, choose, rnd, pic, img, sayBtn, glyph, any, SPK }));
     (ch.big ? T.quiz : ch.L.slides).forEach((s) => D[s.k](s));
   },
-  bye(_, { add }) { const n = T.next; add("Hết bài", 1, () => `<article class="duo s-end">${pic(T.hero)}<div class="txt"><p class="w-zh">${rich("再见！")}</p><p class="w-vi">${esc(T.end)}</p><div class="row">${n ? `<a class="p-btn" href="${n[0]}.html">Bài ${T.n + 1}: ${esc(n[2])}</a>` : ""}<a class="p-btn is-plain" href="../../index.html#basic">Về tab Basic</a></div></div></article>`, () => "再见！"); } };
+  bye(_, { add }) { const n = T.next; add("Hết bài", 1, () => `<article class="duo s-end">${pic(T.hero)}<div class="txt"><p class="w-zh">${rich("再见！")}</p><p class="w-vi">${esc(T.end)}</p><div class="row">${n ? `<a class="p-btn" href="${n[0]}.html">Bài ${T.n + 1}: ${esc(n[2])}</a>` : ""}<a class="p-btn is-plain" href="../../index.html${TAB.hash}">Về tab ${TAB.name}</a></div></div></article>`, () => "再见！"); } };
 
   const covers = { big: { zh: T.zh, tone: T.py, title: "Đố nhanh cả bài", sub: T.vi, say: T.zh } }, flow = { big: ["cover", "run", "bye"] };
-  T.parts.forEach((p, i) => { covers[i + 1] = { zh: p.zh, tone: p.py, title: p.title, sub: `Basic, bài ${T.n}: ${T.vi}`, say: p.zh }; flow[i + 1] = ["cover", "run", ...(p.write ? ["write"] : [])]; });
+  T.parts.forEach((p, i) => { covers[i + 1] = { zh: p.zh, tone: p.py, title: p.title, sub: `${TAB.name}, bài ${T.n}: ${T.vi}`, say: p.zh }; flow[i + 1] = ["cover", "run", ...(p.write ? ["write"] : [])]; });
   window.PcaPresent.start({ covers, flow, kinds });
 })();

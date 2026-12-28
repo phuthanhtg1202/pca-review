@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.7/hero","vi":"Các bạn chơi với chó và gà trong vườn","use":"Màn hình bắt đầu, slide cuối","p":"On a sunny farmyard {YUEYUE} hugs a brown puppy while {XINGXING} laughs with a big smile at a friendly rooster on a fence. All faces in the upper 55 percent; the lower part is only grass."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.11/w-he","vi":"Hà hơi vào gương","use":"Bìa phần 1","p":"{XINGXING} breathes warm air onto a round hand mirror, leaving a misty patch; {YUEYUE} watches with delight. Large faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.8/chant-4","vi":"Ba bạn cười rộng khoe răng","use":"Bìa phần 2","p":"Three children, with {YUEYUE} in the middle, smile very widely and show their teeth, fingers at the corners of their mouths. Large faces in the upper half, bright yellow background."}
+] }

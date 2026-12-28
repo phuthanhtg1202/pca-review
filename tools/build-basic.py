@@ -7,7 +7,7 @@ slug, ttf = sys.argv[1:3]; here = pathlib.Path(__file__).parent; D = here.parent
 sha = lambda p: hashlib.sha1(p.read_bytes()).hexdigest()
 def art():
     from PIL import Image, ImageOps
-    A = json.loads((here / f"art/basic/{slug}.json").read_text("utf8")); cast = json.loads((here / "art/_cast.json").read_text("utf8"))["cast"]; style = json.loads((here / "art/basic/_style.json").read_text("utf8"))["style"]
+    A = json.loads((here / f"art/basic/{slug}.json").read_text("utf8")); cast = json.loads((here / "art/_cast.json").read_text("utf8"))["cast"]; style = json.loads((here / "art/basic/_style.json").read_text("utf8"))["kids" if slug.startswith("yct-") else "style"]
     t = (J / "pics.js").read_text("utf8"); dirs = json.loads(re.search(r"BASIC_DIRS = (\{.*?\});", t)[1]); mark = D / f"assets/img/.stand-in-{slug}.json"; old = json.loads(mark.read_text()) if mark.exists() else {}; new = {}; rows = []
     for a in A["art"]:
         n = f'{slug}-{a["n"]}'; p = D / f"assets/img/{n}.webp"; text = a["p"]
@@ -38,6 +38,6 @@ def audio():
         p = " ".join(x[0] for x in pinyin(re.sub(r"[^\u3400-\u9fff]", "", r["t"]), style=Style.TONE)); q = re.sub(r"[, ]+", " ", r["py"]).strip()
         if p != q.lower(): print(f'  pinyin? {r["t"]}: deck "{q}", pypinyin "{p}"')
 def font():
-    files = [J / f"topics/{slug}.js", J / "list.js", *(D.parent / "_kit" / f for f in ("present-kit.js", "basic-kit.js", "basic-unit.js", "pca-kit.js"))]
+    files = [J / f"topics/{slug}.js", J / "list.js", *(D.parent / "_kit" / f for f in ("present-kit.js", "basic-kit.js", "basic-kids.js", "basic-unit.js", "pca-kit.js"))]
     subprocess.run([sys.executable, "-I", str(here / "build-fonts.py"), ttf, str(D / f"assets/fonts/{slug}.woff2"), *map(str, files)], check=True)
 art(); audio(); font()
