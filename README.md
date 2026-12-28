@@ -19,7 +19,7 @@ One book lesson is taught in one class session, so keep a presentation to about 
 
 ## Pictures
 
-Every illustration is a picture file made from a prompt; nothing is drawn in code. HSK 1, HSK 2 and YCT 1 have their finished pictures except the small ones for the HSK drills; the other lessons are mostly blank placeholders. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
+Every illustration is a picture file made from a prompt; nothing is drawn in code. HSK 1, HSK 2 and YCT 1 have all their finished pictures, the small ones for the HSK drills included; the other lessons are mostly blank placeholders. Save a finished picture over the placeholder in `assets/img/` with the same name and size. No code changes. `tools/build-art.py` never overwrites a finished picture.
 
 ## After changing the text
 
