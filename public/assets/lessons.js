@@ -283,9 +283,12 @@ window.PCA_LIBRARY = [
   ] },
   { id: "yct6", book: "YCT 6", bookZh: "YCT标准教程 6", lessons: [
     /* lessons 1 to 3 */
-    { n: 1, zh: "我属猴。", py: "wǒ shǔ hóu", vi: "Tớ tuổi khỉ." },
-    { n: 2, zh: "他数学好极了。", py: "tā shù xué hǎo jí le", vi: "Anh ấy giỏi toán cực kỳ." },
-    { n: 3, zh: "小鸟正在唱歌。", py: "xiǎo niǎo zhèng zài chàng gē", vi: "Chim nhỏ đang hót." },
+    { n: 1, zh: "我属猴。", py: "wǒ shǔ hóu", vi: "Tớ tuổi khỉ.", href: "reviews/yct6-lesson1-zodiac/", id: "yct6-lesson1-zodiac", total: 28, color: "#a21d4c",
+      about: "Nói tuổi con gì với 我属……, giới thiệu bản thân và sở thích với 对……感兴趣, biết tên mười hai con giáp. Trang làm theo một đêm Tết trong sân nhà: vòng mười hai chiếc đèn lồng quay theo năm sinh, trò nối từ, chữ có hai cách đọc, nghe tìm con giáp và tấm thẻ tự giới thiệu." },
+    { n: 2, zh: "他数学好极了。", py: "tā shù xué hǎo jí le", vi: "Anh ấy giỏi toán cực kỳ.", href: "reviews/yct6-lesson2-maths/", id: "yct6-lesson2-maths", total: 28, color: "#0f6b66",
+      about: "Khen hết lời với 好极了, đếm và làm phép tính bằng tiếng Trung, kể thời khóa biểu các môn học. Trang làm theo một ao sen giữa trưa: thêm bớt ếch trên lá sen để nghe bài vè, giải bài toán trong sách, xem các bạn đang cầm gì và tự xếp một tuần học." },
+    { n: 3, zh: "小鸟正在唱歌。", py: "xiǎo niǎo zhèng zài chàng gē", vi: "Chim nhỏ đang hót.", href: "reviews/yct6-lesson3-birdsong/", id: "yct6-lesson3-birdsong", total: 28, color: "#2c5aa0",
+      about: "Nói việc đang làm với 正在, hai việc cùng lúc với 一边……一边……. Trang làm theo một sân trường buổi sớm: tháp đồng hồ cho biết giờ nào ai đang làm gì, nghe giờ tìm đồng hồ, câu nào vô lý, căn phòng có những ai và truyện 守株待兔." },
     /* lessons 4 to 6 */
     { n: 4, zh: "你打扫一下房间好吗？", py: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", vi: "Con dọn phòng một chút nhé?" },
     { n: 5, zh: "你太马虎了！", py: "nǐ tài mǎ hu le", vi: "Cậu cẩu thả quá!" },
