@@ -1,0 +1,6 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.8/scene-2","vi":"Các bạn thổi giấy bay","use":"Màn hình bắt đầu, slide cuối","p":"In a bright garden {YUEYUE}, {XINGXING} and two classmates hold small coloured paper strips in front of their mouths and puff; the strips flutter in the air like tiny flags. All faces in the upper 55 percent; the lower part is only grass."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.1/song-2","vi":"Hai bạn mím môi rồi bật hơi","use":"Bìa phần 1","p":"{YUEYUE} presses her lips together with puffed cheeks, and {XINGXING} beside her pops his lips open with a happy face. Large faces in the upper half, simple park background."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.8/chant-1","vi":"Bạn nhỏ chỉ vào miệng","use":"Bìa phần 2","p":"{YUEYUE} smiles with a slightly open mouth and points at it with one finger; {YCTTEACHER} nods beside her. Large faces in the upper half."},
+{"n":"paper","s":[1200,900],"from":"yct1.1/test-4","vi":"Tờ giấy bay trước miệng","use":"Slide trong bài","p":"Side view of {YUEYUE} holding a thin strip of white paper in front of her lips; it flies forward from her strong puff of air, shown with two soft wind lines. Simple cream background."}
+] }

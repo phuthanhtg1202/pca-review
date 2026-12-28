@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.7/scene-4","vi":"Rắn con thân thiện cùng các bạn","use":"Màn hình bắt đầu, slide cuối","p":"A friendly smiling green cartoon snake stretched out straight beside {YUEYUE}, and a second one with its head curled up beside {XINGXING}; the children copy the shapes with their hands. Sunny garden. All faces in the upper 55 percent; the lower part is only grass."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.7/z-she","vi":"Con rắn duỗi thẳng","use":"Bìa phần 1","p":"A cute green cartoon snake lies perfectly straight on a log and hisses playfully; {YUEYUE} makes the same sound with her teeth together. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.8/chant-5","vi":"Bàn tay cong đầu ngón","use":"Bìa phần 2","p":"{YCTTEACHER} holds one hand flat with the fingertips curled upward like a tongue, and {XINGXING} copies the same hand shape. The hands are large and clear. Faces in the upper half."}
+] }

@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.6/scene-5","vi":"Các bạn ghép miếng hình khổng lồ","use":"Màn hình bắt đầu, slide cuối","p":"{YUEYUE} pushes a big blue puzzle piece and {XINGXING} pushes a big yellow puzzle piece; the two pieces are about to click together with a soft sparkle. Playroom background. The pieces are blank. All faces in the upper 55 percent; the lower part is only a plain floor."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.6/scene-5","vi":"Hai mảnh ghép khớp vào nhau","use":"Bìa phần 1","p":"Two large blank puzzle pieces, one blue and one yellow, fit together on a table in front of {YUEYUE}, who looks amazed. {YCTTEACHER} smiles beside her. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.6/scene-4","vi":"Các con vật xếp hàng chào","use":"Bìa phần 2","p":"A horse, a cat, a puppy, a rabbit and a small bird line up on a green meadow and look at {YUEYUE} and {XINGXING}, who wave at them. Every animal is easy to recognise. Faces in the upper half."}
+] }

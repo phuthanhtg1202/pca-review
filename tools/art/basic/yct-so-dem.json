@@ -1,0 +1,6 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.1/song-4","vi":"Cả lớp giơ tay đếm số","use":"Màn hình bắt đầu, slide cuối","p":"{YCTTEACHER} and six happy children, with {YUEYUE} and {XINGXING} in the middle, hold up different numbers of fingers in a bright classroom. Colourful balloons float above them. All faces in the upper 55 percent; the lower part is only a plain floor."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.1/scene-4","vi":"Đếm đồ chơi trên thảm","use":"Bìa phần 1","p":"{YUEYUE} sits on a round classroom carpet and points one by one at five toy ducks lined up in a row. {XINGXING} counts on his fingers beside her. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.1/song-1","vi":"Các bạn đếm bằng tay","use":"Bìa phần 2","p":"Four children stand in a line in a garden, each showing a Chinese one-hand number sign: thumb and little finger out; three fingertips pinched together; thumb and index finger open; index finger hooked. Hands are large and clear."},
+{"n":"scene-3","s":[1600,900],"from":"yct1.5/scene-1","vi":"Cô hỏi tuổi bên bánh sinh nhật","use":"Bìa phần 3","p":"At a birthday table with a cake with six candles, {YCTTEACHER} asks a question with a friendly tilt of the head and {YUEYUE} answers proudly, holding up a hand with thumb and little finger out. Faces in the upper half."}
+] }

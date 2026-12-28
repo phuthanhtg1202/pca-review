@@ -1,0 +1,26 @@
+/* made by tools/build-basic.py: Chinese text → recording */
+window.PCA_AUDIO = {
+"三": "assets/audio/905f71cd79.mp3",
+"中": "assets/audio/3234c1d951.mp3",
+"人": "assets/audio/b8e4896bb2.mp3",
+"你": "assets/audio/cd101e1950.mp3",
+"再见！": "assets/audio/b1510c64db.mp3",
+"十": "assets/audio/1b12dd7482.mp3",
+"国": "assets/audio/3a2d9a7b5b.mp3",
+"基本规则": "assets/audio/1cfe715f96.mp3",
+"女": "assets/audio/25b8448e9d.mp3",
+"好": "assets/audio/425220858f.mp3",
+"小": "assets/audio/80edf8ec9a.mp3",
+"我": "assets/audio/daea19a65e.mp3",
+"月": "assets/audio/7e16a175c8.mp3",
+"水": "assets/audio/6293e811ed.mp3",
+"火": "assets/audio/d603425b11.mp3",
+"特别规则": "assets/audio/52d258e75e.mp3",
+"玉": "assets/audio/9561c131a6.mp3",
+"王": "assets/audio/b62186286e.mp3",
+"笔顺": "assets/audio/8a0040d463.mp3",
+"练习": "assets/audio/ec744a6b6c.mp3",
+"这": "assets/audio/65584dc06e.mp3",
+"里外中间": "assets/audio/1994602456.mp3",
+"门": "assets/audio/4367589c36.mp3"
+};

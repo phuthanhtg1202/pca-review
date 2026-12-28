@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.10/hero","vi":"Tàu lượn bốn đoạn: ngang, lên, xuống rồi lên, rơi","use":"Màn hình bắt đầu, slide cuối","p":"A cheerful toy roller coaster in a sunny park with four clear track sections from left to right: a flat high track, a climbing track, a dip like a valley, and a steep drop. {XINGXING} and {YUEYUE} ride in the front car with arms up. Faces in the upper 55 percent; the lower part is only grass."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.8/scene-4","vi":"Bốn bạn làm bốn động tác tay","use":"Bìa phần 1","p":"Four children in a row on a small stage, each with a big arm movement: arms spread flat like an airplane; one arm climbing up; one arm drawing a valley shape; one arm chopping down while stamping a foot. {XINGXING} is one of them. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.8/w-erduo","vi":"Bạn nhỏ khum tay nghe","use":"Bìa phần 2","p":"{YUEYUE} cups a hand behind her ear and listens with bright eyes while small colourful birds sing on a branch near her. Faces in the upper half."}
+] }
