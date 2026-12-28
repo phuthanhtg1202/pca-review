@@ -1,0 +1,550 @@
+{
+ "unit": "yct6-lesson14-pandas",
+ "title": "YCT 6, Bài 14: 有的熊猫一直睡觉。",
+ "paper": "#e4e9cf",
+ "ink": "#1c3323",
+ "style": "Bright children's picture-book illustration of a day at a panda park, soft gouache and coloured-pencil textures, rounded simple shapes and clean friendly outlines, sunny and cheerful, original character design. Palette led by bamboo green #2f6b3c and #1c3323, sand #f3efdc, signpost red #d9502e and straw yellow #e9c46a, with natural skin tones. For children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; every sign and board is blank.",
+ "tips": [
+  "Jack, Nguyệt Nguyệt, Tinh Tinh, Tiểu Hải và Đại Lực lấy ở trang prompt nhân vật chung (reviews/_cast/). Làm face-mum, face-red, face-yellow trước, rồi dùng làm ảnh tham chiếu cho hero, scene-1, scene-2, w-xiaojie, w-darao, w-shuxi và m-walk.",
+  "m-tree, m-pond, m-flower, m-ticket, m-house là các ô trên bản đồ: cùng góc nhìn từ trên xuống, cùng ánh sáng. m-tree, m-pond, m-flower được cắt thành hình tròn.",
+  "p-sleep, p-walk, p-eat, p-climb, p-ball là năm con gấu trúc của trò 有的……有的……: cùng bãi cỏ, cùng cỡ.",
+  "Mười ảnh nghề j-… cùng cỡ, cùng nền, mỗi người có một đồ vật của nghề. Phù hiệu và bảng để trống, không có chữ."
+ ],
+ "cast": {
+  "MUM": "Jack's mother (a Black woman about 38, short curly dark hair with an orange hairband, orange dress, pale-yellow cardigan, brown handbag)",
+  "RED": "a young Chinese woman about 25 (shoulder-length black hair, coral-red dress over a white blouse, small pink handbag)",
+  "YELLOW": "a young Chinese woman about 23 (long straight black hair, yellow knee-length dress, light-blue short boots)"
+ },
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Jack và mẹ đứng bên hàng rào, mấy con gấu trúc ngủ, ăn trúc, trèo cây",
+   "use": "Màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A sunny panda park: {YCTJACK} and {MUM} lean on a low green fence and laugh; on the lawn one panda sleeps on a wooden platform, one eats bamboo sitting down, one walks and a small one climbs a tree; bamboo behind and a wooden signpost with blank arrows on the right. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ Jack hỏi đường hai cô gái, Jack kéo tay mẹ",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "On a pavement beside a low wall, {MUM} scratches her head and asks the way; {YCTJACK} with a purple backpack holds her hand; {RED} shrugs kindly; {YELLOW} points along the street with one arm. A blank street sign on the right. The bottom quarter is only pavement."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Khu gấu trúc: con ngủ, con đi, con ăn trúc, Jack chỉ cho mẹ",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTJACK} and {MUM} stand behind a light-blue railing; {YCTJACK} points at the pandas; one panda sleeps on a log platform with a cub, one walks across the grass, one sits and eats bamboo. Red parasols and a blank wooden board far behind. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Lớp học, các bạn giơ tay kể nghề mình thích",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "In a classroom {YUEYUE}, {XINGXING}, {YCTJACK} and {YCTXIAOHAI} raise their hands; on the table lie a toy doctor's bag, a chef's hat, a microphone and a whistle. A goldfish bowl on the window sill. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bốn ô màu trên sàn lớp, hai bạn tung xúc xắc to",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "On the classroom floor lies a big square mat with four coloured quarters, green, purple, grey and blue, all blank; {YUEYUE} throws a big soft dice, {YCTJACK} takes a long step. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ngày tốt nghiệp: các bạn viết lời nhắn trên giấy màu",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE}, {YCTXIAOHAI}, {YCTDALI} and {YCTJACK} sit round a table writing on coloured blank cards; a black graduation cap and a rolled paper with a red ribbon lie on the table, paper bunting above. The bottom quarter is only table."
+  },
+  {
+   "n": "face-mum",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mẹ của Jack",
+   "use": "Gương mặt trong bài khóa",
+   "p": "Head-and-shoulders portrait of {MUM}, a little puzzled but smiling, looking at the viewer, plain soft pale-green background."
+  },
+  {
+   "n": "face-red",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô gái váy đỏ",
+   "use": "Gương mặt trong bài khóa",
+   "p": "Head-and-shoulders portrait of {RED}, polite smile, looking at the viewer, plain soft pale-green background."
+  },
+  {
+   "n": "face-yellow",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Cô gái váy vàng",
+   "use": "Gương mặt trong bài khóa",
+   "p": "Head-and-shoulders portrait of {YELLOW}, helpful smile, looking at the viewer, plain soft pale-green background."
+  },
+  {
+   "n": "w-xiaojie",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cô gái trẻ mỉm cười",
+   "use": "Thẻ từ mới",
+   "p": "{RED} smiles politely and gives a small wave. Plain background."
+  },
+  {
+   "n": "w-darao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ Jack giơ tay xin hỏi một người đang đọc sách",
+   "use": "Thẻ từ mới",
+   "p": "{MUM} politely raises one hand to speak to a young man reading a book on a bench; he looks up kindly. Plain background."
+  },
+  {
+   "n": "w-canguan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các bạn nhỏ xếp hàng tham quan bảo tàng",
+   "use": "Thẻ từ mới",
+   "p": "A line of children follows a guide with a small flag through a museum hall and looks at a dinosaur skeleton. Plain background."
+  },
+  {
+   "n": "w-shuxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người đàn ông nhắm mắt vẫn vẽ được đường trong khu phố",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An old man in a cap happily describes his neighbourhood to a visitor, a dream bubble above him shows every little street and house, blank signs. Plain background."
+  },
+  {
+   "n": "w-wang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ đi theo mũi tên về phía mặt trời mọc",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A child walks along a path in the direction of a big blank red arrow painted on the ground, towards the rising sun. Plain background."
+  },
+  {
+   "n": "w-dong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời mọc bên phải ngôi nhà",
+   "use": "Thẻ từ mới",
+   "p": "A small house in the middle of a wide field, the orange sun rising on the right side, a red arrow pointing right. Plain background."
+  },
+  {
+   "n": "w-xi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trời lặn bên trái ngôi nhà",
+   "use": "Thẻ từ mới",
+   "p": "The same small house in the same wide field, the red sun setting on the left side, a green arrow pointing left. Plain background."
+  },
+  {
+   "n": "w-zhuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Xe đạp rẽ phải ở ngã tư",
+   "use": "Thẻ từ mới",
+   "p": "A child on a bicycle turns right at a crossroads with one arm held out, a curved arrow painted on the road. Plain background."
+  },
+  {
+   "n": "w-zhuzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy cây trúc xanh",
+   "use": "Thẻ từ mới",
+   "p": "Three green bamboo stalks with fresh leaves. Plain background."
+  },
+  {
+   "n": "w-kanqilai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ nhìn chiếc bánh, mắt sáng lên",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy looks with shining eyes at a beautiful fruit cake behind a shop window, licking his lips. Plain background."
+  },
+  {
+   "n": "w-guanyu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cuốn sách mở ra toàn hình gấu trúc",
+   "use": "Thẻ từ mới",
+   "p": "An open picture book whose pages show only drawings of pandas, bamboo and mountains, no writing. Plain background."
+  },
+  {
+   "n": "w-zhishi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đọc sách, trên đầu là trái đất, hành tinh, cây cối",
+   "use": "Thẻ từ mới",
+   "p": "A girl reads a thick book; around her head float small pictures of a globe, a planet, a leaf and a dinosaur. Plain background."
+  },
+  {
+   "n": "w-qingchu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nhìn qua kính: bên mờ, bên rõ",
+   "use": "Thẻ từ mới",
+   "p": "A landscape seen through a pair of glasses: outside the lenses it is blurry, inside the lenses the mountain and house are perfectly sharp. Plain background."
+  },
+  {
+   "n": "w-youde",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba con gấu trúc làm ba việc khác nhau",
+   "use": "Ngữ pháp",
+   "p": "Three pandas side by side on the grass: one sleeps, one eats bamboo, one climbs a small tree. Plain background."
+  },
+  {
+   "n": "w-zoulai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gấu trúc đi qua đi lại, dấu chân thành vòng",
+   "use": "Ngữ pháp",
+   "p": "One panda walks to and fro on the grass, a trail of paw prints goes left and right behind it. Plain background."
+  },
+  {
+   "n": "m-tree",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Cây xanh",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "A round leafy green tree on grass. Seen from above at a slight angle, like a tile of a children's picture map, filling the square."
+  },
+  {
+   "n": "m-pond",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Hồ nước",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "A small round blue pond with two lily pads and a duck. Seen from above at a slight angle, like a tile of a children's picture map, filling the square."
+  },
+  {
+   "n": "m-flower",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Vườn hoa",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "A round flower bed with red and yellow flowers. Seen from above at a slight angle, like a tile of a children's picture map, filling the square."
+  },
+  {
+   "n": "m-ticket",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Quầy vé",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "A tiny ticket kiosk with a red striped roof and a blank sign. Seen from above at a slight angle, like a tile of a children's picture map, filling the square."
+  },
+  {
+   "n": "m-house",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Nhà gấu trúc",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "A small house with a green roof and round panda ears on the roof, a panda waving at the door. Seen from above at a slight angle, like a tile of a children's picture map, filling the square."
+  },
+  {
+   "n": "m-walk",
+   "s": [
+    400,
+    400
+   ],
+   "vi": "Jack và mẹ nắm tay nhau đi",
+   "use": "Bản đồ công viên ở trang mở đầu",
+   "p": "{YCTJACK} and {MUM} walk hand in hand, seen from the front, full figures, centred on a plain white background."
+  },
+  {
+   "n": "p-sleep",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc ngủ",
+   "use": "Khu gấu trúc",
+   "p": "A panda sleeps on its tummy on a wooden platform, legs hanging down. On green grass, the panda centred and large."
+  },
+  {
+   "n": "p-walk",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc đi đi lại lại",
+   "use": "Khu gấu trúc",
+   "p": "A panda walks across, seen from the side, paw prints behind it. On green grass, the panda centred and large."
+  },
+  {
+   "n": "p-eat",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc ăn trúc",
+   "use": "Khu gấu trúc",
+   "p": "A panda sits and munches a bamboo stalk with both paws. On green grass, the panda centred and large."
+  },
+  {
+   "n": "p-climb",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc trèo cây",
+   "use": "Khu gấu trúc",
+   "p": "A young panda hugs a tree trunk and climbs up. On green grass, the panda centred and large."
+  },
+  {
+   "n": "p-ball",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc chơi bóng",
+   "use": "Khu gấu trúc",
+   "p": "A panda lies on its back and plays with a red ball. On green grass, the panda centred and large."
+  },
+  {
+   "n": "m-fish",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cá vàng bơi trong bể tròn",
+   "use": "Nối tranh với câu (sách trang 112)",
+   "p": "A round glass fishbowl with one goldfish, curved lines show it swims round and round. Plain background."
+  },
+  {
+   "n": "m-kids",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba bạn nhỏ chạy trên bãi cỏ",
+   "use": "Nối tranh với câu (sách trang 112)",
+   "p": "Three children run after each other on green grass, laughing. Plain background."
+  },
+  {
+   "n": "m-birds",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mấy chú chim bay qua bay lại",
+   "use": "Nối tranh với câu (sách trang 112)",
+   "p": "Three small green birds fly to and fro, curved lines show their paths. Plain background."
+  },
+  {
+   "n": "j-laoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Giáo viên",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A woman teacher in a blue suit with a pointer and a book. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-yisheng",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bác sĩ",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A man doctor in a white coat with a stethoscope. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-hushi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Y tá",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "{NURSE} with a clipboard. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-jingcha",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cảnh sát",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A police officer in a dark-blue uniform salutes, blank badge. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-fuwuyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phục vụ bàn",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A waiter in a yellow waistcoat carries a tray with a glass. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-shoupiaoyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Người bán vé",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A ticket seller in a blue uniform holds a roll of blank tickets and a shoulder bag. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-chushi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đầu bếp",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A round cheerful chef in a tall white hat tosses a pancake in a pan. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-yanyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Diễn viên",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "An actress in a green costume bows on a small stage, sparkles around her. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-jizhe",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nhà báo",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A woman reporter holds out a microphone, a camera round her neck. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "j-yundongyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Vận động viên",
+   "use": "Nghề nghiệp (sách trang 112)",
+   "p": "A runner in a red sports vest runs, blank number bib. Shown from the knees up, centred, plain pale background, friendly smile."
+  },
+  {
+   "n": "letter-panda",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Gấu trúc vẫy tay",
+   "use": "Lá thư của gấu trúc",
+   "p": "A cute baby panda sits on grass, waves one paw and holds an envelope, white background."
+  },
+  {
+   "n": "note-1",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Thiệp của Nguyệt Nguyệt: bạn ấy giơ hai ngón tay",
+   "use": "Lời nhắn 1 (sách trang 114)",
+   "p": "{YUEYUE} smiles with her eyes closed and makes two victory signs. A sheet of coloured paper with a hand-drawn border fills the picture, the drawing sits on it; no writing at all."
+  },
+  {
+   "n": "note-2",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Thiệp của Tiểu Hải: mũ tốt nghiệp và cuộn giấy",
+   "use": "Lời nhắn 2 (sách trang 114)",
+   "p": "{YCTXIAOHAI} holds a black graduation cap and a rolled certificate with a red ribbon. A sheet of coloured paper with a hand-drawn border fills the picture, the drawing sits on it; no writing at all."
+  },
+  {
+   "n": "note-3",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Thiệp của Đại Lực: hai anh em khoác vai nhau",
+   "use": "Lời nhắn 3 (sách trang 114)",
+   "p": "{YCTDALI} puts his arm round {YCTXIAOLI}; {YCTDALI} points at himself with a grin. A sheet of coloured paper with a hand-drawn border fills the picture, the drawing sits on it; no writing at all."
+  },
+  {
+   "n": "note-4",
+   "s": [
+    1000,
+    750
+   ],
+   "vi": "Thiệp của Jack: những bóng đèn sáng quanh màn ảnh",
+   "use": "Lời nhắn 4 (sách trang 114)",
+   "p": "{YCTJACK} waves, around him small glowing light bulbs and a cinema screen that shows a smiling girl dressed as a street lamp. A sheet of coloured paper with a hand-drawn border fills the picture, the drawing sits on it; no writing at all."
+  }
+ ]
+}
