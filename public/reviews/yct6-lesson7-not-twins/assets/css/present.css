@@ -1,0 +1,4 @@
+/* a printed photo: white border below the picture, a coral flash line */
+.s-cover > img { height: 100%; } .cv { inset: auto 0 0 0; padding: 0; gap: 0; align-items: stretch; background: #fff; color: var(--ink); border-top: 1.2vh solid var(--accent); } .cv > * { padding: 2vh 3vw; } .cv > :first-child { background: var(--main); color: #fff; } .cv h2 { color: var(--main); } .is-long .cv-zh { font-size: calc(8 * var(--u)); } .cv .vi, .cv rt { color: inherit; } .s-cover .tonefield { display: none; }
+.ask, .w-vi { font-family: var(--read); font-weight: 700; } .s-w-sign { background: var(--main); color: #fff; } .s-w-sign .vi { color: #fff; } .s-w .bo, .s-w .sg-w { text-align: left; } .s-w .bo { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } .s-w .sg-w { font-size: .82em; }
+.s-w .bo-strip img { height: 25vh; aspect-ratio: auto; } .s-w .sg-duo img { height: 46vh; aspect-ratio: auto; } .s-w .bo-say, .s-w .sg-say { min-height: 4em; }

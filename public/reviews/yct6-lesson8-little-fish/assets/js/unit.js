@@ -1,0 +1,166 @@
+/* YCT 6 (YCT标准教程 6), Lesson 8: 小鱼被小猫吃了。 All content of the review page and the presentation. Source: book pages 61–68,
+   the text translations, listening scripts and test answers at the back of the book. For children of about 7 to 11. The unit's own games: play.js. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  const w = (zh, py, pos, vi, en, hv, pic, ex, note) => ({ zh, py, pos, vi, en, hv, image: img(pic), ex, ...(note ? { note } : {}) });
+  const mc = (l, q, a, o, why) => ({ l, mode: "mc", q, a, o, why }), li = (l, say, a, o, why) => ({ l, mode: "listen", say, q: "Nghe và chọn chữ đúng.", a, o, why }), tn = (l, say, a, o) => ({ l, mode: "tone", say, q: "Nghe và chọn pinyin đúng.", a, o }), or = (l, q, a) => ({ l, mode: "order", q, a }), tf = (l, q, a, why) => ({ l, mode: "tf", q, a, why });
+  const STAR = "Từ có dấu * trong sách: từ mở rộng, biết nghĩa là được.";
+  window.PCA_UNIT = {
+    meta: {
+      id: "yct6-lesson8-little-fish", course: "YCT 6", lesson: "Bài 8", kit: "yct", digits: true, tests: true,
+      title: "小鱼被小猫吃了。", titlePy: "xiǎo yú bèi xiǎo māo chī le", titleVi: "Cá nhỏ bị mèo con ăn mất rồi.", hero: "小鱼被小猫吃了。", heroPy: "xiǎo yú bèi xiǎo māo chī le",
+      line: "Bể cá vỡ, cá biến mất, trên sàn toàn nước. Ai làm? Mèo con ngồi trên kệ, mắt nhìn đi chỗ khác…",
+      about: "Nói cái gì bị ai làm gì với 被, phân biệt 又 (đã lặp lại) và 再 (sẽ lặp lại), nói việc trước việc sau với 先……再……, nói từ khi nào với 从……开始, chấm mức giỏi từ 不怎么样 đến 好极了. Trang làm theo một tiệm cá cảnh có chú mèo trên kệ: sáu vụ “ai làm?”, bốn cặp việc nên làm trước, bậc thang giỏi đến đâu, truyện 掩耳盗铃 và bài kiểm tra trong sách.",
+      theme: "#0b6e80", navLabel: "Những bể cá", startLabel: "Đi tìm thủ phạm", home: "../../index.html",
+    },
+    design: { concept: "a little aquarium shop with a kitten on the shelf: deep teal water, bubbles, goldfish orange", navigation: "a shelf of round fishbowls, one for each part; the goldfish swims in the bowl of the part you are in", signature: "six small cases on the landing: something is broken, eaten or drunk; pick who did it and hear the 被 sentence", fonts: ["Merienda", "LXGW WenKai GB", "Andika"], palette: ["#0b6e80", "#06323d", "#e7f5f6", "#ff9b3d", "#b8432a"] },
+    hero: { image: img("hero"), focus: "50% 40%" },
+    lexicon: {
+      /* earlier lessons */ "始": "shǐ", "金": "jīn", "心": "xīn", "你们": "nǐ men", "大家": "dà jiā", "老师": "lǎo shī", "再见": "zài jiàn", "王": "Wáng", "李": "Lǐ", "白": "Bái", "好": "hǎo", "们": "men", "你": "nǐ", "不": "bù", "妈": "mā", "我": "wǒ", "吃": "chī", "大": "dà", "家": "jiā", "学": "xué", "生": "shēng", "老": "lǎo", "师": "shī", "气": "qì", "同": "tóng", "见": "jiàn", "小": "xiǎo", "语": "yǔ", "什么": "shén me", "天": "tiān", "文": "Wén", "是": "shì", "很": "hěn", "也": "yě", "一": "yī", "几": "jǐ", "请": "qǐng", "妈妈": "mā ma", "人": "rén", "的": "de", "这": "zhè", "哪": "nǎ", "她": "tā", "吗": "ma", "太": "tài", "想": "xiǎng", "十": "shí", "一个": "yí gè", "有": "yǒu", "个": "gè", "没": "méi", "两": "liǎng", "书": "shū", "六": "liù", "今天": "jīn tiān", "喜欢": "xǐ huan", "不喜欢": "bù xǐ huan", "今": "jīn", "会": "huì", "新": "xīn", "真": "zhēn", "去": "qù", "非常": "fēi cháng", "怎么": "zěn me", "好的": "hǎo de", "买": "mǎi", "机": "jī", "手": "shǒu", "明": "míng", "看": "kàn", "点": "diǎn", "课": "kè", "在": "zài", "店": "diàn", "电": "diàn", "影": "yǐng", "房间": "fáng jiān", "能": "néng", "不能": "bù néng", "作": "zuò", "那个": "nà ge", "那": "nà", "玩": "wán", "边": "biān", "售货员": "shòu huò yuán", "块": "kuài", "水果": "shuǐ guǒ", "女": "nǚ", "男": "nán", "分": "fēn", "好看": "hǎo kàn", "好吃": "hǎo chī", "电影": "diàn yǐng", "水": "shuǐ", "果": "guǒ", "朋友": "péng you", "我们": "wǒ men", "他": "tā", "和": "hé", "爸爸": "bà ba", "呢": "ne", "做": "zuò", "饭": "fàn", "电话": "diàn huà", "他们": "tā men", "里": "li", "后": "hòu", "上": "shàng", "到": "dào", "吃饭": "chī fàn", "医生": "yī shēng", "学习": "xué xí", "读": "dú", "唱": "chàng", "看电视": "kàn diàn shì", "友": "yǒu", "朋": "péng", "大学": "dà xué", "医": "yī", "弟弟": "dì di", "起床": "qǐ chuáng", "睡觉": "shuì jiào", "睡": "shuì", "昨天": "zuó tiān", "问": "wèn", "说": "shuō", "要": "yào", "姐姐": "jiě jie", "觉": "jiào", "床": "chuáng", "开": "kāi", "高": "gāo", "休息": "xiū xi", "下": "xià", "工": "gōng", "天气": "tiān qì", "了": "le", "有点儿": "yǒu diǎn r", "雪": "xuě", "来": "lái", "生病": "shēng bìng", "病": "bìng", "回": "huí", "回家": "huí jiā", "喝": "hē", "看看": "kàn kan", "高兴": "gāo xìng", "可以": "kě yǐ", "可": "kě", "以": "yǐ", "打": "dǎ", "月": "yuè", "看电影": "kàn diàn yǐng", "问题": "wèn tí", "一下": "yí xià", "服务员": "fú wù yuán", "给": "gěi", "早饭": "zǎo fàn", "明天": "míng tiān", "年": "nián", "写": "xiě", "都": "dōu", "话": "huà", "听": "tīng", "汉语": "Hàn yǔ", "早": "zǎo", "她们": "tā men", "晚": "wǎn", "同学们": "tóng xué men", "爱": "ài", "北京": "Běi jīng", "时间": "shí jiān", "住": "zhù", "早上": "zǎo shang", "北": "běi", "京": "jīng", "时": "shí", "点儿": "diǎn r", "完": "wán", "黄": "Huáng", "谁": "shéi", "哥哥": "gē ge", "妹妹": "mèi mei", "说一说": "shuō yi shuō", "现在": "xiàn zài", "事": "shì", "钟": "zhōng", "只": "zhī", "猫": "māo", "小猫": "xiǎo māo", "狗": "gǒu", "游": "yóu", "间": "jiān", "帮": "bāng", "就": "jiù", "让": "ràng", "旅游": "lǚ yóu", "过": "guò", "教": "jiào", "但": "dàn", "走": "zǒu", "起": "qǐ", "样": "yàng", "洗": "xǐ", "试": "shì", "快": "kuài", "爸": "bà", "足": "zú", "踢": "tī", "足球": "zú qiú", "踢足球": "tī zú qiú", "球": "qiú", "得": "de", "左": "zuǒ", "右": "yòu", "但是": "dàn shì", "考试": "kǎo shì", "词": "cí", "错": "cuò", "题": "tí", "考": "kǎo", "还没": "hái méi", "别": "bié", "休": "xiū", "息": "xi", "色": "sè", "爷爷": "yé ye", "服": "fú", "鱼": "yú", "步": "bù", "跑": "pǎo", "近": "jìn", "上海": "Shàng hǎi", "疼": "téng", "最": "zuì", "很慢": "hěn màn", "儿": "ér", "情": "qíng", "出": "chū", "每": "měi", "每天": "měi tiān", "红": "hóng", "等": "děng", "乐": "lè", "记": "jì", "正": "zhèng", "站": "zhàn", "看书": "kàn shū", "网": "wǎng", "因为": "yīn wèi", "听歌": "tīng gē", "房": "fáng", "孩": "hái", "忘": "wàng", "长": "cháng", "张": "zhāng", "鸟": "niǎo", "以后": "yǐ hòu", "见了": "jiàn le", "十块钱": "shí kuài qián", "的时候": "de shí hou", "想一想": "xiǎng yi xiǎng", "颜": "yán", "奶奶": "nǎi nai", "照": "zhào", "子": "zi", "很长": "hěn cháng", "瘦": "shòu", "应该": "yīng gāi", "短": "duǎn", "方": "fāng", "特别": "tè bié", "什": "shén", "么": "me", "刘": "Liú", "习": "xí", "戏": "xì", "业": "yè", "我的": "wǒ de", "你的": "nǐ de", "姐": "jiě", "写作业": "xiě zuò yè", "兴": "xìng", "常": "cháng", "习惯": "xí guàn", "到了": "dào le", "练": "liàn", "把": "bǎ", "故事": "gù shi", "新词": "xīn cí", "作业": "zuò yè", "难": "nán", "市": "shì", "自": "zì", "海": "hǎi", "决": "jué", "准": "zhǔn", "很好": "hěn hǎo", "声": "shēng", "星": "xīng", "现": "xiàn", "苹": "píng", "喜": "xǐ", "欢": "huān", "昨": "zuó", "汉": "hàn", "为": "wèi", "室": "shì", "或": "huò", "冬": "dōng", "选": "xuǎn", "太阳": "tài yáng", "该": "gāi", "亮": "liàng", "冰": "bīng", "胖": "pàng", "在家": "zài jiā", "冬天": "dōng tiān", "变": "biàn", "常常": "cháng cháng", "邻": "lín", "图": "tú", "尝": "cháng", "鸡": "jī", "蛋": "dàn", "糕": "gāo", "奶": "nǎi", "一点": "yì diǎn", "南方": "nán fāng", "北方": "běi fāng", "视": "shì", "一定": "yí dìng", "极": "jí", "目": "mù", "等等": "děng deng", "极了": "jí le", "吃了": "chī le", "节": "jié", "南": "nán", "经": "jīng", "黄色的": "huáng sè de", "聊": "liáo", "服务": "fú wù", "员": "yuán", "朵": "duo", "耳": "ěr", "熊猫": "xióng māo", "熊": "xióng", "帮我": "bāng wǒ", "作业了": "zuò yè le", "阿姨": "ā yí", "叔叔": "shū shu", "爱吃": "ài chī", "月亮": "yuè liang", "不好看": "bù hǎo kàn", "过了": "guò le", "刷": "shuā", "旧": "jiù", "长时间": "cháng shí jiān", "红色的": "hóng sè de", "程": "chéng", "护": "hù", "买东西": "mǎi dōng xi", "直": "zhí", "护士": "hù shi", "算": "suàn", "者": "zhě", "旅": "lǚ", "评": "píng", "够": "gòu", "货": "huò", "馆": "guǎn", "售": "shòu", "象": "xiàng", "强": "qiáng", "小明": "Xiǎo míng", "不怎么": "bù zěn me", "聊聊": "liáo liao", "病了": "bìng le", "公": "gōng", "虎": "hǔ", "老虎": "lǎo hǔ", "已": "yǐ", "店员": "diàn yuán", "他们正在": "tā men zhèng zài", "练一练": "liàn yi liàn", "定": "dìng", "猴子": "hóu zi", "猴": "hóu", "标准": "biāo zhǔn", "不爱": "bú ài", "不好": "bù hǎo", "没开": "méi kāi", "打破了": "dǎ pò le", "怎么了": "zěn me le", "芳": "fāng", "给我": "gěi wǒ", "很难": "hěn nán", "丽": "lì", "妹": "mèi", "男孩": "nán hái", "女孩": "nǚ hái", "月月": "Yuè yue", "李芳": "Lǐ Fāng", "张伟强": "Zhāng Wěi qiáng", "艾玛": "Ài mǎ", "大象": "dà xiàng", "长颈鹿": "cháng jǐng lù", "小蝌蚪": "xiǎo kē dǒu", "鸭子": "yā zi", "乌龟": "wū guī", "青蛙": "qīng wā", "明明": "Míng ming", "熊医生": "xióng yī shēng", "乐乐": "Lè le", "星星": "Xīng xing", "读一读": "dú yi dú", "写一写": "xiě yi xiě", "小故事": "xiǎo gù shi", "伟强": "Wěi qiáng", "伟": "wěi", "乌": "wū", "龟": "guī", "龙": "lóng", "找朋友": "zhǎo péng you", "灰姑娘": "huī gū niang", "后妈": "hòu mā", "仙女": "xiān nǚ", "王子": "wáng zǐ", "弟": "dì", "玛丽": "Mǎ lì", "大卫": "Dà wèi", "兔": "tù", "鸭": "yā", "小鸭子": "xiǎo yā zi", "老爷爷": "lǎo yé ye", "白雪公主": "bái xuě gōng zhǔ", "丑小鸭": "chǒu xiǎo yā", "天鹅": "tiān é", "鸭爸爸": "yā bà ba", "鸭妈妈": "yā mā ma", "大鸭子": "dà yā zi", "怎": "zěn", "骆驼": "luò tuo", "蝴蝶": "hú dié", "蚂蚁": "mǎ yǐ", "蜜蜂": "mì fēng", "我看看": "wǒ kàn kan", "做的": "zuò de", "选一选": "xuǎn yi xuǎn", "汁": "zhī", "丑": "chǒu", "西": "xī", "做什么": "zuò shén me", "学汉语": "xué Hàn yǔ", "胖老虎": "pàng lǎo hǔ", "瘦老虎": "shòu lǎo hǔ", "买了": "mǎi le", "来了": "lái le", "好吗": "hǎo ma", "护士叔叔": "hù shi shū shu", "给你": "gěi nǐ", "听一听": "tīng yi tīng", "想去": "xiǎng qù", "小蜥蜴": "xiǎo xī yì", "蜥蜴": "xī yì", "小蜈蚣": "xiǎo wú gōng", "蜈蚣": "wú gōng", "己": "jǐ", "买的": "mǎi de", "做作业": "zuò zuò yè", "东": "dōng", "脑": "nǎo", "不能上网了": "bù néng shàng wǎng le", "因": "yīn", "都是": "dōu shì", "他的": "tā de", "就有": "jiù yǒu", "生病了": "shēng bìng le", "大明": "Dà míng", "狐狸": "hú li", "公鸡医生": "gōng jī yī shēng", "迟": "chí", "兔子": "tù zi", "候": "hòu", "很高兴": "hěn gāo xìng", "熊猫宝宝": "xióng māo bǎo bao", "叶公": "Yè gōng", "哥": "gē", "每天都": "měi tiān dōu", "小红": "Xiǎo hóng", "很高": "hěn gāo", "白阿姨": "Bái ā yí", "我也": "wǒ yě", "我想": "wǒ xiǎng", "去哪儿了": "qù nǎ r le", "我喜欢": "wǒ xǐ huan", "六条": "liù tiáo", "阿宝": "Ā bǎo", "非": "fēi", "特": "tè", "阿": "Ā", "宝": "bǎo", "也想": "yě xiǎng", "我也想": "wǒ yě xiǎng", "说汉语": "shuō Hàn yǔ", "短文": "duǎn wén", "居": "jū", "孙": "sūn", "备": "bèi", "力": "lì", "杰克": "Jié kè", "宜": "yí", "便": "pián", "激": "jī", "凌": "líng", "再吃": "zài chī", "夏": "xià", "盘": "pán", "去上海": "qù Shàng hǎi", "惯": "guàn", "我先": "wǒ xiān", "是因为": "shì yīn wèi", "奇": "qí", "怪": "guài", "牙": "yá", "每天早上": "měi tiān zǎo shang", "做一个": "zuò yí gè", "写完了": "xiě wán le", "等我": "děng wǒ", "去买": "qù mǎi", "南方的天气": "nán fāng de tiān qì", "要先": "yào xiān", "吃早饭": "chī zǎo fàn", "走了": "zǒu le", "朋友的": "péng you de", "音": "yīn", "吃鱼": "chī yú", "年轻时": "nián qīng shí", "择": "zé", "块钱": "kuài qián", "的冬天": "de dōng tiān", "不爱吃": "bú ài chī", "玩游戏": "wán yóu xì", "大力": "Dà lì", "小力": "Xiǎo lì", "又不": "yòu bú",
+      "又不能": "yòu bù néng",
+      "被": "bèi", "又": "yòu", "再": "zài", "鱼缸": "yú gāng", "种": "zhǒng", "一种": "yì zhǒng", "那种": "nà zhǒng", "这种": "zhè zhǒng", "最近": "zuì jìn", "游戏": "yóu xì", "怎么样": "zěn me yàng", "不怎么样": "bù zěn me yàng", "批评": "pī píng", "决定": "jué dìng", "开始": "kāi shǐ", "破": "pò", "打破": "dǎ pò", "难过": "nán guò", "它": "tā", "它们": "tā men", "小鱼": "xiǎo yú", "关": "guān", "关了": "guān le", "房间里": "fáng jiān li", "哪儿": "nǎ r", "去哪儿": "qù nǎ r", "看看哪儿": "kàn kan nǎ r",
+      "借走": "jiè zǒu", "迟到": "chí dào", "节目": "jié mù", "上课": "shàng kè", "学生": "xué sheng", "一直": "yì zhí", "忘记": "wàng jì", "忘了": "wàng le", "写完": "xiě wán", "做完": "zuò wán", "吃完": "chī wán", "先": "xiān", "不见": "bú jiàn", "不见了": "bú jiàn le", "几条": "jǐ tiáo", "买几条": "mǎi jǐ tiáo", "新买的": "xīn mǎi de", "为什么": "wèi shén me", "从": "cóng", "冰激凌": "bīng jī líng", "便宜": "pián yi", "既": "jì", "尝尝": "cháng chang", "打球": "dǎ qiú", "一盘": "yì pán", "够不够": "gòu bu gòu", "电视": "diàn shì", "超市": "chāo shì", "东西": "dōng xi", "跟": "gēn",
+      "好极了": "hǎo jí le", "高兴极了": "gāo xìng jí le", "特别好": "tè bié hǎo", "不错": "bú cuò", "还可以": "hái kě yǐ", "还": "hái", "非常不好": "fēi cháng bù hǎo", "唱得": "chàng de", "踢得": "tī de", "说得": "shuō de", "唱歌": "chàng gē", "歌": "gē", "唱唱歌": "chàng chang gē", "蛋糕": "dàn gāo", "果汁": "guǒ zhī", "小狗": "xiǎo gǒu", "小鸟": "xiǎo niǎo", "小朋友": "xiǎo péng yǒu", "洗手": "xǐ shǒu", "刷牙": "shuā yá", "苹果": "píng guǒ",
+      "掩耳盗铃": "yǎn ěr dào líng", "小偷": "xiǎo tōu", "偷": "tōu", "别人": "bié rén", "铃铛": "líng dang", "怕": "pà", "响": "xiǎng", "捂": "wǔ", "捂住了": "wǔ zhù le", "耳朵": "ěr duo", "听不见": "tīng bu jiàn", "声音": "shēng yīn", "抓": "zhuā", "抓住了": "zhuā zhù le", "以为": "yǐ wéi",
+      "一点儿": "yì diǎn r", "买一点儿": "mǎi yì diǎn r", "还你": "huán nǐ", "再还你": "zài huán nǐ", "钱": "qián", "不够": "bú gòu", "借": "jiè", "借给": "jiè gěi", "一起": "yì qǐ", "站在": "zhàn zài", "左边": "zuǒ bian", "右边": "yòu bian", "跑步": "pǎo bù", "半": "bàn", "为了": "wèi le", "准备": "zhǔn bèi", "下个月": "xià ge yuè", "图书馆": "tú shū guǎn", "很长时间": "hěn cháng shí jiān", "可能": "kě néng", "自己": "zì jǐ", "回来": "huí lái", "正在": "zhèng zài", "教室": "jiào shì", "打算": "dǎ suàn",
+      "奇怪": "qí guài", "电脑": "diàn nǎo", "上网": "shàng wǎng", "出问题": "chū wèn tí", "太旧": "tài jiù", "开机": "kāi jī", "慢": "màn", "孙子": "sūn zi", "两只": "liǎng zhī", "一只": "yì zhī", "红色": "hóng sè", "黄色": "huáng sè", "颜色": "yán sè", "从早到晚": "cóng zǎo dào wǎn", "叫": "jiào", "生气": "shēng qì", "或者": "huò zhě", "聊聊天": "liáo liao tiān", "选择": "xuǎn zé", "心情": "xīn qíng", "变好": "biàn hǎo", "很快": "hěn kuài", "等我一下": "děng wǒ yí xià", "分钟": "fēn zhōng", "已经": "yǐ jīng", "邻居": "lín jū", "刘阿姨": "Liú ā yí", "年轻": "nián qīng", "读大学": "dú dà xué", "毕业": "bì yè", "工作": "gōng zuò", "夏天": "xià tiān", "希望": "xī wàng", "照顾": "zhào gù", "家人": "jiā rén", "不习惯": "bù xí guàn", "男朋友": "nán péng you", "一定要": "yí dìng yào", "玩儿": "wán r", "打电话": "dǎ diàn huà", "什么时候": "shén me shí hou", "时候": "shí hou", "同学": "tóng xué", "男同学": "nán tóng xué", "女同学": "nǚ tóng xué", "找": "zhǎo", "条": "tiáo", "喝了": "hē le", "觉得": "jué de",
+    },
+    cast: {
+      jiejie: { zh: "姐姐", vi: "Chị gái", image: "../_cast/assets/img/face-yct-jiejie.webp", voice: "zh-CN-XiaoyiNeural" },
+      didi: { zh: "弟弟", vi: "Em trai", image: "../_cast/assets/img/face-yct-didi.webp", voice: "zh-CN-YunxiaNeural" },
+      david: { zh: "大卫", vi: "David", image: "../_cast/assets/img/face-yct-david.webp", voice: "zh-CN-YunxiaNeural" },
+      teacher: { zh: "老师", vi: "Cô giáo", image: "../_cast/assets/img/face-yct-teacher.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      mama: { zh: "妈妈", vi: "Mẹ", image: "../_cast/assets/img/face-yct-mama.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      yueyue: { zh: "月月", vi: "Nguyệt Nguyệt", image: "../_cast/assets/img/face-yueyue.webp", voice: "zh-CN-XiaoyiNeural" },
+      xingxing: { zh: "星星", vi: "Tinh Tinh", image: "../_cast/assets/img/face-xingxing.webp", voice: "zh-CN-YunxiaNeural" },
+    },
+    lessons: [
+      {
+        id: "1", time: "读一读", zh: "小猫去哪儿了？", tone: "xiǎo māo qù nǎ r le", title: "Mèo con đâu rồi?", say: "新买的鱼缸被它打破了。", place: "Em trai chạy vào phòng khách tìm mèo con. Dưới sàn có nước và mảnh bể cá vỡ. Chị gái đang ngồi trên ghế sofa.", image: img("scene-1"), book: "Sách trang 61 và 62",
+        dialogue: [["jiejie", "你找什么？", "Em tìm gì thế?"], ["didi", "找小猫。它去哪儿了？", "Em tìm mèo con. Nó đi đâu rồi ạ?"], ["jiejie", "被妈妈关在房间里了。", "Bị mẹ nhốt trong phòng rồi."], ["didi", "又被关了？为什么？", "Lại bị nhốt ạ? Vì sao?"], ["jiejie", "新买的鱼缸被它打破了。", "Bể cá mới mua bị nó làm vỡ rồi."], ["didi", "鱼呢？", "Thế còn cá?"], ["jiejie", "被它吃了。", "Bị nó ăn mất rồi."], ["didi", "它爱吃那种鱼？我再去买几条！", "Nó thích ăn loại cá đó ạ? Để em đi mua thêm mấy con nữa!"]],
+        words: [
+          w("被", "bèi", "giới từ", "bị, được (ai làm gì)", "(an auxiliary word for passive voice)", "bị", "w-bei", [["被借走了", "bị mượn đi mất rồi"]]),
+          w("又", "yòu", "phó từ", "lại (đã xảy ra lần nữa)", "again", "hựu", "w-you", [["又迟到了", "lại đến muộn rồi"]]),
+          w("鱼缸", "yúgāng", "danh từ", "bể cá", "fishbowl", "ngư hang", "w-yugang", [["一个鱼缸", "một bể cá"]], STAR),
+          w("破", "pò", "tính từ", "vỡ, rách, thủng", "broken", "phá", "w-po", [["打破了", "đánh vỡ rồi"]]),
+          w("种", "zhǒng", "lượng từ", "loại, thứ", "kind, type (a measure word)", "chủng", "w-zhong", [["一种冰激凌", "một loại kem"]]),
+        ],
+        grammar: [
+          { title: "被: bị ai làm gì", formula: ["小鱼", "被", "小猫", "吃了"], image: img("w-bei"), vi: "Thứ “bị” đứng đầu câu. Sau 被 là người hoặc con vật đã làm. Cuối câu nói việc đã xảy ra, thường có 了.",
+            arrows: [{ from: "小猫吃了小鱼。", to: "小鱼被小猫吃了。", why: "Đưa 小鱼 lên đầu, 小猫 ra sau 被." }, { from: "小猫被小鱼吃了。", to: "小鱼被小猫吃了。", why: "Ai làm thì đứng sau 被. Cá đâu có ăn mèo!", fix: true }, { from: "小鱼被小猫吃了。", to: "新买的鱼缸被它打破了。", why: "Đổi thứ bị hỏng và việc đã xảy ra." }],
+            ex: [["新买的鱼缸被它打破了。", "Bể cá mới mua bị nó làm vỡ rồi."], ["小猫被妈妈关在房间里了。", "Mèo con bị mẹ nhốt trong phòng rồi."]], build: [["小鱼", "cá nhỏ"], ["被", "bị"], ["小猫", "mèo con"], ["吃了。", "ăn mất rồi"]], buildVi: "Cá nhỏ bị mèo con ăn mất rồi." },
+          { title: "又 và 再: đều là “lại, nữa”", formula: ["又", "被关了"], image: img("w-you"), vi: "又: việc đã lặp lại rồi, hay có 了 ở cuối. 再: việc sẽ làm thêm lần nữa, chưa làm.",
+            arrows: [{ from: "小猫被关了。", to: "小猫又被关了。", why: "又: đã bị nhốt thêm một lần nữa rồi." }, { from: "我又去买几条！", to: "我再去买几条！", why: "Chưa đi mua, sắp đi: dùng 再.", fix: true }, { from: "他今天迟到了。", to: "他今天又迟到了。", why: "Hôm qua muộn, hôm nay lại muộn." }],
+            ex: [["又被关了？为什么？", "Lại bị nhốt ạ? Vì sao?"], ["我再去买几条！", "Để em đi mua thêm mấy con nữa!"]], build: [["小猫", "mèo con"], ["又", "lại"], ["被妈妈", "bị mẹ"], ["关了。", "nhốt rồi"]], buildVi: "Mèo con lại bị mẹ nhốt rồi." },
+        ],
+        strokes: ["又", "再"],
+        game: { zh: "听一听，找新词", vi: "Nghe cụm từ, bắt từ mới", how: ["Hai bạn một cặp. Một bạn đọc một cụm từ trong bảng từ mới, ví dụ 又迟到了.", "Bạn kia nói lại thật nhanh từ mới có trong cụm đó: 又!", "Đủ năm cụm thì đổi vai.", "Hỏi nhau: nhà bạn đã có ai làm vỡ thứ gì chưa? Lúc đó làm thế nào?"], say: [["鱼缸被小猫打破了。", "Bể cá bị mèo con làm vỡ rồi."], ["又迟到了。", "Lại đến muộn rồi."]] },
+      },
+      {
+        id: "2", time: "短文", zh: "我决定从今天开始……", tone: "wǒ jué dìng cóng jīn tiān kāi shǐ", title: "Hôm nay lại bị cô phê bình", say: "我今天又被老师批评了。", place: "Trên lớp, David cúi đầu nhìn quyển vở trống. Cô giáo không vui. Nghe David kể nhé.", image: img("scene-2"), book: "Sách trang 61 và 63",
+        letter: "Bài nói ngắn của David. Chạm vào từng câu để nghe.",
+        dialogue: [["david", "最近，我非常喜欢玩游戏，学习不怎么样，常常被老师批评。", "Dạo này tớ rất mê chơi trò chơi, học hành không ra sao, hay bị cô phê bình."], ["david", "昨天我一直在玩游戏，忘记写作业了。", "Hôm qua tớ chơi suốt, quên cả làm bài tập."], ["david", "今天又被老师批评了。我很难过。", "Hôm nay lại bị cô phê bình. Tớ buồn lắm."], ["david", "我决定从今天开始，先写完作业再玩游戏。", "Tớ quyết định từ hôm nay sẽ làm xong bài tập rồi mới chơi."]],
+        words: [
+          w("最近", "zuìjìn", "danh từ", "gần đây, dạo này", "recently", "tối cận", "w-zuijin", [["爸爸最近在北京。", "Dạo này bố ở Bắc Kinh."]]),
+          w("游戏", "yóuxì", "danh từ", "trò chơi", "game", "du hí", "w-youxi", [["玩游戏", "chơi trò chơi"]]),
+          { ...w("不怎么样", "bù zěnmeyàng", "cụm từ", "không ra sao, chẳng hay lắm", "not that good", "", "w-buzenmeyang", [["那个节目不怎么样。", "Tiết mục đó chẳng hay lắm."]]) },
+          w("批评", "pīpíng", "động từ", "phê bình, trách mắng", "scold", "phê bình", "w-piping", [["批评学生", "phê bình học sinh"]], STAR),
+          w("难过", "nánguò", "tính từ", "buồn", "sad", "nan quá", "w-nanguo", [["我很难过。", "Tớ rất buồn."]]),
+          w("决定", "juédìng", "động từ, danh từ", "quyết định", "decide", "quyết định", "w-jueding", [["还没决定", "vẫn chưa quyết định"]]),
+          w("开始", "kāishǐ", "động từ", "bắt đầu", "begin", "khai thủy", "w-kaishi", [["开始上课", "bắt đầu vào học"]]),
+        ],
+        grammar: [
+          { title: "先……再……: … trước rồi mới …", formula: ["先", "写完作业", "再", "玩游戏"], image: img("w-kaishi"), vi: "Việc phải làm trước đi với 先, xong việc đó mới đến việc sau đi với 再. Hay dùng 完 để nói làm cho xong.",
+            arrows: [{ from: "写完作业，玩游戏。", to: "先写完作业再玩游戏。", why: "Thêm 先 và 再: thứ tự rõ ràng." }, { from: "先玩游戏再写完作业。", to: "先写完作业再玩游戏。", why: "Việc cần làm trước phải đứng sau 先.", fix: true }, { from: "先写完作业再玩游戏。", to: "你应该先洗手再吃苹果。", why: "Thêm 你应该 để khuyên bạn." }],
+            ex: [["先写完作业再玩游戏。", "Làm xong bài tập rồi mới chơi."]], build: [["先", "trước tiên"], ["写完作业", "làm xong bài tập"], ["再", "rồi mới"], ["玩游戏。", "chơi trò chơi"]], buildVi: "Làm xong bài tập rồi mới chơi." },
+          { title: "从……开始: bắt đầu từ …", formula: ["我决定", "从", "今天", "开始"], image: img("w-jueding"), vi: "Nói một việc bắt đầu từ lúc nào: đặt thời gian ở giữa 从 và 开始, rồi nói việc sẽ làm.",
+            arrows: [{ from: "我今天写作业。", to: "从今天开始，我先写完作业再玩游戏。", why: "从今天开始: từ hôm nay trở đi." }, { from: "开始从今天，我每天跑步。", to: "从今天开始，我每天跑步。", why: "Thời gian nằm giữa 从 và 开始.", fix: true }, { from: "从今天开始，我每天跑步。", to: "我决定从明天开始每天跑步。", why: "Thêm 我决定: tớ quyết định." }],
+            ex: [["我决定从今天开始，先写完作业再玩游戏。", "Tớ quyết định từ hôm nay sẽ làm xong bài tập rồi mới chơi."]], build: [["我决定", "tớ quyết định"], ["从今天开始，", "bắt đầu từ hôm nay"], ["先写完作业", "làm xong bài tập trước"], ["再玩游戏。", "rồi mới chơi"]], buildVi: "Tớ quyết định từ hôm nay sẽ làm xong bài tập rồi mới chơi." },
+        ],
+        strokes: ["开", "始"],
+        order2: [
+          { a: ["吃苹果", "ăn táo", img("do-1a")], b: ["洗手", "rửa tay", img("do-1b")] },
+          { a: ["玩游戏", "chơi trò chơi", img("do-2a")], b: ["写作业", "làm bài tập", img("do-2b")] },
+          { a: ["刷牙", "đánh răng", img("do-3a")], b: ["吃早饭", "ăn sáng", img("do-3b")], first: "a" },
+          { a: ["吃冰激凌", "ăn kem", img("do-4a")], b: ["吃饭", "ăn cơm", img("do-4b")] },
+        ],
+      },
+      {
+        id: "3", time: "说一说", zh: "你足球踢得怎么样？", tone: "nǐ zú qiú tī de zěn me yàng", title: "又 hay 再? Giỏi đến đâu?", say: "你足球踢得怎么样？", place: "Hai bạn 再 và 又 trông giống nhau nhưng không đổi chỗ cho nhau được. Rồi leo bậc thang xem ai giỏi gì nhé.", image: img("scene-3"), book: "Sách trang 64 và 65", words: [], grammar: [], strokes: ["鱼", "游"],
+        match: { zh: "选一选", vi: "Chọn 再 hay 又", note: "Việc đã lặp lại: 又. Việc sẽ làm thêm: 再. Đọc câu rồi chọn A hay B.",
+          bank: [["A", null, "再", "nữa, rồi mới (chưa làm)"], ["B", null, "又", "lại (đã làm); vừa … lại …"]],
+          items: [
+            { kind: "pick", lines: [["", "昨天我___跟妈妈去超市买东西了。"]], a: "B", vi: "Hôm qua tớ lại đi siêu thị mua đồ với mẹ.", why: "Đã đi rồi (昨天, 了): 又." },
+            { kind: "pick", lines: [["", "你打算什么时候___来打球？"]], a: "A", vi: "Bạn định khi nào lại đến chơi bóng?", why: "Chưa đến, sẽ đến: 再." },
+            { kind: "pick", lines: [["", "一盘够不够，___要一盘吗？"]], a: "A", vi: "Một đĩa đủ không, gọi thêm một đĩa nữa nhé?", why: "Chưa gọi, sắp gọi thêm: 再." },
+            { kind: "pick", lines: [["", "这种冰激凌既好吃___便宜，你尝尝！"]], a: "B", vi: "Loại kem này vừa ngon lại vừa rẻ, bạn nếm thử đi!", why: "既……又……: vừa … lại vừa …" },
+            { kind: "pick", lines: [["", "先吃完饭___看电视。"]], a: "A", vi: "Ăn cơm xong rồi mới xem ti vi.", why: "先……再……" },
+          ] },
+        ladder: {
+          acts: [["说汉语", "nói tiếng Trung", "汉语说得", "nói tiếng Trung"], ["踢足球", "đá bóng", "足球踢得", "đá bóng"], ["唱歌", "hát", "歌唱得", "hát"]],
+          steps: [["好极了", "cực giỏi"], ["特别好", "đặc biệt giỏi"], ["很好", "rất giỏi"], ["不错", "khá tốt"], ["还可以", "tạm được"], ["不怎么样", "chẳng ra sao"], ["非常不好", "rất kém"]],
+        },
+      },
+      {
+        id: "4", time: "小故事", zh: "掩耳盗铃", tone: "yǎn ěr dào líng", title: "Bịt tai trộm chuông", say: "他怕铃铛响，就捂住了耳朵。", place: "Một câu chuyện thành ngữ ngày xưa: tên trộm nghĩ ra cách “không ai nghe thấy”.", image: img("scene-4"), book: "Sách trang 65 và 66", words: [], grammar: [], strokes: ["耳", "听"],
+        story: { zh: "掩耳盗铃", vi: "Bịt tai trộm chuông", note: "Đọc từng tranh. Tên trộm nghĩ sai ở chỗ nào?", ask: "Sách hỏi: câu chuyện này khuyên ta điều gì? Gợi ý: tự lừa mình thì không lừa được ai.",
+          pics: [
+            { image: img("story-1"), vi: "Tên trộm nhìn chiếc chuông", lines: [["", "有一个小偷想偷别人家的铃铛。", "Có một tên trộm muốn trộm chiếc chuông của nhà người khác."]] },
+            { image: img("story-2"), vi: "Bịt tai lại là xong!", lines: [["", "他怕铃铛响，就捂住了耳朵。", "Hắn sợ chuông kêu nên bịt tai mình lại."], ["", "听不见了。", "Không nghe thấy nữa rồi."]] },
+            { image: img("story-3"), vi: "Đưa tay lấy chuông", lines: [["", "他以为他听不见铃铛的声音，别人也听不见。", "Hắn tưởng mình không nghe thấy tiếng chuông thì người khác cũng không nghe thấy."]] },
+            { image: img("story-4"), vi: "Chủ nhà chạy ra", lines: [["", "铃铛响了，他被抓住了。", "Chuông kêu lên, hắn bị bắt."]] },
+          ] },
+        match: { zh: "想一想", vi: "Hiểu truyện chưa?", note: "Đọc câu, chọn Đúng hay Sai theo truyện 掩耳盗铃.",
+          items: [
+            { kind: "tf", read: true, lines: [["", "小偷想偷别人家的铃铛。"]], a: "Đúng", vi: "Tên trộm muốn trộm chuông của nhà người khác.", why: "Tranh 1." },
+            { kind: "tf", read: true, lines: [["", "小偷捂住了别人的耳朵。"]], a: "Sai", vi: "Tên trộm bịt tai người khác.", why: "Hắn bịt tai của chính mình." },
+            { kind: "tf", read: true, lines: [["", "铃铛没响。"]], a: "Sai", vi: "Chuông không kêu.", why: "铃铛响了。" },
+            { kind: "tf", read: true, lines: [["", "小偷被抓住了。"]], a: "Đúng", vi: "Tên trộm bị bắt.", why: "他被抓住了。" },
+          ] },
+      },
+      {
+        id: "5", time: "练一练", zh: "我的苹果被谁吃了？", tone: "wǒ de píng guǒ bèi shéi chī le", title: "Làm bài trong sách", say: "我的苹果被谁吃了？", place: "Quả táo trên bàn chỉ còn lõi. Vừa làm bài kiểm tra trong sách, vừa đoán xem ai ăn nhé.", image: img("scene-5"), book: "Sách trang 67 và 68", words: [], grammar: [], strokes: ["决", "定"],
+        test: { zh: "读一读", vi: "Đọc và chọn A, B, C (phần 2)", note: "Đọc đoạn văn, rồi chọn câu trả lời đúng: A, B hay C.",
+          items: [
+            { kind: "abc", read: true, lines: [["", "真奇怪，我的电脑又不能上网了，你再帮我看看哪儿出问题了。他的电脑怎么了？"]], opts: ["太旧了", "不能上网", "开机很慢"], a: "B", vi: "Lạ thật, máy tính của tớ lại không lên mạng được, bạn xem giúp tớ lần nữa hỏng ở đâu nhé. Máy tính của bạn ấy bị sao?", why: "又不能上网了。" },
+            { kind: "abc", read: true, lines: [["", "他给孙子买了两只小鸟，一只红色的，一只黄色的。开始的时候，孙子高兴极了。但是小鸟从早到晚一直叫，孙子就有点儿不喜欢它们了。小鸟怎么样？"]], opts: ["喜欢叫", "颜色不好看", "很高兴"], a: "A", vi: "Ông mua cho cháu hai chú chim, một đỏ một vàng. Lúc đầu cháu vui lắm. Nhưng chim kêu suốt từ sáng đến tối nên cháu hơi không thích nữa. Hai chú chim thế nào?", why: "从早到晚一直叫。" },
+            { kind: "abc", read: true, lines: [["", "生气或者难过的时候，去找朋友聊聊天、唱唱歌都是很好的选择，你的心情会很快变好。怎么让心情变好？"]], opts: ["在家休息", "自己看书", "找朋友玩儿"], a: "C", vi: "Lúc giận hay buồn, tìm bạn trò chuyện, hát hò đều là lựa chọn tốt, tâm trạng sẽ nhanh khá lên. Làm sao để tâm trạng tốt lên?", why: "去找朋友聊聊天、唱唱歌。" },
+            { kind: "abc", read: true, lines: [["", "你们去踢足球？等我一下好吗？我也想去。再有5分钟我的作业就写完了。他的作业："]], opts: ["还没写完", "已经写完了", "还没开始写"], a: "A", vi: "Các cậu đi đá bóng à? Đợi tớ một chút được không? Tớ cũng muốn đi. Năm phút nữa là tớ làm xong bài tập. Bài tập của bạn ấy thế nào?", why: "再有5分钟……就写完了: năm phút nữa mới xong." },
+            { kind: "abc", read: true, lines: [["", "邻居刘阿姨年轻时在南方读大学，毕业后，她决定回北方工作。因为她特别不喜欢南方的冬天和夏天。刘阿姨回北方工作，是因为："]], opts: ["男朋友在北方", "希望照顾家人", "不习惯南方的天气"], a: "C", vi: "Cô Lưu hàng xóm hồi trẻ học đại học ở miền Nam, tốt nghiệp xong cô quyết định về miền Bắc làm việc, vì cô rất không thích mùa đông và mùa hè ở miền Nam. Cô về miền Bắc vì sao?", why: "她特别不喜欢南方的冬天和夏天。" },
+          ] },
+        listen5: [
+          { say: "我想再买一点儿水果，但是钱不够了，你先借给我十块钱，我回家以后再还你。", vi: "Tớ muốn mua thêm ít hoa quả nhưng không đủ tiền. Cậu cho tớ mượn mười đồng trước, về nhà tớ trả cậu.", q: "他想借朋友的钱。", qv: "Bạn ấy muốn mượn tiền của bạn.", a: "Đúng", why: "你先借给我十块钱。" },
+          { say: "现在，我们一起做一个游戏，请男同学站在左边，女同学站在右边。", vi: "Bây giờ chúng ta cùng chơi một trò chơi, mời các bạn nam đứng bên trái, các bạn nữ đứng bên phải.", q: "他们正在看电影。", qv: "Họ đang xem phim.", a: "Sai", why: "我们一起做一个游戏。" },
+          { say: "我决定从明天开始，每天早上6点半起床跑步。", vi: "Tớ quyết định từ ngày mai, mỗi sáng 6 giờ rưỡi dậy chạy bộ.", q: "他打算明天开始跑步。", qv: "Bạn ấy định ngày mai bắt đầu chạy bộ.", a: "Đúng", why: "从明天开始。" },
+          { say: "为了准备下个月的考试，最近他每天都去图书馆学习很长时间。", vi: "Để chuẩn bị cho kỳ thi tháng sau, dạo này ngày nào bạn ấy cũng ra thư viện học rất lâu.", q: "最近他每天在教室做作业。", qv: "Dạo này ngày nào bạn ấy cũng làm bài tập ở lớp học.", a: "Sai", why: "Ở thư viện (图书馆), không phải lớp học (教室)." },
+          { say: "你别难过了，我们再等等，可能小猫自己就回来了。", vi: "Bạn đừng buồn nữa, mình đợi thêm chút, có khi mèo con tự về đấy.", q: "他的小猫不见了。", qv: "Mèo con của bạn ấy biến mất rồi.", a: "Đúng", why: "可能小猫自己就回来了。" },
+        ],
+        compose: { zh: "写一写", vi: "Ghép từ thành câu (phần 3)", items: [
+          { w: ["决定", "他们", "去", "旅游", "上海"], a: ["他们决定去上海旅游。"], vi: "Họ quyết định đi du lịch Thượng Hải." },
+          { w: ["苹果", "被", "我的", "吃", "谁", "了"], a: ["我的苹果被谁吃了？"], vi: "Táo của tớ bị ai ăn mất rồi?" },
+          { w: ["一定要", "先", "你", "做完", "作业", "玩儿", "再"], a: ["你一定要先做完作业再玩儿。"], vi: "Bạn nhất định phải làm xong bài tập rồi mới chơi." },
+          { w: ["什么时候", "你", "学汉语", "是", "开始", "的"], a: ["你是什么时候开始学汉语的？"], vi: "Bạn bắt đầu học tiếng Trung từ khi nào?" },
+          { w: ["又", "我", "打电话", "忘了", "给你"], a: ["我又忘了给你打电话。"], vi: "Tớ lại quên gọi điện cho bạn rồi." },
+        ] },
+        tricky: [["ü", "yú", "Viết yu nhưng đọc “ü”: tròn môi như “u” mà đọc “i”, giọng đi lên.", "鱼"], ["p", "pò", "Hai môi bật hơi thật mạnh, giọng rơi.", "破"], ["zh", "zhǒng", "Uốn lưỡi, không bật hơi, giọng xuống rồi lên.", "种"], ["j", "jué", "Mặt lưỡi chạm lợi trên, rồi tròn môi “üe”, giọng đi lên.", "决"]],
+      },
+    ],
+    walk: { intro: "Sáu bể cá cần thêm nước. Nói đúng câu thì cá vàng bơi vào.", got: "Tõm! Cá về bể rồi!", all: "Đủ sáu chú cá vàng! Nhớ đậy nắp kẻo mèo tới nhé.", some: "Được {n} chú cá rồi. Đi thêm một vòng cho đủ sáu nhé.",
+      stops: [
+        { time: "1", vi: "Cá nhỏ bị mèo con ăn mất rồi.", a: "小鱼被小猫吃了。", o: ["小猫被小鱼吃了。", "小鱼吃了小猫。"] }, { time: "2", vi: "Mách mẹ: bể cá mới mua bị nó làm vỡ rồi.", a: "新买的鱼缸被它打破了。", o: ["新买的鱼缸打破了它。", "它被新买的鱼缸打破了。"] }, { time: "3", vi: "Hôm nay tớ lại bị cô phê bình rồi.", a: "我今天又被老师批评了。", o: ["我今天再被老师批评了。", "老师今天又被我批评了。"] },
+        { time: "4", vi: "Để em đi mua thêm mấy con nữa!", a: "我再去买几条！", o: ["我又去买几条！", "我去再买了几条！"] }, { time: "5", vi: "Hứa: làm xong bài tập rồi mới chơi.", a: "先写完作业再玩游戏。", o: ["先玩游戏再写完作业。", "再写完作业先玩游戏。"] }, { time: "6", vi: "Tớ quyết định từ ngày mai ngày nào cũng chạy bộ.", a: "我决定从明天开始每天跑步。", o: ["我决定开始从明天每天跑步。", "我开始从明天决定每天跑步。"] },
+      ] },
+    cando: [["Nói cái gì bị ai làm gì", "小鱼被小猫吃了。"], ["Nói việc đã lặp lại", "我今天又被老师批评了。"], ["Nói sẽ làm thêm lần nữa", "我再去买几条！"], ["Nói việc trước, việc sau", "先写完作业再玩游戏。"], ["Nói quyết định của mình", "我决定从今天开始，先写完作业再玩游戏。"]],
+    questions: [
+      mc("1", "小猫怎么了？", "被妈妈关在房间里了。", ["被小鱼吃了。", "去买鱼了。"], "被妈妈关在房间里了。"), mc("1", "为什么？", "鱼缸被它打破了。", ["它迟到了。", "它不爱吃鱼。"], "新买的鱼缸被它打破了。"), mc("1", "Em trai định làm gì?", "再去买几条鱼", ["再买一只小猫", "把小猫关在房间里"], "我再去买几条！"),
+      or("1", "Xếp câu: Cá nhỏ bị mèo con ăn mất rồi.", ["小鱼", "被", "小猫", "吃了。"]), li("1", "鱼缸", "鱼缸", ["小鱼", "房间"]), tn("1", "鱼缸", "yúgāng", ["yùgāng", "yúgǎng"]),
+      mc("2", "他今天为什么被老师批评了？", "他忘记写作业了。", ["他又迟到了。", "他上课睡觉了。"], "昨天我一直在玩游戏，忘记写作业了。"), mc("2", "Dạo này David mê gì?", "玩游戏", ["踢足球", "看书"], "最近，我非常喜欢玩游戏。"), tf("2", "David quyết định chơi xong rồi mới làm bài tập.", "Sai", "先写完作业再玩游戏。"),
+      or("2", "Xếp câu: Hôm nay tớ lại bị cô phê bình rồi.", ["我今天", "又", "被老师", "批评了。"]), li("2", "难过", "难过", ["决定", "最近"]), tn("2", "决定", "juédìng", ["juèdìng", "juédīng"]),
+      mc("3", "昨天我___跟妈妈去超市了。", "又", ["再", "先"], "昨天 + 了: đã đi rồi, dùng 又."), mc("3", "先吃完饭___看电视。", "再", ["又", "被"], "先……再……"), mc("3", "Bậc cao nhất trên cầu thang là gì?", "好极了", ["还可以", "不错"]),
+      or("3", "Xếp câu: Bạn nên rửa tay trước rồi mới ăn táo.", ["你应该", "先洗手", "再", "吃苹果。"]), li("3", "不怎么样", "不怎么样", ["怎么样", "特别好"]), mc("3", "你足球踢得怎么样？", "我足球踢得很好。", ["我喜欢踢足球。", "我昨天踢足球了。"]),
+      mc("4", "小偷为什么捂住了耳朵？", "他怕铃铛响。", ["他的耳朵疼。", "他不喜欢听歌。"], "他怕铃铛响，就捂住了耳朵。"), tf("4", "Tên trộm nghĩ rằng người khác cũng không nghe thấy chuông.", "Đúng", "他以为……别人也听不见。"), or("4", "Xếp câu: Chuông kêu lên, hắn bị bắt.", ["铃铛响了，", "他", "被", "抓住了。"]), li("4", "耳朵", "耳朵", ["铃铛", "声音"]),
+      mc("5", "Nghe: 你别难过了，可能小猫自己就回来了。 Chuyện gì đã xảy ra?", "小猫不见了。", ["小猫生病了。", "小猫吃鱼了。"]), mc("5", "再有5分钟我的作业就写完了。 Bài tập thế nào rồi?", "还没写完", ["已经写完了", "还没开始写"]), or("5", "Xếp câu: Họ quyết định đi du lịch Thượng Hải.", ["他们", "决定", "去上海", "旅游。"]), li("5", "开始", "开始", ["决定", "游戏"]), tn("5", "难过", "nánguò", ["nànguò", "nánguǒ"]),
+    ],
+    extraSay: [],
+  };
+})();
