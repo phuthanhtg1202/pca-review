@@ -50,11 +50,11 @@
     mount(el, { K, U, rich, vi, zh, $, fit }) {
       let i = 0; const got = CL.map(() => [false, false]), bad = {};
       const draw = () => { const t = CL[i], g = got[i], ok = g[0] && g[1];
-        el.innerHTML = `<div class="ck"><p class="ck-tabs">${CL.map((x, k) => `<button type="button" data-go="${k}" aria-pressed="${k === i}">${zh(x.do)}</button>`).join("")}</p><div class="ck-two">${t.who.map(([z, v, time, say, id], k) => `<div class="ck-p${g[k] ? " is-ok" : ""}"><img src="${U.cast[id].image}" alt="${v}"><time>${time}</time><p class="ck-s">${zh(z)}${rich(say)}${g[k] ? `<span class="ck-w">${zh(k ? "才" : "就")}</span>` : `<span class="ck-w is-empty">？</span>`}${zh(t.do)}${k ? "" : zh("了")}</p>
+        el.innerHTML = `<div class="ck"><p class="ck-tabs">${CL.map((x, k) => `<button type="button" data-step="${k}" aria-pressed="${k === i}">${zh(x.do)}</button>`).join("")}</p><div class="ck-two">${t.who.map(([z, v, time, say, id], k) => `<div class="ck-p${g[k] ? " is-ok" : ""}"><img src="${U.cast[id].image}" alt="${v}"><time>${time}</time><p class="ck-s">${zh(z)}${rich(say)}${g[k] ? `<span class="ck-w">${zh(k ? "才" : "就")}</span>` : `<span class="ck-w is-empty">？</span>`}${zh(t.do)}${k ? "" : zh("了")}</p>
             ${g[k] ? `<p class="fb is-ok">${k ? "Muộn: 才" : "Sớm: 就"}</p>` : `<p class="ck-o">${["就", "才"].map((c) => `<button type="button" data-p="${k}" data-c="${c}"${bad[`${i}${k}${c}`] ? " disabled" : ""}>${zh(c)}</button>`).join("")}</p>`}</div>`).join("")}</div>
           <p class="ck-say" aria-live="polite">${ok ? `<button type="button" data-say="${both(t)}">${rich(both(t))}</button>${vi(t.vi)}` : t.ask}</p></div>`; fit(); };
-      el.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"), b = e.target.closest("[data-c]");
-        if (g) { i = +g.dataset.go; draw(); $(`[data-go="${i}"]`, el).focus({ preventScroll: true }); return; } if (!b) return;
+      el.addEventListener("click", (e) => { const g = e.target.closest("[data-step]"), b = e.target.closest("[data-c]");
+        if (g) { i = +g.dataset.step; draw(); $(`[data-step="${i}"]`, el).focus({ preventScroll: true }); return; } if (!b) return;
         const k = +b.dataset.p; if (b.dataset.c === "就才"[k]) { got[i][k] = true; if (got[i][0] && got[i][1]) K.say(both(CL[i])); } else bad[`${i}${k}${b.dataset.c}`] = true; draw(); const f = $("[data-c]:not([disabled]), .ck-say button", el); if (f) f.focus({ preventScroll: true }); });
       draw();
     } });

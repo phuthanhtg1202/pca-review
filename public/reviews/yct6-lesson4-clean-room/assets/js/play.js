@@ -43,12 +43,12 @@
     mount(el, { K, rich, vi, zh, $ }) {
       let i = 0; const done = {}, miss = {};
       const draw = () => { const t = YX[i], d = done[i];
-        el.innerHTML = `<div class="yx"><ol class="dots" aria-label="Các câu">${YX.map((_, k) => `<li><button type="button" data-go="${k}" aria-current="${k === i}" class="${done[k] ? "is-got" : ""}">${k + 1}</button></li>`).join("")}</ol>
+        el.innerHTML = `<div class="yx"><ol class="dots" aria-label="Các câu">${YX.map((_, k) => `<li><button type="button" data-step="${k}" aria-current="${k === i}" class="${done[k] ? "is-got" : ""}">${k + 1}</button></li>`).join("")}</ol>
           <p class="yx-line">${d ? `<button type="button" data-say="${whole(t, d)}">${rich(whole(t, d))}</button>` : t.p.map((x, k) => `${zh(x)}<button type="button" class="yx-gap" data-k="${k + 1}" aria-label="Thêm 一下 sau ${x}"${(miss[i] || []).includes(k + 1) ? " disabled" : ""}>+</button>`).join("")}</p>
           <p class="fb${d ? " is-ok" : ""}" aria-live="polite">${d ? `Đúng rồi! Giờ câu nghe nhẹ nhàng, lịch sự hơn. ${vi(t.vi)} ${rich(t.end || "")}` : (miss[i] || []).length ? "Chưa đúng. 一下 đứng ngay sau việc làm." : `<span class="yx-sponge">${zh("一下")}</span>`}</p>
-          ${d && i < YX.length - 1 ? `<button type="button" class="btn btn-a" data-go="${i + 1}">Câu tiếp</button>` : ""}</div>`; };
-      el.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"), k = e.target.closest("[data-k]");
-        if (g) { i = +g.dataset.go; draw(); } else if (k) { const n = +k.dataset.k; if (YX[i].at.includes(n)) { done[i] = n; draw(); K.say(whole(YX[i], n)); } else { (miss[i] ||= []).push(n); draw(); } } else return;
+          ${d && i < YX.length - 1 ? `<button type="button" class="btn btn-a" data-step="${i + 1}">Câu tiếp</button>` : ""}</div>`; };
+      el.addEventListener("click", (e) => { const g = e.target.closest("[data-step]"), k = e.target.closest("[data-k]");
+        if (g) { i = +g.dataset.step; draw(); } else if (k) { const n = +k.dataset.k; if (YX[i].at.includes(n)) { done[i] = n; draw(); K.say(whole(YX[i], n)); } else { (miss[i] ||= []).push(n); draw(); } } else return;
         const f = $(".yx-gap:not([disabled]), .yx > .btn", el); if (f) f.focus({ preventScroll: true }); });
       draw();
     } });
@@ -56,11 +56,11 @@
   const POP = ["菜", "做", "房间", "好", "打扫", "完", "干净", "没", "作业", "写", "没", "了"];
   const RIGHT = {}; for (const [n, v, N, V] of [["菜", "做", "Món ăn", "nấu"], ["房间", "打扫", "Phòng", "dọn"], ["作业", "写", "Bài tập", "làm"]]) for (const [r, R] of [["好", "xong"], ["完", "xong"], ...(n === "房间" ? [["干净", "sạch"]] : [])]) { RIGHT[`${n}${v}${r}了`] = `${N} ${V} ${R} rồi.`; RIGHT[`${n}没${v}${r}`] = `${N} chưa ${V} ${R}.`; }
   PcaYct.widget("bubbles", { zh: "连词成句", vi: "Bắt bong bóng, ghép câu", cls: "on-main", note: "Chạm các bong bóng theo thứ tự để ghép thành câu. Tìm ít nhất ba câu. Mỗi bong bóng dùng lại được cho câu sau.",
-    mount(el, { K, rich, vi, zh, $ }) {
+    mount(el, { K, rich, vi, zh, $, fit }) {
       let used = [], bad = false; const got = [], text = () => used.map((i) => POP[i]).join("");
       const draw = () => { el.innerHTML = `<div class="bb"><div class="bb-sky" role="group" aria-label="Các bong bóng">${POP.map((p, i) => `<button type="button" data-i="${i}"${used.includes(i) ? " disabled" : ""}>${zh(p)}</button>`).join("")}</div>
           <div class="bb-side"><p class="bb-line${bad ? " is-no" : ""}">${used.length ? used.map((i) => zh(POP[i])).join("") : "…"}</p><p class="bb-row"><button type="button" class="btn btn-a" data-undo${used.length ? "" : " disabled"}>Bỏ một chữ</button><button type="button" class="btn btn-line" data-clear${used.length ? "" : " disabled"}>Xóa hết</button></p>
-          <p class="fb" aria-live="polite">${bad ? "Chưa thành câu đúng. Xóa bớt rồi thử lại nhé!" : got.length >= 3 ? `Giỏi quá, ${got.length} câu rồi! Còn tìm được nữa không?` : `Đã có ${got.length}/3 câu.`}</p><ol class="bb-got">${got.map((g) => `<li><button type="button" data-say="${g}。">${rich(g + "。")}</button>${vi(RIGHT[g])}</li>`).join("")}</ol></div></div>`; };
+          <p class="fb" aria-live="polite">${bad ? "Chưa thành câu đúng. Xóa bớt rồi thử lại nhé!" : got.length >= 3 ? `Giỏi quá, ${got.length} câu rồi! Còn tìm được nữa không?` : `Đã có ${got.length}/3 câu.`}</p><ol class="bb-got">${got.map((g) => `<li><button type="button" data-say="${g}。">${rich(g + "。")}</button>${vi(RIGHT[g])}</li>`).join("")}</ol></div></div>`; fit(); };
       el.addEventListener("click", (e) => { const b = e.target.closest("[data-i]");
         if (e.target.closest("[data-undo]")) { used.pop(); bad = false; } else if (e.target.closest("[data-clear]")) { used = []; bad = false; }
         else if (b) { used.push(+b.dataset.i); const t = text(); if (RIGHT[t]) { if (!got.includes(t)) got.unshift(t); used = []; bad = false; draw(); K.say(`${t}。`); return; } bad = !Object.keys(RIGHT).some((r) => r.startsWith(t)); }

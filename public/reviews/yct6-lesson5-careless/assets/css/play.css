@@ -16,3 +16,4 @@
 /* read and answer */
 .rq-t { border: 0; background: none; color: inherit; padding: 0; text-align: left; } .rq-t[data-none] { cursor: default; } .rq-t .zh { font-size: 1.4em; line-height: 1.85; } .rq-q { font-weight: 700; } .rq-q .zh { font-size: 1.25em; line-height: 1.75; }
 @media (max-width: 860px) { .su, .ck-two { grid-template-columns: minmax(0, 1fr); } .rp-page { padding: .8em .7em 1em 1.7em; } .rp-page::before { left: 1em; } .rp-line > * { font-size: 2em; } .rp-line .rp-all { font-size: 1em; } .rp-all .zh { font-size: 1.8em; } }
+@media (max-width: 560px) { .rp-line > * { font-size: 1.65em; } .rp-line .rp-all { font-size: 1em; } .rp-all .zh { font-size: 1.6em; } }
