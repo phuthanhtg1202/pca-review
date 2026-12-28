@@ -1,6 +1,6 @@
 # Picture prompts: Nhân vật chung của sách HSK và YCT
 
-37 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
+42 pictures. Every file in `assets/img/` is a blank placeholder now. Make each picture from its prompt, export it at the size given, save it as WebP under **the same file name** and overwrite the placeholder. The review page and the presentation pick it up with no code change.
 
 - Each prompt is complete (characters and style included), so it can be pasted as it is.
 - Đây là các gương mặt dùng chung cho mọi bài (HSK 1, HSK 2, HSK 3 và YCT 1). Tạo các ảnh này trước, rồi đưa chúng làm ảnh tham chiếu khi tạo ảnh của từng bài.
@@ -301,4 +301,44 @@ Mary (玛丽) trong sách YCT. Dùng cho: Ảnh đại diện trong bài khóa Y
 
 ```text
 Head-and-shoulders portrait of Mary (a girl about 8 from New York, long wavy blond hair with a blue hairband, light-blue dress, white socks), facing the viewer with a friendly smile, plain soft aqua background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-xiaoming.webp` (600 × 600)
+
+Tiểu Minh (小明) trong sách YCT 6. Dùng cho: Ảnh đại diện trong bài khóa YCT 6.
+
+```text
+Head-and-shoulders portrait of Xiaoming (a Chinese boy about 9, short neat black hair combed to one side, red baseball cap, white T-shirt under an open yellow checked shirt, navy shorts), facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-dali.webp` (600 × 600)
+
+Trương Đại Lực (张大力), anh của Tiểu Lực trong sách YCT 6. Dùng cho: Ảnh đại diện trong bài khóa YCT 6.
+
+```text
+Head-and-shoulders portrait of Zhang Dali (a Chinese boy about 11, very round face, short black hair, green-and-white tracksuit top, sturdy build; he looks a lot like his younger brother Xiaoli), facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-xiaoli.webp` (600 × 600)
+
+Trương Tiểu Lực (张小力), em của Đại Lực trong sách YCT 6. Dùng cho: Ảnh đại diện trong bài khóa YCT 6.
+
+```text
+Head-and-shoulders portrait of Zhang Xiaoli (a Chinese boy about 9, same short black hair and smile as his older brother Dali but a slimmer, longer face, yellow sweatshirt, grey trousers), facing the viewer with a friendly smile, plain soft lemon background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-jieke.webp` (600 × 600)
+
+Jack (杰克) trong sách YCT 6. Dùng cho: Ảnh đại diện trong bài khóa YCT 6.
+
+```text
+Head-and-shoulders portrait of Jack (a Black boy about 10 with short curly black hair, bright smile, orange T-shirt under a light-blue open shirt, a small notebook in his shirt pocket), facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
+```
+
+## `face-yct-xiaohai.webp` (600 × 600)
+
+Tiểu Hải (小海) trong sách YCT 6. Dùng cho: Ảnh đại diện trong bài khóa YCT 6.
+
+```text
+Head-and-shoulders portrait of Xiaohai (a Chinese boy about 10, short spiky black hair, navy-and-white striped sailor T-shirt, khaki shorts), facing the viewer with a friendly smile, plain soft sea-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.
 ```

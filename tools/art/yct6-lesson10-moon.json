@@ -1,0 +1,346 @@
+{
+ "unit": "yct6-lesson10-moon",
+ "title": "YCT 6, Bài 10: 月亮离我们多远？",
+ "paper": "#dfe2f5",
+ "ink": "#27336f",
+ "style": "Children's picture-book illustration of a Mid-Autumn night, soft gouache textures, rounded simple shapes and clean friendly outlines, gentle moonlight and warm lantern light, original character design. Palette led by night indigo #27336f and #141a42, moon cream #fdf3da, mooncake gold #f0b43c and lantern red #c0572f, with natural skin tones. For children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Gương mặt bố, mẹ, Nguyệt Nguyệt, Minh Minh, Mary và Tinh Tinh lấy ở trang prompt nhân vật chung (reviews/_cast/): đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "sky-sun, sky-moon, sky-mars, sky-earth và moon-big được cắt thành hình tròn: hành tinh ở chính giữa, gần chạm mép ảnh, cùng một nền xanh đêm.",
+  "w-yuebing, f-jiaozi, f-zongzi, f-yuanxiao là bốn món ăn ngày lễ (sách trang 80): cùng kiểu nhìn hơi từ trên xuống, nền trơn.",
+  "t-1 đến t-5 là năm tranh phần nghe trong sách trang 83. Tranh 1, 3 và 4 cố ý không khớp với bài nghe, nên giữ đúng nội dung prompt."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Đêm Trung thu trong sân nhà: trăng tròn rất to, bàn bánh trung thu, kính viễn vọng nhỏ, cả nhà ngắm trăng",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "Mid-Autumn night in the courtyard of a traditional Chinese house with a round moon gate and small red lanterns: a huge full moon in a deep indigo sky. {YCTBABA}, {YCTMAMA}, {YUEYUE} and {YCTMING} stand together around a small brass telescope and look up at the moon; a round table with mooncakes and grapes beside them. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả nhà ngồi quanh bàn tròn ăn bánh trung thu, Minh Minh chỉ lên trăng hỏi bố",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "At night in a Chinese courtyard, a family sits around a round wooden table with mooncakes, grapes and juice: {YCTMING} points up at the full moon and asks {YCTBABA} a question, {YUEYUE} holds a mooncake, {YCTMAMA} stands behind her smiling. The bottom quarter is only the stone floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Hai tấm ảnh của nhà Mary: chơi bóng ở biển Tam Á và ngồi ngắm sao trên thảo nguyên",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "Two big holiday photos side by side in simple yellow frames with a small aeroplane flying above them. Left photo: {YCTMARY} with her blond parents and little blond brother plays with a beach ball at the edge of a blue sea with tall palm trees, everyone in modest swimwear and T-shirts. Right photo: the same family sits on dark green grassland at night beside white round yurts and looks up at the stars. The bottom quarter is only a plain wooden table top."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt và Tinh Tinh xem bản đồ bầu trời và đĩa bánh trung thu trên bàn học",
+   "use": "Mở đầu phần 3",
+   "p": "{YUEYUE} and {XINGXING} sit at a desk by a window at night, looking at a large sky map that shows only the Sun, the Earth, the Moon and a small red planet, with no writing on it; a plate with a mooncake and a leaf-wrapped rice dumpling on the desk. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả nhà cầm đèn lồng, nắm tay hát dưới trăng",
+   "use": "Mở đầu phần 4",
+   "p": "{YCTBABA}, {YCTMAMA}, {YUEYUE} and {YCTMING} hold round paper lanterns and sing together in the courtyard under a full moon, happy open mouths, small clouds and stars above. The bottom quarter is only the stone floor."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Minh Minh làm bài bên bàn có đèn, ngoài cửa sổ là trăng tròn",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTMING} sits at a desk under a warm lamp and writes in a notebook, a full moon outside the window, a small telescope on the window sill. The bottom quarter is only desk."
+  },
+  {
+   "n": "song-moon",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mặt trăng cười trên đám mây, sao và bánh trung thu bay quanh",
+   "use": "Bài hát 小月饼 (sách trang 82)",
+   "p": "A big smiling full moon rests on a soft blue cloud; small smiling stars and little smiling mooncakes float around it in a night-blue sky."
+  },
+  {
+   "n": "w-yuebing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một chiếc bánh trung thu nguyên và một miếng cắt đôi",
+   "use": "Thẻ từ mới 月饼, nối ngày lễ",
+   "p": "One round golden mooncake with a flower pattern pressed on top and one half cut open to show the smooth filling, on a small plate, plain soft background."
+  },
+  {
+   "n": "w-li",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ngôi nhà ở một đầu con đường, mặt trăng ở rất xa đầu kia",
+   "use": "Thẻ từ mới 离, ngữ pháp",
+   "p": "A small child stands on a hill at the left and looks at a small faraway moon at the right; a long dotted path of light runs between them to show the great distance."
+  },
+  {
+   "n": "w-dagai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ xoè tay ước chừng, đồng hồ bên cạnh",
+   "use": "Thẻ từ mới 大概",
+   "p": "{YCTMING} tilts his head and holds both hands apart as if guessing about how much, a plain round clock without digits on the wall beside him."
+  },
+  {
+   "n": "w-gongli",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Con đường dài có cột mốc nối tiếp nhau",
+   "use": "Thẻ từ mới 公里",
+   "p": "A long country road runs to the horizon with small plain white marker stones at even distances and one little car driving along it."
+  },
+  {
+   "n": "w-cang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con trốn sau rèm, chỉ thò đuôi và tai",
+   "use": "Thẻ từ mới 藏起来, ngữ pháp",
+   "p": "A small orange kitten hides behind a curtain, only its ears, one eye and the tip of its tail can be seen, playful."
+  },
+  {
+   "n": "w-guojia",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả địa cầu với những lá cờ trơn nhỏ",
+   "use": "Thẻ từ mới 国家",
+   "p": "A globe on a stand with little plain coloured pennants without any design standing on different lands, a toy plane flying around it."
+  },
+  {
+   "n": "w-sanya",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bãi biển nhiệt đới có hàng dừa nghiêng",
+   "use": "Thẻ từ mới 三亚, kể chuyến đi",
+   "p": "A tropical beach in southern China: leaning coconut palms, white sand, clear turquoise water, a few smooth big rocks."
+  },
+  {
+   "n": "w-dahai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Biển rộng, sóng nhẹ, vài con hải âu",
+   "use": "Thẻ từ mới 大海",
+   "p": "A wide blue sea with gentle waves under a warm sky, a few seagulls flying, no people."
+  },
+  {
+   "n": "w-caoyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thảo nguyên xanh, lều tròn trắng",
+   "use": "Thẻ từ mới 草原, ngữ pháp, kể chuyến đi",
+   "p": "Wide rolling green grassland under a blue sky, two white round yurts far away, some sheep."
+  },
+  {
+   "n": "w-yun",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một đám mây trắng bông xốp trên trời xanh",
+   "use": "Thẻ từ mới 云, ngữ pháp",
+   "p": "One big fluffy white cloud in a clear blue sky, two tiny clouds beside it."
+  },
+  {
+   "n": "w-qima",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đội mũ bảo hộ cưỡi ngựa nâu",
+   "use": "Thẻ từ mới 骑马",
+   "p": "A girl about 10 with a riding helmet rides a brown horse with a light mane over green grass."
+  },
+  {
+   "n": "w-xingxing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bầu trời đêm nhiều sao",
+   "use": "Thẻ từ mới 星星",
+   "p": "A deep blue night sky full of bright yellow stars above a dark line of hills."
+  },
+  {
+   "n": "sky-sun",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt Trời",
+   "use": "Bản đồ bầu trời",
+   "p": "The Sun as a glowing orange-yellow ball with soft flames at its edge, centred and filling the picture, plain dark indigo background, so it still works when cropped to a circle."
+  },
+  {
+   "n": "sky-moon",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt Trăng",
+   "use": "Bản đồ bầu trời",
+   "p": "The full Moon, pale grey-cream with soft craters, centred and filling the picture, plain dark indigo background, so it still works when cropped to a circle."
+  },
+  {
+   "n": "sky-mars",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Sao Hoả",
+   "use": "Bản đồ bầu trời",
+   "p": "The planet Mars, rusty red with soft darker patches, centred and filling the picture, plain dark indigo background, so it still works when cropped to a circle."
+  },
+  {
+   "n": "sky-earth",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Trái Đất",
+   "use": "Bản đồ bầu trời",
+   "p": "The Earth seen from space, blue seas, green land and white clouds, centred and filling the picture, plain dark indigo background, so it still works when cropped to a circle."
+  },
+  {
+   "n": "moon-big",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt Trăng tròn rất to, nhiều hố",
+   "use": "Trò soi Mặt Trăng",
+   "p": "A very large full Moon filling the whole square edge to edge, pale cream with many soft round craters, nobody on it, so it still works when cropped to a circle."
+  },
+  {
+   "n": "f-jiaozi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đĩa sủi cảo",
+   "use": "Nối ngày lễ",
+   "p": "A blue-rimmed plate of steaming boiled Chinese dumplings, seen slightly from above, plain soft background."
+  },
+  {
+   "n": "f-zongzi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai chiếc bánh ú gói lá",
+   "use": "Nối ngày lễ",
+   "p": "Two pyramid-shaped sticky rice dumplings wrapped in green bamboo leaves and tied with string, plain soft background."
+  },
+  {
+   "n": "f-yuanxiao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bát bánh trôi tròn trắng",
+   "use": "Nối ngày lễ",
+   "p": "A small bowl of round white glutinous rice balls in clear sweet soup with a china spoon, plain soft background."
+  },
+  {
+   "n": "m-beijing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trường Thành trên núi",
+   "use": "Kể chuyến đi",
+   "p": "The Great Wall of China winding over green mountains with one watchtower in front, blue sky."
+  },
+  {
+   "n": "t-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ngồi viết bài cạnh máy tính",
+   "use": "Bài nghe câu 1",
+   "p": "A girl about 10 with long brown hair and a pink hairband writes in a notebook with a pencil at a desk, a computer screen and keyboard beside her."
+  },
+  {
+   "n": "t-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô gái đứng cạnh ngựa nâu, vuốt cổ ngựa",
+   "use": "Bài nghe câu 2",
+   "p": "A smiling young woman with wavy blond hair stands beside a dark brown horse and strokes its neck, green field behind."
+  },
+  {
+   "n": "t-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai mẹ con cầm tay cầm chơi trò chơi điện tử",
+   "use": "Bài nghe câu 3",
+   "p": "A Chinese mother and her daughter with pigtails sit close together on a sofa and play a video game, each holding a game controller, laughing. No moon and no mooncakes."
+  },
+  {
+   "n": "t-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhỏ trượt tuyết ngồi",
+   "use": "Bài nghe câu 4",
+   "p": "Two children in thick winter jackets and woolly hats sit in the snow and slide down a small hill, laughing. No sea."
+  },
+  {
+   "n": "t-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Trời xanh, mây trắng trên cánh đồng hoa vàng",
+   "use": "Bài nghe câu 5",
+   "p": "A bright blue sky with white clouds over a yellow flower field with two round trees far away."
+  }
+ ]
+}
