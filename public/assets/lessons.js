@@ -295,9 +295,12 @@ window.PCA_LIBRARY = [
     { n: 8, zh: "小鱼被小猫吃了。", py: "xiǎo yú bèi xiǎo māo chī le", vi: "Cá nhỏ bị mèo con ăn mất rồi." },
     { n: 9, zh: "他家搬到动物园附近了。", py: "tā jiā bān dào dòng wù yuán fù jìn le", vi: "Nhà bạn ấy chuyển đến gần sở thú rồi." },
     /* lessons 10 to 12 */
-    { n: 10, zh: "月亮离我们多远？", py: "yuè liang lí wǒ men duō yuǎn", vi: "Mặt trăng cách chúng ta bao xa?" },
-    { n: 11, zh: "我用帽子换你的盘子。", py: "wǒ yòng mào zi huàn nǐ de pán zi", vi: "Tớ lấy mũ đổi cái đĩa của cậu." },
-    { n: 12, zh: "以后要注意。", py: "yǐ hòu yào zhù yì", vi: "Sau này phải chú ý nhé." },
+    { n: 10, zh: "月亮离我们多远？", py: "yuè liang lí wǒ men duō yuǎn", vi: "Mặt trăng cách chúng ta bao xa?", href: "reviews/yct6-lesson10-moon/", id: "yct6-lesson10-moon", total: 28, color: "#27336f",
+      about: "Hỏi và nói khoảng cách với A 离 B 多远, nói số ước chừng với 大概 và 30多万, nói chẳng có gì với 什么都没有, kể nơi đã đi với 去过, tả cảnh với 绿绿的, 白白的, 高高的. Trang làm theo một đêm Trung thu trong sân nhà: bản đồ bầu trời đo khoảng cách, tìm thỏ trên Mặt Trăng, nối món ăn với ngày lễ, kể chuyến đi của mình, bài hát 小月饼 và bài kiểm tra trong sách." },
+    { n: 11, zh: "我用帽子换你的盘子。", py: "wǒ yòng mào zi huàn nǐ de pán zi", vi: "Tớ lấy mũ đổi cái đĩa của cậu.", href: "reviews/yct6-lesson11-swap/", id: "yct6-lesson11-swap", total: 27, color: "#6b2a66",
+      about: "Mua bán và đổi đồ với 我用……换……, nói tiêu bao nhiêu tiền, bao nhiêu thời gian với 花了, khen với 多……啊, chê đắt với 够贵的, kể chuyện tập xe đạp với 不敢, 害怕, 学会了. Trang làm theo một phiên chợ đổi đồ ở sân trường: tấm khăn bày đồ để mặc cả, thẻ bingo, bảng đổi đồ của lớp, bình chọn bạn dũng cảm nhất, truyện 画蛇添足 và bài kiểm tra trong sách." },
+    { n: 12, zh: "以后要注意。", py: "yǐ hòu yào zhù yì", vi: "Sau này phải chú ý nhé.", href: "reviews/yct6-lesson12-be-careful/", id: "yct6-lesson12-be-careful", total: 27, color: "#1f5f3f",
+      about: "Nhắc nhau giữ an toàn và lễ phép với 要注意, 小心, 必须……再……, 不要从……向下跳, hỏi chuyện xảy ra thế nào với 怎么……的？, nói đã nhớ với 记住了, kể kết quả với 把. Trang làm theo con đường đi học: sáu tấm biển báo phải nhớ, xưởng ghép câu 把, trò Được hay Không được, ba nơi cần lịch sự, truyện 孔融让梨 và bài kiểm tra trong sách." },
     /* lessons 13 to 15 */
     { n: 13, zh: "我爱吃辣的。", py: "wǒ ài chī là de", vi: "Con thích ăn cay." },
     { n: 14, zh: "有的熊猫一直睡觉。", py: "yǒu de xióng māo yì zhí shuì jiào", vi: "Có con gấu trúc ngủ suốt." },
