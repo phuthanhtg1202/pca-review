@@ -291,9 +291,9 @@ window.PCA_LIBRARY = [
     { n: 5, zh: "你太马虎了！", py: "nǐ tài mǎ hu le", vi: "Cậu cẩu thả quá!" },
     { n: 6, zh: "你表演什么？", py: "nǐ biǎo yǎn shén me", vi: "Con diễn vai gì?" },
     /* lessons 7 to 9 */
-    { n: 7, zh: "他们不是双胞胎。", py: "tā men bú shì shuāng bāo tāi", vi: "Họ không phải là anh em sinh đôi." },
-    { n: 8, zh: "小鱼被小猫吃了。", py: "xiǎo yú bèi xiǎo māo chī le", vi: "Cá nhỏ bị mèo con ăn mất rồi." },
-    { n: 9, zh: "他家搬到动物园附近了。", py: "tā jiā bān dào dòng wù yuán fù jìn le", vi: "Nhà bạn ấy chuyển đến gần sở thú rồi." },
+    { n: 7, zh: "他们不是双胞胎。", py: "tā men bú shì shuāng bāo tāi", vi: "Họ không phải là anh em sinh đôi.", href: "reviews/yct6-lesson7-not-twins/", id: "yct6-lesson7-not-twins", total: 28, color: "#4b52a8", about: "Mượn và trả đồ với 借给我……，可以吗？ và 还你……, nói mình đã nhầm với 以为, nói tuy … nhưng … với 虽然……但是……, nói để làm gì với 为了……, tả hai người giống nhau với 俩 và 像. Trang làm theo một buồng chụp ảnh: đoán xem ai trong ảnh, treo bảng cho xe đẩy của hai em bé, bốn cặp giống nhau, nối nửa câu, truyện 圆圆和方方 và bài kiểm tra trong sách." },
+    { n: 8, zh: "小鱼被小猫吃了。", py: "xiǎo yú bèi xiǎo māo chī le", vi: "Cá nhỏ bị mèo con ăn mất rồi.", href: "reviews/yct6-lesson8-little-fish/", id: "yct6-lesson8-little-fish", total: 27, color: "#0b6e80", about: "Nói cái gì bị ai làm gì với 被, phân biệt 又 (đã lặp lại) và 再 (sẽ lặp lại), nói việc trước việc sau với 先……再……, nói từ khi nào với 从……开始, chấm mức giỏi từ 不怎么样 đến 好极了. Trang làm theo một tiệm cá cảnh có chú mèo trên kệ: sáu vụ “ai làm?”, bốn cặp việc nên làm trước, bậc thang giỏi đến đâu, truyện 掩耳盗铃 và bài kiểm tra trong sách." },
+    { n: 9, zh: "他家搬到动物园附近了。", py: "tā jiā bān dào dòng wù yuán fù jìn le", vi: "Nhà bạn ấy chuyển đến gần sở thú rồi.", href: "reviews/yct6-lesson9-near-the-zoo/", id: "yct6-lesson9-near-the-zoo", total: 28, color: "#b91c1c", about: "Nói nhà ai chuyển đến gần đâu với 搬到……附近了, hỏi có tìm được không với 找得到 và 找不到, hẹn giờ và chỗ gặp, so sánh với 比……还, 没有……大 và 像……一样. Trang làm theo một tấm bản đồ gấp và chiếc xe chuyển nhà: chọn nơi ở mới, căn phòng bừa bộn, xưởng vẽ mặt nạ, bức thư điện tử, bài hát Tiểu anh hùng Na Tra và bài kiểm tra trong sách." },
     /* lessons 10 to 12 */
     { n: 10, zh: "月亮离我们多远？", py: "yuè liang lí wǒ men duō yuǎn", vi: "Mặt trăng cách chúng ta bao xa?" },
     { n: 11, zh: "我用帽子换你的盘子。", py: "wǒ yòng mào zi huàn nǐ de pán zi", vi: "Tớ lấy mũ đổi cái đĩa của cậu." },
