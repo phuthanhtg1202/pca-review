@@ -290,9 +290,9 @@ window.PCA_LIBRARY = [
     { n: 3, zh: "小鸟正在唱歌。", py: "xiǎo niǎo zhèng zài chàng gē", vi: "Chim nhỏ đang hót.", href: "reviews/yct6-lesson3-birdsong/", id: "yct6-lesson3-birdsong", total: 28, color: "#2c5aa0",
       about: "Nói việc đang làm với 正在, hai việc cùng lúc với 一边……一边……. Trang làm theo một sân trường buổi sớm: tháp đồng hồ cho biết giờ nào ai đang làm gì, nghe giờ tìm đồng hồ, câu nào vô lý, căn phòng có những ai và truyện 守株待兔." },
     /* lessons 4 to 6 */
-    { n: 4, zh: "你打扫一下房间好吗？", py: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", vi: "Con dọn phòng một chút nhé?" },
-    { n: 5, zh: "你太马虎了！", py: "nǐ tài mǎ hu le", vi: "Cậu cẩu thả quá!" },
-    { n: 6, zh: "你表演什么？", py: "nǐ biǎo yǎn shén me", vi: "Con diễn vai gì?" },
+    { n: 4, zh: "你打扫一下房间好吗？", py: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", vi: "Con dọn phòng một chút nhé?", href: "reviews/yct6-lesson4-clean-room/", id: "yct6-lesson4-clean-room", total: 28, color: "#1f6fa8", about: "Nhờ ai làm một việc nhỏ, chọn việc nhà với 还是……吧, nói đã làm xong với 洗干净了; lau bọt xà phòng, bắt bong bóng ghép câu, truyện chú rô-bốt giúp việc" },
+    { n: 5, zh: "你太马虎了！", py: "nǐ tài mǎ hu le", vi: "Cậu cẩu thả quá!", href: "reviews/yct6-lesson5-careless/", id: "yct6-lesson5-careless", total: 28, color: "#6a4c93", about: "Nói làm sai với 写错了, muộn hay sớm với 才 và 就, tả cách làm với 生气地说; bút đỏ bắt chữ sai, leo mười tầng lầu, truyện ngựa và hổ" },
+    { n: 6, zh: "你表演什么？", py: "nǐ biǎo yǎn shén me", vi: "Con diễn vai gì?", href: "reviews/yct6-lesson6-on-stage/", id: "yct6-lesson6-on-stage", total: 28, color: "#0f6f6a", about: "Kể về vở diễn, nói nghề muốn làm với 当, nói hễ… là… với 一……就……; đoán vai để đèn sáng, tám nghề, truyện cáo mượn oai hùm" },
     /* lessons 7 to 9 */
     { n: 7, zh: "他们不是双胞胎。", py: "tā men bú shì shuāng bāo tāi", vi: "Họ không phải là anh em sinh đôi." },
     { n: 8, zh: "小鱼被小猫吃了。", py: "xiǎo yú bèi xiǎo māo chī le", vi: "Cá nhỏ bị mèo con ăn mất rồi." },
