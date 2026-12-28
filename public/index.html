@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#d23b41">
   <title>PCA Review Library</title>
-  <meta name="claude:search" content="Thư viện ôn tập tiếng Trung PCA theo giáo trình HSK 1, HSK 2 (mỗi quyển 15 bài), HSK 3 (18 bài), HSK 4A, HSK 4B (mỗi quyển 10 bài), YCT 1, YCT 2, YCT 3, YCT 4 (mỗi quyển 12 bài) và YCT 5 (15 bài) cho thiếu nhi: trang ôn tập có âm thanh, pinyin, thanh điệu, viết chữ, trò chơi và bản trình chiếu trên lớp.">
+  <meta name="claude:search" content="Thư viện ôn tập tiếng Trung PCA có tab Basic (16 bộ slide: pinyin, thanh điệu, nét chữ, bộ thủ, câu trong lớp) và theo giáo trình HSK 1, HSK 2 (mỗi quyển 15 bài), HSK 3 (18 bài), HSK 4A, HSK 4B (mỗi quyển 10 bài), YCT 1, YCT 2, YCT 3, YCT 4 (mỗi quyển 12 bài) và YCT 5 (15 bài) cho thiếu nhi: trang ôn tập có âm thanh, pinyin, thanh điệu, viết chữ, trò chơi và bản trình chiếu trên lớp.">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="assets/library.css">
 </head>
 <body>
   <!-- To add a lesson: edit assets/lessons.js. This page draws itself from that list. -->
-  <header class="top"><div class="wrap"><h1>Thư viện ôn tập PCA</h1><p>Trang ôn tập và trình chiếu cho từng bài trong sách HSK 1, HSK 2, HSK 3, HSK 4A, HSK 4B, YCT 1, YCT 2, YCT 3, YCT 4 và YCT 5. Học viên tự ôn ở nhà, thầy cô mở trên màn hình lớp.</p>
+  <header class="top"><div class="wrap"><h1>Thư viện ôn tập PCA</h1><p>16 bộ slide Basic cho người mới học, cùng trang ôn tập và trình chiếu cho từng bài trong sách HSK 1, HSK 2, HSK 3, HSK 4A, HSK 4B, YCT 1, YCT 2, YCT 3, YCT 4 và YCT 5. Học viên tự ôn ở nhà, thầy cô mở trên màn hình lớp.</p>
     <div class="books" id="books" role="group" aria-label="Chọn sách"></div></div></header>
   <div class="edge-box" id="edge"></div>
   <main id="lib"></main>
@@ -20,12 +20,15 @@
   <script src="reviews/_kit/pca-kit.js"></script>
   <script>
   (() => {
-    const { esc, py, toneLine, toneField } = PcaKit, $ = (id) => document.getElementById(id), at = () => Math.max(0, PCA_LIBRARY.findIndex((b) => `#${b.id}` === location.hash));
+    const { esc, py, toneLine, toneField } = PcaKit, $ = (id) => document.getElementById(id), find = (h) => PCA_LIBRARY.findIndex((b) => `#${b.id}` === h), at = () => (find(location.hash) < 0 ? find("#hsk1") : find(location.hash));
     const done = (L) => { try { return (JSON.parse(localStorage.getItem(`pca.${L.id}.v1`) || "{}").right || []).length; } catch { return 0; } };
-    const draw = () => { const B = PCA_LIBRARY[at()], open = B.lessons.filter((L) => L.href), rest = B.lessons.filter((L) => !L.href); document.body.className = `is-${B.id}`;
+    const draw = () => { const B = PCA_LIBRARY[at()], open = B.lessons.filter((L) => L.href), rest = B.lessons.filter((L) => !L.href && !L.deck), decks = B.lessons.filter((L) => L.deck); document.body.className = `is-${B.id}`;
     $("books").innerHTML = PCA_LIBRARY.map((b) => `<a href="#${b.id}"${b === B ? ' aria-current="true"' : ""}>${b.book}</a>`).join("");
     $("edge").innerHTML = toneField(B.lessons[0].py, { h: 190 });
-    $("lib").innerHTML = (open.length ? `<section class="open"><div class="wrap"><ol class="shelf">${open.map((L) => `<li style="--c:${L.color}"><a class="cover" href="${L.href}index.html" tabindex="-1" aria-hidden="true"><img src="${L.href}assets/img/hero.webp" alt="" loading="lazy"></a>
+    const zh = (t) => esc(t).replace(/[\u3400-\u9fff]+/g, (c) => `<span class="zh" lang="zh-CN">${c}</span>`), groups = decks.reduce((A, L) => { if (L.group) A.push([L.group, []]); A[A.length - 1][1].push(L); return A; }, []);
+    $("lib").innerHTML = groups.map(([name, G]) => `<section class="open decks"><div class="wrap"><h2>${esc(name)}</h2><ol class="shelf">${G.map((L) => `<li style="--c:${L.color}"><a class="cover" href="${L.deck}" tabindex="-1" aria-hidden="true"><img src="${L.cover}" alt="" loading="lazy"></a>
+        <div class="in"><p class="num">Chủ đề ${L.n}</p><h3 lang="zh-CN">${esc(L.zh)}</h3><p class="pyw">${esc(L.py)}</p><p class="vi">${esc(L.vi)}</p><div><p>${zh(L.about)}</p><ul>${L.list.map((x) => `<li>${zh(x)}</li>`).join("")}</ul></div>
+        <div class="row"><a class="btn" href="${L.deck}">Mở slide<span class="sr"> chủ đề ${L.n}</span></a></div></div></li>`).join("")}</ol></div></section>`).join("") + (open.length ? `<section class="open"><div class="wrap"><ol class="shelf">${open.map((L) => `<li style="--c:${L.color}"><a class="cover" href="${L.href}index.html" tabindex="-1" aria-hidden="true"><img src="${L.href}assets/img/hero.webp" alt="" loading="lazy"></a>
         <div class="in"><p class="num">Bài ${L.n}</p><h2 lang="zh-CN">${esc(L.zh)}</h2><p class="pyw">${esc(L.py)}</p><p class="vi">${esc(L.vi)}</p><p>${esc(L.about)}</p>
         <div class="row"><a class="btn" href="${L.href}index.html">Vào ôn tập<span class="sr"> bài ${L.n}</span></a><a class="btn is-plain" href="${L.href}present.html">Trình chiếu<span class="sr"> bài ${L.n}</span></a></div>
         ${done(L) ? `<p class="done">Đã làm đúng ${Math.min(done(L), L.total)} trên ${L.total} câu.</p>` : ""}</div></li>`).join("")}</ol></div></section>` : "") +
