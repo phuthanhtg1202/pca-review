@@ -14,7 +14,7 @@ function YCT(U, add) {
   const AB = { a: "yueyue", b: "xingxing" }, lines = (l, put = (t) => t) => (l || []).forEach(([w, t]) => { const who = AB[w] || w; add(put(t), who && U.cast[who] ? who : ""); add(put(t)); });
   for (const L of U.lessons) {
     (L.song?.lines || []).forEach((l) => add(l[0])); (L.story?.pics || []).forEach((p) => lines(p.lines)); (L.cards?.items || []).forEach((c) => lines(c.lines)); (L.game?.say || []).forEach((s) => add(s[0]));
-    for (const S of [L.match, L.test]) for (const t of S?.items || []) { const w = (S.bank || []).find((b) => b[0] === t.a); lines(t.lines, (x) => (x.includes("___") ? x.replace("___", w[2]) : x)); (t.opts || []).forEach((o) => add(o)); (S.bank || []).forEach((b) => b[2] && add(b[2])); }
+    for (const S of [L.match, L.test]) for (const t of S?.items || []) { const w = t.kind === "abc" && t.opts ? [, , t.opts["ABC".indexOf(t.a)]] : [...(S.bank || []), ...(S.bank2 || [])].find((b) => b[0] === t.a); lines(t.lines, (x) => (x.includes("___") ? x.replace("___", w[2]) : x)); (t.opts || []).forEach((o) => add(o)); (S.bank || []).forEach((b) => b[2] && add(b[2])); }
     if (U.meta.tests) { const of = (k) => (Array.isArray(L[k]) ? L[k] : L[k]?.items || []);   /* yct-test.js */
       of("hear3").forEach((t) => t.o.forEach((o) => add(o))); of("gaps").forEach((t) => lines(t.lines, (z) => z.replace("___", t.a))); of("compose").forEach((t) => t.a.forEach((a) => add(a))); of("chars").forEach((t) => add(t.t.replace("___", t.a))); }
     if (L.maker) combos(L.maker.rows).forEach((v) => { const o = L.maker.out(v); if (o) add(o[0]); });
