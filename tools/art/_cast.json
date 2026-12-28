@@ -45,7 +45,12 @@
   "YCTDIDI": "the little brother (a Chinese boy about 4, round cheeks, short tufty black hair, orange dungarees over a white T-shirt)",
   "YCTMING": "Mingming (a Chinese boy about 8, short black hair with one cheeky tuft, blue hoodie, grey shorts, red sneakers)",
   "YCTDAVID": "David (a boy about 8 from New York, curly brown hair, freckles, green T-shirt with a plain white stripe, denim shorts)",
-  "YCTMARY": "Mary (a girl about 8 from New York, long wavy blond hair with a blue hairband, light-blue dress, white socks)"
+  "YCTMARY": "Mary (a girl about 8 from New York, long wavy blond hair with a blue hairband, light-blue dress, white socks)",
+  "YCTXIAOMING": "Xiaoming (a Chinese boy about 9, short neat black hair combed to one side, red baseball cap, white T-shirt under an open yellow checked shirt, navy shorts)",
+  "YCTDALI": "Zhang Dali (a Chinese boy about 11, very round face, short black hair, green-and-white tracksuit top, sturdy build; he looks a lot like his younger brother Xiaoli)",
+  "YCTXIAOLI": "Zhang Xiaoli (a Chinese boy about 9, same short black hair and smile as his older brother Dali but a slimmer, longer face, yellow sweatshirt, grey trousers)",
+  "YCTJACK": "Jack (a Black boy about 10 with short curly black hair, bright smile, orange T-shirt under a light-blue open shirt, a small notebook in his shirt pocket)",
+  "YCTXIAOHAI": "Xiaohai (a Chinese boy about 10, short spiky black hair, navy-and-white striped sailor T-shirt, khaki shorts)"
  },
  "art": [
   {
@@ -417,6 +422,56 @@
    "vi": "Mary (玛丽) trong sách YCT",
    "use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
    "p": "Head-and-shoulders portrait of {YCTMARY}, facing the viewer with a friendly smile, plain soft aqua background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-xiaoming",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tiểu Minh (小明) trong sách YCT 6",
+   "use": "Ảnh đại diện trong bài khóa YCT 6",
+   "p": "Head-and-shoulders portrait of {YCTXIAOMING}, facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-dali",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Trương Đại Lực (张大力), anh của Tiểu Lực trong sách YCT 6",
+   "use": "Ảnh đại diện trong bài khóa YCT 6",
+   "p": "Head-and-shoulders portrait of {YCTDALI}, facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-xiaoli",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Trương Tiểu Lực (张小力), em của Đại Lực trong sách YCT 6",
+   "use": "Ảnh đại diện trong bài khóa YCT 6",
+   "p": "Head-and-shoulders portrait of {YCTXIAOLI}, facing the viewer with a friendly smile, plain soft lemon background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-jieke",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Jack (杰克) trong sách YCT 6",
+   "use": "Ảnh đại diện trong bài khóa YCT 6",
+   "p": "Head-and-shoulders portrait of {YCTJACK}, facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "face-yct-xiaohai",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Tiểu Hải (小海) trong sách YCT 6",
+   "use": "Ảnh đại diện trong bài khóa YCT 6",
+   "p": "Head-and-shoulders portrait of {YCTXIAOHAI}, facing the viewer with a friendly smile, plain soft sea-blue background, centred so it still works when cropped to a circle."
   }
  ]
 }

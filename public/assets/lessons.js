@@ -1,4 +1,4 @@
-/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1, YCT 2, YCT 3, YCT 4, YCT 5). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
+/* The library: one line per lesson of the book (HSK 1, 2, 3, 4A, 4B, YCT 1, YCT 2, YCT 3, YCT 4, YCT 5, YCT 6). To open a lesson, give it `href` (its folder in reviews/), `id`, `total` questions, `color` and `about`.
    py keeps one space between syllables of different characters: it draws the tone line and sits above the title. */
 window.PCA_LIBRARY = [
   { id: "hsk1", book: "HSK 1", bookZh: "新HSK教程 1", lessons: [
@@ -280,5 +280,27 @@ window.PCA_LIBRARY = [
       about: "Nói dự định với 打算, hỏi chọn cái nào với ……好还是……好, nói ngoài … còn … với 除了……还……, nói việc trước việc sau với 先……然后……, nói không những … mà còn … với 不但……而且……. Trang làm theo một cuốn hộ chiếu du lịch: bưu thiếp Bắc Kinh, Thượng Hải, Hàng Châu, Thành Đô, thời gian biểu ngày hè, gia đình bốn người ở Trung Quốc, lập kế hoạch ba ngày và khảo sát nơi muốn đến nhất." },
     { n: 15, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 5", href: "reviews/yct5-lesson15-review/", id: "yct5-lesson15-review", total: 24, color: "#0f7c86",
       about: "Ôn cả sách qua một ngày hội chợ ở trường: mang 16 từ vào bốn chiếc lều (con vật, mùa, dáng người, người nhà), lấy sáu từ trong giỏ điền vào câu, hỏi đáp theo sáu bức tranh với 一共, 不但……而且, 先……然后, 既……又, 每……都, 对……感兴趣, nối bảy cặp câu, ghép câu trên vòng đu quay, vòng ôn 14 bài và giấy khen in được." },
+  ] },
+  { id: "yct6", book: "YCT 6", bookZh: "YCT标准教程 6", lessons: [
+    /* lessons 1 to 3 */
+    { n: 1, zh: "我属猴。", py: "wǒ shǔ hóu", vi: "Tớ tuổi khỉ." },
+    { n: 2, zh: "他数学好极了。", py: "tā shù xué hǎo jí le", vi: "Anh ấy giỏi toán cực kỳ." },
+    { n: 3, zh: "小鸟正在唱歌。", py: "xiǎo niǎo zhèng zài chàng gē", vi: "Chim nhỏ đang hót." },
+    /* lessons 4 to 6 */
+    { n: 4, zh: "你打扫一下房间好吗？", py: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", vi: "Con dọn phòng một chút nhé?" },
+    { n: 5, zh: "你太马虎了！", py: "nǐ tài mǎ hu le", vi: "Cậu cẩu thả quá!" },
+    { n: 6, zh: "你表演什么？", py: "nǐ biǎo yǎn shén me", vi: "Con diễn vai gì?" },
+    /* lessons 7 to 9 */
+    { n: 7, zh: "他们不是双胞胎。", py: "tā men bú shì shuāng bāo tāi", vi: "Họ không phải là anh em sinh đôi." },
+    { n: 8, zh: "小鱼被小猫吃了。", py: "xiǎo yú bèi xiǎo māo chī le", vi: "Cá nhỏ bị mèo con ăn mất rồi." },
+    { n: 9, zh: "他家搬到动物园附近了。", py: "tā jiā bān dào dòng wù yuán fù jìn le", vi: "Nhà bạn ấy chuyển đến gần sở thú rồi." },
+    /* lessons 10 to 12 */
+    { n: 10, zh: "月亮离我们多远？", py: "yuè liang lí wǒ men duō yuǎn", vi: "Mặt trăng cách chúng ta bao xa?" },
+    { n: 11, zh: "我用帽子换你的盘子。", py: "wǒ yòng mào zi huàn nǐ de pán zi", vi: "Tớ lấy mũ đổi cái đĩa của cậu." },
+    { n: 12, zh: "以后要注意。", py: "yǐ hòu yào zhù yì", vi: "Sau này phải chú ý nhé." },
+    /* lessons 13 to 15 */
+    { n: 13, zh: "我爱吃辣的。", py: "wǒ ài chī là de", vi: "Con thích ăn cay." },
+    { n: 14, zh: "有的熊猫一直睡觉。", py: "yǒu de xióng māo yì zhí shuì jiào", vi: "Có con gấu trúc ngủ suốt." },
+    { n: 15, zh: "复习", py: "fù xí", vi: "Ôn cả sách YCT 6" },
   ] },
 ];

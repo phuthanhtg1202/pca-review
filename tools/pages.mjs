@@ -4,8 +4,8 @@ import fs from "node:fs"; import path from "node:path"; import { load } from "./
 const dir = process.argv[2], CAST = path.basename(dir) === "_cast", { U } = CAST ? { U: { meta: { lesson: "nhân vật chung", theme: "#d23b41", hero: "", title: "", about: "" } } } : load(dir), M = U.meta, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const book = M.course || "HSK 1", back = book === "HSK 1" ? "" : `#${book.toLowerCase().replace(/\s+/g, "")}`, base = `${book}, ${M.lesson}`, art = JSON.parse(fs.readFileSync(path.join("tools/art", `${path.basename(dir)}.json`), "utf8"));
 const scripts = (l) => l.map((x) => `  <script src="${x}"></script>`).join("\n"), data = ["assets/js/unit.js", "assets/js/audio.js", "assets/js/strokes.js", "../_kit/hanzi-writer.min.js", "../_kit/pca-kit.js"];
-/* meta.kit "yct": the children's kit (songs, stories, book test, class games) and the unit's own games in assets/js/play.js, for both pages */
-const YCT = M.kit === "yct", more = YCT ? ["../_kit/yct-kit.js", "assets/js/play.js"] : [], play = YCT ? ["../_kit/yct.css", "assets/css/play.css"] : [];
+/* meta.kit "yct": the children's kit (songs, stories, book test, class games) and the unit's own games in assets/js/play.js, for both pages; meta.tests: the shared test exercises of YCT 6 */
+const YCT = M.kit === "yct", more = YCT ? ["../_kit/yct-kit.js", ...(M.tests ? ["../_kit/yct-test.js"] : []), "assets/js/play.js"] : [], play = YCT ? ["../_kit/yct.css", ...(M.tests ? ["../_kit/yct-test.css"] : []), "assets/css/play.css"] : [];
 const top = (title, about, css) => `<!doctype html>
 <html lang="vi">
 <head>
