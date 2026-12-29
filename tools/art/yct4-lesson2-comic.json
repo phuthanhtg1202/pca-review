@@ -1,0 +1,309 @@
+{
+ "unit": "yct4-lesson2-comic",
+ "title": "YCT 4, Bài 2: 你学汉语多长时间了？",
+ "paper": "#ffeeb0",
+ "ink": "#4a0f2c",
+ "style": "Bright children's picture-book illustration drawn like a cheerful comic book with bold ink outlines and printed dots, rounded simple shapes with soft gouache textures and clean friendly outlines, cheerful and cosy, original character design. Palette led by pink #b81d66, yellow #ffd92e, cyan #1fa3d8, ink navy #15152b, cream #fff6cf, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu để các bạn giống nhau ở mọi ảnh.",
+  "Siêu nhân là nhân vật tự vẽ: áo xanh, áo choàng đỏ, ngực không có chữ hay biểu tượng.",
+  "Tôn Ngộ Không mặc áo vàng, đội vòng kim cô."
+ ],
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mary, David và người máy tạo dáng siêu nhân",
+   "use": "Trang mở đầu, màn hình bắt đầu trình chiếu, slide kết",
+   "p": "{YCTMARY}, {YCTDAVID} and {ROBOT} strike a superhero pose on a pile of books, capes made of towels, big burst of rays behind them. Faces in the middle."
+  },
+  {
+   "n": "face-robot",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mặt người máy",
+   "use": "Ảnh đại diện trong bài khóa",
+   "p": "Portrait of {ROBOT}, head and shoulders, plain light background."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô giáo đứng cạnh bảng hỏi Mary ngồi ở bàn",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "{YCTTEACHER} stands by a green board and asks {YCTMARY}, who sits at a desk with blank worksheets; a red Chinese knot on the wall. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David ôm đầu làm bài, người máy giơ tay chào",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "{YCTDAVID} sits at a desk full of books and scratches his head, {ROBOT} comes in at the window and waves. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cả lớp hát, tay cầm sách",
+   "use": "Mở đầu và bài khóa phần 3",
+   "p": "A class of children sings happily with books in their hands, {XINGXING} conducts. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tôn Ngộ Không và siêu nhân đứng đối mặt trên mây",
+   "use": "Mở đầu và bài khóa phần 4",
+   "p": "{WUKONG} and {HERO} face each other on a cloud, pencils in their hands like swords. The bottom quarter is only cloud."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Nguyệt Nguyệt mặc áo choàng ngồi làm bài",
+   "use": "Mở đầu và bài khóa phần 5",
+   "p": "{YUEYUE} with a red cape writes on a blank worksheet, pencils fly around her. The bottom quarter is only desk."
+  },
+  {
+   "n": "w-shijian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "An old alarm clock with two bells, plain dial without numbers."
+  },
+  {
+   "n": "w-ban",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Nửa quả dưa hấu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Half a watermelon with a slice next to it."
+  },
+  {
+   "n": "w-nan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai toát mồ hôi trước núi sách",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy sweats in front of a mountain of books."
+  },
+  {
+   "n": "w-du",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đọc sách",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl with curly hair reads a big book in an armchair."
+  },
+  {
+   "n": "w-xiaoshi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ cát",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A big hourglass with blue sand."
+  },
+  {
+   "n": "w-ti",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tờ bài tập trống và bút chì",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A blank worksheet with empty boxes and a pencil."
+  },
+  {
+   "n": "w-dong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái reo lên, bóng đèn sáng trên đầu",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl raises one finger, a bright light bulb over her head."
+  },
+  {
+   "n": "song-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Các bạn ngồi học quanh bàn, một bạn áo đỏ cười",
+   "use": "Bài hát",
+   "p": "Children study around a table; a girl in a red jacket smiles at the viewer; small pictures around: listening with headphones, talking, reading, writing."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tôn Ngộ Không và siêu nhân đập tay chào",
+   "use": "Truyện ngắn, hình 1",
+   "p": "{WUKONG} and {HERO} give each other a high five."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người cùng bay trên trời",
+   "use": "Truyện ngắn, hình 2",
+   "p": "{WUKONG} and {HERO} fly side by side in a blue sky."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người cầm tờ giấy, nhìn nhau",
+   "use": "Truyện ngắn, hình 3",
+   "p": "{WUKONG} and {HERO} each hold a blank sheet of paper and look at each other."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Tôn Ngộ Không gãi đầu, siêu nhân cau mày",
+   "use": "Truyện ngắn, hình 4",
+   "p": "{WUKONG} scratches his head, {HERO} frowns at a sheet of paper."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Hai người giơ giấy lên cao, rất tự tin",
+   "use": "Truyện ngắn, hình 5",
+   "p": "{WUKONG} and {HERO} proudly hold up their blank sheets of paper."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Cả hai há hốc miệng ngạc nhiên",
+   "use": "Truyện ngắn, hình 6",
+   "p": "{WUKONG} and {HERO} with open mouths, very surprised, papers in the air."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thầy giáo dạy bạn gái viết chữ",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A young man helps a girl to write."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Quả dưa hấu nguyên",
+   "use": "Bài kiểm tra trong sách",
+   "p": "One whole round watermelon, not cut."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo giúp bạn trai làm bài",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A woman teacher leans over a boy's exercise book and helps him."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn gái múa ba lê",
+   "use": "Bài kiểm tra trong sách",
+   "p": "Two small girls in pink dresses dance."
+  },
+  {
+   "n": "test-a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn ngồi đọc sách ngoài trời",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A teenage girl and boy sit on steps and look at one book together."
+  },
+  {
+   "n": "test-b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai giơ ba ngón tay",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy leans on books and holds up three fingers."
+  },
+  {
+   "n": "test-c",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thầy giáo và bạn gái ăn cơm",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A man and a girl eat a Chinese meal at a table."
+  },
+  {
+   "n": "test-d",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ôm đầu bên chồng sách",
+   "use": "Bài kiểm tra trong sách",
+   "p": "A boy holds his head with both hands between piles of books."
+  }
+ ],
+ "cast": {
+  "HERO": "a friendly superhero (a tall man with short black hair, plain teal suit with no emblem, long red cape)",
+  "WUKONG": "the Monkey King (a cheerful monkey in a yellow robe with a blue scarf and a golden headband)",
+  "ROBOT": "a round silver robot with one blue glass eye band and big hands"
+ }
+}
