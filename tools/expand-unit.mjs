@@ -18,7 +18,8 @@ const NEW = {
 /* the children's books; their faces are in _cast too */
 const Y = (id, zh, vi, voice) => ({ zh, vi, image: `../_cast/assets/img/face-${id}.webp`, voice: `zh-CN-${voice}Neural` });
 const KIDS = { xingxing: Y("xingxing", "星星", "Tinh Tinh", "Yunxia"), yueyue: Y("yueyue", "月月", "Nguyệt Nguyệt", "Xiaoyi"), teacher: Y("yct-teacher", "老师", "Cô giáo", "Xiaoxiao"), mama: Y("yct-mama", "妈妈", "Mẹ", "Xiaoxiao"), baba: Y("yct-baba", "爸爸", "Bố", "Yunjian"),
-  jiejie: Y("yct-jiejie", "姐姐", "Chị gái", "Xiaoyi"), didi: Y("yct-didi", "弟弟", "Em trai", "Yunxia"), mingming: Y("yct-mingming", "明明", "Minh Minh", "Yunxia"), david: Y("yct-david", "大卫", "David", "Yunxia"), mali: Y("yct-mali", "玛丽", "Mary", "Xiaoyi") };
+  jiejie: Y("yct-jiejie", "姐姐", "Chị gái", "Xiaoyi"), didi: Y("yct-didi", "弟弟", "Em trai", "Yunxia"), mingming: Y("yct-mingming", "明明", "Minh Minh", "Yunxia"), david: Y("yct-david", "大卫", "David", "Yunxia"), mali: Y("yct-mali", "玛丽", "Mary", "Xiaoyi"),
+  /* YCT 6 */ xiaoming: Y("yct-xiaoming", "小明", "Tiểu Minh", "Yunxia"), dali: Y("yct-dali", "大力", "Đại Lực", "Yunxi"), xiaoli: Y("yct-xiaoli", "小力", "Tiểu Lực", "Yunxia"), jieke: Y("yct-jieke", "杰克", "Jack", "Yunxi"), xiaohai: Y("yct-xiaohai", "小海", "Tiểu Hải", "Yunxia") };
 const dir = process.argv[2], me = path.basename(dir), root = path.dirname(dir), lex = {}, cast = /^yct/.test(me) ? { ...KIDS } : { ...NEW };
 const series = me.match(/^[a-z]+/)[0];   /* pinyin from every book; people only from the same series (HSK or YCT) */
 for (const d of fs.readdirSync(root).filter((x) => /^(hsk|yct)\d/.test(x) && x !== me)) { const f = path.join(root, d, "assets/js/unit.js"); if (!fs.existsSync(f)) continue; const w = {}; w.window = w; try { vm.runInNewContext(fs.readFileSync(f, "utf8"), w); } catch { continue; } for (const [k, v] of Object.entries(w.PCA_UNIT.lexicon)) lex[k] ??= v; if (d.startsWith(series)) for (const [k, v] of Object.entries(w.PCA_UNIT.cast)) cast[k] ??= v; }

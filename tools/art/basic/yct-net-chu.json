@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.2/scene-4","vi":"Các bạn vẽ nét bằng bút lông khổng lồ","use":"Màn hình bắt đầu, slide cuối","p":"{YUEYUE} and {XINGXING} hold giant paintbrushes and paint one long blue horizontal stroke and one long red vertical stroke on a huge blank sheet of paper on a wall. Paint spots on their cheeks. All faces in the upper 55 percent; the lower part is only plain floor."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.5/scene-5","vi":"Bạn nhỏ vẽ nét trên không","use":"Bìa phần 1","p":"{XINGXING} draws a big sweeping stroke in the air with one finger, leaving a soft glowing trail; {YUEYUE} copies the movement. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.9/w-yue","vi":"Tập viết ở bàn học","use":"Bìa phần 2","p":"{YUEYUE} sits straight at a small desk and writes with a pencil in a notebook with empty square boxes; {YCTTEACHER} watches kindly. The notebook is blank. Faces in the upper half."}
+] }

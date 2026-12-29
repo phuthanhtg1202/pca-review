@@ -1,0 +1,385 @@
+{
+ "unit": "yct6-lesson3-birdsong",
+ "title": "YCT 6, Bài 3: 小鸟正在唱歌。",
+ "paper": "#d5e5f4",
+ "ink": "#16294f",
+ "style": "Gentle children's picture-book illustration of a fresh early morning, coloured pencil and gouache, warm low sunlight, long soft shadows, rounded friendly shapes, original character design. Palette led by sky blue #2c5aa0, cream #fdf5e4, sunrise orange #ff9e3d, leaf green #3b7d3f and brick red #c4512e, with natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Tạo các gương mặt chung ở trang prompt nhân vật trước (reviews/_cast/), rồi đưa làm ảnh tham chiếu. Làm face-farmer trước sáu tranh truyện để bác nông dân giống nhau.",
+  "hero và scene-2 phải có đúng hai chú chim và ba chú thỏ, giống bài đọc.",
+  "Đồng hồ trong ảnh không có số. Các đồng hồ để học giờ do trang tự vẽ."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Sân trường buổi sáng: hai chú chim hót trên cây, ba chú thỏ ngồi nghe, tháp đồng hồ phía sau",
+   "use": "Màn hình bắt đầu trình chiếu, trang ôn cả bài, slide kết",
+   "p": "A peaceful school campus at ten in the morning: a big old tree on the left with exactly two little orange birds singing on a branch, exactly three rabbits (white, grey, brown) on the lawn below listen and nibble carrots, flower beds, a cream school building with a red roof and a round clock tower behind. The right third is calm sky and lawn."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mẹ gọi bố dậy, đồng hồ báo thức trên tủ",
+   "use": "Mở đầu và bài đọc phần 1",
+   "p": "A bright bedroom in the morning: {YCTMAMA} pulls the blanket and smiles, {YCTBABA} in a green T-shirt lies in bed and lifts his head, shocked; a round alarm clock and a lamp on the bedside table, blue slippers on the rug. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Dưới gốc cây ở sân trường: hai chim, ba thỏ, học sinh trong lớp",
+   "use": "Mở đầu và bài đọc phần 2",
+   "p": "A school lawn: exactly two little birds sing on a branch of a big tree, exactly three rabbits under it eat grass and look up; through the open windows of the school building behind, children sit in class. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn đi vòng quanh cô giáo chơi trò Mấy giờ rồi",
+   "use": "Mở đầu phần 3",
+   "p": "A classroom corner: {YCTTEACHER} stands in the middle and looks at her watch with a sly smile, {YUEYUE}, {XINGXING}, {YCTDAVID} and {YCTMARY} tiptoe around her in a circle. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Bác nông dân ngồi tựa gốc cây đợi thỏ",
+   "use": "Mở đầu phần 4",
+   "p": "Green fields in ancient China: a friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) sits against a big tree, chin in his hands, and looks out for rabbits; his hoe lies forgotten in the grass. The bottom quarter is only grass."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Lớp học trước giờ chuông reo",
+   "use": "Mở đầu phần 5",
+   "p": "A sunny classroom: {YUEYUE} and {XINGXING} write a test calmly, a round clock without numbers on the wall, a small bird sits on the window sill. The bottom quarter is only desks."
+  },
+  {
+   "n": "w-xing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai dụi mắt tỉnh dậy",
+   "use": "Thẻ từ mới",
+   "p": "A boy in bed opens his eyes and stretches in the morning sun."
+  },
+  {
+   "n": "w-qilai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Giường trống, chăn lật ra, chân bước xuống",
+   "use": "Thẻ từ mới",
+   "p": "A girl swings her legs out of bed and stands up, blanket thrown back, window with sunshine."
+  },
+  {
+   "n": "w-ke",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ kim dài chỉ số 3, một phần tư tô màu",
+   "use": "Thẻ từ mới",
+   "p": "A round clock face without numbers, the long hand points straight to the right, the quarter from the top to the right is coloured orange, the short hand just past the lower left."
+  },
+  {
+   "n": "w-naozhong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức xanh có hai chuông",
+   "use": "Thẻ từ mới",
+   "p": "A blue alarm clock with two bells on top."
+  },
+  {
+   "n": "w-xiang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức rung chuông",
+   "use": "Thẻ từ mới",
+   "p": "An alarm clock jumps and rings loudly, sound lines around the bells, a cat covers its ears."
+  },
+  {
+   "n": "w-kaihui",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Các cô chú họp quanh bàn",
+   "use": "Thẻ từ mới",
+   "p": "Four adults sit around a meeting table and talk, one points to a chart without writing."
+  },
+  {
+   "n": "w-zhaoji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bố cuống cuồng đeo cà vạt",
+   "use": "Thẻ từ mới",
+   "p": "A worried man ties his tie in a hurry with sweat drops, one shoe on."
+  },
+  {
+   "n": "w-laideji",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái lên xe buýt vừa kịp",
+   "use": "Thẻ từ mới",
+   "p": "A happy girl steps onto a school bus just in time, the driver smiles at her."
+  },
+  {
+   "n": "w-shangban",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô xách cặp đi làm",
+   "use": "Thẻ từ mới",
+   "p": "A woman with a bag walks to an office building in the morning."
+  },
+  {
+   "n": "w-yiwei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai mặc áo mưa, ngoài trời nắng",
+   "use": "Thẻ từ mới",
+   "p": "A boy with a raincoat and umbrella looks surprised under a bright blue sunny sky, a small thought bubble with rain above him."
+  },
+  {
+   "n": "w-xiaoyuan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Sân trường nhìn từ cổng",
+   "use": "Thẻ từ mới",
+   "p": "A school campus seen from the gate: buildings, trees, a playground."
+  },
+  {
+   "n": "w-anjing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Thư viện yên tĩnh, mèo ngủ",
+   "use": "Thẻ từ mới",
+   "p": "A very quiet library corner, a girl reads, a cat sleeps on the carpet."
+  },
+  {
+   "n": "w-shu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Một cái cây to",
+   "use": "Thẻ từ mới",
+   "p": "One big green tree on a small hill."
+  },
+  {
+   "n": "w-shengyin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Dùi gõ vào chiếc kẻng tam giác, sóng âm lan ra",
+   "use": "Thẻ từ mới",
+   "p": "A metal triangle is struck with a small stick, soft sound waves spread out."
+  },
+  {
+   "n": "w-zhengzai",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chim con đang hót trên cành",
+   "use": "Thẻ từ mới",
+   "p": "A little orange bird sings on a branch with its beak wide open, soft music swirls."
+  },
+  {
+   "n": "w-yibian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái vừa hát vừa nhảy",
+   "use": "Thẻ từ mới",
+   "p": "A girl sings into a hairbrush and dances at the same time."
+  },
+  {
+   "n": "room",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Lớp học: cô giảng bài cho một bạn trên bảng, ba bạn nói chuyện, một bạn đọc sách, một bạn uống nước, một bạn viết",
+   "use": "Tả tranh với 正在 (sách trang 25)",
+   "p": "A lively classroom at break time, everybody clearly visible and apart: {YCTTEACHER} explains a problem to a boy at the clean green board; a girl with curly hair chats with two boys at a front desk; one boy reads a book; one boy drinks water beside the water cooler; one blond girl writes her homework at a desk on the right."
+  },
+  {
+   "n": "game-time",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Cô giáo quay lại bắt, các bạn chạy tán loạn",
+   "use": "Trò chơi Cô ơi mấy giờ rồi",
+   "p": "A school yard: {YCTTEACHER} runs with open arms and laughs, {YUEYUE}, {XINGXING}, {YCTDAVID} and {YCTMARY} run away in all directions, laughing."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác nông dân cuốc ruộng",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 1",
+   "p": "A friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) works hard with a hoe in a green field under a hot sun."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác ngồi nghỉ dưới gốc cây, quạt mát",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 2",
+   "p": "A friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) sits under a big tree, wipes his forehead and fans himself."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Chú thỏ chạy nhanh, đâm vào gốc cây",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 3",
+   "p": "A rabbit has run very fast into the tree trunk and sits dizzy beside it with small stars around its head, not hurt; a friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) looks on, amazed."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác ôm chú thỏ cười to",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 4",
+   "p": "A friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) holds the dizzy rabbit in his arms and laughs with joy."
+  },
+  {
+   "n": "story-5",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Bác lại ngồi dưới gốc cây đợi",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 5",
+   "p": "A friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) lies back against the same tree, eyes half closed, and waits; his hoe lies in the grass."
+  },
+  {
+   "n": "story-6",
+   "s": [
+    1200,
+    900
+   ],
+   "vi": "Ruộng đầy cỏ dại, bác đứng ngó quanh, không có thỏ",
+   "use": "Truyện Ôm cây đợi thỏ, tranh 6",
+   "p": "Evening light, the field is full of tall weeds, a friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard) stands at the tree and looks around sadly, no rabbit anywhere."
+  },
+  {
+   "n": "face-farmer",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Bác nông dân",
+   "use": "Người nói trong truyện",
+   "p": "Head-and-shoulders portrait of a friendly ancient Chinese farmer about 45 (blue cloth robe and trousers, topknot with a cloth band, short thin beard), big smile, plain soft green background, centred so it still works when cropped to a circle."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Đồng hồ báo thức chỉ 7 giờ 15",
+   "use": "Bài kiểm tra trong sách, câu 1",
+   "p": "A round bedside clock, short hand a little past the lower left, long hand pointing straight right, morning light."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ gọi điện thoại đỏ",
+   "use": "Bài kiểm tra trong sách, câu 2",
+   "p": "A small boy in a yellow jumper talks into a red telephone."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người nắm tay đi dạo, nhìn từ sau lưng",
+   "use": "Bài kiểm tra trong sách, câu 3",
+   "p": "A man and a woman in white clothes walk hand in hand, seen from behind."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chú chim đậu trên cành khô",
+   "use": "Bài kiểm tra trong sách, câu 4",
+   "p": "A brown and orange bird sits on a thin bare branch."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bé gái áo vàng đánh răng",
+   "use": "Bài kiểm tra trong sách, câu 5",
+   "p": "A small girl in a yellow T-shirt brushes her teeth."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai đặt ngón tay lên môi: suỵt",
+   "use": "Bài kiểm tra trong sách, câu 6",
+   "p": "A boy in a blue vest holds one finger to his lips to ask for silence."
+  }
+ ]
+}

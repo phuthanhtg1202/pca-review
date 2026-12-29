@@ -1,0 +1,162 @@
+/* YCT 6 (YCT标准教程 6), Lesson 4: 你打扫一下房间好吗？ All content of the review page and the presentation. Source: book pages 29–36,
+   the text translations, test scripts and answers at the back of the book. For children of about 8 to 12. The unit's own games: play.js.
+   The book gives no key for Let's ask, Let's add, Let's arrange and Let's draw: those answers and the sample answers to the questions are written for this page. */
+(() => {
+  const img = (n) => `assets/img/${n}.webp`;
+  const w = (zh, py, pos, vi, en, hv, pic, ex, note) => ({ zh, py, pos, vi, en, hv, image: img(pic), ex, ...(note ? { note } : {}) });
+  const mc = (l, q, a, o, why) => ({ l, mode: "mc", q, a, o, why }), li = (l, say, a, o, why) => ({ l, mode: "listen", say, q: "Nghe và chọn chữ đúng.", a, o, why }), tn = (l, say, a, o) => ({ l, mode: "tone", say, q: "Nghe và chọn pinyin đúng.", a, o }), or = (l, q, a) => ({ l, mode: "order", q, a }), tf = (l, q, a, why) => ({ l, mode: "tf", q, a, why });
+  /* Let's ask (page 32): the six activities, used by the game and by the recordings */
+  const ASK = [["给小狗洗澡", "tắm cho chó con", "ask-1"], ["修剪草地", "cắt cỏ", "ask-2"], ["打扫房间", "dọn phòng", "ask-3"], ["洗盘子", "rửa đĩa", "ask-4"], ["照顾妹妹", "trông em gái", "ask-5"], ["去超市买东西", "đi siêu thị mua đồ", "ask-6"]];
+  window.PCA_UNIT = {
+    meta: {
+      id: "yct6-lesson4-clean-room", course: "YCT 6", lesson: "Bài 4", kit: "yct", digits: true, tests: true,
+      title: "你打扫一下房间好吗？", titlePy: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", titleVi: "Con dọn phòng một chút nhé?", hero: "你打扫一下房间好吗？", heroPy: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma",
+      line: "Chủ nhật, cả nhà cùng làm việc nhà. Lau sạch bọt xà phòng trên bốn tấm hình xem ai làm gì nhé!",
+      about: "Nhờ ai làm một việc nhỏ với 打扫一下 và 好吗, chọn một trong hai với 还是……吧, nói việc đã làm xong với 洗干净了, 修剪好了, 睡着了, nói giúp đỡ nhau với 互相. Trang làm theo một ngày Chủ nhật dọn nhà: lau bọt xà phòng, chọn việc nhà với bạn, đặt 一下 vào đúng chỗ, bắt bong bóng ghép câu, kể cuộc sống năm 18 tuổi và truyện chú rô-bốt làm giúp mọi việc.",
+      theme: "#1f6fa8", navLabel: "Những bong bóng xà phòng", startLabel: "Dọn nhà thôi", home: "../../index.html",
+    },
+    design: { concept: "a Sunday clean-up at home: clear water blue, white foam and a lemon-yellow sponge", navigation: "a row of soap bubbles, one for each part; the part you are in is the big yellow one", signature: "four pictures under soap foam: wipe one and the chore is done, with the book's own result sentence (盘子洗干净了, 房间打扫干净了, 草地修剪好了, 小弟弟睡着了)", fonts: ["Signika", "LXGW WenKai GB", "Andika"], palette: ["#1f6fa8", "#14324d", "#eaf5fb", "#ffe066", "#d0406f"] },
+    hero: { image: img("hero"), focus: "50% 40%" },
+    ask: ASK,
+    lexicon: {
+      /* earlier lessons */ "擦": "cā", "大家": "dà jiā", "学生": "xué shēng", "同学": "tóng xué", "再见": "zài jiàn", "王": "Wáng", "李": "Lǐ", "白": "Bái", "们": "men", "你": "nǐ", "不": "bù", "妈": "mā", "马": "mǎ", "我": "wǒ", "吃": "chī", "大": "dà", "家": "jiā", "学": "xué", "老": "lǎo", "师": "shī", "气": "qì", "同": "tóng", "见": "jiàn", "小": "xiǎo", "什么": "shén me", "天": "tiān", "是": "shì", "很": "hěn", "几": "jǐ", "人": "rén", "这": "zhè", "她": "tā", "吗": "ma", "太": "tài", "想": "xiǎng", "孩子": "hái zi", "个": "gè", "多": "duō", "两": "liǎng", "六": "liù", "喜欢": "xǐ huan", "今": "jīn", "会": "huì", "些": "xiē", "怎么": "zěn me", "买": "mǎi", "机": "jī", "明": "míng", "点": "diǎn", "课": "kè", "在": "zài", "店": "diàn", "作": "zuò", "一家": "yì jiā", "那": "nà", "玩": "wán", "边": "biān", "售货员": "shòu huò yuán", "少": "shǎo", "件": "jiàn", "穿": "chuān", "女": "nǚ", "男": "nán", "水": "shuǐ", "衣": "yī", "果": "guǒ", "中": "zhōng", "他": "tā", "还": "hái", "星期": "xīng qī", "里": "li", "后": "hòu", "上": "shàng", "读": "dú", "友": "yǒu", "朋": "péng", "时候": "shí hou", "车": "chē", "大学": "dà xué", "医": "yī", "睡": "shuì", "问": "wèn", "小朋友": "xiǎo péng yǒu", "觉": "jiào", "院": "yuàn", "外": "wài", "雪": "xuě", "来": "lái", "病": "bìng", "药": "yào", "回": "huí", "喝": "hē", "热": "rè", "以": "yǐ", "打": "dǎ", "月": "yuè", "服务员": "fú wù yuán", "给": "gěi", "杯": "bēi", "茶": "chá", "中国": "Zhōng guó", "国": "guó", "火车": "huǒ chē", "火": "huǒ", "早": "zǎo", "她们": "tā men", "同学们": "tóng xué men", "家人": "jiā rén", "点儿": "diǎn r", "越南": "Yuè nán", "谁": "shéi", "哥哥": "gē ge", "事": "shì", "下课": "xià kè", "只": "zhī", "猫": "māo", "狗": "gǒu", "小狗": "xiǎo gǒu", "教": "jiào", "走": "zǒu", "起": "qǐ", "样": "yàng", "快": "kuài", "爸": "bà", "得": "de", "左": "zuǒ", "路": "lù", "词": "cí", "题": "tí", "做好": "zuò hǎo", "还没": "hái méi", "别": "bié", "送": "sòng", "条": "tiáo", "爷爷": "yé ye", "服": "fú", "鱼": "yú", "着": "zhe", "慢": "màn", "很快": "hěn kuài", "儿": "ér", "出": "chū", "每": "měi", "红": "hóng", "乐": "lè", "画": "huà", "正": "zhèng", "楼": "lóu", "孩": "hái", "长": "cháng", "张": "zhāng", "鸟": "niǎo", "小鸟": "xiǎo niǎo", "写好": "xiě hǎo", "做完": "zuò wán", "奶奶": "nǎi nai", "肉": "ròu", "真好": "zhēn hǎo", "等一下": "děng yí xià", "子": "zi", "瘦": "shòu", "越": "yuè", "什": "shén", "么": "me", "习": "xí", "业": "yè", "我的": "wǒ de", "你的": "nǐ de", "姐": "jiě", "常": "cháng", "成": "chéng", "认": "rèn", "识": "shi", "练": "liàn", "故事": "gù shi", "讲": "jiǎng", "句": "jù", "市": "shì", "才": "cái", "自": "zì", "准": "zhǔn", "星": "xīng", "现": "xiàn", "几点": "jǐ diǎn", "苹": "píng", "喜": "xǐ", "欢": "huān", "昨": "zuó", "期": "qī", "为": "wèi", "室": "shì", "选": "xuǎn", "太阳": "tài yáng", "亮": "liàng", "尝": "cháng", "鸡": "jī", "爬": "pá", "山": "shān", "奶": "nǎi", "一点": "yì diǎn", "然": "rán", "南": "nán", "经": "jīng", "爸妈": "bà mā", "服务": "fú wù", "员": "yuán", "熊猫": "xióng māo", "熊": "xióng", "爸爸妈妈": "bà ba mā ma", "帮我": "bāng wǒ", "得很快": "de hěn kuài", "阿姨": "ā yí", "叔叔": "shū shu", "刚": "gāng", "打扫好": "dǎ sǎo hǎo", "羊": "yáng", "月亮": "yuè liang", "牛": "niú", "裙子": "qún zi", "澡": "zǎo", "程": "chéng", "将": "jiāng", "护": "hù", "买东西": "mǎi dōng xi", "饿了": "è le", "护士": "hù shi", "处": "chù", "货": "huò", "售": "shòu", "象": "xiàng", "强": "qiáng", "公": "gōng", "虎": "hǔ", "老虎": "lǎo hǔ", "已": "yǐ", "饼": "bǐng", "店员": "diàn yuán", "他们正在": "tā men zhèng zài", "猴": "hóu", "标准": "biāo zhǔn", "洗了": "xǐ le", "健": "jiàn", "连": "lián", "扫一下": "sǎo yí xià", "芳": "fāng", "病得": "bìng de", "写好了": "xiě hǎo le", "丽": "lì", "妹": "mèi", "男孩": "nán hái", "女孩": "nǚ hái", "月月": "Yuè yue", "李芳": "Lǐ Fāng", "张伟强": "Zhāng Wěi qiáng", "艾玛": "Ài mǎ", "大象": "dà xiàng", "长颈鹿": "cháng jǐng lù", "小蝌蚪": "xiǎo kē dǒu", "鸭子": "yā zi", "乌龟": "wū guī", "青蛙": "qīng wā", "明明": "Míng ming", "熊医生": "xióng yī shēng", "乐乐": "Lè le", "星星": "Xīng xing", "伟强": "Wěi qiáng", "伟": "wěi", "乌": "wū", "龟": "guī", "龙": "lóng", "灰姑娘": "huī gū niang", "后妈": "hòu mā", "仙女": "xiān nǚ", "王子": "wáng zǐ", "弟": "dì", "玛丽": "Mǎ lì", "大卫": "Dà wèi", "兔": "tù", "鸭": "yā", "小鸭子": "xiǎo yā zi", "老爷爷": "lǎo yé ye", "白雪公主": "bái xuě gōng zhǔ", "丑小鸭": "chǒu xiǎo yā", "天鹅": "tiān é", "鸭爸爸": "yā bà ba", "鸭妈妈": "yā mā ma", "大鸭子": "dà yā zi", "吃面条": "chī miàn tiáo", "怎": "zěn", "骆驼": "luò tuo", "蝴蝶": "hú dié", "蚂蚁": "mǎ yǐ", "蜜蜂": "mì fēng", "我看看": "wǒ kàn kan", "好了": "hǎo le", "选一选": "xuǎn yi xuǎn", "丑": "chǒu", "太冷": "tài lěng", "西": "xī", "胖老虎": "pàng lǎo hǔ", "瘦老虎": "shòu lǎo hǔ", "在这": "zài zhè", "地上": "dì shang", "我饿了": "wǒ è le", "一起去": "yì qǐ qù", "护士叔叔": "hù shi shū shu", "饺": "jiǎo", "给你": "gěi nǐ", "帮你": "bāng nǐ", "小蜥蜴": "xiǎo xī yì", "蜥蜴": "xī yì", "小蜈蚣": "xiǎo wú gōng", "蜈蚣": "wú gōng", "己": "jǐ", "买的": "mǎi de", "东": "dōng", "自己做": "zì jǐ zuò", "因": "yīn", "裙": "qún", "洗澡": "xǐ zǎo", "大明": "Dà míng", "狐狸": "hú li", "公鸡医生": "gōng jī yī shēng", "午": "wǔ", "兔子": "tù zi", "我都": "wǒ dōu", "候": "hòu", "熊猫宝宝": "xióng māo bǎo bao", "叶公": "Yè gōng", "哥": "gē", "小红": "Xiǎo hóng", "白阿姨": "Bái ā yí", "阿宝": "Ā bǎo", "非": "fēi", "特": "tè", "厉": "lì", "害": "hai", "助": "zhù", "阿": "Ā", "宝": "bǎo", "非常好": "fēi cháng hǎo", "我觉得": "wǒ jué de", "吃东西": "chī dōng xi", "很快乐": "hěn kuài lè", "让我": "ràng wǒ", "你在": "nǐ zài", "杰克": "Jié kè", "再吃": "zài chī", "盘": "pán", "羊肉饺子": "yáng ròu jiǎo zi", "惯": "guàn", "的人": "de rén", "我先": "wǒ xiān", "先去": "xiān qù", "要吃": "yào chī", "一针": "yì zhēn", "针": "zhēn", "做一个": "zuò yí gè", "去医院": "qù yī yuàn", "写完了": "xiě wán le", "等我": "děng wǒ", "去买": "qù mǎi", "吃早饭": "chī zǎo fàn", "吃饺子": "chī jiǎo zi", "我到": "wǒ dào", "妈妈的": "mā ma de", "习惯了": "xí guàn le", "车上": "chē shang", "快乐的": "kuài lè de", "售货": "shòu huò", "一讲": "yì jiǎng", "小动物": "xiǎo dòng wù",
+      "打扫": "dǎ sǎo", "打扫一下": "dǎ sǎo yí xià", "一下": "yí xià", "房间": "fáng jiān", "好吗": "hǎo ma", "面": "miàn", "面粉": "miàn fěn", "买面": "mǎi miàn", "接": "jiē", "接孩子": "jiē hái zi", "接朋友": "jiē péng you", "斤": "jīn", "一斤": "yì jīn", "两斤": "liǎng jīn", "几斤": "jǐ jīn", "够": "gòu", "够了": "gòu le", "不够": "bú gòu", "够不够": "gòu bu gòu", "葡萄": "pú tao", "干净": "gān jìng", "洗干净": "xǐ gān jìng", "打扫干净": "dǎ sǎo gān jìng", "打扫教室": "dǎ sǎo jiào shì", "教室": "jiào shì", "尝一下": "cháng yí xià", "尝尝": "cháng chang",
+      "草地": "cǎo dì", "草地上": "cǎo dì shang", "修剪": "xiū jiǎn", "照顾": "zhào gù", "睡着": "shuì zháo", "睡着了": "shuì zháo le", "没睡着": "méi shuì zháo", "互相": "hù xiāng", "互相帮助": "hù xiāng bāng zhù", "互相认识": "hù xiāng rèn shi", "认识": "rèn shi", "帮助": "bāng zhù", "生活": "shēng huó", "快乐": "kuài lè", "快乐的生活": "kuài lè de shēng huó", "在中国生活": "zài Zhōng guó shēng huó",
+      "今天": "jīn tiān", "吃什么": "chī shén me", "饺子": "jiǎo zi", "先": "xiān", "然后": "rán hòu", "爸爸": "bà ba", "妈妈": "mā ma", "买多少": "mǎi duō shao", "多少": "duō shao", "再买": "zài mǎi", "一点儿": "yì diǎn r", "小明": "Xiǎo míng", "啊": "a", "如果": "rú guǒ", "不想": "bù xiǎng", "那么": "nà me", "来帮": "lái bāng", "帮": "bāng", "洗盘子": "xǐ pán zi", "盘子": "pán zi", "还是": "hái shi", "吧": "ba",
+      "星期天": "xīng qī tiān", "一家人": "yì jiā rén", "一起": "yì qǐ", "早饭": "zǎo fàn", "做的": "zuò de", "真好吃": "zhēn hǎo chī", "真": "zhēn", "吃完": "chī wán", "姐姐": "jiě jie", "小弟弟": "xiǎo dì di", "弟弟": "dì di", "妹妹": "mèi mei", "也": "yě", "真快乐": "zhēn kuài lè", "为什么": "wèi shén me", "因为": "yīn wèi", "和": "hé", "做什么": "zuò shén me", "做": "zuò", "下课以后": "xià kè yǐ hòu", "以后": "yǐ hòu", "常常": "cháng cháng", "你们家": "nǐ men jiā", "我们家": "wǒ men jiā", "写作业": "xiě zuò yè", "作业": "zuò yè", "觉得": "jué de",
+      "给小狗洗澡": "gěi xiǎo gǒu xǐ zǎo", "去超市买东西": "qù chāo shì mǎi dōng xi", "超市": "chāo shì", "东西": "dōng xi", "拿": "ná", "这些": "zhè xiē", "水果": "shuǐ guǒ", "让": "ràng", "看": "kàn", "你的牙": "nǐ de yá", "牙": "yá", "走得": "zǒu de", "太快了": "tài kuài le", "等": "děng", "我们": "wǒ men", "能": "néng", "菜": "cài", "做好了": "zuò hǎo le", "做完了": "zuò wán le", "没": "méi", "完": "wán", "写": "xiě", "写完": "xiě wán", "好": "hǎo", "了": "le", "岁": "suì", "时": "shí", "的": "de", "每天": "měi tiān", "自己": "zì jǐ", "大学生": "dà xué shēng", "医生": "yī shēng", "老师": "lǎo shī", "做饭": "zuò fàn", "小猫": "xiǎo māo", "当": "dāng",
+      "我都帮你做完了": "wǒ dōu bāng nǐ zuò wán le", "都": "dōu", "去": "qù", "把": "bǎ", "好的": "hǎo de", "主人": "zhǔ rén", "机器人": "jī qì rén", "午饭": "wǔ fàn", "一会儿": "yí huì r", "要": "yào", "吃饭": "chī fàn", "饭": "fàn", "呢": "ne", "吃完了": "chī wán le",
+      "爬山": "pá shān", "昨天": "zuó tiān", "看看": "kàn kan", "谁的": "shéi de", "手": "shǒu", "洗得": "xǐ de", "最": "zuì", "比": "bǐ", "上个月": "shàng ge yuè", "胖": "pàng", "胖了": "pàng le", "饿": "è", "家里": "jiā li", "还有": "hái yǒu", "饼干": "bǐng gān", "花": "huā", "送给": "sòng gěi", "认真": "rèn zhēn", "想一下": "xiǎng yí xià", "这个": "zhè ge", "问题": "wèn tí", "喂": "wèi", "在这儿": "zài zhè r", "天气": "tiān qì", "太冷了": "tài lěng le", "热茶": "rè chá", "喝杯": "hē bēi", "正在": "zhèng zài", "您": "nín", "特别": "tè bié", "好吃": "hǎo chī", "比赛": "bǐ sài", "请问": "qǐng wèn", "现在": "xiàn zài", "几点了": "jǐ diǎn le", "火车上": "huǒ chē shang", "还在": "hái zài", "刚才": "gāng cái", "玩儿": "wán r", "玩具": "wán jù", "猴子": "hóu zi", "我的脚": "wǒ de jiǎo", "脚": "jiǎo", "还没好": "hái méi hǎo", "走路": "zǒu lù", "的时候": "de shí hou", "很疼": "hěn téng", "疼": "téng", "左边": "zuǒ bian", "那个": "nà ge", "穿着": "chuān zhe", "红裙子": "hóng qún zi", "女孩儿": "nǚ hái r", "是谁": "shì shéi",
+      "希望": "xī wàng", "那些": "nà xiē", "生病": "shēng bìng", "生病的人": "shēng bìng de rén", "他们": "tā men", "健康地": "jiàn kāng de", "健康": "jiàn kāng", "不喜欢": "bù xǐ huan", "打针": "dǎ zhēn", "吃药": "chī yào", "说": "shuō", "很饱": "hěn bǎo", "饱": "bǎo", "一杯": "yì bēi", "牛奶": "niú nǎi", "就": "jiù", "外面": "wài mian", "冷": "lěng", "加": "jiā", "一件": "yí jiàn", "衣服": "yī fu", "再": "zài", "出去": "chū qù", "非常": "fēi cháng", "已经": "yǐ jīng", "习惯": "xí guàn", "到": "dào", "楼下": "lóu xià", "苹果": "píng guǒ", "马上": "mǎ shàng", "回来": "huí lái", "将来": "jiāng lái", "想做": "xiǎng zuò", "一个": "yí ge", "生活得": "shēng huó de", "怎么样": "zěn me yàng", "你病得": "nǐ bìng de", "很厉害": "hěn lì hai", "厉害": "lì hai", "医院": "yī yuàn", "打一针": "dǎ yì zhēn", "中午": "zhōng wǔ", "吃了": "chī le", "面条": "miàn tiáo", "还吃了": "hái chī le", "几个": "jǐ ge", "羊肉": "yáng ròu", "不能": "bù néng", "不能再": "bù néng zài",
+      "朋友": "péng you", "一只": "yì zhī", "小兔子": "xiǎo tù zi", "有": "yǒu", "这儿": "zhè r", "到处": "dào chù", "很干净": "hěn gān jìng", "你们": "nǐ men",
+      "请": "qǐng", "慢一点儿": "màn yì diǎn r", "干": "gān", "净": "jìng", "扫": "sǎo", "照": "zhào", "顾": "gù", "互": "hù", "相": "xiāng", "活": "huó", "草": "cǎo", "地": "dì", "生": "shēng", "洗": "xǐ", "房": "fáng", "间": "jiān", "下": "xià", "一": "yī",
+      "问一问": "wèn yi wèn", "加一加": "jiā yi jiā", "连词成句": "lián cí chéng jù", "画一画": "huà yi huà", "练一练": "liàn yi liàn", "说一说": "shuō yi shuō", "讲一讲": "jiǎng yi jiǎng", "读一读": "dú yi dú", "小故事": "xiǎo gù shi", "比一比": "bǐ yi bǐ",
+    },
+    cast: { ...{
+      xiaoming: { zh: "小明", vi: "Tiểu Minh", image: "../_cast/assets/img/face-yct-xiaoming.webp", voice: "zh-CN-YunxiaNeural" },
+      mama: { zh: "妈妈", vi: "Mẹ", image: "../_cast/assets/img/face-yct-mama.webp", voice: "zh-CN-XiaoxiaoNeural" },
+      baba: { zh: "爸爸", vi: "Bố", image: "../_cast/assets/img/face-yct-baba.webp", voice: "zh-CN-YunjianNeural" },
+      mingming: { zh: "明明", vi: "Minh Minh", image: "../_cast/assets/img/face-yct-mingming.webp", voice: "zh-CN-YunxiaNeural" },
+      yueyue: { zh: "月月", vi: "Nguyệt Nguyệt", image: "../_cast/assets/img/face-yueyue.webp", voice: "zh-CN-XiaoyiNeural" },
+      xingxing: { zh: "星星", vi: "Tinh Tinh", image: "../_cast/assets/img/face-xingxing.webp", voice: "zh-CN-YunxiaNeural" },
+    },
+      robot: { zh: "机器人", vi: "Rô-bốt", image: img("face-robot"), voice: "zh-CN-YunyangNeural" },
+    },
+    lessons: [
+      {
+        id: "1", time: "读一读", zh: "你打扫一下房间好吗", tone: "nǐ dǎ sǎo yí xià fáng jiān hǎo ma", title: "Tối nay ăn sủi cảo", say: "你打扫一下房间好吗？", place: "Hôm nay ông bà nội đến ăn cơm. Mẹ nhờ bố đi mua bột mì, còn Tiểu Minh đang nằm đọc sách trên ghế.", image: img("scene-1"), book: "Sách trang 29 và 30",
+        dialogue: [["baba", "今天吃什么？", "Hôm nay ăn gì thế?"], ["mama", "吃饺子。你先去买面，然后去接爸爸妈妈好吗？", "Ăn sủi cảo. Anh đi mua bột mì trước, rồi đi đón bố mẹ nhé?"], ["baba", "好。买多少？一斤够不够？", "Được. Mua bao nhiêu? Nửa cân có đủ không?"], ["mama", "够了。再买一点儿葡萄。", "Đủ rồi. Mua thêm một ít nho nữa."], ["mama", "小明，你打扫一下房间好吗？", "Tiểu Minh, con dọn phòng một chút nhé?"], ["xiaoming", "房间很干净啊。", "Phòng sạch lắm mà mẹ."], ["mama", "如果不想打扫房间，那么来帮妈妈洗盘子吧。", "Nếu không muốn dọn phòng thì ra giúp mẹ rửa đĩa đi."], ["xiaoming", "我还是打扫房间吧。", "Thôi con dọn phòng vậy."]],
+        words: [
+          w("面", "miàn", "danh từ", "bột mì", "flour", "miến", "w-mian", [["买面", "mua bột mì"]], "Từ mở rộng (sách đánh dấu *). Nói đủ là 面粉 (miànfěn)."),
+          w("接", "jiē", "động từ", "đón (ai)", "pick (someone) up", "tiếp", "w-jie", [["接孩子", "đón con"], ["接朋友", "đón bạn"]]),
+          w("斤", "jīn", "lượng từ", "nửa cân (500 g)", "half kilogram", "cân", "w-jin", [["一斤", "nửa cân"], ["两斤", "một cân"]], "Cẩn thận: 一斤 là 500 g, chỉ bằng nửa cân của Việt Nam!"),
+          w("够", "gòu", "động từ", "đủ", "enough", "", "w-gou", [["够了", "đủ rồi"], ["不够", "không đủ"]]),
+          w("葡萄", "pútao", "danh từ", "quả nho", "grape", "bồ đào", "w-putao", [["再买一点儿葡萄。", "Mua thêm một ít nho."]]),
+          w("打扫", "dǎsǎo", "động từ", "quét dọn, dọn dẹp", "clean, sweep", "đả tảo", "w-dasao", [["打扫房间", "dọn phòng"], ["打扫教室", "dọn lớp học"]]),
+          w("一下", "yíxià", "số lượng từ", "một chút, một cái", "a moment", "nhất hạ", "w-yixia", [["尝一下", "nếm thử một chút"], ["打扫一下", "dọn một chút"]]),
+          w("干净", "gānjìng", "tính từ", "sạch, sạch sẽ", "clean", "can tịnh", "w-ganjing", [["很干净", "rất sạch"], ["洗干净", "rửa sạch"]]),
+        ],
+        grammar: [
+          { title: "打扫一下: làm một chút", formula: ["打扫", "一下", "房间"], image: img("w-dasao"), vi: "Thêm 一下 ngay sau việc làm thì câu nhờ nhẹ nhàng hơn: chỉ một chút thôi. Đồ vật đứng sau 一下.",
+            arrows: [{ from: "你一下打扫房间好吗？", to: "你打扫一下房间好吗？", why: "一下 đứng sau 打扫, không đứng trước.", fix: true }, { from: "你打扫房间。", to: "你打扫一下房间好吗？", why: "Thêm 一下 và 好吗: từ sai bảo thành nhờ nhẹ nhàng." }, { from: "打扫一下", to: "尝一下", why: "Đổi việc: nếm thử một chút." }],
+            ex: [["小明，你打扫一下房间好吗？", "Tiểu Minh, con dọn phòng một chút nhé?"]], build: [["你", "con"], ["打扫", "dọn"], ["一下", "một chút"], ["房间", "phòng"], ["好吗？", "nhé"]], buildVi: "Con dọn phòng một chút nhé?" },
+          { title: "还是……吧: thôi chọn cái này vậy", formula: ["我", "还是", "打扫房间", "吧"], image: img("w-xuan"), vi: "Có hai việc, nghĩ một lúc rồi chọn một: đặt 还是 trước việc mình chọn, cuối câu thêm 吧.",
+            arrows: [{ from: "还是我吧打扫房间。", to: "我还是打扫房间吧。", why: "还是 đứng sau 我, 吧 đứng cuối câu.", fix: true }, { from: "我打扫房间。", to: "我还是打扫房间吧。", why: "Thêm 还是……吧: đã nghĩ rồi mới chọn." }, { from: "我还是打扫房间吧。", to: "我还是洗盘子吧。", why: "Đổi việc mình chọn." }],
+            ex: [["我还是打扫房间吧。", "Thôi con dọn phòng vậy."]], build: [["我", "con"], ["还是", "thôi (chọn)"], ["打扫房间", "dọn phòng"], ["吧。", "vậy"]], buildVi: "Thôi con dọn phòng vậy." },
+        ],
+        game: { zh: "比一比", vi: "Cặp nào ghép được nhiều cụm từ hơn?", image: img("w-ganjing"), how: ["Hai bạn một cặp, mở trang từ mới của bài.", "Ghép hai từ thành một cụm, ví dụ 打扫 + 干净 thành 打扫干净.", "Nói to từng cụm, một bạn ghi lại. Hết ba phút, cặp nào nhiều cụm đúng nhất thì thắng."], say: [["打扫干净", "dọn sạch"], ["照顾小猫", "chăm mèo con"], ["互相帮助", "giúp đỡ nhau"], ["修剪一下草地", "cắt cỏ một chút"]] },
+        pairTitle: "Hỏi đáp về bài khóa và về mình", pairNote: "Hai bạn một cặp: câu đầu hỏi về bài khóa, câu sau hỏi thật. Đổi phần chữ sau 我 cho đúng với mình.",
+        pair: [["今天爸爸、妈妈和小明做什么？", "Hôm nay bố, mẹ và Tiểu Minh làm gì?"], ["爸爸去买面，妈妈做饺子，小明打扫房间。", "Bố đi mua bột mì, mẹ làm sủi cảo, Tiểu Minh dọn phòng."], ["下课以后你做什么？", "Tan học xong bạn làm gì?"], ["我先写作业，然后帮妈妈打扫一下房间。", "Tớ làm bài tập trước, rồi giúp mẹ dọn phòng một chút."]],
+        strokes: ["打", "扫"],
+      },
+      {
+        id: "2", time: "讲一讲", zh: "我们一家人互相帮助", tone: "wǒ men yì jiā rén hù xiāng bāng zhù", title: "Chủ nhật cả nhà cùng dọn", say: "我们一家人互相帮助，生活真快乐！", place: "Tiểu Minh kể về một ngày Chủ nhật ở nhà mình.", image: img("scene-2"), book: "Sách trang 29 và 31", letter: "Đọc bài Tiểu Minh kể về ngày Chủ nhật. Chạm vào từng câu để nghe.",
+        dialogue: [["xiaoming", "今天星期天，我们一家人一起吃早饭。", "Hôm nay Chủ nhật, cả nhà tớ cùng ăn sáng."], ["xiaoming", "妈妈做的早饭真好吃！", "Bữa sáng mẹ nấu ngon thật!"], ["xiaoming", "吃完早饭，姐姐洗盘子，妈妈打扫房间，爸爸修剪草地，我照顾小弟弟。", "Ăn sáng xong, chị rửa đĩa, mẹ dọn phòng, bố cắt cỏ, còn tớ trông em trai."], ["xiaoming", "盘子洗干净了，房间也打扫干净了，草地修剪好了，小弟弟睡着了。", "Đĩa rửa sạch rồi, phòng cũng dọn sạch rồi, cỏ cắt xong rồi, em trai ngủ rồi."], ["xiaoming", "我们一家人互相帮助，生活真快乐！", "Cả nhà tớ giúp đỡ lẫn nhau, cuộc sống thật vui!"]],
+        words: [
+          w("草地", "cǎodì", "danh từ", "bãi cỏ", "lawn, meadow", "thảo địa", "w-caodi", [["草地上", "trên bãi cỏ"]]),
+          w("修剪", "xiūjiǎn", "động từ", "cắt, tỉa (cỏ, cây)", "mow (the lawn)", "tu tiễn", "w-xiujian", [["修剪草地", "cắt cỏ"]], "Từ mở rộng (sách đánh dấu *)."),
+          w("照顾", "zhàogù", "động từ", "chăm sóc, trông nom", "take care of", "chiếu cố", "w-zhaogu", [["照顾孩子", "trông trẻ"], ["照顾小猫", "chăm mèo con"]]),
+          w("睡着", "shuìzháo", "động từ", "ngủ (đã vào giấc)", "fall asleep", "thụy trước", "w-shuizhao", [["睡着了", "ngủ rồi"], ["没睡着", "chưa ngủ được"]], "Chữ 着 ở đây đọc là zháo, không đọc là zhe."),
+          w("互相", "hùxiāng", "phó từ", "lẫn nhau", "each other", "hỗ tương", "w-huxiang", [["互相帮助", "giúp đỡ nhau"], ["互相认识", "làm quen với nhau"]]),
+          w("生活", "shēnghuó", "danh từ, động từ", "cuộc sống; sống", "life; to live", "sinh hoạt", "w-shenghuo", [["快乐的生活", "cuộc sống vui vẻ"], ["在中国生活", "sống ở Trung Quốc"]]),
+        ],
+        grammar: [
+          { title: "洗干净了: làm rồi thì thế nào?", formula: ["洗", "干净", "了"], image: img("done-panzi"), vi: "Nói kết quả của việc làm: việc + kết quả + 了. 干净 là sạch, 好 là xong tốt, 完 là hết, 着 là được.",
+            arrows: [{ from: "盘子干净洗了。", to: "盘子洗干净了。", why: "Việc làm (洗) trước, kết quả (干净) sau.", fix: true }, { from: "房间打扫干净了。", to: "草地修剪好了。", why: "Đổi việc và kết quả: 好 là xong tốt." }, { from: "小弟弟睡着了。", to: "小弟弟没睡着。", why: "Chưa được thì dùng 没 và bỏ 了." }],
+            ex: [["盘子洗干净了，房间也打扫干净了。", "Đĩa rửa sạch rồi, phòng cũng dọn sạch rồi."]], build: [["房间", "phòng"], ["也", "cũng"], ["打扫", "dọn"], ["干净", "sạch"], ["了。", "rồi"]], buildVi: "Phòng cũng dọn sạch rồi." },
+          { title: "互相帮助: giúp đỡ lẫn nhau", formula: ["我们", "互相", "帮助"], image: img("w-huxiang"), vi: "Người này làm cho người kia, người kia cũng làm lại: 互相 đứng ngay trước việc làm.",
+            arrows: [{ from: "我们帮助互相。", to: "我们互相帮助。", why: "互相 đứng trước 帮助.", fix: true }, { from: "互相帮助", to: "互相照顾", why: "Đổi việc: chăm sóc lẫn nhau." }],
+            ex: [["我们一家人互相帮助，生活真快乐！", "Cả nhà tớ giúp đỡ lẫn nhau, cuộc sống thật vui!"]], build: [["我们", "chúng tớ"], ["一家人", "cả nhà"], ["互相", "lẫn nhau"], ["帮助。", "giúp đỡ"]], buildVi: "Cả nhà tớ giúp đỡ lẫn nhau." },
+        ],
+        pairTitle: "Hỏi đáp về bài đọc và về nhà mình", pairNote: "Hai bạn một cặp: câu đầu hỏi về bài đọc, câu sau kể thật về Chủ nhật ở nhà mình.",
+        pair: [["为什么小明的生活很快乐？", "Vì sao cuộc sống của Tiểu Minh rất vui?"], ["因为他们一家人互相帮助。", "Vì cả nhà bạn ấy giúp đỡ lẫn nhau."], ["你们家星期天常常做什么？", "Chủ nhật nhà bạn thường làm gì?"], ["我们一家人一起打扫房间，我觉得很快乐。", "Cả nhà tớ cùng dọn phòng, tớ thấy rất vui."]],
+        strokes: ["生", "活"],
+      },
+      {
+        id: "3", time: "说一说", zh: "我还是洗盘子吧", tone: "wǒ hái shi xǐ pán zi ba", title: "Chọn việc nhà", say: "我还是洗盘子吧。", place: "Nhiều việc nhà quá! Hỏi bạn muốn làm việc nào, đặt 一下 vào đúng chỗ, rồi bắt bong bóng ghép câu.", image: img("scene-3"), book: "Sách trang 32 và 33", words: [], grammar: [], strokes: ["房", "间"],
+        maker: { zh: "我18岁时的快乐生活", vi: "Cuộc sống vui vẻ năm 18 tuổi", note: "Vẽ mình năm 18 tuổi vào vở. Chọn bốn thẻ để có câu mẫu, rồi giới thiệu bức tranh với cả lớp.", 
+          rows: [{ vi: "18 tuổi, bạn sống ở đâu?", opts: [["中国", "中国", "Trung Quốc"], ["越南", "越南", "Việt Nam"]] }, { vi: "Ai sống cùng bạn?", opts: [["朋友", "朋友", "bạn bè"], ["爸爸妈妈", "爸爸妈妈", "bố mẹ"]] },
+            { vi: "Mỗi ngày bạn tự làm gì?", opts: [["做饭", "自己做饭", "nấu ăn"], ["打扫房间", "自己打扫房间", "dọn phòng"], ["照顾小猫", "照顾小猫", "chăm mèo"]] }],
+          stage: () => `<div class="mk-pics"><img src="${img("draw-18")}" alt=""></div>`,
+          out: ([a, b, c]) => { const V = { 中国: "Trung Quốc", 越南: "Việt Nam", 朋友: "bạn bè", 爸爸妈妈: "bố mẹ", 做饭: "tự nấu ăn", 打扫房间: "tự dọn phòng", 照顾小猫: "chăm mèo con" }; return [`我18岁时在${a}生活，和${b}互相照顾，每天${c === "照顾小猫" ? "" : "自己"}${c}，生活真快乐！`, `Năm 18 tuổi tớ sống ở ${V[a]}, cùng ${V[b]} chăm sóc nhau, ngày nào cũng ${V[c]}, cuộc sống thật vui!`]; } },
+      },
+      {
+        id: "4", time: "小故事", zh: "我都帮你做完了", tone: "wǒ dōu bāng nǐ zuò wán le", title: "Chú rô-bốt giúp việc", say: "我都帮你做完了！", place: "Bạn nhỏ có một chú rô-bốt rất chăm. Bảo gì chú cũng làm, làm hết luôn!", image: img("scene-4"), book: "Sách trang 34", words: [], grammar: [], strokes: ["完", "洗"],
+        story: { zh: "我都帮你做完了", vi: "Tôi làm giúp cậu hết rồi", note: "Đọc truyện theo tranh, rồi hai bạn một cặp đóng vai: một bạn làm chủ, một bạn làm rô-bốt nói giọng đều đều.", ask: "Đóng vai cả truyện nhé! Nếu có rô-bốt, bạn nhờ nó làm gì? Nói thử: 你去……一下。",
+          pics: [
+            { image: img("story-1"), vi: "Dọn phòng", lines: [["mingming", "你去打扫一下房间。", "Cậu đi dọn phòng một chút đi."], ["robot", "好的，主人。", "Vâng, thưa cậu chủ."]] },
+            { image: img("story-2"), vi: "Cắt cỏ", lines: [["mingming", "去把草地修剪一下。", "Đi cắt cỏ một chút đi."], ["robot", "好的，主人。", "Vâng, thưa cậu chủ."]] },
+            { image: img("story-3"), vi: "Nấu bữa trưa", lines: [["mingming", "去做午饭吧，我一会儿要吃饭。", "Đi nấu bữa trưa đi, lát nữa tớ ăn."], ["robot", "好的，主人。", "Vâng, thưa cậu chủ."]] },
+            { image: img("story-4"), vi: "Cơm đâu rồi?", lines: [["mingming", "饭呢？", "Cơm đâu?"], ["robot", "午饭做好了，我吃完了，盘子也洗干净了，我都帮你做完了！", "Bữa trưa nấu xong rồi, tôi ăn hết rồi, đĩa cũng rửa sạch rồi, tôi làm giúp cậu hết rồi!"]] },
+          ] },
+      },
+      {
+        id: "5", time: "练一练", zh: "谁的手洗得最干净", tone: "shéi de shǒu xǐ de zuì gān jìng", title: "Làm bài trong sách", say: "我看看，谁的手洗得最干净？", place: "Nhà đã sạch, bàn đã lau. Ngồi vào bàn làm bài kiểm tra trong sách thôi!", image: img("scene-5"), book: "Sách trang 35 và 36", words: [], grammar: [], strokes: ["干", "净"],
+        hear3: { items: [
+          { image: img("test-1"), o: ["我们一起去爬山吧。", "我昨天帮妈妈打扫房间了。", "我看看，谁的手洗得最干净？"], vi: ["Mình cùng đi leo núi đi.", "Hôm qua tớ giúp mẹ dọn phòng rồi.", "Để tớ xem nào, tay ai rửa sạch nhất?"], a: "C", why: "Các bạn đang chìa tay ra cho xem." },
+          { image: img("test-2"), o: ["他比上个月胖了几斤。", "我饿了，家里还有饼干吗？", "这些花是送给你妈妈的。"], vi: ["Cậu ấy nặng hơn tháng trước mấy cân.", "Tớ đói rồi, nhà còn bánh quy không?", "Những bông hoa này là để tặng mẹ bạn."], a: "A", why: "Trong tranh là cái cân đo cân nặng." },
+          { image: img("test-3"), o: ["你先认真想一下这个问题。", "喂，我们都在这儿呢！", "天气太冷了，喝杯热茶吧！"], vi: ["Bạn suy nghĩ kỹ câu hỏi này trước đã.", "Này, bọn tớ đều ở đây này!", "Trời lạnh quá, uống cốc trà nóng đi!"], a: "B", why: "Hai bạn đang khum tay gọi to." },
+          { image: img("test-4"), o: ["他们正在打扫教室。", "您尝尝，爸爸买的葡萄特别好吃。", "你去看比赛吧，我洗盘子。"], vi: ["Các bạn ấy đang dọn lớp học.", "Mời ông bà nếm thử, nho bố mua ngon lắm.", "Bạn đi xem thi đấu đi, tớ rửa đĩa cho."], a: "B", why: "Bạn ấy đang bưng một đĩa nho." },
+          { image: img("test-5"), o: ["请问，现在几点了？", "我现在还在火车上。", "你现在能来接我吗？"], vi: ["Xin hỏi, bây giờ mấy giờ rồi?", "Bây giờ tôi vẫn đang trên tàu.", "Bây giờ bạn đến đón tôi được không?"], a: "C", why: "Chú ấy đứng cạnh va li và gọi điện nhờ đón." },
+          { image: img("test-6"), o: ["弟弟刚才在玩儿玩具猴子，现在睡着了。", "我的脚还没好，走路的时候很疼。", "左边那个穿着红裙子的女孩儿是谁？"], vi: ["Lúc nãy em trai chơi khỉ đồ chơi, bây giờ ngủ rồi.", "Chân tớ chưa khỏi, lúc đi rất đau.", "Bạn gái mặc váy đỏ bên trái là ai?"], a: "A", why: "Em bé ngủ bên cạnh con khỉ bông." },
+        ] },
+        test: { zh: "读一读，选一选", vi: "Nối câu với câu đáp (phần Đọc)", note: "Đọc câu, rồi chọn câu đáp A, B, C, D hay E cho hợp.",
+          bank: [["A", null, "我希望能帮助那些生病的人，让他们健康地生活。", "Tớ mong giúp được những người bị bệnh, để họ sống khỏe mạnh."], ["B", null, "不，我不喜欢打针，还是吃药吧。", "Không, con không thích tiêm, thôi uống thuốc vậy."], ["C", null, "哥哥说他也很饱，一杯牛奶就够了。", "Anh nói anh cũng no lắm, một cốc sữa là đủ rồi."], ["D", null, "外面天气冷，你加一件衣服再出去。", "Bên ngoài trời lạnh, con mặc thêm áo rồi hãy ra."], ["E", null, "非常好，已经习惯了。", "Rất tốt, tớ quen rồi."]],
+          items: [
+            { kind: "pick", lines: [["", "我到楼下买几斤苹果，马上就回来。"]], a: "D", vi: "Con xuống nhà mua ít táo, về ngay ạ.", why: "Sắp ra ngoài thì nhớ mặc ấm." },
+            { kind: "pick", lines: [["", "将来你想做一个医生？为什么？"]], a: "A", vi: "Sau này bạn muốn làm bác sĩ à? Vì sao?", why: "Bác sĩ giúp người bị bệnh." },
+            { kind: "pick", lines: [["", "你在中国生活得怎么样？"]], a: "E", vi: "Bạn sống ở Trung Quốc thế nào?", why: "Hỏi 怎么样 thì đáp 非常好." },
+            { kind: "pick", lines: [["", "你病得很厉害，去医院打一针吧？"]], a: "B", vi: "Con ốm nặng lắm, đi bệnh viện tiêm một mũi nhé?", why: "Tiêm hay uống thuốc: 还是吃药吧." },
+            { kind: "pick", lines: [["", "我中午吃了面条，还吃了几个羊肉饺子，不能再吃东西了。"]], a: "C", vi: "Buổi trưa em ăn mì, còn ăn mấy cái sủi cảo thịt cừu, không ăn thêm được nữa.", why: "Em no, anh cũng no (也很饱)." },
+          ] },
+        compose: [
+          { w: ["照顾", "朋友", "要", "互相"], a: ["朋友要互相照顾。"], vi: "Bạn bè phải chăm sóc lẫn nhau." },
+          { w: ["一只", "小兔子", "草地上", "有"], a: ["草地上有一只小兔子。"], vi: "Trên bãi cỏ có một chú thỏ con." },
+          { w: ["很干净", "到处", "都", "这儿"], a: ["这儿到处都很干净。"], vi: "Ở đây chỗ nào cũng rất sạch." },
+          { w: ["把", "我", "打扫干净", "了", "房间"], a: ["我把房间打扫干净了。"], vi: "Tớ dọn sạch phòng rồi." },
+          { w: ["认识", "互相", "一下", "你们", "吧"], a: ["你们互相认识一下吧。"], vi: "Các bạn làm quen với nhau một chút đi." },
+        ],
+        tricky: [["j", "jīn", "Gần giống “ch” nhưng miệng dẹt, không bật hơi, giọng ngang và cao.", "斤"], ["x", "xiāng", "Miệng dẹt như đang cười, hơi lướt qua kẽ răng.", "互相"], ["zh", "zhào", "Uốn lưỡi lên, không bật hơi, giọng rơi xuống.", "照顾"], ["s", "sǎo", "Đầu lưỡi sau răng, không uốn lưỡi, giọng xuống rồi lên.", "打扫"]],
+      },
+    ],
+    walk: { intro: "Đi qua sáu góc trong nhà. Nói đúng câu thì góc đó sạch bong và bạn được một bong bóng.", got: "Sạch bong rồi!", all: "Cả nhà sạch bong, đủ sáu bong bóng!", some: "Được {n} bong bóng rồi. Đi thêm một vòng cho đủ sáu nhé.",
+      stops: [
+        { time: "1", vi: "Mẹ nhờ Tiểu Minh dọn phòng một chút.", a: "你打扫一下房间好吗？", o: ["你一下打扫房间好吗？", "你打扫房间一下吗好？"] }, { time: "2", vi: "Bố hỏi nửa cân bột có đủ không.", a: "一斤够不够？", o: ["一斤不够够？", "一斤是不够？"] }, { time: "3", vi: "Nghĩ rồi, chọn dọn phòng.", a: "我还是打扫房间吧。", o: ["我吧还是打扫房间。", "我打扫还是房间吧。"] },
+        { time: "4", vi: "Báo tin: đĩa rửa sạch rồi.", a: "盘子洗干净了。", o: ["盘子干净洗了。", "盘子洗了干净。"] }, { time: "5", vi: "Suỵt, em trai ngủ rồi.", a: "小弟弟睡着了。", o: ["小弟弟着睡了。", "小弟弟睡干净了。"] }, { time: "6", vi: "Kể: cả nhà giúp đỡ lẫn nhau.", a: "我们一家人互相帮助。", o: ["我们一家人帮助互相。", "我们互相一家人帮助。"] },
+      ] },
+    cando: [["Nhờ ai làm một việc nhỏ", "你打扫一下房间好吗？"], ["Hỏi có đủ không", "一斤够不够？"], ["Chọn một trong hai việc", "我还是打扫房间吧。"], ["Nói việc đã làm xong", "盘子洗干净了，房间也打扫干净了。"], ["Nói cả nhà giúp nhau", "我们一家人互相帮助，生活真快乐！"]],
+    questions: [
+      mc("1", "今天吃什么？", "吃饺子。", ["吃面条。", "吃羊肉。"]), mc("1", "Bố mua bao nhiêu bột mì?", "一斤", ["两斤", "几斤"], "买多少？一斤够不够？ 够了。"), mc("1", "Tiểu Minh chọn làm việc gì?", "打扫房间", ["洗盘子", "买葡萄"], "我还是打扫房间吧。"), or("1", "Xếp câu: Con dọn phòng một chút nhé?", ["你", "打扫", "一下", "房间", "好吗？"]), li("1", "葡萄", "葡萄", ["苹果", "饺子"]), tn("1", "打扫", "dǎsǎo", ["dásǎo", "dǎsào"]),
+      mc("2", "为什么小明的生活很快乐？", "因为他们一家人互相帮助。", ["因为他不想打扫房间。", "因为爸爸去买面了。"]), mc("2", "Ăn sáng xong, ai cắt cỏ?", "爸爸", ["妈妈", "姐姐"], "爸爸修剪草地。"), mc("2", "Đĩa đã sạch. Nói thế nào?", "盘子洗干净了。", ["盘子干净洗了。", "盘子洗睡着了。"]), or("2", "Xếp câu: Phòng cũng dọn sạch rồi.", ["房间", "也", "打扫", "干净", "了。"]), tn("2", "睡着", "shuìzháo", ["shuìzhào", "shuízháo"]), tf("2", "Tiểu Minh trông em trai, rồi em ngủ.", "Đúng", "我照顾小弟弟。 小弟弟睡着了。"),
+      mc("3", "Câu nào đặt 一下 đúng chỗ?", "让我看一下你的牙。", ["让我一下看你的牙。", "让一下我看你的牙。"]), mc("3", "你想洗盘子还是修剪草地？", "我还是洗盘子吧。", ["我还是够了吧。", "我还是草地吧。"]), or("3", "Xếp câu: Giúp tớ cầm mấy thứ này một chút.", ["帮我", "拿", "一下", "这些东西。"]), li("3", "照顾", "照顾", ["打扫", "修剪"]), mc("3", "Bài tập chưa viết xong. Nói thế nào?", "作业没写完。", ["作业写没完。", "作业没写完了。"]),
+      mc("4", "Bạn nhỏ gọi, rô-bốt đáp thế nào?", "好的，主人。", ["不够，主人。", "再见，主人。"]), mc("4", "Vì sao bạn nhỏ không có cơm ăn?", "Rô-bốt ăn hết rồi", ["Rô-bốt chưa nấu", "Rô-bốt đi mua bột mì"], "午饭做好了，我吃完了。"), tf("4", "Rô-bốt ăn xong rồi để đĩa bẩn đó.", "Sai", "盘子也洗干净了。"), or("4", "Xếp câu: Đi cắt cỏ một chút đi.", ["去", "把", "草地", "修剪", "一下。"]), li("4", "午饭", "午饭", ["早饭", "做饭"]), mc("4", "我都帮你做完了 nghĩa là gì?", "Tôi làm giúp cậu hết rồi", ["Tôi nhờ cậu làm hết", "Tôi chưa làm gì cả"]),
+      mc("5", "Trong hình các bạn chìa tay ra. Câu nào hợp?", "我看看，谁的手洗得最干净？", ["我们一起去爬山吧。", "我昨天帮妈妈打扫房间了。"]), mc("5", "你在中国生活得怎么样？", "非常好，已经习惯了。", ["不，我不喜欢打针，还是吃药吧。", "外面天气冷，你加一件衣服再出去。"]), or("5", "Xếp câu: Tớ dọn sạch phòng rồi.", ["我", "把", "房间", "打扫干净", "了。"]), li("5", "互相", "互相", ["生活", "一下"]), tf("5", "一斤 bằng 500 g.", "Đúng", "两斤 mới bằng một cân."),
+    ],
+    extraSay: [
+      ...ASK.flatMap(([a], i) => ASK.slice(i + 1).map(([b]) => `你想${a}还是${b}？`)), ...ASK.map(([a]) => `我还是${a}吧。`),
+      "姐姐洗盘子。", "盘子洗干净了！", "妈妈打扫房间。", "房间打扫干净了！", "爸爸修剪草地。", "草地修剪好了！", "我照顾小弟弟。", "小弟弟睡着了！",
+      "你能帮我打扫一下房间吗？", "帮我拿一下这些东西。", "你洗一下这些水果。", "让我看一下你的牙。", "你走得太快了，等我们一下。", "你走得太快了，等一下我们。",
+      "菜做好了。", "菜做完了。", "菜没做好。", "菜没做完。", "房间打扫干净了。", "房间打扫好了。", "房间打扫完了。", "房间没打扫干净。", "房间没打扫好。", "房间没打扫完。", "作业写完了。", "作业写好了。", "作业没写完。", "作业没写好。",
+    ],
+  };
+})();
