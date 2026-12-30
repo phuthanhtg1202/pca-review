@@ -1,0 +1,6 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.8/scene-1","vi":"Các bạn soi gương làm khuôn miệng","use":"Màn hình bắt đầu, slide cuối","p":"{YUEYUE}, {XINGXING} and two classmates look into a long playful mirror and make funny clear mouth shapes: wide open, round like an egg, big smile, tiny pout. The faces in the mirror are large. All faces in the upper 55 percent; the lower part is only a plain table top."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.8/look-2","vi":"Há miệng thật to","use":"Bìa phần 1","p":"Close view of {YUEYUE} opening her mouth very wide while {YCTTEACHER} shows the same mouth shape beside her. Both faces large in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.5/w-sui","vi":"Chu môi thổi nến","use":"Bìa phần 2","p":"{XINGXING} leans forward and blows out one candle on a small cake with tightly rounded lips; {YUEYUE} watches and rounds her lips too. Faces in the upper half."},
+{"n":"scene-3","s":[1600,900],"from":"yct1.1/song-4","vi":"Trò chơi đoán khuôn miệng","use":"Bìa phần 3","p":"A small group of children sit in a half circle on a carpet and guess while {XINGXING} stands in front and makes a round mouth, pointing at it. Faces in the upper half."}
+] }

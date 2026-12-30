@@ -19,5 +19,6 @@ def write(unit, clips):
     for f in out.glob("*.mp3"): f.unlink()
 if __name__ == "__main__":
     for unit in map(pathlib.Path, sys.argv[1:]):
+        if not (unit / "assets/js/audio.js").exists(): continue  # not a lesson (the Basic decks keep loose files)
         new = loose(unit)
         if new: write(unit, {**read(unit), **new}); print(unit.name, len(new), "recordings packed")

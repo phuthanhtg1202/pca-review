@@ -100,12 +100,13 @@ window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = name
   const player = typeof Audio === "function" ? new Audio() : null;
   function quiet() { run++; if (player) { player.onended = player.onerror = null; player.pause(); } if (window.speechSynthesis) window.speechSynthesis.cancel(); mark(null); }
   function mark(el) { if (now) now.classList.remove("is-saying"); now = el || null; if (now) now.classList.add("is-saying"); }
-  /* a lesson's recordings come in one file, assets/audio/pack.js; it is fetched once the page is up, and a tap before then waits for it */
+  /* a lesson's recordings come in one file, assets/audio/pack.js; it is fetched once the page is up, and a tap before then waits for it.
+     meta.loose (the Basic decks): no pack, one file per clip. A clip that is not in the pack is also played from its own file. */
   let packing = null;
   const pack = () => (window.PCA_PACK ? Promise.resolve() : (packing ||= new Promise((done) => {
     const s = document.createElement("script"); s.src = "assets/audio/pack.js"; s.onload = done; s.onerror = () => { packing = null; s.remove(); done(); }; document.head.appendChild(s);
   })));
-  if (typeof document === "object" && Object.keys(CLIPS).length) { if (document.readyState === "complete") pack(); else window.addEventListener("load", pack); }
+  if (typeof document === "object" && !META.loose && Object.keys(CLIPS).length) { if (document.readyState === "complete") pack(); else window.addEventListener("load", pack); }
   /* say(text | [[text, who], …], { slow, el, each, onEnd }) */
   function say(what, { who, slow, el, each, onEnd } = {}) {
     quiet(); const me = run;
@@ -119,13 +120,13 @@ window.PCA_PICS = (names, w, h, { cls = "", gap = 20 } = {}) => { const k = name
       if (!src || !player) return speak(t, slow, next);
       const play = () => {
         if (me !== run) return;
-        const data = (window.PCA_PACK || {})[src]; if (!data) return speak(t, slow, next);
-        player.src = `data:audio/mpeg;base64,${data}`; player.preservesPitch = true; player.playbackRate = slow ? 0.65 : 1; player.defaultPlaybackRate = player.playbackRate;
+        const data = (window.PCA_PACK || {})[src];
+        player.src = data ? `data:audio/mpeg;base64,${data}` : src; player.preservesPitch = true; player.playbackRate = slow ? 0.65 : 1; player.defaultPlaybackRate = player.playbackRate;
         player.onended = () => setTimeout(next, list.length > 1 ? 260 : 0); player.onerror = () => speak(t, slow, next);
         const p = player.play(); if (p && p.catch) p.catch((e) => { if (e.name !== "AbortError" && me === run) { mark(null); if (onEnd) onEnd(); } });
       };
       /* already there: play inside the tap itself, which phones ask for */
-      if (window.PCA_PACK) play(); else pack().then(play);
+      if (window.PCA_PACK || META.loose) play(); else pack().then(play);
     };
     next();
   }

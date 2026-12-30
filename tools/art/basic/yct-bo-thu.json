@@ -1,0 +1,5 @@
+{ "art": [
+{"n":"hero","s":[1920,1080],"from":"yct1.7/scene-1","vi":"Các bạn làm thám tử tìm mảnh chữ","use":"Màn hình bắt đầu, slide cuối","p":"{YUEYUE} and {XINGXING} are little detectives with big magnifying glasses in a garden with a pond, a puppy, a kitten and flowers. All faces in the upper 55 percent; the lower part is only grass."},
+{"n":"scene-1","s":[1600,900],"from":"yct1.4/look-1","vi":"Soi kính lúp vào thẻ chữ","use":"Bìa phần 1","p":"{XINGXING} looks through a large magnifying glass at a blank card held by {YUEYUE}; his eye looks huge and funny through the lens. Faces in the upper half."},
+{"n":"scene-2","s":[1600,900],"from":"yct1.7/w-zher","vi":"Bên bờ ao có mèo, chó và hoa","use":"Bìa phần 2","p":"A puppy, a kitten and a small pig sit by a clear stream with grass and flowers; {YUEYUE} kneels beside them. Faces in the upper half."}
+] }

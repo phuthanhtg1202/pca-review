@@ -1,0 +1,317 @@
+{
+ "unit": "yct6-lesson9-near-the-zoo",
+ "title": "YCT 6, Bài 9: 他家搬到动物园附近了。",
+ "paper": "#efead2",
+ "ink": "#1e2a44",
+ "style": "Bright children's picture-book illustration, cut-paper and gouache look with crisp simple shapes, warm and cheerful, original character design. Palette led by map red #b91c1c and navy #1e2a44, cream paper #f3f1e4, road yellow #ffce3a and river blue #2563a8, with natural skin tones. For young children: nothing scary. No text, letters, Chinese characters, numbers, logos or watermarks anywhere; maps, screens, newspapers and signs show only plain shapes.",
+ "tips": [
+  "face-maike là nhân vật chỉ có ở bài này: vẽ trước, rồi đưa làm ảnh tham chiếu cho hero, scene-1, w-dizhi, w-jianmian.",
+  "Gương mặt Mary, David, Tiểu Lực và cô giáo lấy ở trang prompt nhân vật chung (reviews/_cast/).",
+  "room: sáu đồ vật phải nằm đúng chỗ đã ghi, vì trang nói cho bé biết chỗ. Tuyệt đối không vẽ quả bóng đá, xe đạp hay từ điển trong phòng.",
+  "Siêu anh hùng là nhân vật tự nghĩ ra, không giống nhân vật có bản quyền: không có chữ trên ngực áo.",
+  "song-nezha: Na Tra theo truyện cổ, vẽ nhân vật của riêng mình, không theo phim hoạt hình nào."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Xe chuyển nhà màu đỏ đỗ gần cổng sở thú, Tiểu Lực vẫy tay, hươu cao cổ nhìn qua hàng rào",
+   "use": "Màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A red moving van full of boxes is parked in front of a new apartment house right beside a zoo; a giraffe looks over the fence at the boxes. {YCTXIAOLI} waves from the van, while Mike, a cheerful boy of about nine with dark curly hair, light brown skin and an orange hoodie and {YCTMARY} arrive with a folding map. Faces in the upper half."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Mike ngồi trước máy tính, Mary đứng cạnh cầm bản đồ, giờ hẹn đi chơi",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "In a sunny living room Mike, a cheerful boy of about nine with dark curly hair, light brown skin and an orange hoodie sits at a computer showing a plain blank message window; {YCTMARY} stands beside him holding an open folding map and pointing at it. The bottom quarter is only desk and rug."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David khoác áo choàng đỏ, mặc áo xanh, cầm truyện trong thư viện nhỏ",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In a cosy little library with shelves of books, newspapers and magazines, {YCTDAVID} in a blue sweater wears a red towel as a cape and holds an open picture book, one fist raised like a hero. The bottom quarter is only wooden floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tiểu Lực gãi đầu trước cửa căn phòng đầy thùng giấy",
+   "use": "Mở đầu phần 3",
+   "p": "{YCTXIAOLI} stands at the door of his new bedroom scratching his head; cardboard boxes, clothes and toys are piled everywhere. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tiểu Lực gõ thư bên cửa sổ, trên tường dán tranh Na Tra",
+   "use": "Mở đầu phần 4",
+   "p": "{YCTXIAOLI} types on a laptop at a desk by a window with a view of a zoo; on the wall hangs a drawing of a small hero boy with two hair buns riding on two wheels of fire. The bottom quarter is only desk."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Các bạn ngồi trên thùng giấy ở nhà mới làm bài, cạnh chồng báo cũ",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTMARY} and {YCTDAVID} sit on cardboard boxes in an empty new flat and write on blank worksheets, a tall pile of old newspapers beside them. The bottom quarter is only floor."
+  },
+  {
+   "n": "face-maike",
+   "s": [
+    600,
+    600
+   ],
+   "vi": "Mike, bạn trai tóc xoăn đen",
+   "use": "Ảnh nhân vật trong bài khóa",
+   "p": "Head and shoulders portrait of Mike, a cheerful boy of about nine with dark curly hair, light brown skin and an orange hoodie, looking straight ahead with a friendly smile, plain light background."
+  },
+  {
+   "n": "w-banjia",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người khuân ghế sofa lên xe chuyển nhà",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Two movers in navy overalls carry a small sofa up the ramp of a red moving van, boxes on the pavement."
+  },
+  {
+   "n": "w-fujin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ngôi nhà nhỏ sát cạnh sở thú trên bản đồ",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A simple bird's-eye town view: one small house with a red roof stands right next to a zoo with a giraffe and an elephant, other houses are far away."
+  },
+  {
+   "n": "w-dizhi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mike đối chiếu mảnh giấy với cửa nhà",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Mike, a cheerful boy of about nine with dark curly hair, light brown skin and an orange hoodie holds a small blank note and compares it with a house door, pointing at the door."
+  },
+  {
+   "n": "w-youjian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Phong bì bay ra từ máy tính",
+   "use": "Thẻ từ mới, ngữ pháp, ngữ pháp 如果",
+   "p": "A laptop on a desk with a white envelope with small wings flying out of the blank screen."
+  },
+  {
+   "n": "w-milu",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn nhỏ cầm bản đồ ngược giữa ngã tư",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy with a backpack stands at a crossroads with blank arrow signs, holding a map upside down, looking puzzled but not frightened."
+  },
+  {
+   "n": "w-chufa",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Gia đình lên đường, ba lô trên vai",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A family with backpacks steps out of the front door in the morning sun, the girl points ahead: off we go."
+  },
+  {
+   "n": "w-jianmian",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mike và Mary gặp nhau ở cửa ga tàu điện ngầm",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Mike, a cheerful boy of about nine with dark curly hair, light brown skin and an orange hoodie and {YCTMARY} meet and wave in front of the entrance of a metro station, a train visible behind."
+  },
+  {
+   "n": "w-xing",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái giơ ngón cái đồng ý",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A girl gives a thumbs-up with a big smile, plain background."
+  },
+  {
+   "n": "w-gushi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ông kể chuyện cho các cháu bên đèn",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A grandfather tells a story to three children under a lamp, a dragon made of soft light curls out of his open blank book."
+  },
+  {
+   "n": "w-liqi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cậu bé nhấc bổng quả tạ to",
+   "use": "Thẻ từ mới, ngữ pháp, ngữ pháp so sánh",
+   "p": "A small boy in a blue shirt lifts a huge toy barbell over his head, his friends look amazed."
+  },
+  {
+   "n": "w-lao",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bà cụ tóc bạc chống gậy",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A kind old woman with white hair and a walking stick smiles in a garden."
+  },
+  {
+   "n": "w-tushuguan",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bên trong thư viện, trẻ em ngồi đọc sách",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Inside a library: tall bookshelves, a few children reading quietly at a table."
+  },
+  {
+   "n": "w-baozhi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tờ báo gấp trên bàn cạnh tách trà",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One folded newspaper with only grey lines and blank picture boxes, next to a cup of tea."
+  },
+  {
+   "n": "w-zazhi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba quyển tạp chí bìa màu xòe ra",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Three colourful magazines fanned out on a table, their covers show only a flower, a car and a cat."
+  },
+  {
+   "n": "w-chaoren",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Siêu anh hùng áo xanh bay nhanh hơn máy bay",
+   "use": "Thẻ từ mới, ngữ pháp, ngữ pháp 比……还",
+   "p": "An original superhero in a plain blue suit and a yellow cape, no emblem, flies ahead of a passenger plane above the clouds, smiling."
+  },
+  {
+   "n": "room",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Căn phòng bừa bộn với sáu đồ vật giấu bên trong",
+   "use": "Trò tìm đồ",
+   "p": "A very untidy child's bedroom seen from the front, clear and detailed. Exactly these things are hidden but visible: a red school bag under the bed; a small grey kitten inside an open cardboard box; a yellow umbrella hanging on the door handle; a wristwatch on the window sill; a round fishbowl with a goldfish on top of the bookcase; an open newspaper spread on the floor beside a glass of water. Clothes, pillows and boxes everywhere. No football, no ball of any kind, no bicycle, no thick dictionary."
+  },
+  {
+   "n": "song-nezha",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Na Tra đứng trên hai bánh xe lửa giữa trời và biển",
+   "use": "Bài hát phần 4",
+   "p": "Nezha, the hero boy of old Chinese tales, in an original design: two hair buns, a red sash floating around him, a gold ring in one hand, standing on two wheels of friendly orange fire between blue sea waves and clouds, a brave smile."
+  },
+  {
+   "n": "test-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cả đống báo cũ chất cao",
+   "use": "Bài nghe trong sách, câu 1",
+   "p": "Many piles of folded old newspapers stacked high, grey lines only, nobody in the picture."
+  },
+  {
+   "n": "test-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bến xe buýt có mái che bên đường",
+   "use": "Bài nghe trong sách, câu 2",
+   "p": "A bus stop with a glass shelter and a bench on a quiet street, a bus arriving."
+  },
+  {
+   "n": "test-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ôm chồng báo",
+   "use": "Bài nghe trong sách, câu 3",
+   "p": "A boy carries a tall pile of newspapers in both arms in a living room and looks at the viewer with a questioning face."
+  },
+  {
+   "n": "test-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai người cầm bản đồ, một người chỉ tay về phía trước",
+   "use": "Bài nghe trong sách, câu 4",
+   "p": "A young man and woman on a street hold an open map; she points ahead to a large building with columns."
+  },
+  {
+   "n": "test-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ đọc truyện cho con gái trên giường",
+   "use": "Bài nghe trong sách, câu 5",
+   "p": "A mother sits on a bed and reads a picture book to her little daughter under a blanket."
+  },
+  {
+   "n": "test-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái rút một quyển sách trên giá",
+   "use": "Bài nghe trong sách, câu 6",
+   "p": "A girl in a library pulls one blue book from a shelf with a happy face."
+  }
+ ]
+}

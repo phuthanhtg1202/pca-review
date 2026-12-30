@@ -368,5 +368,55 @@ window.PCA_ART = [
 "vi": "Mary (玛丽) trong sách YCT",
 "use": "Ảnh đại diện trong bài khóa YCT 1 bài 5 và YCT 2",
 "t": "Head-and-shoulders portrait of Mary (a girl about 8 from New York, long wavy blond hair with a blue hairband, light-blue dress, white socks), facing the viewer with a friendly smile, plain soft aqua background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-xiaoming",
+"s": [
+600,
+600
+],
+"vi": "Tiểu Minh (小明) trong sách YCT 6",
+"use": "Ảnh đại diện trong bài khóa YCT 6",
+"t": "Head-and-shoulders portrait of Xiaoming (a Chinese boy about 9, short neat black hair combed to one side, red baseball cap, white T-shirt under an open yellow checked shirt, navy shorts), facing the viewer with a friendly smile, plain soft yellow background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-dali",
+"s": [
+600,
+600
+],
+"vi": "Trương Đại Lực (张大力), anh của Tiểu Lực trong sách YCT 6",
+"use": "Ảnh đại diện trong bài khóa YCT 6",
+"t": "Head-and-shoulders portrait of Zhang Dali (a Chinese boy about 11, very round face, short black hair, green-and-white tracksuit top, sturdy build; he looks a lot like his younger brother Xiaoli), facing the viewer with a friendly smile, plain soft mint background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-xiaoli",
+"s": [
+600,
+600
+],
+"vi": "Trương Tiểu Lực (张小力), em của Đại Lực trong sách YCT 6",
+"use": "Ảnh đại diện trong bài khóa YCT 6",
+"t": "Head-and-shoulders portrait of Zhang Xiaoli (a Chinese boy about 9, same short black hair and smile as his older brother Dali but a slimmer, longer face, yellow sweatshirt, grey trousers), facing the viewer with a friendly smile, plain soft lemon background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-jieke",
+"s": [
+600,
+600
+],
+"vi": "Jack (杰克) trong sách YCT 6",
+"use": "Ảnh đại diện trong bài khóa YCT 6",
+"t": "Head-and-shoulders portrait of Jack (a Black boy about 10 with short curly black hair, bright smile, orange T-shirt under a light-blue open shirt, a small notebook in his shirt pocket), facing the viewer with a friendly smile, plain soft coral background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
+},
+{
+"n": "face-yct-xiaohai",
+"s": [
+600,
+600
+],
+"vi": "Tiểu Hải (小海) trong sách YCT 6",
+"use": "Ảnh đại diện trong bài khóa YCT 6",
+"t": "Head-and-shoulders portrait of Xiaohai (a Chinese boy about 10, short spiky black hair, navy-and-white striped sailor T-shirt, khaki shorts), facing the viewer with a friendly smile, plain soft sea-blue background, centred so it still works when cropped to a circle. Modern picture-book illustration, bold simple shapes with softly textured gouache fills and clean confident outlines, warm daylight, friendly and lively, original character design, natural skin tones. No text, letters, Chinese characters, numbers, logos or watermarks anywhere."
 }
 ];

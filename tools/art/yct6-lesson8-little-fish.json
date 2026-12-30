@@ -1,0 +1,377 @@
+{
+ "unit": "yct6-lesson8-little-fish",
+ "title": "YCT 6, Bài 8: 小鱼被小猫吃了。",
+ "paper": "#d9eef0",
+ "ink": "#06323d",
+ "style": "Bright children's picture-book illustration, soft watercolour with gentle ink outlines, rounded simple shapes, warm and cheerful, original character design. Palette led by aquarium teal #0b6e80 and deep water #06323d, pale water #e7f5f6, goldfish orange #ff9b3d and brick red #b8432a, with natural skin tones. For young children: nothing scary, no injuries, no dead animals. No text, letters, Chinese characters, numbers, logos or watermarks anywhere.",
+ "tips": [
+  "Gương mặt chị gái, em trai, David, cô giáo và mẹ lấy ở trang prompt nhân vật chung (reviews/_cast/): đưa làm ảnh tham chiếu.",
+  "Mèo con là cùng một con ở mọi tranh: mèo vằn xám, cằm trắng, vòng cổ cam. Dùng hero làm ảnh tham chiếu cho scene-1, w-bei, w-you, w-po, case-1, case-2, case-6.",
+  "Tranh “cá bị ăn” chỉ vẽ bể trống và mèo liếm mép, không vẽ cá đang bị ăn.",
+  "case-1 đến case-6: thủ phạm phải nhìn thấy rõ trong tranh, vì bé phải đoán ai làm.",
+  "story-1 đến story-4 là truyện 掩耳盗铃 trong sách trang 65 và 66: cùng một tên trộm ở cả bốn tranh, vẽ hài hước."
+ ],
+ "cast": {},
+ "art": [
+  {
+   "n": "hero",
+   "s": [
+    1920,
+    1080
+   ],
+   "vi": "Mèo con ngồi trên kệ, bể cá vỡ dưới sàn, mèo nhìn đi chỗ khác",
+   "use": "Màn hình bắt đầu trình chiếu, slide kết",
+   "p": "A bright living room beside a shelf of round fishbowls. On the shelf sits a small grey-striped tabby kitten with a white chin and an orange collar, looking away with an innocent face. Below, a round fishbowl lies cracked in a puddle on the wooden floor with water plants beside it. The kitten is in the upper half of the picture."
+  },
+  {
+   "n": "scene-1",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Chị gái ngồi ghế sofa, em trai tìm mèo con, sàn có nước và bể cá vỡ",
+   "use": "Mở đầu và bài khóa phần 1",
+   "p": "In a living room {YCTDIDI} looks behind a curtain searching for something; {YCTJIEJIE} sits on a teal sofa with a book and points towards a closed bedroom door. A cracked round fishbowl lies in a puddle on the floor. The bottom quarter is only floor."
+  },
+  {
+   "n": "scene-2",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David cúi đầu nhìn vở trống, cô giáo không vui",
+   "use": "Mở đầu và bài khóa phần 2",
+   "p": "In a classroom {YCTDAVID} sits at his desk with his head down, looking at an empty notebook; {YCTTEACHER} stands beside him with folded arms and a disappointed but kind face. A handheld game console peeks out of his school bag. The bottom quarter is only desk and floor."
+  },
+  {
+   "n": "scene-3",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Ba bạn đá bóng, hát và nói chuyện trên một cầu thang",
+   "use": "Mở đầu phần 3",
+   "p": "Three children on a wide outdoor staircase: a boy on the top step balances a football on his foot, a girl in the middle sings happily, a boy at the bottom scratches his head shyly. The bottom quarter is only stone steps."
+  },
+  {
+   "n": "scene-4",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "Tên trộm rón rén dưới mái hiên nhà cổ có treo chuông",
+   "use": "Mở đầu phần 4",
+   "p": "In a quiet lane of old Chinese houses, a comical thief in a dark blue headscarf tiptoes towards a wooden gate where a shiny bronze bell hangs from the eaves. Moonlight, gentle and funny. The bottom quarter is only paving stones."
+  },
+  {
+   "n": "scene-5",
+   "s": [
+    1600,
+    1000
+   ],
+   "vi": "David ngạc nhiên nhìn lõi táo trên bàn học, một chú chim đậu cửa sổ",
+   "use": "Mở đầu phần 5",
+   "p": "{YCTDAVID} at a desk with a blank worksheet stares in surprise at an apple core on a plate; a small round bird on the window sill and a puppy by the door both look innocent. The bottom quarter is only tabletop."
+  },
+  {
+   "n": "w-bei",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con liếm mép cạnh bể cá trống",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small grey-striped tabby kitten with a white chin and an orange collar licks its lips beside an empty round fishbowl on a table; only water and one green plant are left inside."
+  },
+  {
+   "n": "w-you",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con lại bị nhốt, nhìn ra qua cửa kính",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A small grey-striped tabby kitten with a white chin and an orange collar looks out sadly through the glass pane of a closed bedroom door, one paw on the glass."
+  },
+  {
+   "n": "w-yugang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bể cá tròn có một chú cá vàng",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "One round glass fishbowl with a single goldfish, a green plant and white pebbles, on a clean table."
+  },
+  {
+   "n": "w-po",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bể cá nứt vỡ trong vũng nước",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A round glass fishbowl broken into a few large simple pieces in a puddle, a green water plant beside it, no fish and nobody around."
+  },
+  {
+   "n": "w-zhong",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ba loại kem khác nhau",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "Three different kinds of ice cream side by side: a cone, a stick bar and a cup with two scoops, each a different colour."
+  },
+  {
+   "n": "w-zuijin",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Ông bố chụp ảnh trước cổng thành cổ ở Bắc Kinh",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A father on a business trip takes a selfie in front of an old red palace gate with golden roofs in Beijing."
+  },
+  {
+   "n": "w-youxi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Hai bạn nhỏ chơi trò chơi trên máy",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "A boy and a girl on a rug play a video game with controllers, laughing, seen from the front, the screen not visible."
+  },
+  {
+   "n": "w-buzenmeyang",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Khán giả ngáp khi xem tiết mục ảo thuật",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "In a small theatre a clumsy magician drops his cards on stage while three children in the front row yawn and look bored."
+  },
+  {
+   "n": "w-piping",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo nhắc nhở một bạn học sinh",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTTEACHER} speaks seriously to a schoolboy who looks at his shoes, one finger raised, calm and kind."
+  },
+  {
+   "n": "w-nanguo",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ngồi buồn ôm gối",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTDAVID} sits on a step hugging his knees, sad eyes, a small tear, soft blue light."
+  },
+  {
+   "n": "w-jueding",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai nắm tay quyết tâm",
+   "use": "Thẻ từ mới, ngữ pháp",
+   "p": "{YCTDAVID} stands up straight at his desk with a determined smile and a raised fist, a game console put away in an open drawer."
+  },
+  {
+   "n": "w-kaishi",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cô giáo bắt đầu giờ học, học sinh giơ tay",
+   "use": "Thẻ từ mới, ngữ pháp, ngữ pháp 先……再……",
+   "p": "{YCTTEACHER} opens a book in front of an empty blackboard while pupils sit up straight with raised hands: the lesson is starting."
+  },
+  {
+   "n": "do-1a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ăn táo",
+   "use": "Trò việc nào trước",
+   "p": "A girl happily bites into a red apple at a kitchen table."
+  },
+  {
+   "n": "do-1b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái rửa tay",
+   "use": "Trò việc nào trước",
+   "p": "The same girl washes her hands with soap bubbles at a sink."
+  },
+  {
+   "n": "do-2a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai chơi trò chơi",
+   "use": "Trò việc nào trước",
+   "p": "A boy plays on a handheld game console on a sofa."
+  },
+  {
+   "n": "do-2b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai làm bài tập",
+   "use": "Trò việc nào trước",
+   "p": "The same boy writes in a notebook at a desk with a lamp."
+  },
+  {
+   "n": "do-3a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái đánh răng",
+   "use": "Trò việc nào trước",
+   "p": "A girl in pyjamas brushes her teeth at a bathroom mirror, morning light."
+  },
+  {
+   "n": "do-3b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn gái ăn sáng",
+   "use": "Trò việc nào trước",
+   "p": "The same girl, dressed for school, eats breakfast: milk, an egg and bread."
+  },
+  {
+   "n": "do-4a",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ăn kem",
+   "use": "Trò việc nào trước",
+   "p": "A boy eats an ice cream cone with sprinkles."
+  },
+  {
+   "n": "do-4b",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Bạn trai ăn cơm",
+   "use": "Trò việc nào trước",
+   "p": "The same boy eats rice and vegetables with chopsticks from a bowl."
+  },
+  {
+   "n": "case-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con đẩy đổ bể cá",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "A small grey-striped tabby kitten with a white chin and an orange collar pushes a round fishbowl off a shelf with its paw; the bowl is tipping and water splashes."
+  },
+  {
+   "n": "case-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mèo con liếm mép bên bể cá trống",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "A small grey-striped tabby kitten with a white chin and an orange collar sits with a full round tummy next to an empty fishbowl, licking its lips, looking pleased."
+  },
+  {
+   "n": "case-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Cún con dính kem trên mũi cạnh chiếc bánh bị ăn dở",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "A small brown puppy with cream on its nose sits beside a birthday cake with a big bite missing."
+  },
+  {
+   "n": "case-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chim nhỏ uống nước hoa quả bằng ống hút",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "A small blue bird stands on the rim of a nearly empty glass of orange juice and drinks through a straw."
+  },
+  {
+   "n": "case-5",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ mắng bạn nhỏ vì vẽ lên tường",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "{YCTMAMA} with hands on her hips scolds a small boy who holds a crayon next to scribbles on the wall, the boy looks sorry."
+  },
+  {
+   "n": "case-6",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Mẹ đóng cửa phòng, mèo con ở bên trong",
+   "use": "Trò sáu vụ, trang mở đầu",
+   "p": "{YCTMAMA} closes a bedroom door; inside the room a small grey-striped tabby kitten with a white chin and an orange collar looks up at her."
+  },
+  {
+   "n": "story-1",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tên trộm nhìn chiếc chuông trước cửa nhà người khác",
+   "use": "Truyện tranh phần 4",
+   "p": "A comical thief in a dark blue headscarf hides behind a wall and looks greedily at a shiny bronze bell hanging at an old Chinese house gate."
+  },
+  {
+   "n": "story-2",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tên trộm lấy tay bịt tai mình",
+   "use": "Truyện tranh phần 4",
+   "p": "The same thief in the blue headscarf stands under the bronze bell, both hands pressed over his own ears, eyes shut, pleased with his clever idea."
+  },
+  {
+   "n": "story-3",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Tên trộm nhét bông vào tai, đưa tay lấy chuông",
+   "use": "Truyện tranh phần 4",
+   "p": "The same thief, tufts of cotton now in his ears, smiles and reaches up to take the bronze bell; the bell swings and rings with simple curved motion lines."
+  },
+  {
+   "n": "story-4",
+   "s": [
+    800,
+    600
+   ],
+   "vi": "Chủ nhà chạy ra bắt được tên trộm",
+   "use": "Truyện tranh phần 4",
+   "p": "The house owner in a robe and slippers has caught the same thief by the sleeve at the gate; the thief holds the bronze bell and looks shocked, neighbours look out laughing."
+  }
+ ]
+}
