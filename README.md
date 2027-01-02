@@ -13,6 +13,8 @@ Chinese review pages for the books HSK 1, HSK 2, HSK 3, HSK 4A and HSK 4B (新HS
 
 Presentation keys: → or Space next, ← back, 1 to 5 jump to a part, F full screen, P pinyin, V meaning, A autoplay, S say again, M or H map, Esc close.
 
+Every slide that tells a lesson's text (talk, reading, picture story, diary days) has "Toàn bài đọc", "Nghe cả bài" and "Đọc chậm"; `whole()` in `present-kit.js` adds them.
+
 ## Lesson size
 
 YCT 1, YCT 2 and YCT 3 are for children of about 6 to 10: shorter sentences, bigger pictures and games, Vietnamese a child can read, about 24 questions per lesson.

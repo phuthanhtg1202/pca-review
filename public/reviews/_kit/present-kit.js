@@ -45,6 +45,41 @@
     const hole = (x, rest) => { const p = (rest.match(/^[，。？！、]+/) || [""])[0]; return `<span class="nb"><span class="hole ${x ? "is-in is-new" : ""}">${x || "？"}</span>${p ? `<span class="zh">${p}</span>` : ""}</span>${rich(rest.slice(p.length))}`; };
     const bubble = ([w, t, v], c = "", extra = "") => `<li class="${c} by-${w}${mine(w) ? " is-b" : ""}"${extra}><img src="${U.cast[w].image}" alt=""><div><button type="button" class="bub" data-say="${esc(t)}" data-who="${w}">${rich(t)}</button>${vi(v)}</div></li>`;
 
+    /* the whole text on one screen: on every text slide "Toàn bài đọc" shows all of it and "Nghe cả bài" reads it all through.
+       T: { lines: [[who, zh]], read: [[zh, voice?]] (what is read aloud), title, names: show who speaks, row: where the buttons go } */
+    function whole(s, T) {
+      const step = s.draw, said = s.say, cleared = s.reset; let on = false, playing = "";
+      const lines = () => document.querySelectorAll(".s-whole .line");
+      const play = (slow) => { playing = slow ? "slow" : "go"; redraw(); const read = T.read.map(([, , i]) => i); K.say(T.read.map(([t, w]) => [t, w]), { slow, each: (i) => lines().forEach((b, j) => b.classList.toggle("is-read", read[i] === j)), onEnd: () => { playing = ""; redraw(); } }); };
+      const t = tap((a) => { if (a === "show") { on = true; redraw(); } else if (a === "hide") s.shut(); else if (a === "stop") { playing = ""; K.quiet(); redraw(); } else { on = true; play(a === "slow"); } });
+      const btn = (a, label, c = "") => `<button type="button" class="p-btn ${c}"${t(a)}>${label}</button>`;
+      const sound = () => (playing ? btn("stop", "Dừng đọc") : btn("go", "Nghe cả bài") + btn("slow", "Đọc chậm", "is-plain"));
+      const line = ([w, x], i) => { const r = T.read.find((y) => y[2] === i), name = T.names && U.cast[w] ? `<b>${zh(U.cast[w].zh, { bare: true })}：</b>` : ""; return r ? `<button type="button" class="line" data-say="${esc(r[0])}"${r[1] ? ` data-who="${r[1]}"` : ""}>${name}${rich(x)}</button>` : `<span class="line">${name}${esc(x)}</span>`; };
+      s.draw = (f, fresh) => { if (on) return `<article class="s-whole ${T.names ? "is-talk" : ""}"><header><p class="ask">${rich(T.title || "")}</p><div class="row">${sound()}${btn("hide", "Đóng", "is-plain")}</div></header><div class="sheet">${T.lines.map(line).join("")}</div></article>`;
+        const html = step(f, fresh), at = html.lastIndexOf("</article>"); return `${html.slice(0, at)}<div class="row w-row ${T.row || ""}">${btn("show", "Toàn bài đọc", "is-plain")}${sound()}</div>${html.slice(at)}`; };
+      s.say = (f) => (on ? "" : said(f));
+      /* the biggest type that still shows every line */
+      const after = s.after;
+      s.after = (f) => { if (!on) { if (after) after(f); return; } const box = stage.querySelector(".s-whole .sheet"); if (!box) return;
+        const best = (cols) => { box.style.columnCount = cols; let lo = 10, hi = 90; for (let i = 0; i < 9; i++) { const m = (lo + hi) / 2; box.style.fontSize = `${m}px`; if (box.scrollHeight <= box.clientHeight + 1 && box.scrollWidth <= box.clientWidth + 1) lo = m; else hi = m; } box.style.fontSize = `${lo}px`; return lo; };
+        /* many short lines of talk read bigger in two columns */
+        if (T.names && T.lines.length > 5) { const one = best(1); if (best(2) < one * 1.08) best(1); } else best(1); };
+      s.shut = () => { if (!on) return false; on = false; playing = ""; K.quiet(); redraw(); return true; };
+      s.reset = () => { on = false; playing = ""; if (cleared) cleared(); };
+    }
+    const talkText = (L, extra) => ({ lines: L.dialogue, read: L.dialogue.map((d, i) => [d[1], d[0], i]), title: L.place, ...extra });
+    /* a story in pictures (yct-kit): all its lines as one text; a line that is not Chinese is shown but not read */
+    const storyText = (L) => { const lines = L.story.pics.flatMap((p) => p.lines), read = lines.map((l, i) => { const x = window.PcaYct.talk([l])[0]; return x ? [x[0], x[1], i] : null; }).filter(Boolean); return { lines, read, title: L.story.zh, names: true, row: "is-over" }; };
+    /* after the slides are made: the story slides get the buttons, and a lesson whose talk has no slide of its own gets them on its first slide with the talk */
+    function texts() {
+      CH.forEach((c) => { const L = c.L; if (!L) return; const mine = S.filter((x) => x.ch === c);
+        if (L.story && L.story.pics && L.story.pics[0].lines) mine.filter((x) => /^Truyện( \d+)?$/.test(x.name) && !x.shut).forEach((x) => whole(x, storyText(L)));
+        if (L.dialogue && !mine.some((x) => x.name === "Bài khóa" || x.name === "Bài đọc")) {
+          /* a lesson's own slides that tell the talk (a picture story, a week of diary days), else the first slide that shows it */
+          const own = mine.filter((x) => /^(Truyện|Ngày)( \d+)?$/.test(x.name) && !x.shut), x = own.length ? null : mine.find((y) => y.name === "Điền từ còn thiếu" || y.name === "Phân vai");
+          own.forEach((y) => whole(y, talkText(L, { names: true, row: "is-over" }))); if (x) whole(x, talkText(L, { names: true })); } });
+    }
+
     const KIND = {
       cover() { const c = (o.covers || {})[ch.id] || {}, L = ch.L, img = ch.img, long = [...(c.zh || L.say)].length > 3; add("Mở đầu", 1, () => `<article class="s-cover${long ? " is-long" : ""}"><img src="${img}" alt="">${o.coverArt ? o.coverArt({ L, c, big: !L }) : toneField(c.tone || L.tone, { h: 190 })}<div class="cv"><p class="cv-zh">${rich(c.zh || L.say)}</p><div><h2>${esc(c.title || L.title)}</h2>${vi(c.sub || (L ? `${L.book}` : ""))}</div></div></article>`, () => c.say || (L ? L.say : "")); },
       plan() { const P = o.plan[ch.id]; add("Hôm nay", P.length + 1, (f) => `<article class="s-plan"><h2>Buổi này mình học gì?</h2><ol>${P.map(([a, b], i) => `<li class="${i < f ? "is-open" : ""}${i === f - 1 ? " is-new" : ""}"><b>${rich(a)}</b><span>${i < f ? rich(b) : ""}</span></li>`).join("")}</ol></article>`); },
@@ -59,9 +94,9 @@
           else if (hid) lead = `<p class="ask">Trong hình có gì?</p>`;
           return `<article class="duo s-word">${img}<div class="txt"><p class="n">${i + 1}/${list.length}</p>${lead}${hid ? "" : main(f)}${f === 1 ? hear(say) : ""}${at(2, f, more)}</div></article>`; },
         (f) => (f === 0 ? (v === "listen" ? say : "") : f === 1 ? say : w.ex[0][0])).hear = v === "listen"; }); },
-      dialogue() { const L = ch.L, D = L.dialogue; add("Bài khóa", D.length + 1, (f) => `<article class="duo s-talk">${pic(L.image)}<div class="txt">${f ? "" : `<p class="ask">${esc(L.place)}</p>`}<ol class="bubs">${D.map((d, i) => (i < f ? bubble(d, i === f - 1 ? "is-now is-new" : "") : "")).join("")}</ol></div></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); },
+      dialogue() { const L = ch.L, D = L.dialogue; const s = add("Bài khóa", D.length + 1, (f) => `<article class="duo s-talk">${pic(L.image)}<div class="txt">${f ? "" : `<p class="ask">${esc(L.place)}</p>`}<ol class="bubs">${D.map((d, i) => (i < f ? bubble(d, i === f - 1 ? "is-now is-new" : "") : "")).join("")}</ol></div></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); whole(s, talkText(L, { names: true, row: "is-over" })); },
       /* a message or a diary page: the whole text on one sheet, read sentence by sentence */
-      passage() { const L = ch.L, D = L.dialogue; add("Bài đọc", D.length + 1, (f) => `<article class="s-pass${((n) => (n > 125 ? " is-long is-xl" : n > 95 ? " is-long" : ""))(D.reduce((n, d) => n + d[1].length, 0))}"><p class="ask">${f ? esc(D[f - 1][2]) : esc(L.place)}</p><p class="sheet">${D.map((d, i) => `<button type="button" class="${i === f - 1 ? "is-now" : ""}" data-say="${esc(d[1])}" data-who="${d[0]}">${rich(d[1])}</button>`).join("")}</p></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); },
+      passage() { const L = ch.L, D = L.dialogue; const s = add("Bài đọc", D.length + 1, (f) => `<article class="s-pass${((n) => (n > 125 ? " is-long is-xl" : n > 95 ? " is-long" : ""))(D.reduce((n, d) => n + d[1].length, 0))}"><p class="ask">${f ? esc(D[f - 1][2]) : esc(L.place)}</p><p class="sheet">${D.map((d, i) => `<button type="button" class="${i === f - 1 ? "is-now" : ""}" data-say="${esc(d[1])}" data-who="${d[0]}">${rich(d[1])}</button>`).join("")}</p></article>`, (f) => (f ? [[D[f - 1][1], D[f - 1][0]]] : "")); whole(s, talkText(L)); },
       roles() { const D = ch.L.dialogue, R = [...new Set(D.map((d) => d[0]))]; let role = R[1], open = new Set();
         const t = tap((r) => { role = r; open = new Set(); redraw(); }), show = tap((i) => { open.add(+i); redraw(); K.say(D[i][1], { who: D[i][0] }); });
         add("Phân vai", 1, () => `<article class="s-roles${D.length > 4 ? " is-many" : ""}"><h2>Phân vai</h2><div class="pick"><span>Cả lớp đóng vai:</span>${R.map((r) => `<button type="button" class="${r === role ? "is-on" : ""}"${t(r)}>${zh(U.cast[r].zh)}</button>`).join("")}</div>
@@ -133,6 +168,7 @@
     const FL = `<svg class="flower" viewBox="0 0 40 40" aria-hidden="true"><path class="o" fill-rule="evenodd" d="M20 2a18 18 0 1 0 0 36 18 18 0 0 0 0-36zM9.4 20.6l3.2-3.2 4.4 4.4L27.4 11.4l3.2 3.2L17 28.2z"/></svg>`;
     const used = new Set(), score = [0, 0];
     CH.forEach((c) => { ch = c; (o.flow[c.id] || []).forEach((x) => { const [k, a, r] = x.split(":"); span = r ? r.split("-").map(Number) : null; const fn = (o.kinds || {})[k] || KIND[k]; if (!fn) throw new Error(`present: no slide kind "${k}"`); fn(a, { add, tap, choose, ch, K }); }); });
+    texts();
     const firstOf = CH.map((c) => S.findIndex((s) => s.ch === c));
 
     /* ---------- drawing ---------- */
@@ -148,7 +184,7 @@
       if (!fresh) return; K.quiet(); const t = s.say(f); if (t && (prefs.auto || (s.hear && f === 0))) K.say(t);
       try { history.replaceState(null, "", `#${pos.s + 1}`); localStorage.setItem(`pca-show.${U.meta.id}`, pos.s); } catch { /* sandboxed frame */ }
     }
-    function go(d) { const s = S[pos.s]; if (d > 0 && s.step) { if (s.step()) { redraw(); return; } pos.f = s.steps - 1; }
+    function go(d) { const s = S[pos.s]; if (s.shut && s.shut()) return; if (d > 0 && s.step) { if (s.step()) { redraw(); return; } pos.f = s.steps - 1; }
       if (d > 0 && pos.f < s.steps - 1) pos.f++; else if (d < 0 && pos.f > 0 && !s.step) pos.f--; else { const n = pos.s + d; if (n < 0 || n >= S.length) return; pos = { s: n, f: d < 0 && !S[n].step ? S[n].steps - 1 : 0 }; if (S[n].reset) S[n].reset(); } paint(); }
     function jump(n) { pos = { s: Math.max(0, Math.min(S.length - 1, n)), f: 0 }; const s = S[pos.s]; if (s.reset) s.reset(); open(); paint(); }
     const show = $("#pvShow"), first = $("#pvStart"), map = $("#pvMap");
@@ -165,7 +201,7 @@
     $("#pvTrail").innerHTML = CH.map((c, i) => `<li style="flex:${(firstOf[i + 1] || S.length) - firstOf[i]}"><button type="button" data-go="${firstOf[i]}" lang="zh-CN">${c.zh}</button></li>`).join("");
     scrub.max = S.length - 1; scrub.oninput = () => jump(+scrub.value);
     K.wire(document);
-    const ACT = { next: () => go(1), back: () => go(-1), full, close, map: () => toMap(map.hidden), mapx: () => toMap(false), bar: () => bar(document.body.classList.contains("no-bar")), py: () => setPref("py", !prefs.py), vi: () => setPref("vi", !prefs.vi), auto: () => { setPref("auto", !prefs.auto); if (prefs.auto) again(); }, say: again };
+    const ACT = { next: () => go(1), back: () => go(-1), full, close: () => { const s = S[pos.s]; if (!(s.shut && s.shut())) close(); }, map: () => toMap(map.hidden), mapx: () => toMap(false), bar: () => bar(document.body.classList.contains("no-bar")), py: () => setPref("py", !prefs.py), vi: () => setPref("vi", !prefs.vi), auto: () => { setPref("auto", !prefs.auto); if (prefs.auto) again(); }, say: again };
     document.addEventListener("click", (e) => { const b = e.target.closest("[data-go], [data-tap], [data-act], [data-score]"); if (!b) return; const d = b.dataset;
       if (d.go) { toMap(false); jump(+d.go); } else if (d.act) ACT[d.act](); else if (d.score) { score[d.score] = Math.max(0, score[d.score] + +d.by); redraw(); } else if (d.tap) TAPS[d.tap](d.arg); });
     document.addEventListener("keydown", (e) => { if (show.hidden || e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key.toLowerCase(), onBtn = e.target.closest && e.target.closest("button, a, input"); if (!map.hidden) { if (k === "escape") toMap(false); return; }
