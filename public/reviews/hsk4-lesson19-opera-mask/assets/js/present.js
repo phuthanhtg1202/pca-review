@@ -18,7 +18,6 @@ PcaPresent.start({
     paint(_, { add, K }) { const U = PCA_UNIT, T = U.stars; add("Mở mặt nạ", T.length + 1, (f) => `<article class="s-face"><div><p class="q">${K.rich(f ? T[f - 1][1] : "你想请谁来？")}</p><p class="vi">${f ? T[f - 1][2] : "Mỗi người mở một mảnh mặt nạ."}</p></div><div>${U.face([...Array(f).keys()], f - 1)}</div></article>`, (f) => (f ? T[f - 1][1] : "你想请谁来？")); },
     dream(_, { add, K }) { const T = PCA_UNIT.dream; add("Bạn muốn thành ai?", T.length, (f) => `<article class="s-hope">${T.map((t, i) => `<p class="${i <= f ? "is-open" : ""}">${i <= f ? K.rich(t[0]) : "？"}<span>${i <= f ? t[1] : ""}</span></p>`).join("")}<p class="vi">Mỗi nhóm chọn một nghề và dựng một vở kịch năm phút.</p></article>`, (f) => T[f][0]); },
   },
-  whole: true,
   flow: {
     1: ["cover", "plan", "warm", "words:reveal:1-3", "wall::4-8", "dialogue", "structure:1", "chain:1", "either"],
     2: ["cover", "dialogue", "words:listen:1-3", "wall::4-9", "structure:1", "bit"],
